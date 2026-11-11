@@ -1,0 +1,176 @@
+{
+  "page_num": 5,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        295.8929138183594,
+        557.687255859375,
+        340.1264953613281
+      ],
+      "text": "Fig. 1. The core classes and properties of the Battery Testing Ontology for describing the overall battery testing process. The process is represented as a Bat-\nteryCharacterizationMethod, which is a subclass of\nchameo:CharacterisationMethod; instances of this process may have different steps, or tasks, including the\ncalibration (CalibrationForBatteryCharacterization, a subclass of chameo:CalibrationProcess), the preparation of the sample (BatterySamplePreparation, subclass of\nchameo:SamplePreparation), and the actual measurement process (BatteryMeasurementProcess, subclass of chameo:CharacterisationMeasurementProcess). The latter is\ntemporally subsequent with respect to the former two (calibration and sample preparation, if any, must occur before the measurement).\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        197.10499572753906,
+        631.0629272460938,
+        398.1711120605469,
+        641.0255126953125
+      ],
+      "text": "Fig. 2. The task of calibration of the overall battery testing process.\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        653.7239379882812,
+        288.6673278808594,
+        663.6865234375
+      ],
+      "text": "together different method-specific ontologies by adapting and refin-\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        666.8359375,
+        288.67303466796875,
+        676.7985229492188
+      ],
+      "text": "ing its broad constructs. Initiated under the NanoMECommons Euro-\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        679.9479370117188,
+        288.6735534667969,
+        689.9105224609375
+      ],
+      "text": "pean project (NanoMECommons, 2021-2025), CHAMEO’s purpose is to\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        693.0599365234375,
+        288.66900634765625,
+        703.0225219726562
+      ],
+      "text": "streamline characterization methods. Additionally, it is in line with the\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        706.1719360351562,
+        288.67083740234375,
+        716.134521484375
+      ],
+      "text": "development of new EMMO-based domain ontologies that categorize\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        719.2828979492188,
+        288.6749572753906,
+        729.2454833984375
+      ],
+      "text": "materials, models, manufacturing methods, and software applications\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        732.3948974609375,
+        153.63284301757812,
+        742.3574829101562
+      ],
+      "text": "essential for materials modeling.\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        653.7239379882812,
+        557.68701171875,
+        693.2161865234375
+      ],
+      "text": "CHAMEO is stored in the following GitHub repository: https://\ngithub.com/emmo-repo/domain-characterisation-methodology and is\naccessible and resolvable via the following URL:https://w3id.org/em\nmo/domain/characterisation-methodology/chameo.\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        702.8369140625,
+        434.5445556640625,
+        712.7994995117188
+      ],
+      "text": "4.3. Battery Domain Ontology (BDO)\n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        722.389892578125,
+        557.6919555664062,
+        742.3574829101562
+      ],
+      "text": "The Battery Domain Ontology (BDO) is a domain ontology under\nEMMO that includes basic terms and properties for battery systems,\n",
+      "block_no": 12,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 13,
+      "type": 0
+    },
+    {
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "text": "5 \n",
+      "block_no": 14,
+      "type": 0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿ambientSpecs,value,unitName
+http://w3id.org/emmo-bto/bto#AmbientHumidity1,65,%
+http://w3id.org/emmo-bto/bto#AmbientTemperature1,15,C
+http://w3id.org/emmo-bto/bto#AmbientPressure1,102,kPa

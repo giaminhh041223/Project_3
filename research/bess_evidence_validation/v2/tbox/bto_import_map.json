@@ -1,0 +1,9 @@
+{
+  "https://w3id.org/emmo/domain/characterisation-methodology/chameo": "chameo_1.0.0.ttl",
+  "https://w3id.org/emmo/1.0.2/reference/symbolic": "emmo_1.0.2.ttl",
+  "https://w3id.org/emmo/domain/battery/battery": "bdo_0.18.6_battery.ttl",
+  "https://w3id.org/emmo/domain/battery/reference/battery-quantities": "bdo_0.18.6_battery-quantities.ttl",
+  "https://w3id.org/emmo/domain/battery/0.18.6/dependencies": "bdo_0.18.6_battery-dependencies.ttl",
+  "https://w3id.org/emmo/domain/electrochemistry/electrochemistry": "edo_0.31.1_electrochemistry.ttl",
+  "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities": "edo_0.31.1_electrochemistry-quantities.ttl"
+}

@@ -1,0 +1,33 @@
+# Local-only / large / restricted artefacts
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials
+*api-key*
+*token*
+.env
+.env.*
+
+# Large or restricted source data
+*.mat
+*.parquet
+*.zip
+*.7z
+*.pdf
+*.docx
+*.png
+*.jpg
+*.jpeg
+
+# Generated outputs (keep small JSON manifests if needed)
+results/
+output/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db

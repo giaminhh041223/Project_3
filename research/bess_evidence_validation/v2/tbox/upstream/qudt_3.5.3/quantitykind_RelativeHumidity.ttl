@@ -1,0 +1,40 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix constant: <http://qudt.org/vocab/constant/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qkdv: <http://qudt.org/vocab/dimensionvector/> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix si-quantity: <https://si-digital-framework.org/quantities/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix voag: <http://voag.linkedmodel.org/schema/voag#> .
+
+quantitykind:RelativeHumidity
+  a qudt:QuantityKind ;
+  dcterms:description """$\\textit{Relative Humidity}$ is the ratio of the partial pressure of water vapour in an air-water
+    mixture to the saturated vapour pressure of water at a prescribed temperature. The relative humidity of air depends not only
+    on temperature but also on the pressure of the system of interest. $$$$ $\\textit{Relative Humidity}$ is also referred to as
+    $\\textit{Relative Partial Pressure}$. $$$$ Relative partial pressure is often referred to as $RH$ and expressed in percent.
+  """^^qudt:LatexString ;
+  qudt:applicableUnit unit:PERCENT_RH ;
+  qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T0D1 ;
+  qudt:informativeReference "https://en.wikipedia.org/wiki/Relative_humidity"^^xsd:anyURI ;
+  qudt:isoNormativeReference "http://www.iso.org/iso/catalogue_detail?csnumber=31890"^^xsd:anyURI ;
+  qudt:latexDefinition "$\\varphi = p / p_{sat}$, where $p$ is partial pressure of vapour,  $p_{sat}$ is thermodynamic temperature and $V$ is its partial pressure at saturation (at the same temperature). Relative partial pressure is often referred to as $RH$ and expressed in percent. $\\textit{Relative Humidity}$ is also referred to as $\\textit{Relative Partial Pressure}$."^^qudt:LatexString ;
+  qudt:latexSymbol "$\\varphi$"^^qudt:LatexString ;
+  qudt:qkdvDenominator qkdv:A0E0L-1I0M1H0T-2D0 ;
+  qudt:qkdvNumerator qkdv:A0E0L-1I0M1H0T-2D0 ;
+  qudt:specializationOf quantitykind:RelativePartialPressure ;
+  qudt:wikidataMatch <http://www.wikidata.org/entity/Q2499617> ;
+  rdfs:comment "Applicable units are those of quantitykind:RelativeHumidity" ;
+  rdfs:isDefinedBy <http://qudt.org/3.5.3/vocab/quantitykind> ;
+  rdfs:label "Relative Humidity"@en ;
+  rdfs:seeAlso quantitykind:AbsoluteHumidity ;
+  skos:altLabel "RH" ;
+  skos:broader quantitykind:RelativePartialPressure .

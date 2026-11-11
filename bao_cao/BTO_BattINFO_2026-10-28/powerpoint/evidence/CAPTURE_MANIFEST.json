@@ -1,0 +1,91 @@
+{
+  "captured_at": "2026-10-28T10:25:29+07:00",
+  "logs": {
+    "simulator.py": {
+      "returncode": 0,
+      "stdout": "simulator.py.stdout.txt"
+    },
+    "run_checks.py": {
+      "returncode": 0,
+      "stdout": "run_checks.py.stdout.txt"
+    }
+  },
+  "captures": [
+    {
+      "type": "actual_local_query_execution",
+      "figure": "9",
+      "image": "assets/BTO_live_query_9.png",
+      "result": "3 dòng · Khớp 3/3 dòng bài báo · Query 297.4 ms",
+      "sha256": "2475fa321476bf6abe5711ab0397836fb97875f5cdec43b92be74c746d5bf2d4"
+    },
+    {
+      "type": "actual_local_query_execution",
+      "figure": "10",
+      "image": "assets/BTO_live_query_10.png",
+      "result": "9 dòng · Khớp 7/8 dòng bài báo · Query 2351.0 ms",
+      "sha256": "299a34557cd13164c2cdc36bd48491fa0c73b551e09f3a32a4698d68cf631bf6"
+    },
+    {
+      "type": "actual_local_query_execution",
+      "figure": "11",
+      "image": "assets/BTO_live_query_11.png",
+      "result": "6 dòng · Khớp 6/6 dòng bài báo · Query 61.5 ms",
+      "sha256": "f0416e4bac3e707ba46096e24bed3fca4fddbdcef2308c24f69175164c24747e"
+    },
+    {
+      "type": "actual_local_simulator_display",
+      "synthetic": true,
+      "scenario": "nominal",
+      "mode": "ontology",
+      "step": 76,
+      "image": "assets/demo_live_nominal_ontology.png",
+      "sha256": "3ddb0ffa4a5e1e577621d09681a0ea71d032ca1ca6fd9b8c59bf4d12784828fe"
+    },
+    {
+      "type": "actual_local_simulator_display",
+      "synthetic": true,
+      "scenario": "units",
+      "mode": "raw",
+      "step": 76,
+      "image": "assets/demo_live_units_raw.png",
+      "sha256": "0a44e753c8f1cfd32e281ab15382b21af15b1c92e3a05c027064d71a0798afa0"
+    },
+    {
+      "type": "actual_local_simulator_display",
+      "synthetic": true,
+      "scenario": "units",
+      "mode": "ontology",
+      "step": 76,
+      "image": "assets/demo_live_units_ontology.png",
+      "sha256": "d3044ad92507bd07278819c826decc1ef5b73cdc101a9bce6b76b5601619e3b2"
+    },
+    {
+      "type": "actual_local_simulator_display",
+      "synthetic": true,
+      "scenario": "scope",
+      "mode": "raw",
+      "step": 76,
+      "image": "assets/demo_live_scope_raw.png",
+      "sha256": "7012844968785a45aa421f5d4ceef8ddb85b353c971089aef3f02a8011e7be0b"
+    },
+    {
+      "type": "actual_local_simulator_display",
+      "synthetic": true,
+      "scenario": "scope",
+      "mode": "ontology",
+      "step": 76,
+      "image": "assets/demo_live_scope_ontology.png",
+      "sha256": "403d9ae6906014f317c46bd29348993923f96b0b0448a989f6244ce2e2656b66"
+    },
+    {
+      "type": "actual_local_simulator_display",
+      "synthetic": true,
+      "scenario": "missing",
+      "mode": "ontology",
+      "step": 76,
+      "image": "assets/demo_live_missing_ontology.png",
+      "sha256": "56ec0b441ce3fe84b68598c155874fbae937101a663af95c996f62915fda7888"
+    }
+  ],
+  "boundary": "Screenshots of actual local executions. 3D plant data are synthetic, not photographs or measurements of physical BESS."
+}

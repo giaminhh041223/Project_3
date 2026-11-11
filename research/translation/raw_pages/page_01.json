@@ -1,0 +1,209 @@
+{
+  "page_num": 1,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        227.54400634765625,
+        62.85807800292969,
+        369.2279357910156,
+        70.82817840576172
+      ],
+      "text": "Contents lists available at ScienceDirect\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        230.68800354003906,
+        86.57443237304688,
+        366.0923156738281,
+        100.52213287353516
+      ],
+      "text": "Computers in Industry\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        158.9040069580078,
+        117.45429229736328,
+        437.8705139160156,
+        125.42439270019531
+      ],
+      "text": "journal homepage: www.sciencedirect.com/journal/computers-in-industry\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.587005615234375,
+        166.6711883544922,
+        439.9318542480469,
+        197.3568115234375
+      ],
+      "text": "Battery testing ontology: An EMMO-based semantic framework for\nrepresenting knowledge in battery testing and battery quality control\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.587005615234375,
+        203.24673461914062,
+        436.742919921875,
+        227.74209594726562
+      ],
+      "text": "Pierluigi Del Nostro a, Gerhard Goldbeck a, Ferry Kienberger b, Manuel Moertelmaier b,\nAndrea Pozzi c, Nawfal Al-Zubaidi-R-Smith b, Daniele Toti a,c,d,∗\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.587005615234375,
+        230.6591339111328,
+        432.82183837890625,
+        264.97021484375
+      ],
+      "text": "a Goldbeck Consulting Limited, St. John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, United Kingdom\nb Keysight Technologies GmbH, Gruberstrasse 40, Linz, 4020, Austria\nc Faculty of Mathematical, Physical and Natural Sciences, Catholic University of the Sacred Heart, via della Garzetta 48, Brescia, 25133, Italy\nd Department of Sciences, Roma Tre University, viale Marconi 446, Roma, 00146, Italy\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.587005615234375,
+        284.9874572753906,
+        132.236328125,
+        293.953857421875
+      ],
+      "text": "A R T I C L E\nI N F O\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.587005615234375,
+        305.6051330566406,
+        101.03557586669922,
+        354.8289794921875
+      ],
+      "text": "Keywords:\nApplication ontology\nBattery quality control\nBattery testing\nMaterials modeling\nSemantic framework\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        201.9969940185547,
+        284.95745849609375,
+        267.756591796875,
+        293.9238586425781
+      ],
+      "text": "A B S T R A C T\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        201.9969940185547,
+        305.3789978027344,
+        556.3554077148438,
+        446.4501037597656
+      ],
+      "text": "The demand for advanced battery management systems (BMSs) and battery test procedures is growing due\nto the rising importance of electric vehicles (EVs) and energy storage systems. The diversity of battery types,\nchemistries and application scenarios presents challenges in designing and optimizing BMSs and determining\noptimal battery test strategies. To address these challenges, semantic web technologies and ontologies offer a\nstructured and common vocabulary for information sharing and reuse in battery management and testing. This\nwork introduces the Battery Testing Ontology (BTO), a standardized, comprehensive, and semantically flexible\nframework for representing knowledge in electrical battery testing and quality control. BTO models a variety of\nelectrical battery cell tests, specifying required test hardware and calibration procedures, mechanical fixturing\nof batteries, and referencing electrical measurement data. For example, it supports electrochemical impedance\nspectroscopy, self-discharge and high-voltage separator tests, the latter specifically demonstrating separator\nrequirements, hardware specifications, and measurement details. Positioned within the ontology ecosystem of\nmaterials science, BTO aligns with the Elementary Multiperspective Material Ontology (EMMO) and related\ndomain ontologies such as the Characterization Methodology Ontology (CHAMEO). This work elaborates on\nBTO’s development, structure, components and applications, highlighting its significant contributions to the\nfield of battery testing.\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        467.83892822265625,
+        96.78791809082031,
+        477.801513671875
+      ],
+      "text": "1. Introduction\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        488.59490966796875,
+        288.67486572265625,
+        613.0184936523438
+      ],
+      "text": "The importance of developing advanced and intelligent battery\nmanagement systems (BMSs) along with effective battery quality test-\ning procedures is rapidly increasing for electric vehicles (EVs) and\nenergy storage systems. Specifically, the BMS plays a pivotal role\nin ensuring safety, reliability, and longevity, thereby influencing the\nperformance and the overall cost efficiency of Lithium-ion-based bat-\ntery systems. However, the variety of battery types and application\nscenarios pose challenges in designing, understanding, and optimizing\nthe BMSs, as well as finding the best battery test strategy. To mitigate\nthe issues in battery testing and BMSs, the semantic web and ontologies\nprovide a structured common vocabulary for sharing and reusing infor-\nmation in the battery management field and for battery quality testing.\n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        641.2327270507812,
+        557.6889038085938,
+        661.032470703125
+      ],
+      "text": "∗Corresponding author at: Faculty of Mathematical, Physical and Natural Sciences, Catholic University of the Sacred Heart, via della Garzetta 48, Brescia,\n25133, Italy.\n",
+      "block_no": 12,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        660.5648803710938,
+        541.1791381835938,
+        689.6554565429688
+      ],
+      "text": "E-mail addresses: pierluigi@goldbeck-consulting.com (P. Del Nostro), gerhard@goldbeck-consulting.com (G. Goldbeck), ferry_kienberger@keysight.com\n(F. Kienberger), manuel_moertelmaier@keysight.com (M. Moertelmaier), andrea.pozzi@unicatt.it (A. Pozzi), nawfal.al-zubaidi-r-smith@keysight.com\n(N. Al-Zubaidi-R-Smith), daniele.toti@unicatt.it (D. Toti).\n",
+      "block_no": 13,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        467.8388671875,
+        557.6943969726562,
+        612.7864379882812
+      ],
+      "text": "In this context, the present paper introduces a new application\nontology – Battery Testing Ontology (BTO) – which aims to provide\na unified, extensive, and semantically versatile structure for organizing\nknowledge and information in the areas of battery testing and battery\nquality control. BTO’s purpose is to model a range of electrical battery\ncell tests, including impedance spectroscopy (current and voltage over\ntime), self-discharge (current over time), and high-voltage tests (voltage\nover time). BTO is able to model testing hardware requirements for\na given set of battery cell properties, e.g. the separator layer quality\nin the high-voltage test (Hoffmann et al., 2021; Leithoff et al., 2022),\netc.BTO references electrical measurement data like voltage, current,\nand elapsed time on the test hardware. Also, it includes the mechanical\nfixturing of the battery cell to the test hardware, as well as any\nrequired electrical calibration procedures. In the high voltage separator\n",
+      "block_no": 14,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        698.619873046875,
+        350.0378112792969,
+        716.0364379882812
+      ],
+      "text": "https://doi.org/10.1016/j.compind.2024.104203\nReceived 1 July 2024; Received in revised form 12 September 2024; Accepted 26 October 2024\n",
+      "block_no": 15,
+      "type": 0
+    },
+    {
+      "bbox": [
+        229.61000061035156,
+        33.4499626159668,
+        367.0160217285156,
+        45.183143615722656
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 16,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.519989013671875,
+        714.699951171875,
+        559.6732177734375,
+        744.0931396484375
+      ],
+      "text": "Available online 8 November 2024 \n0166-3615/© 2024 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC-ND license ( http://creativecommons.org/licenses/by- \nnc-nd/4.0/ ). \n",
+      "block_no": 17,
+      "type": 0
+    }
+  ]
+}

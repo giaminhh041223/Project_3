@@ -1,0 +1,144 @@
+{
+  "columns": [
+    "hs",
+    "hardwareSpecs",
+    "p",
+    "value"
+  ],
+  "rows": [
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasDateOfCalibration",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "2020-01-25T00:00:00",
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "language": null
+      },
+      "p": null,
+      "value": null
+    },
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#VoltageSpecification1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "1000",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#HardwareModel1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "B2985A",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#CurrentSpecification1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "0.01",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#Manufacturer2",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "http://xmlns.com/foaf/0.1/name",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "Keysight Technologies",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#Manufacturer2",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "http://xmlns.com/foaf/0.1/name",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "Keysight Technologies",
+        "kind": "literal",
+        "datatype": null,
+        "language": "en"
+      }
+    },
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#HardwareType1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "Femto/Picoammeter and Electrometer/High Resistance Meter",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    }
+  ]
+}

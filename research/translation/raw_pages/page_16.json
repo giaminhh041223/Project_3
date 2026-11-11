@@ -1,0 +1,187 @@
+{
+  "page_num": 16,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        53.85289001464844,
+        288.6753234863281,
+        63.81549072265625
+      ],
+      "text": "Mutz, M., Perovic, M., Gümbel, P., Steinbauer, V., Taranovskyy, A., Li, Y., Beran, L.,\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        62.42088317871094,
+        288.6773681640625,
+        89.51849365234375
+      ],
+      "text": "Käfer, T., Dröder, K., Knoblauch, V., et al., 2023a. Toward a Li-ion battery ontology\ncovering production and material structure. Energy Technol. 11 (5), 2200681.\nNanoMECommons, 2021-2025. Harmonisation of EU-wide nanomechanics protocols and\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        88.12388610839844,
+        288.6780090332031,
+        123.79052734375
+      ],
+      "text": "relevant data exchange procedures, across representative cases; standardisation,\ninteroperability, data workflow, grant agreement n. 952869. https://cordis.europa.\neu/project/id/952869.\nNasrabadi, H.B., Hanke, T., Weber, M., Eisenbart, M., Bauer, F., Meissner, R., Dzi-\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        122.39591979980469,
+        288.6745910644531,
+        166.6295166015625
+      ],
+      "text": "wis, G., Tikana, L., Chen, Y., Skrotzki, B., 2023. Toward a digital materials\nmechanical testing lab. Comput. Ind. (ISSN: 0166-3615) 153, 104016. http://\ndx.doi.org/10.1016/j.compind.2023.104016, URL: https://www.sciencedirect.com/\nscience/article/pii/S0166361523001665.\nPelkie, B.G., Pozzo, L.D., 2023. The laboratory of babel: highlighting community\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        165.2349090576172,
+        288.6747131347656,
+        192.33349609375
+      ],
+      "text": "needs for integrated materials data management. Digit. Discov. 2, 544–556. http:\n//dx.doi.org/10.1039/D3DD00022B.\nPoveda-Villalón, M., Fernández-Izquierdo, A., Fernández-López, M., García-Castro, R.,\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        190.9388885498047,
+        288.67742919921875,
+        226.6044921875
+      ],
+      "text": "2022. LOT: An industrial oriented ontology engineering framework. Eng. Appl.\nArtif. Intell. (ISSN: 0952-1976) 111, 104755. http://dx.doi.org/10.1016/j.engappai.\n2022.104755.\nPoveda-Villalón, M., Gómez-Pérez, A., Suárez-Figueroa, M.C., 2014. Oops! (OntOlogy\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        49.542999267578125,
+        225.2098846435547,
+        288.6737976074219,
+        243.740478515625
+      ],
+      "text": "pitfall scanner!): An on-line tool for ontology evaluation. Int. J. Semant. Web and\nInf. Syst. 10 (2), 7–34.\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        53.85289001464844,
+        557.6885375976562,
+        63.81549072265625
+      ],
+      "text": "StarDog, 2019-2022. StarDog enterprise knowledge graph.. https://www.stardog.com/\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        65.13385009765625,
+        557.6898803710938,
+        106.65447998046875
+      ],
+      "text": "platform/.\nW3C, 2012. Web ontology language.. https://www.w3.org/OWL/.\nW3C, 2014a. RDF resource description framework.. http://www.w3.org/RDF/.\nW3C, 2014b. RDF schema.. http://www.w3.org/TR/rdf-schema/.\nWessel, J., Schoo, A., Kwade, A., Herrmann, C., 2023. Traceability in battery cell\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        105.25987243652344,
+        557.6943359375,
+        123.79052734375
+      ],
+      "text": "production. Energy Technol. 11 (5), 2200911.\nWessel, J., Turetskyy, A., Wojahn, O., Abraham, T., Herrmann, C., 2021. Ontology-based\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        122.39591979980469,
+        557.6943969726562,
+        149.4935302734375
+      ],
+      "text": "traceability system for interoperable data acquisition in battery cell manufacturing.\nProcedia CIRP 104, 1215–1220.\nWilkinson, M.D., Dumontier, M., Aalbersberg, I.J., Appleton, G., Axton, M., Baak, A.,\n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        148.0989227294922,
+        557.6934204101562,
+        183.7655029296875
+      ],
+      "text": "Blomberg, N., Boiten, J.-W., da Silva Santos, L.B., Bourne, P.E., et al., 2016. The\nFAIR guiding principles for scientific data management and stewardship. Sci. Data\n3, http://dx.doi.org/10.1038/sdata.2016.18.\nYu, J., Zhang, H., Jiang, Z., Yan, W., Wang, Y., Zhou, Q., 2022. Disassembly task\n",
+      "block_no": 12,
+      "type": 0
+    },
+    {
+      "bbox": [
+        318.5589904785156,
+        182.3708953857422,
+        557.6896362304688,
+        200.9014892578125
+      ],
+      "text": "planning for end-of-life automotive traction batteries based on ontology and partial\ndestructive rules. J. Manuf. Syst. 62, 347–366.\n",
+      "block_no": 13,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 14,
+      "type": 0
+    },
+    {
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "text": "16 \n",
+      "block_no": 15,
+      "type": 0
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "baseline": "D:\\Project_3\\external\\bto\\battery-testing-ontology-schema-and-individuals.ttl",
+  "baseline_sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+  "mode": "rdfs_strict_literals",
+  "imports_loaded": false,
+  "triples_before": 752,
+  "triples_after": 1573,
+  "inference_seconds": 0.3140131999971345,
+  "rdflib": "7.6.0",
+  "owlrl": "7.6.2",
+  "viewer_sha256": "00c32e5978b63d5b14429211e84ceb955c3b1fc654728469a3f88cd3a830f1ad",
+  "run_number": 3,
+  "figure": "11",
+  "executed_at": "2026-10-28T10:25:24+07:00",
+  "query_file": "research\\bto_reproduction\\queries\\figure11_hardware.rq",
+  "query_sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5",
+  "query": "# Transcribed from Fig. 11, p. 12, Del Nostro et al. (2025).\nPREFIX bto: <http://w3id.org/emmo-bto/bto#>\nPREFIX chameo: <http://w3id.org/emmo-chameo/chameo#>\nPREFIX emmo: <https://w3id.org/emmo#>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nSELECT ?hs ?hardwareSpecs ?p ?value\nWHERE {\n  ?hardware a bto:BatteryCharacterizationHardware .\n  ?hardware ?hs ?hardwareSpecs .\n  FILTER (?hs = chameo:hasHardwareSpecification || ?hs = chameo:hasDateOfCalibration) .\n  OPTIONAL {\n    ?hardwareSpecs ?p ?value .\n    FILTER (?p = emmo:hasStringValue || ?p = emmo:hasNumericalValue || ?p = foaf:name) .\n  }\n}\n",
+  "query_seconds": 0.06153369997628033,
+  "columns": [
+    "hs",
+    "hardwareSpecs",
+    "p",
+    "value"
+  ],
+  "rows": [
+    {
+      "hs": "chameo:hasDateOfCalibration",
+      "hardwareSpecs": "2020-01-25T00:00:00",
+      "p": "",
+      "value": ""
+    },
+    {
+      "hs": "chameo:hasHardwareSpecification",
+      "hardwareSpecs": "bto:CurrentSpecification1",
+      "p": "emmo:hasNumericalValue",
+      "value": "\"0.01\""
+    },
+    {
+      "hs": "chameo:hasHardwareSpecification",
+      "hardwareSpecs": "bto:HardwareType1",
+      "p": "emmo:hasStringValue",
+      "value": "\"Femto/Picoammeter and Electrometer/High Resistance Meter\""
+    },
+    {
+      "hs": "chameo:hasHardwareSpecification",
+      "hardwareSpecs": "bto:Manufacturer2",
+      "p": "foaf:name",
+      "value": "\"Keysight Technologies\""
+    },
+    {
+      "hs": "chameo:hasHardwareSpecification",
+      "hardwareSpecs": "bto:HardwareModel1",
+      "p": "emmo:hasStringValue",
+      "value": "\"B2985A\""
+    },
+    {
+      "hs": "chameo:hasHardwareSpecification",
+      "hardwareSpecs": "bto:VoltageSpecification1",
+      "p": "emmo:hasNumericalValue",
+      "value": "\"1000\""
+    }
+  ],
+  "raw_terms": [
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-chameo/chameo#hasDateOfCalibration",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "2020-01-25T00:00:00",
+        "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "lang": null
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#CurrentSpecification1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "0.01",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#HardwareType1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "Femto/Picoammeter and Electrometer/High Resistance Meter",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#Manufacturer2",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "Keysight Technologies",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#HardwareModel1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "B2985A",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-chameo/chameo#hasHardwareSpecification",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#VoltageSpecification1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "1000",
+        "datatype": null,
+        "lang": null
+      }
+    ]
+  ],
+  "row_count": 6,
+  "matched": 6,
+  "expected_count": 6,
+  "missing": [],
+  "extra": [],
+  "comparison": "Displayed-string policy of T09; not exact RDF-term equality or Stardog SL reproduction."
+}

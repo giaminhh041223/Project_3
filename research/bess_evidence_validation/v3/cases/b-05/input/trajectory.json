@@ -1,0 +1,100 @@
+{
+  "trajectoryId": "T3-isu-g5c1",
+  "cellId": "urn:bev:v3:cell:isu-g5c1",
+  "subjectLevel": "cell",
+  "sourceId": "ISU_ILCC",
+  "metric": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5",
+  "claimClass": "trajectory",
+  "trajectoryKind": "checkpoint",
+  "evidenceTier": "A",
+  "measurementRate": "C/5",
+  "temperatureBasis": "cell 30 C incubator",
+  "socBasis": "protocol label = % of fixed BOL capacity; reconstructed SoC = % of cycle capacity",
+  "socWindowAchieved": "0-100% SoC (C/5 CC/CV)",
+  "sohDefinition": "D2",
+  "referenceCycle": {
+    "method": "first-checkpoint",
+    "indexes": [
+      1
+    ],
+    "value": 0.281693
+  },
+  "points": [
+    {
+      "checkpointIndex": 1,
+      "capacityAh": 0.281693,
+      "soh": 1.0
+    },
+    {
+      "checkpointIndex": 2,
+      "capacityAh": 0.278662,
+      "soh": 0.989238
+    },
+    {
+      "checkpointIndex": 3,
+      "capacityAh": 0.274705,
+      "soh": 0.975191
+    },
+    {
+      "checkpointIndex": 4,
+      "capacityAh": 0.271091,
+      "soh": 0.962363
+    },
+    {
+      "checkpointIndex": 5,
+      "capacityAh": 0.268128,
+      "soh": 0.951844
+    },
+    {
+      "checkpointIndex": 6,
+      "capacityAh": 0.264152,
+      "soh": 0.937727
+    },
+    {
+      "checkpointIndex": 7,
+      "capacityAh": 0.259738,
+      "soh": 0.922059
+    },
+    {
+      "checkpointIndex": 8,
+      "capacityAh": 0.255534,
+      "soh": 0.907134
+    },
+    {
+      "checkpointIndex": 9,
+      "capacityAh": 0.249548,
+      "soh": 0.885886
+    },
+    {
+      "checkpointIndex": 10,
+      "capacityAh": 0.242511,
+      "soh": 0.860903
+    },
+    {
+      "checkpointIndex": 11,
+      "capacityAh": 0.233863,
+      "soh": 0.830203
+    },
+    {
+      "checkpointIndex": 12,
+      "capacityAh": 0.198793,
+      "soh": 0.705706
+    },
+    {
+      "checkpointIndex": 13,
+      "capacityAh": 0.105041,
+      "soh": 0.372893
+    },
+    {
+      "checkpointIndex": 14,
+      "capacityAh": 0.081989,
+      "soh": 0.291058
+    }
+  ],
+  "evidence": {
+    "locator": "external/data_src/isu_ilcc/RPT_json.zip!Release 1.0/G5C1.json",
+    "sha256": "3d72b176789b07d9547ad6fda4c2531f276a6fd039a36ed407051c1cf9563072"
+  },
+  "amendmentId": "DEC-V3-007",
+  "definitionId": "DEC-V3-002"
+}

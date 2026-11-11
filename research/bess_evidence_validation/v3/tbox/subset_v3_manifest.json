@@ -1,0 +1,29 @@
+{
+  "subset": "v3/tbox/subset_v3.ttl",
+  "triples": 240,
+  "terms": 16,
+  "graphSha256": "bd3dbdaa2a0ab49dcfe89affe12caa31c010f90e54ca4223311859e0cf380327",
+  "termStatus": {
+    "Electrode": "defined",
+    "ElectrochemicalDegradationPhenomenon": "defined",
+    "CapacityFade": "defined",
+    "Capacity": "defined",
+    "InternalResistance": "defined",
+    "CapacityFadeRate": "defined",
+    "DCInternalResistance": "defined",
+    "BatteryCycling": "defined",
+    "BatteryTest": "defined",
+    "BatteryMeasurement": "defined",
+    "BatteryMeasurementResult": "defined",
+    "Battery": "defined",
+    "BatteryCell": "defined",
+    "BatteryModule": "defined",
+    "BatteryPack": "defined",
+    "BatterySystem": "defined"
+  },
+  "outOfScope": {
+    "knee": "no sourced class in pinned ontologies; D3-5 records knee_observed as a claim flag, not an ontology term",
+    "referencePerformanceTest": "no sourced class; represented as BatteryCycling/BatteryTest + context fields, see V1.2",
+    "stateOfHealth-ontology": "RQ3.2 closed (DEC-V3-005); SoH is a ratio defined in D3-1, not an estimate class"
+  }
+}

@@ -1,0 +1,7 @@
+[
+  {"ruleId": "R03", "focus": {"claimId": "t2-bad-module"}, "status": "inconsistent"},
+  {"ruleId": "R03", "focus": {"claimId": "t2-missing-subject"}, "status": "inconsistent"},
+  {"ruleId": "R03", "focus": {"claimId": "t2-bad-pack"}, "status": "inconsistent"},
+  {"ruleId": "R03", "focus": {"claimId": "t2-bad-level"}, "status": "inconsistent"},
+  {"ruleId": "R03", "focus": {"claimId": "t2-cycle"}, "status": "inconsistent"}
+]

@@ -1,0 +1,131 @@
+{
+  "page_num": 11,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        99.20899963378906,
+        231.58787536621094,
+        496.0707702636719,
+        241.55047607421875
+      ],
+      "orig_text": "Fig. 8. Results from the OOPS! (https://oops.linkeddata.es/index.jsp) and FOOPS! https://foops.linkeddata.es/FAIR_validator.html tools.\n",
+      "vi_text": "Hình 8. Kết quả từ các công cụ OOPS! (https://oops.linkeddata.es/index.jsp) và FOOPS! (https://foops.linkeddata.es/FAIR_validator.html).",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        37.58700180053711,
+        480.1449279785156,
+        557.688232421875,
+        507.2434997558594
+      ],
+      "orig_text": "Fig. 9. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of battery characterization environment for a battery testing experiment.\nThe query has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’\nlevel for reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.\n",
+      "vi_text": "Hình 9. Truy vấn bằng ngôn ngữ SPARQL, được thực thi với chế độ suy luận đang bật, nhằm truy xuất các thuộc tính của môi trường đặc tính hóa pin cho một thí nghiệm thử nghiệm pin. Truy vấn được thực hiện trong môi trường StarDog Studio đối với triplestore StarDog 7+ nơi lưu trữ schema và các cá thể của BTO, thiết lập mức suy luận ‘‘SL’’. Truy vấn được hiển thị ở phần trên cùng của hình, trong khi kết quả của nó được hiển thị ở phần dưới cùng.",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58700180053711,
+        519.9188842773438,
+        288.6786193847656,
+        571.8322143554688
+      ],
+      "orig_text": "On the other hand, while tools and methods based on semantic\nweb technologies provide a promising approach to overcoming the\ndata management and digitalization issues, the field of materials sci-\nence and engineering has until recently been lacking suitable ontology\nframeworks.\n",
+      "vi_text": "Mặt khác, trong khi các công cụ và phương pháp dựa trên công nghệ web ngữ nghĩa mang lại một cách tiếp cận đầy hứa hẹn để vượt qua các vấn đề quản lý dữ liệu và số hóa, lĩnh vực khoa học và kỹ thuật vật liệu cho đến gần đây vẫn thiếu các khung ontology phù hợp.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58700180053711,
+        573.2609252929688,
+        288.675537109375,
+        742.3574829101562
+      ],
+      "orig_text": "Nasrabadi et al. (2023) and also Bayerlein et al. (2024) discuss\nthe diversity of the field and its wide range of disciplinary viewpoints\nas a significant challenge. While the MSE field has started adopting\nsystems of Top-Level Ontologies (TLOs) and Middle-Level Ontologies\n(MSOs) (De Baas et al., 2023), such as EMMO, to improve integration\nof the wide range of disciplines the issues of terminologies and the\nlack of widely agreed or even standardized vocabularies remain. The\nwork presented is very much in line with Mutz et al. (2023b), in that\nit places existing metadata into an ontology framework as a means to\nprovide better conceptualization and ‘meaning’ to terms beyond the use\nof certain ‘names’ or labels. Hence, in accordance with Nasrabadi et al.\n(2023), BTO is able to provide ‘‘testing results that are represented digi-\ntally and expressively’’, i.e. based on common ontologies and expressing\ncertain testing protocols and standards. BTO will hence contribute to\neasier access to relevant data by materials engineers, and thereby to\ndigital product design.\n",
+      "vi_text": "Nasrabadi và cs. (2023) cũng như Bayerlein và cs. (2024) thảo luận về sự đa dạng của lĩnh vực này và phạm vi rộng lớn các quan điểm chuyên ngành như một thách thức đáng kể. Mặc dù lĩnh vực MSE đã bắt đầu áp dụng các hệ thống Top-Level Ontologies (TLO) và Middle-Level Ontologies (MSO) (De Baas và cs., 2023), chẳng hạn như EMMO, để cải thiện việc tích hợp nhiều chuyên ngành, các vấn đề về thuật ngữ và việc thiếu các từ vựng được thống nhất rộng rãi hoặc được chuẩn hóa vẫn tồn tại. Công trình được trình bày ở đây rất phù hợp với Mutz và cs. (2023b), ở chỗ nó đặt các siêu dữ liệu hiện có vào một khung ontology như một phương tiện để cung cấp khả năng khái niệm hóa và 'ý nghĩa' tốt hơn cho các thuật ngữ, vượt ra ngoài việc chỉ sử dụng một số 'tên gọi' hoặc nhãn nhất định. Do đó, phù hợp với Nasrabadi và cs. (2023), BTO có khả năng cung cấp ‘‘kết quả thử nghiệm được biểu diễn dưới dạng kỹ thuật số và mang tính biểu đạt cao’’, tức là dựa trên các ontology chung và thể hiện các giao thức cũng như tiêu chuẩn thử nghiệm nhất định. BTO do đó sẽ đóng góp vào việc giúp các kỹ sư vật liệu tiếp cận dễ dàng hơn với dữ liệu liên quan, và từ đó hướng tới thiết kế sản phẩm kỹ thuật số.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        306.60400390625,
+        519.9188842773438,
+        557.6951293945312,
+        689.0164794921875
+      ],
+      "orig_text": "In this regard, as explored in the present work, BTO makes a distinct\ncontribution to battery testing throughout the entire value chain. It\nspans from the production of individual cells, including prismatic,\npouch, and cylindrical types, to assessing the State of Health (SoH)\nof battery modules and packs, as well as incorporating quality control\nfor second-life applications. BTO focuses on advanced battery testing\nmethods that utilize current and voltage time-series data, such as\nelectrochemical impedance spectroscopy, self-discharge tests, and high-\nvoltage tests. It effectively models the requirements for test hardware\nnecessary to measure specific battery cell properties, addressing as-\npects like the electrical calibration of test systems (including hardware\nand mechanical fixtures) and the uncertainty in measurements due to\nmetrological factors. With its emphasis on metrological traceability for\nelectrical tests, BTO is well-suited for integration into the wider battery\nontology ecosystem, providing a reliable framework for conducting\nhigh-precision battery testing.\n",
+      "vi_text": "Về phương diện này, như được khám phá trong công trình hiện tại, BTO tạo ra một đóng góp khác biệt cho thử nghiệm pin trong toàn bộ chuỗi giá trị. Nó bao trùm từ sản xuất các tế bào đơn lẻ, bao gồm các loại lăng trụ, túi mềm và hình trụ, đến đánh giá Trạng thái Sức khỏe (SoH) của các mô-đun và pack pin, cũng như kết hợp kiểm soát chất lượng cho các ứng dụng vòng đời thứ hai. BTO tập trung vào các phương pháp thử nghiệm pin tiên tiến sử dụng dữ liệu chuỗi thời gian dòng điện và điện áp, chẳng hạn như phổ trở kháng điện hóa, các phép thử tự xả và các phép thử điện áp cao. Nó mô hình hóa hiệu quả các yêu cầu đối với phần cứng thử nghiệm cần thiết để đo các thuộc tính cụ thể của tế bào pin, giải quyết các khía cạnh như hiệu chuẩn điện của các hệ thống thử nghiệm (bao gồm phần cứng và đồ gá cơ khí) và độ không đảm bảo trong các phép đo do các yếu tố đo lường học. Với sự nhấn mạnh vào tính liên kết đo lường cho các phép thử điện, BTO rất phù hợp để tích hợp vào hệ sinh thái ontology pin rộng lớn hơn, cung cấp một khung đáng tin cậy để tiến hành thử nghiệm pin có độ chính xác cao.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        306.60400390625,
+        689.9589233398438,
+        557.688720703125,
+        742.3574829101562
+      ],
+      "orig_text": "For the specific application of a high-voltage experiment, BTO has\nbeen used to retrieve the battery characterization environment, in\nparticular the temperature and humidity for testing the insulation of\nthe separator layer in a single LiB (Fig. 9). Also, the battery sample\nproperties were retrieved, in particular the sample dimensions that are\n",
+      "vi_text": "Đối với ứng dụng cụ thể của thí nghiệm điện áp cao, BTO đã được sử dụng để truy xuất môi trường đặc tính hóa pin, đặc biệt là nhiệt độ và độ ẩm để thử nghiệm độ cách điện của lớp màng ngăn trong một tế bào LiB đơn lẻ (Hình 9). Ngoài ra, các thuộc tính mẫu pin cũng được truy xuất, đặc biệt là kích thước mẫu vốn",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "orig_text": "11 \n",
+      "vi_text": "11 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

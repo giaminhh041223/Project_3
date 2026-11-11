@@ -1,0 +1,18 @@
+source_id,claim_scope,origin,assertion,quantity_definition,claim_use,evidence_profile,rules,notes
+DS03_BYD_HVS_BCU2_V1,byd-stack-usable-energy,real,published,usable,descriptive,documented,R01-R04,no comparison group
+DS03_BYD_HVS_BCU2_V1,byd-stack-nominal-voltage,real,published,nominal,descriptive,documented,R01-R04,no comparison group
+DS03_BYD_HVS_BCU2_V1,byd-module-usable-energy,real,published,usable,descriptive,documented,R01-R04,module part-of stack
+DS01_OXFORD_V1,ox-study-capacity,real,published,test-reference,descriptive,documented,R01-R04,README declared 740 mAh
+DS01_OXFORD_V1,ox-branch-charge,real,measured,test-reference,descriptive,reported-test,R01-R04,accumulated branch charge not capacity
+DS01_OXFORD_V1,ox-voltage,real,measured,test-reference,descriptive,reported-test,R01-R04,MAT index 839
+DS01_OXFORD_V1,ox-temperature,real,measured,test-reference,descriptive,reported-test,R01-R04,T sensor interpretation unresolved
+BTO_SEPARATOR_PILOT,bto-separator-thickness,reconstructed,published,test-reference,descriptive,documented,R01-R04,paper example
+BTO_SEPARATOR_PILOT,bto-separator-width,reconstructed,published,test-reference,descriptive,documented,R01-R04,paper example
+BTO_SEPARATOR_PILOT,bto-ambient-temperature,reconstructed,published,test-reference,descriptive,documented,R01-R04,paper example
+BTO_SEPARATOR_PILOT,bto-relative-humidity,reconstructed,published,test-reference,descriptive,documented,R01-R04,paper example
+DS04_SYNTHETIC_DEV,dev-evidence-* ,reconstructed,published/measured,mixed,descriptive/comparison,mixed,R01-R04,deliberate missing/mismatched evidence
+DS05_SYNTHETIC_TEST,test-* ,synthetic,mixed,mixed,mixed,mixed,R01-R06,controlled mutations
+DS06_DE_LA_VEGA_2025,not-used,deferred,measured,test-reference,comparison,reported-test,R03-R06,dataset not downloaded; capacity derived; not used
+DS07_PYLONTECH_US5000,not-used,deferred,published,nominal/usable,descriptive,documented,R02,datasheet not verified; not used
+DS08_LECU_2026,external-check,deferred,measured/claimed,mixed,mixed,mixed,external,code/data/licence not yet verified
+DS09_CIRPASS_2,mapping-assessment,deferred,structural,not-applicable,not-applicable,not-applicable,B-CIRPASS,mapping not yet run

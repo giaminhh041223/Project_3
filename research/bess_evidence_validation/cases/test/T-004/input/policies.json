@@ -1,0 +1,16 @@
+[
+  {
+    "policyId": "policy-energy",
+    "requiredAxes": [
+      "temperatureC",
+      "cRate",
+      "socWindow",
+      "method"
+    ],
+    "tolerances": {
+      "temperatureC": 2.0,
+      "cRate": 0.05
+    },
+    "valueToleranceRelative": 0.02
+  }
+]

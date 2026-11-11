@@ -1,0 +1,34 @@
+# Profile manifest — bev-1.0.0
+
+```yaml
+profileVersion: bev-1.0.0
+status: draft-application-profile
+created: 2026-10-28
+namespaces:
+  bev: urn:bev:
+  bto: https://w3id.org/emmo/domain/battery-testing
+  bdo: https://w3id.org/emmo/domain/battery
+  battinfo: https://w3id.org/emmo/domain/battery
+  qudtQuantity: https://qudt.org/vocab/quantitykind/
+  qudtUnit: https://qudt.org/vocab/unit/
+ontologyPins:
+  bto: c4bcc82580861e18d08a6e3bebe893caf4c8c314
+  bdo: not_pinned_mvp
+  battinfo: not_pinned_mvp
+  qudt: iris-verified-2026-10-28
+  emmo: not_pinned_mvp
+  cirpss2: deferred
+validation:
+  canonicalInput: json
+  rdfExport: true
+  shaclShapes: structural-only
+  reasoner: not-used
+  runtime: offline
+limits:
+  - no full EMMO/BTO import closure
+  - no OWL consistency claim
+  - no temporal/uncertainty rules
+  - no ingestion
+```
+
+Persistent profile IRI chưa chốt. `urn:bev:` chỉ là namespace nháp cho MVP.

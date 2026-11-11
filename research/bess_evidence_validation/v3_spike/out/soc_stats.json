@@ -1,0 +1,151 @@
+{
+  "traces": 12,
+  "soc_definition": "reconstructed: Qc/Qc_end during charge; 0% assumed at charge start; not measured SoC",
+  "label_check_bol": [
+    {
+      "cell": 0,
+      "policy": "5.2C(58%)-4C",
+      "label_percent": 58,
+      "mechanism": "rate_switch",
+      "measured_soc_pct": 58.07,
+      "delta_points": 0.07
+    },
+    {
+      "cell": 19,
+      "policy": "6C(60%)-3C",
+      "label_percent": 60,
+      "mechanism": "rate_switch",
+      "measured_soc_pct": 60.65,
+      "delta_points": 0.65
+    },
+    {
+      "cell": 16,
+      "policy": "4.8C(80%)-4.8C",
+      "label_percent": 80,
+      "mechanism": "fast_phase_end",
+      "measured_soc_pct": 80.54,
+      "delta_points": 0.54
+    },
+    {
+      "cell": 34,
+      "policy": "5.6C(26%)-4.5C-newstructure",
+      "label_percent": 26,
+      "mechanism": "rate_switch",
+      "measured_soc_pct": 26.27,
+      "delta_points": 0.27
+    }
+  ],
+  "label_check_bol_median_abs_delta_points": 0.405,
+  "label_check_bol_verified_within_2_points": 4,
+  "switch_charge_constant_ah": {
+    "0": {
+      "values_ah": [
+        0.6361,
+        0.6361
+      ],
+      "max_deviation_ah": 0.0
+    },
+    "16": {
+      "values_ah": [],
+      "max_deviation_ah": 0.0
+    },
+    "19": {
+      "values_ah": [
+        0.6601,
+        0.6601
+      ],
+      "max_deviation_ah": 0.0
+    },
+    "34": {
+      "values_ah": [
+        0.2801,
+        0.2801,
+        0.2801
+      ],
+      "max_deviation_ah": 0.0
+    }
+  },
+  "fast_phase_collapse": {
+    "0": {
+      "policy": "5.2C(58%)-4C",
+      "voltage_limit_soc_bol": 95.99,
+      "voltage_limit_soc_eol": 32.47,
+      "delta_points": -63.52,
+      "rate_switch_bol": 58.07,
+      "rate_switch_eol": null
+    },
+    "16": {
+      "policy": "4.8C(80%)-4.8C",
+      "voltage_limit_soc_bol": 96.23,
+      "voltage_limit_soc_eol": 45.61,
+      "delta_points": -50.62,
+      "rate_switch_bol": null,
+      "rate_switch_eol": null
+    },
+    "19": {
+      "policy": "6C(60%)-3C",
+      "voltage_limit_soc_bol": 96.36,
+      "voltage_limit_soc_eol": 18.75,
+      "delta_points": -77.61,
+      "rate_switch_bol": 60.65,
+      "rate_switch_eol": null
+    },
+    "34": {
+      "policy": "5.6C(26%)-4.5C-newstructure",
+      "voltage_limit_soc_bol": 97.73,
+      "voltage_limit_soc_eol": 76.19,
+      "delta_points": -21.54,
+      "rate_switch_bol": 26.27,
+      "rate_switch_eol": 31.69
+    }
+  },
+  "voltage_limit_soc_by_stage": {
+    "cell0_BOL": 95.99,
+    "cell0_MOL": 95.45,
+    "cell0_EOL": 32.47,
+    "cell19_BOL": 96.36,
+    "cell19_MOL": 95.79,
+    "cell19_EOL": 18.75,
+    "cell16_BOL": 96.23,
+    "cell16_MOL": 73.48,
+    "cell16_EOL": 45.61,
+    "cell34_BOL": 97.73,
+    "cell34_MOL": 98.21,
+    "cell34_EOL": 76.19
+  },
+  "time_above_3p5a_by_stage": {
+    "cell0_BOL": 10.085,
+    "cell0_MOL": 10.085,
+    "cell0_EOL": 15.248,
+    "cell19_BOL": 10.087,
+    "cell19_MOL": 10.089,
+    "cell19_EOL": 14.962,
+    "cell16_BOL": 10.082,
+    "cell16_MOL": 10.131,
+    "cell16_EOL": 15.078,
+    "cell34_BOL": 10.019,
+    "cell34_MOL": 10.018,
+    "cell34_EOL": 12.171
+  },
+  "cv_duration_by_stage": {
+    "cell0_BOL": 18.205,
+    "cell0_MOL": 17.366,
+    "cell0_EOL": 30.11,
+    "cell19_BOL": 17.71,
+    "cell19_MOL": 17.038,
+    "cell19_EOL": 32.575,
+    "cell16_BOL": 20.049,
+    "cell16_MOL": 31.015,
+    "cell16_EOL": 25.812,
+    "cell34_BOL": 7.706,
+    "cell34_MOL": 5.36,
+    "cell34_EOL": 8.861
+  },
+  "soc_basis_spread_max_points": 6.33,
+  "notes": [
+    "At BOL the label percentage matches the rate switch (Qc basis) within ~1 point; when both rates are equal it matches the end of the fast phase.",
+    "The switch occurs at a constant absolute charge (Ah) across stages, so protocol percentages are referenced to a fixed capacity, not to remaining capacity.",
+    "At MOL/EOL the cell reaches 3.6 V during the fast phase, after which current tapers at constant voltage: the protocol is no longer executed as designed.",
+    "No SoC ground truth exists in this dataset; denominators (Qc vs Qd vs 1.1 Ah) differ, see soc_basis_spread_max_points."
+  ]
+}

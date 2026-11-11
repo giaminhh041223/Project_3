@@ -1,0 +1,552 @@
+{
+  "generated": "2026-10-30",
+  "closure_status": "two pinned stacks; not one merged import closure",
+  "bto_stack": {
+    "commit": "c4bcc82580861e18d08a6e3bebe893caf4c8c314",
+    "bdo": "0.18.6",
+    "chameo": "1.0.0",
+    "edo": "0.31.1",
+    "emmo": "1.0.2",
+    "files": {
+      "v2/tbox/upstream/bdo_0.18.6_battery-dependencies.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.18.6_battery-dependencies.ttl",
+        "stack": "bto_stack",
+        "sha256": "a87264c754231aae7d92e66314835e73dbf555f91c065f8c4b72e1003df9882e",
+        "bytes": 1138,
+        "triples": 5,
+        "source_url": "https://github.com/emmo-repo/application-battery-testing-ontology/tree/c4bcc82580861e18d08a6e3bebe893caf4c8c314/ontologies",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.18.6_battery-quantities.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.18.6_battery-quantities.ttl",
+        "stack": "bto_stack",
+        "sha256": "6baa2ea9a09c27b5d379cca9f03ce9b94a00c5d8cc434ead968935ccf051b315",
+        "bytes": 11846,
+        "triples": 85,
+        "source_url": "https://github.com/emmo-repo/application-battery-testing-ontology/tree/c4bcc82580861e18d08a6e3bebe893caf4c8c314/ontologies",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.18.6_battery-testing.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.18.6_battery-testing.ttl",
+        "stack": "bto_stack",
+        "sha256": "f4114b9b6a9da2b16bbb3599a9e1f6cd5beeafec039eefaa56d8bf7a016a999e",
+        "bytes": 15852,
+        "triples": 117,
+        "source_url": "https://github.com/emmo-repo/application-battery-testing-ontology/tree/c4bcc82580861e18d08a6e3bebe893caf4c8c314/ontologies",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.18.6_battery.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.18.6_battery.ttl",
+        "stack": "bto_stack",
+        "sha256": "ce71207b105953bb58e5f23638ab3da396ffec31f95693de089c6ff7b1607371",
+        "bytes": 4168,
+        "triples": 25,
+        "source_url": "https://github.com/emmo-repo/application-battery-testing-ontology/tree/c4bcc82580861e18d08a6e3bebe893caf4c8c314/ontologies",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bto_c4bcc825.ttl": {
+        "path": "v2/tbox/upstream/bto_c4bcc825.ttl",
+        "stack": "bto_stack",
+        "sha256": "1dfa0b755246fb980209698ca5edf15616ab9555d0c9bafa37ffab38212da897",
+        "bytes": 41001,
+        "triples": 654,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/application-battery-testing-ontology/c4bcc82580861e18d08a6e3bebe893caf4c8c314/battery-testing-ontology.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/chameo_1.0.0.ttl": {
+        "path": "v2/tbox/upstream/chameo_1.0.0.ttl",
+        "stack": "bto_stack",
+        "sha256": "16df89bfa2b31f5c43d59f1ee9b8046b450a91886ae24fc523c7aedd7fee2c53",
+        "bytes": 324925,
+        "triples": 2033,
+        "source_url": "https://github.com/emmo-repo/application-battery-testing-ontology/tree/c4bcc82580861e18d08a6e3bebe893caf4c8c314/ontologies",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.31.1_electrochemistry-quantities.ttl": {
+        "path": "v2/tbox/upstream/edo_0.31.1_electrochemistry-quantities.ttl",
+        "stack": "bto_stack",
+        "sha256": "f4c0218762b918bf7a4f7d2895af705fc230beb09b0b01b02e0f5769619de185",
+        "bytes": 389250,
+        "triples": 2717,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.31.1/electrochemistry-quantities.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.31.1_electrochemistry.ttl": {
+        "path": "v2/tbox/upstream/edo_0.31.1_electrochemistry.ttl",
+        "stack": "bto_stack",
+        "sha256": "c8ed863cbe0b72116035e5758fa944261c5e1d78bb98dae724ed10e7b8a493e9",
+        "bytes": 3899,
+        "triples": 28,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.31.1/electrochemistry.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/emmo_1.0.2.ttl": {
+        "path": "v2/tbox/upstream/emmo_1.0.2.ttl",
+        "stack": "bto_stack",
+        "sha256": "35e09d7cacf82ccd51b3c3bd254f52b28a31deef3fc3af3f2f664de33e4710d4",
+        "bytes": 4032751,
+        "triples": 39273,
+        "source_url": "https://github.com/emmo-repo/application-battery-testing-ontology/tree/c4bcc82580861e18d08a6e3bebe893caf4c8c314/ontologies",
+        "license": "CC-BY-4.0"
+      }
+    },
+    "note": "BTO root imports unversioned battery/electrochemistry; stack is BTO-compatible 0.18.6/EDO 0.31.1, not BDO 0.21/EDO 0.39."
+  },
+  "battinfo_stack": {
+    "commit": "56173935766743642c86302550c5e993f4bc53a9",
+    "version": "0.8.0 (no 0.8.0 tag; main; nearest v0.8.0rc2=3b4e2d77)",
+    "bdo": "0.21.0",
+    "edo": "0.39.0",
+    "chemsub": "0.15.0",
+    "files": {
+      "v2/tbox/upstream/battinfo_5617393.ttl": {
+        "path": "v2/tbox/upstream/battinfo_5617393.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "b41ffa3c54fce383119f45d71de7c70b7e202973e633b8abd2b71defb8020488",
+        "bytes": 5095,
+        "triples": 29,
+        "source_url": "https://raw.githubusercontent.com/BIG-MAP/BattINFO/56173935766743642c86302550c5e993f4bc53a9/battinfo.ttl",
+        "license": "Apache-2.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_battery-quantities.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_battery-quantities.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "918d8d75d735cb076e4bb7ecd778d102d0f8ffbc81c02a86d772661a147c6283",
+        "bytes": 11841,
+        "triples": 85,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/reference/battery-quantities.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_battery.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_battery.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "e364ffa1d0e0409e6bcece64171160d2f0da449bc7b39ef2c0bb344fc12977ec",
+        "bytes": 4020,
+        "triples": 25,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/battery.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_dependencies.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_dependencies.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "dd7ed2a07a9aab1eed805f08980185dd42d43bfa867ed623c85d20fa5de980c9",
+        "bytes": 772,
+        "triples": 7,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/battery-dependencies.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_modules/battery-cell-geometry.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_modules/battery-cell-geometry.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "1e26665d06610032e6519cacd9d1d1a0ad542e4f7cff1fdda60d9ba91a4dfa7f",
+        "bytes": 40931,
+        "triples": 327,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/modules/battery-cell-geometry.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_modules/battery-manufacturing-lithium-ion.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_modules/battery-manufacturing-lithium-ion.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "cde9a3dd0271e4cc9f6d768234f60830a36ff15797b9829c7671f50e5ae625d8",
+        "bytes": 1556,
+        "triples": 4,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/subdomains/battery-manufacturing-lithium-ion.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_modules/battery-manufacturing.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_modules/battery-manufacturing.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "1e26ef99c74cfb019b841fdf492e698b1f21a200cea9ca68a996071532d55b24",
+        "bytes": 1711,
+        "triples": 5,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/modules/battery-manufacturing.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_modules/battery-products.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_modules/battery-products.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "d1ffc7b0c085691f39767fc1e72492b0825a635b260d5a40cb72e0128b5a7fc7",
+        "bytes": 15482,
+        "triples": 102,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/modules/battery-products.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_modules/battery-reference.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_modules/battery-reference.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "4616b1ce13d24c55d7261bef1d6fa23550a6863f95a91afcf141ce2e843b19ee",
+        "bytes": 269221,
+        "triples": 2208,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/reference/battery-reference.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/bdo_0.21.0_modules/battery-testing.ttl": {
+        "path": "v2/tbox/upstream/bdo_0.21.0_modules/battery-testing.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "5737ec7e001f66dc08418facb47a6ac06718e5f32a95ddd1695f2c92c8276636",
+        "bytes": 15871,
+        "triples": 117,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.21.0/modules/battery-testing.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/chemsub_0.15.0_chemical-substance.ttl": {
+        "path": "v2/tbox/upstream/chemsub_0.15.0_chemical-substance.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "40de98e307f947b84b87083b6931963232e3c81410421489546ca05f08df3bbe",
+        "bytes": 881129,
+        "triples": 6712,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-chemical-substance/0.15.0/chemical-substance.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_electrochemistry.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_electrochemistry.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "3d78f0ad598fbaa6217a55a1d2592c02f0dcdf61070b508c83be81b51a27a9f3",
+        "bytes": 4028,
+        "triples": 28,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/electrochemistry.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_electrochemistry-dependencies.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_electrochemistry-dependencies.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "9cb6cb35dd898d447c5546e268b17ea38986c51d0257861d4472f6b84ff572d0",
+        "bytes": 661,
+        "triples": 5,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/electrochemistry-dependencies.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_reference_electrochemistry-quantities.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_reference_electrochemistry-quantities.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "535fbe1f7337690cdc29b805a0dfcd198dd93a3d026cd23d3c247d1503a5a088",
+        "bytes": 555530,
+        "triples": 3894,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/reference/electrochemistry-quantities.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_reference_electrochemistry-reference.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_reference_electrochemistry-reference.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "e6f3b777dd715e72884b31af64c263a0bcbe436b11cf167f9e46c9e5bd0d29b2",
+        "bytes": 621491,
+        "triples": 4534,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/reference/electrochemistry-reference.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_modules_electrochemistry-manufacturing.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_modules_electrochemistry-manufacturing.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "6230d70e2f886ad7e308459c2a16a4366a937911b906f948ce3c18dbf3cae28d",
+        "bytes": 19608,
+        "triples": 118,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/modules/electrochemistry-manufacturing.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_modules_electrochemistry-testing.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_modules_electrochemistry-testing.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "57a3e4c8a87ee2484e20e23311be294a39aa7a4b83146af22f9a9324ce6b673d",
+        "bytes": 146291,
+        "triples": 1089,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/modules/electrochemistry-testing.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_modules_manufacturing-equipment.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_modules_manufacturing-equipment.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "dd0baea3f3ea2fdd3d0657d77a8746cdf3ea42a114f6d1aa4dece00c3d9ad1bc",
+        "bytes": 19959,
+        "triples": 130,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/modules/manufacturing-equipment.ttl",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/edo_0.39.0_modules_manufacturing-processes.ttl": {
+        "path": "v2/tbox/upstream/edo_0.39.0_modules_manufacturing-processes.ttl",
+        "stack": "battinfo_stack",
+        "sha256": "96e67094f46cb876bb64c55f94a5cdf831c4a73f9a3311cf3dea42174b8a8994",
+        "bytes": 10718,
+        "triples": 69,
+        "source_url": "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.39.0/modules/manufacturing-processes.ttl",
+        "license": "CC-BY-4.0"
+      }
+    }
+  },
+  "qudt": {
+    "version": "3.5.3",
+    "files": {
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_ElectricCharge.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_ElectricCharge.ttl",
+        "stack": "qudt",
+        "sha256": "320783ed3e7f39f7db28227aa234fa9c87462acb7ada044fc29f39c9f0b81c1e",
+        "bytes": 4936,
+        "triples": 74,
+        "source_url": "https://qudt.org/vocab/quantitykind/ElectricCharge",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_ElectricCurrent.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_ElectricCurrent.ttl",
+        "stack": "qudt",
+        "sha256": "69db8ceee9a5914afa851c0dceb82af0b5ee1ec1eaff6de710720c4a31914c72",
+        "bytes": 4319,
+        "triples": 54,
+        "source_url": "https://qudt.org/vocab/quantitykind/ElectricCurrent",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_Energy.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_Energy.ttl",
+        "stack": "qudt",
+        "sha256": "dbc7a195199ae350c23c2507b9d1b9fb30b6b3de70d9cf91948caa922a04ad78",
+        "bytes": 4409,
+        "triples": 87,
+        "source_url": "https://qudt.org/vocab/quantitykind/Energy",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_Length.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_Length.ttl",
+        "stack": "qudt",
+        "sha256": "26d39cbc7685120ccb8dc26bc8c4278134dc947db2d7e852816bbb09fd24f15f",
+        "bytes": 4127,
+        "triples": 75,
+        "source_url": "https://qudt.org/vocab/quantitykind/Length",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_Mass.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_Mass.ttl",
+        "stack": "qudt",
+        "sha256": "acb8c27e63c11f0e87cc517715faa9d8ddad989804020fe1dfee3d95a067e61d",
+        "bytes": 4604,
+        "triples": 94,
+        "source_url": "https://qudt.org/vocab/quantitykind/Mass",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_RelativeHumidity.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_RelativeHumidity.ttl",
+        "stack": "qudt",
+        "sha256": "1f148516965129be33db9a9e661efb2d46a4e2c95b8ef8788091b93765848bdc",
+        "bytes": 2718,
+        "triples": 18,
+        "source_url": "https://qudt.org/vocab/quantitykind/RelativeHumidity",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_Temperature.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_Temperature.ttl",
+        "stack": "qudt",
+        "sha256": "9c2aa57093785c9df5eb315837eb4099ae4ea941d40056c5be671c870c7c1d1f",
+        "bytes": 2858,
+        "triples": 23,
+        "source_url": "https://qudt.org/vocab/quantitykind/Temperature",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/quantitykind_Voltage.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/quantitykind_Voltage.ttl",
+        "stack": "qudt",
+        "sha256": "6c015ebfb9670b2eb3d940f7556562ef028c39aa35310c0545e6f46c05aac3f1",
+        "bytes": 2964,
+        "triples": 33,
+        "source_url": "https://qudt.org/vocab/quantitykind/Voltage",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_A-HR.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_A-HR.ttl",
+        "stack": "qudt",
+        "sha256": "4dee455e35af637c2ef5ae595b38ce8dc3e94a864de0baf8fa7ac9ea8950b353",
+        "bytes": 3040,
+        "triples": 33,
+        "source_url": "https://qudt.org/vocab/unit/A-HR",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_A.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_A.ttl",
+        "stack": "qudt",
+        "sha256": "591c767741127b9968ebc9e05ee0028340007a69df843e2d8a386d2cada0063b",
+        "bytes": 3437,
+        "triples": 54,
+        "source_url": "https://qudt.org/vocab/unit/A",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_DEG_C.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_DEG_C.ttl",
+        "stack": "qudt",
+        "sha256": "b6e74ac19bd94f3b4e2d98234a2769eac0a884b80d8cca7c658a71eb6e4549cb",
+        "bytes": 5034,
+        "triples": 71,
+        "source_url": "https://qudt.org/vocab/unit/DEG_C",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_GM.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_GM.ttl",
+        "stack": "qudt",
+        "sha256": "0752d36df92499e93feca9423ffb3ccd9f8d00407c9a09b9601f7474603d5d53",
+        "bytes": 3239,
+        "triples": 40,
+        "source_url": "https://qudt.org/vocab/unit/GM",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_K.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_K.ttl",
+        "stack": "qudt",
+        "sha256": "d31a6179a399a30591fe3175667821dcf5033a378e7f0006cb34a1238dccc66a",
+        "bytes": 4671,
+        "triples": 66,
+        "source_url": "https://qudt.org/vocab/unit/K",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_KiloGM.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_KiloGM.ttl",
+        "stack": "qudt",
+        "sha256": "df7159c98de3cfe7552de06b5c7020a1586e3a0ae11315b5c21a48837da29d01",
+        "bytes": 3980,
+        "triples": 52,
+        "source_url": "https://qudt.org/vocab/unit/KiloGM",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_KiloW-HR.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_KiloW-HR.ttl",
+        "stack": "qudt",
+        "sha256": "8f1ebb6dd3589e04889c4fad7bdc3f76db36732e667481f39e022b9647824e6a",
+        "bytes": 2647,
+        "triples": 33,
+        "source_url": "https://qudt.org/vocab/unit/KiloW-HR",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_KiloW.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_KiloW.ttl",
+        "stack": "qudt",
+        "sha256": "b68ef68853bd85530bf31f6322c4dab660f2be488fe68a16cd8dda158a85aa4d",
+        "bytes": 2624,
+        "triples": 39,
+        "source_url": "https://qudt.org/vocab/unit/KiloW",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_M.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_M.ttl",
+        "stack": "qudt",
+        "sha256": "fd5f648d7fc537af6a3542cbe1e5ad14574c994d26c1e302363b8b0da49e049d",
+        "bytes": 3401,
+        "triples": 52,
+        "source_url": "https://qudt.org/vocab/unit/M",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_MegaW-HR.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_MegaW-HR.ttl",
+        "stack": "qudt",
+        "sha256": "816f8c4f446035f017ae9bc54985e71bd3bd8d9e5c8cfbb5e32d40b1679c2504",
+        "bytes": 2233,
+        "triples": 31,
+        "source_url": "https://qudt.org/vocab/unit/MegaW-HR",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_MicroM.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_MicroM.ttl",
+        "stack": "qudt",
+        "sha256": "303520b18d82b10c17492acef17cc89c3bcf8504d41b76e2baeb13feb14c5f79",
+        "bytes": 2408,
+        "triples": 37,
+        "source_url": "https://qudt.org/vocab/unit/MicroM",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_MilliA-HR.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_MilliA-HR.ttl",
+        "stack": "qudt",
+        "sha256": "2900fb851bd7f4cda74ff1f4855c1f63abf43c6415bd2d5548287687d0b7b814",
+        "bytes": 2205,
+        "triples": 30,
+        "source_url": "https://qudt.org/vocab/unit/MilliA-HR",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_MilliA.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_MilliA.ttl",
+        "stack": "qudt",
+        "sha256": "c7bada89ddd212fe03f7599f0be309f8cfec27710863f760b2a30737ae32c2bb",
+        "bytes": 2102,
+        "triples": 32,
+        "source_url": "https://qudt.org/vocab/unit/MilliA",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_MilliM.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_MilliM.ttl",
+        "stack": "qudt",
+        "sha256": "085b6b2bc6a77853fb91c6e6e4b1362b6fc92044278b09c9e76f95795bf96ea8",
+        "bytes": 2831,
+        "triples": 39,
+        "source_url": "https://qudt.org/vocab/unit/MilliM",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_MilliOHM.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_MilliOHM.ttl",
+        "stack": "qudt",
+        "sha256": "e58854b321958028981b0e5085ad8ef37743251bba2809f96f68636685908ac0",
+        "bytes": 2212,
+        "triples": 34,
+        "source_url": "https://qudt.org/vocab/unit/MilliOHM",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_MilliV.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_MilliV.ttl",
+        "stack": "qudt",
+        "sha256": "cbf75f13abebebc1bf2ba145069bbdf51dfb8a278c79d31b7cea26c40191e84e",
+        "bytes": 2701,
+        "triples": 42,
+        "source_url": "https://qudt.org/vocab/unit/MilliV",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_OHM.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_OHM.ttl",
+        "stack": "qudt",
+        "sha256": "5edb5df4ad307d7c885b85c27cd455bb31e8358400a3d6cfdf01d1ea69e23111",
+        "bytes": 3509,
+        "triples": 62,
+        "source_url": "https://qudt.org/vocab/unit/OHM",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_PERCENT.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_PERCENT.ttl",
+        "stack": "qudt",
+        "sha256": "ab669f60035098c3a1cc49462630022e26bf2cd155c19ee1ef8361c6079c002a",
+        "bytes": 6550,
+        "triples": 105,
+        "source_url": "https://qudt.org/vocab/unit/PERCENT",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_V.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_V.ttl",
+        "stack": "qudt",
+        "sha256": "9cb632ded88a4885c56597c0f8cb048906d15b601777704976577e100bea612c",
+        "bytes": 4377,
+        "triples": 65,
+        "source_url": "https://qudt.org/vocab/unit/V",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_W-HR.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_W-HR.ttl",
+        "stack": "qudt",
+        "sha256": "b31888d273ad28a78fecc9f48d5c20d2dbbd35a35f941766b253d22c90852397",
+        "bytes": 2083,
+        "triples": 30,
+        "source_url": "https://qudt.org/vocab/unit/W-HR",
+        "license": "CC-BY-4.0"
+      },
+      "v2/tbox/upstream/qudt_3.5.3/unit_W.ttl": {
+        "path": "v2/tbox/upstream/qudt_3.5.3/unit_W.ttl",
+        "stack": "qudt",
+        "sha256": "80bf10d39fab29b18915affd6dae5d07c478a5d99a7b77a95b5bccd2058176f0",
+        "bytes": 4176,
+        "triples": 62,
+        "source_url": "https://qudt.org/vocab/unit/W",
+        "license": "CC-BY-4.0"
+      }
+    },
+    "coverage": "8 quantity kinds + 21 units used by v1 allowlist"
+  },
+  "not_included": [
+    "full EMMO closure",
+    "all BTO-stack modules",
+    "all BDO 0.21 modules",
+    "external datasets"
+  ],
+  "stack_guard": [
+    "no BDO 0.21 file in bto_stack",
+    "no BDO 0.18.6/EDO 0.31.1 file in battinfo_stack"
+  ]
+}

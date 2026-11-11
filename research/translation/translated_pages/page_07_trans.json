@@ -1,0 +1,75 @@
+{
+  "page_num": 7,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        145.031005859375,
+        383.2519226074219,
+        450.2466735839844,
+        393.2145080566406
+      ],
+      "orig_text": "Fig. 3. The classes and properties involved in the process of preparing a battery sample for the testing.\n",
+      "vi_text": "Hình 3. Các lớp và thuộc tính liên quan đến quá trình chuẩn bị mẫu pin. Ý nghĩa quy ước của các hộp và mũi tên tương tự như trong Hình 1.",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        124.31500244140625,
+        726.180908203125,
+        470.968017578125,
+        736.1434936523438
+      ],
+      "orig_text": "Fig. 4. The battery measurement process. The prefix ‘‘battery’’ in the diagram refers to the Battery Domain Ontology.\n",
+      "vi_text": "Hình 4. Quá trình đo pin. Tiền tố ‘‘battery:’’ chỉ ra các khái niệm từ BDO. Ý nghĩa quy ước của các hộp và mũi tên tương tự như trong Hình 1.",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "orig_text": "7 \n",
+      "vi_text": "7 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

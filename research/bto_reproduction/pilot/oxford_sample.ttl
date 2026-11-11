@@ -1,0 +1,101 @@
+@prefix p: <urn:project3:oxford-pilot:> .
+@prefix ex: <urn:project3:oxford-pilot:data:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix emmo: <https://w3id.org/emmo#> .
+@prefix battery: <https://w3id.org/emmo/domain/battery#> .
+
+# Application metadata only. No owl:imports, EMMO instance model or BTO merge.
+p:ontology a owl:Ontology ; owl:versionInfo "T15-2026-10-28" ;
+  rdfs:comment "Provenance-aware metadata pilot referencing pinned ontology classes. Not an EMMO-complete model or BESS validator." .
+p:Record a rdfs:Class .
+p:Assertion a rdfs:Class .
+p:StudySubjectDescription a rdfs:Class .
+p:SourceFile a rdfs:Class .
+p:subjectScope a rdf:Property ; rdfs:range p:StudySubjectDescription .
+p:subjectKind a rdf:Property ; rdfs:comment "References an ontology class; does not assert a physical cell instance." .
+p:quantityKind a rdf:Property ; rdfs:comment "Metadata reference to a quantity class; not owl:equivalentClass or rdf:type of a quantity instance." .
+p:unitClass a rdf:Property ; rdfs:comment "Metadata reference to a unit class; no shared unit individual via hasMeasurementUnit." .
+p:assertion a rdf:Property .
+p:field a rdf:Property .
+p:rawValue a rdf:Property .
+p:rawUnit a rdf:Property .
+p:origin a rdf:Property .
+p:status a rdf:Property .
+p:sourceLocator a rdf:Property .
+p:sha256 a rdf:Property .
+p:localPath a rdf:Property .
+p:identityStatus a rdf:Property .
+p:indexBase a rdf:Property .
+p:index a rdf:Property .
+p:branch a rdf:Property .
+p:definitionSource a rdf:Property .
+p:context a rdf:Property .
+p:reportedChamberTemperature a rdf:Property .
+p:reportedChamberTemperatureUnit a rdf:Property .
+
+ex:mat a p:SourceFile, prov:Entity ;
+  p:sha256 "144cdf5aec7467bcce5445e132495e8477f4e08d9963c221d8ba5d7970a7a97d" ;
+  p:localPath "external/data_src/oxford_v1/exampledc_c1/ExampleDC_C1.mat" ;
+  dcterms:identifier "ExampleDC_C1.mat" ;
+  dcterms:isPartOf <https://doi.org/10.5287/bodleian:KO2kdmYGg> .
+ex:readme a p:SourceFile, prov:Entity ;
+  p:sha256 "f04c8bdae97e98632b9daeaa7c71631990dbf5ecbf38711347fc470baefc0def" ;
+  p:localPath "external/data_src/oxford_v1/readme/Readme.txt" ;
+  dcterms:identifier "Readme.txt" ;
+  dcterms:isPartOf <https://doi.org/10.5287/bodleian:KO2kdmYGg> .
+
+# Not a serialised physical cell. README identifies a study group/model.
+ex:subjects a p:StudySubjectDescription ;
+  p:subjectKind battery:battery_392b3f47_d62a_4bd4_a819_b58b09b8843a ;
+  p:identityStatus "physical_cell_id_not_provided" ;
+  dcterms:description "Study subjects: Kokam SLPB533459H4 pouch cells; link of this record to a particular cell/serial is unknown." ;
+  dcterms:source ex:readme .
+
+ex:context p:reportedChamberTemperature "40"^^xsd:decimal ;
+  p:reportedChamberTemperatureUnit "degC" ;
+  p:status "study_reported_context_not_sensor_location" ;
+  dcterms:source ex:readme .
+
+ex:record a p:Record, prov:Entity ;
+  dcterms:identifier "oxford-v1:ExampleDC_C1:ch:839" ;
+  p:subjectScope ex:subjects ; p:branch "ch" ; p:index 839 ; p:indexBase 0 ;
+  p:sourceLocator "ExampleDC_C1.ch[839]" ; p:context ex:context ;
+  prov:wasDerivedFrom ex:mat ; p:definitionSource ex:readme ;
+  p:assertion ex:voltage, ex:current, ex:charge, ex:time, ex:temperature .
+# Study statement is separate from the five same-index MAT readings.
+ex:subjects p:assertion ex:studyCapacity .
+
+ex:voltage a p:Assertion, prov:Entity ; p:field "v" ;
+  p:rawValue "4.19986"^^xsd:decimal ; p:rawUnit "V" ;
+  p:quantityKind emmo:EMMO_17b031fb_4695_49b6_bb69_189ec63df3ee ; p:unitClass emmo:Volt ;
+  p:origin "source_recorded" ; p:status "quantity_kind_selected" ;
+  p:sourceLocator "ExampleDC_C1.ch.v[839]" ; prov:wasDerivedFrom ex:mat ; p:definitionSource ex:readme .
+ex:current a p:Assertion, prov:Entity ; p:field "i" ;
+  p:rawValue "1482.74"^^xsd:decimal ; p:rawUnit "mA" ;
+  p:quantityKind emmo:EMMO_c995ae70_3b84_4ebb_bcfc_69e6a281bb88 ; p:unitClass emmo:MilliAmpere ;
+  p:origin "source_recorded" ; p:status "quantity_kind_selected" ;
+  p:sourceLocator "ExampleDC_C1.ch.i[839]" ; prov:wasDerivedFrom ex:mat ; p:definitionSource ex:readme .
+ex:charge a p:Assertion, prov:Entity ; p:field "q" ;
+  p:rawValue "345.193"^^xsd:decimal ; p:rawUnit "mAh" ;
+  p:quantityKind emmo:EMMO_1604f495_328a_4f28_9962_f4cc210739dd ; p:unitClass emmo:MilliAmpereHour ;
+  p:origin "source_recorded" ; p:status "accumulated_branch_charge" ;
+  p:sourceLocator "ExampleDC_C1.ch.q[839]" ; prov:wasDerivedFrom ex:mat ; p:definitionSource ex:readme .
+ex:time a p:Assertion, prov:Entity ; p:field "t" ;
+  p:rawValue "189322"^^xsd:decimal ; p:rawUnit "s" ;
+  p:quantityKind emmo:EMMO_d4f7d378_5e3b_468a_baa1_a7e98358cda7 ; p:unitClass emmo:Second ;
+  p:origin "source_recorded" ; p:status "time_origin_unknown" ;
+  p:sourceLocator "ExampleDC_C1.ch.t[839]" ; prov:wasDerivedFrom ex:mat ; p:definitionSource ex:readme .
+ex:temperature a p:Assertion, prov:Entity ; p:field "T" ;
+  p:rawValue "40.663"^^xsd:decimal ; p:rawUnit "degC" ;
+  p:origin "source_recorded" ; p:status "temperature_interpretation_unresolved" ;
+  p:sourceLocator "ExampleDC_C1.ch.T[839]" ; prov:wasDerivedFrom ex:mat ; p:definitionSource ex:readme .
+ex:studyCapacity a p:Assertion, prov:Entity ; p:field "study_capacity" ;
+  p:rawValue "740"^^xsd:decimal ; p:rawUnit "mAh" ; p:unitClass emmo:MilliAmpereHour ;
+  p:origin "study_reported" ; p:status "rated_capacity_not_established" ;
+  p:sourceLocator "Test subjects: 8 x Kokam CO LTD, SLPB533459H4, 740mAh" ;
+  prov:wasDerivedFrom ex:readme ; p:definitionSource ex:readme .

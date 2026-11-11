@@ -1,0 +1,1 @@
+Figure 4: Information from articles was gathered and organised into a useful and searchable format by constructing a database from article text and metadata. Key structured data was then extracted and organised into a knowledge graph.

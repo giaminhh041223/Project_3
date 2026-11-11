@@ -1,0 +1,1 @@
+Fig. 5. The classes and properties used for representing the characterization environment for battery testing.

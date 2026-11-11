@@ -1,0 +1,178 @@
+{
+  "columns": [
+    "sampleProperty",
+    "p",
+    "value",
+    "unitName"
+  ],
+  "rows": [
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#BatteryPartNumber1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "FS 3011-23",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": null
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleHeight1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "23",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": {
+        "value": "μm",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleLength1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "50",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": {
+        "value": "mm",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleWidth1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "70",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": {
+        "value": "mm",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#CurrentSpecification1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "0.01",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": null
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#FormFactor1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "electrodes and separators without pouch foil housings",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": null
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#HardwareModel1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "B2985A",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": null
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#HardwareType1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "Femto/Picoammeter and Electrometer/High Resistance Meter",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": null
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#VoltageSpecification1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "1000",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+﻿Class,Relations,Elucidation,Physical Dimension,Source
+ChargeNumber,isA ElectrochemicalKineticQuantity,"Number of electrons transferred in a charge transfer reaction between an electrode and a single entity (ion, radical-ion, or molecule) of an electroactive substance, whose identity must be specified.",T0 L0 M0 I0 Θ0 N0 J0,[56]
+ChargeTransferCoefficient,isA ElectrochemicalKineticQuantity,"The fraction of the electrostatic potential energy affecting the reduction rate in an electrode reaction, with the remaining fraction affecting the corresponding oxidation rate.",T0 L0 M0 I0 Θ0 N0 J0,[73]
+ElectrodePotential,isA ElectricPotential,"Electric potential at an electrode, reported as the difference in potential relative to a reference electrode.",T-3 L+2 M+1 I-1 Θ0 N0 J0,[56]
+ElectrodeSurfaceArea,isA ElectrochemicalQuantity,Area of electrode—solution interface.,T0 L+2 M0 I0 Θ0 N0 J0,[56]
+EquilibriumElectrodePotential,isA OpenCircuitPotential,Potential of an electrode when no electric current flows through the cell and all local charge transfer equilibria across phase boundaries that are represented in the cell diagram (except at possible electrolyte-electrolyte junctions) and local chemical equilibria are established.,T-3 L+2 M+1 I-1 Θ0 N0 J0,[56]
+ExchangeCurrent,isA ElectricCurrent,The common value (i0) of the anodic and cathodic partial currents when the reaction is at equilibrium.,T0 L0 M0 I+1 Θ0 N0 J0,[57]
+FaradaicCurrent,isA ElectricCurrent,Electric current that results from the electrooxidation or electroreduction of an electroactive substance.,T0 L0 M0 I+1 Θ0 N0 J0,[56]
+OpenCircuitPotential,isA ElectricPotential,Electrode potential of working electrode relative to the reference electrode when no potential or electric current is being applied to the electrochemical cell.,T-3 L+2 M+1 I-1 Θ0 N0 J0,[56]
+Overpotential,isA ElectricPotential,Electrode potential (E) minus the equilibrium electrode potential (Eeq) of an electrochemical reaction.,T-3 L+2 M+1 I-1 Θ0 N0 J0,[56]
+SurfaceOverpotential,isA Overpotential,The potential of a working electrode relative to a reference electrode of the same kinds placed in the solution adjacent to the surface of the working electrode (just outside the double layer).,T-3 L+2 M+1 I-1 Θ0 N0 J0,[67]
+TransportNumber,isA ElectrochemicalTransportQuantity,Quotient of the current carried by an ionic component and the total current.,T0 L0 M0 I0 Θ0 N0 J0,[57]

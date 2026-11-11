@@ -1,0 +1,39 @@
+# cwd: /d/Project_3/research/bess_evidence_validation
+# python: Python 3.13.0
+# rdflib: 7.6.0
+# pyshacl: 0.40.1
+
+test_benchmark_profiles (test_engine.BenchmarkTests.test_benchmark_profiles) ... ok
+test_input_does_not_contain_labels (test_engine.BenchmarkTests.test_input_does_not_contain_labels) ... ok
+test_export_parses_and_contains_claims (test_engine.RDFTests.test_export_parses_and_contains_claims) ... ok
+test_manually_authored_rdf_bundle (test_engine.RDFTests.test_manually_authored_rdf_bundle) ... ok
+test_rdf_assessment_roundtrip (test_engine.RDFTests.test_rdf_assessment_roundtrip) ... ok
+test_rdf_roundtrip_preserves_bundle_and_counts (test_engine.RDFTests.test_rdf_roundtrip_preserves_bundle_and_counts) ... ok
+test_shacl_b001_conforms (test_engine.RDFTests.test_shacl_b001_conforms) ... ok
+test_assessment_hash_stable (test_engine.RuleTests.test_assessment_hash_stable) ... ok
+test_comparability_field_values (test_engine.RuleTests.test_comparability_field_values) ... ok
+test_comparability_statuses (test_engine.RuleTests.test_comparability_statuses) ... ok
+test_conflict_and_within_tolerance (test_engine.RuleTests.test_conflict_and_within_tolerance) ... ok
+test_context_subject_mismatch_not_comparable (test_engine.RuleTests.test_context_subject_mismatch_not_comparable) ... ok
+test_dev_evidence_insufficiency (test_engine.RuleTests.test_dev_evidence_insufficiency) ... ok
+test_effective_use_in_comparison_group (test_engine.RuleTests.test_effective_use_in_comparison_group) ... ok
+test_entity_errors (test_engine.RuleTests.test_entity_errors) ... ok
+test_not_comparable_does_not_create_r06 (test_engine.RuleTests.test_not_comparable_does_not_create_r06) ... ok
+test_r04_derivation_passes (test_engine.RuleTests.test_r04_derivation_passes) ... ok
+test_r04_never_inconsistent (test_engine.RuleTests.test_r04_never_inconsistent) ... ok
+test_r04_qualified_measurement_passes (test_engine.RuleTests.test_r04_qualified_measurement_passes) ... ok
+test_r06_wh_to_kwh_within_tolerance (test_engine.RuleTests.test_r06_wh_to_kwh_within_tolerance) ... ok
+test_unit_and_definition_errors (test_engine.RuleTests.test_unit_and_definition_errors) ... ok
+test_valid_byD_has_no_findings (test_engine.RuleTests.test_valid_byD_has_no_findings) ... ok
+test_canonical_conversion (test_engine.UnitTests.test_canonical_conversion) ... ok
+test_duplicate_claim_id_is_rejected (test_engine.UnitTests.test_duplicate_claim_id_is_rejected) ... ok
+test_energy_unit_compatibility (test_engine.UnitTests.test_energy_unit_compatibility) ... ok
+test_iri_raw_unit_conflict_is_inconsistent (test_engine.UnitTests.test_iri_raw_unit_conflict_is_inconsistent) ... ok
+test_parent_level_invalid_is_inconsistent (test_engine.UnitTests.test_parent_level_invalid_is_inconsistent) ... ok
+test_unknown_unit_iri_is_insufficient (test_engine.UnitTests.test_unknown_unit_iri_is_insufficient) ... ok
+test_wrong_dimension_is_rejected (test_engine.UnitTests.test_wrong_dimension_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.682s
+
+OK

@@ -1,0 +1,1 @@
+Figure 5. Simplified overview of some core concepts describing a battery in BattINFO. Arrows point from the subject to the object.

@@ -1,0 +1,141 @@
+{
+  "trajectoryId": "T3-sev-0",
+  "cellId": "urn:bev:v3:cell:severson-c48",
+  "subjectLevel": "cell",
+  "sourceId": "SEVERSON_2019_2018-02-20",
+  "metric": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5",
+  "claimClass": "trajectory",
+  "trajectoryKind": "per-cycle",
+  "evidenceTier": "B",
+  "measurementRate": "4C",
+  "temperatureBasis": "cell 29.0-34.6 C in controlled chamber",
+  "socBasis": "protocol label = % of fixed BOL capacity; reconstructed SoC = % of cycle capacity",
+  "socWindowAchieved": "0-100% SoC (4C CC to 2.0 V)",
+  "sohDefinition": "D2",
+  "referenceCycle": {
+    "method": "mean-3-cycles",
+    "indexes": [
+      1,
+      2,
+      3
+    ],
+    "value": 1.1015809333
+  },
+  "points": [
+    {
+      "cycle": 1,
+      "capacityAh": 1.100081,
+      "soh": 0.998638
+    },
+    {
+      "cycle": 2,
+      "capacityAh": 1.102005,
+      "soh": 1.000385
+    },
+    {
+      "cycle": 3,
+      "capacityAh": 1.102657,
+      "soh": 1.000977
+    },
+    {
+      "cycle": 25,
+      "capacityAh": 1.103997,
+      "soh": 1.002193
+    },
+    {
+      "cycle": 50,
+      "capacityAh": 1.09838,
+      "soh": 0.997094
+    },
+    {
+      "cycle": 75,
+      "capacityAh": 1.106738,
+      "soh": 1.004682
+    },
+    {
+      "cycle": 100,
+      "capacityAh": 1.105273,
+      "soh": 1.003352
+    },
+    {
+      "cycle": 125,
+      "capacityAh": 1.106609,
+      "soh": 1.004564
+    },
+    {
+      "cycle": 150,
+      "capacityAh": 1.106342,
+      "soh": 1.004322
+    },
+    {
+      "cycle": 175,
+      "capacityAh": 1.108082,
+      "soh": 1.005902
+    },
+    {
+      "cycle": 200,
+      "capacityAh": 1.111178,
+      "soh": 1.008712
+    },
+    {
+      "cycle": 225,
+      "capacityAh": 1.108467,
+      "soh": 1.006251
+    },
+    {
+      "cycle": 250,
+      "capacityAh": 1.100933,
+      "soh": 0.999411
+    },
+    {
+      "cycle": 275,
+      "capacityAh": 1.090578,
+      "soh": 0.990011
+    },
+    {
+      "cycle": 300,
+      "capacityAh": 1.08372,
+      "soh": 0.983786
+    },
+    {
+      "cycle": 325,
+      "capacityAh": 1.082048,
+      "soh": 0.982268
+    },
+    {
+      "cycle": 350,
+      "capacityAh": 1.066296,
+      "soh": 0.967969
+    },
+    {
+      "cycle": 375,
+      "capacityAh": 1.052721,
+      "soh": 0.955646
+    },
+    {
+      "cycle": 400,
+      "capacityAh": 1.038035,
+      "soh": 0.942314
+    },
+    {
+      "cycle": 425,
+      "capacityAh": 0.992517,
+      "soh": 0.900993
+    },
+    {
+      "cycle": 450,
+      "capacityAh": 0.939484,
+      "soh": 0.85285
+    },
+    {
+      "cycle": 475,
+      "capacityAh": 0.881658,
+      "soh": 0.800357
+    }
+  ],
+  "evidence": {
+    "locator": "v2/data/severson/raw/2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+    "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845"
+  },
+  "definitionId": "DEC-V3-002"
+}

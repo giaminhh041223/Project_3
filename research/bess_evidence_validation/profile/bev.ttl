@@ -1,0 +1,99 @@
+@prefix bev: <urn:bev:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<urn:bev:ontology> a owl:Ontology ;
+  owl:versionInfo "1.0.0" ;
+  rdfs:label "BEV-BESS structured claim bundle profile" ;
+  rdfs:comment "Draft application profile. Not a replacement for BTO, BattINFO or EMMO." .
+
+bev:Dossier a owl:Class ;
+  rdfs:label "Dossier" .
+bev:TechnicalClaim a owl:Class ;
+  rdfs:label "Technical claim" .
+bev:EvidenceItem a owl:Class ;
+  rdfs:label "Evidence item" .
+bev:ComparisonContext a owl:Class ;
+  rdfs:label "Comparison context" .
+bev:ComparisonPolicy a owl:Class ;
+  rdfs:label "Comparison policy" .
+bev:Assessment a owl:Class ;
+  rdfs:label "Assessment" .
+bev:Asset a owl:Class ;
+  rdfs:label "Asset" .
+
+bev:subject a owl:ObjectProperty ;
+  rdfs:domain bev:TechnicalClaim ;
+  rdfs:range bev:Asset .
+bev:quantityKind a owl:ObjectProperty ;
+  rdfs:domain bev:TechnicalClaim .
+bev:quantityDefinition a owl:DatatypeProperty ;
+  rdfs:domain bev:TechnicalClaim .
+bev:rawValue a owl:DatatypeProperty ;
+  rdfs:domain bev:TechnicalClaim .
+bev:rawUnitText a owl:DatatypeProperty ;
+  rdfs:domain bev:TechnicalClaim .
+bev:unitIri a owl:ObjectProperty ;
+  rdfs:domain bev:TechnicalClaim .
+bev:assertionType a owl:DatatypeProperty ;
+  rdfs:domain bev:TechnicalClaim .
+bev:claimUse a owl:DatatypeProperty ;
+  rdfs:domain bev:TechnicalClaim .
+bev:context a owl:ObjectProperty ;
+  rdfs:domain bev:TechnicalClaim ;
+  rdfs:range bev:ComparisonContext .
+bev:sourceEvidence a owl:ObjectProperty ;
+  rdfs:domain bev:TechnicalClaim ;
+  rdfs:range bev:EvidenceItem .
+bev:entityLevel a owl:DatatypeProperty ;
+  rdfs:domain bev:Asset .
+bev:partOf a owl:ObjectProperty ;
+  rdfs:domain bev:Asset ;
+  rdfs:range bev:Asset .
+bev:evidenceType a owl:DatatypeProperty ;
+  rdfs:domain bev:EvidenceItem .
+bev:assessmentHash a owl:DatatypeProperty ;
+  rdfs:domain bev:Assessment .
+bev:status a owl:DatatypeProperty ;
+  rdfs:domain bev:Assessment .
+bev:ruleId a owl:DatatypeProperty ;
+  rdfs:domain bev:Assessment .
+bev:coverage a owl:DatatypeProperty ;
+  rdfs:domain bev:Assessment .
+
+bev:ComparisonGroup a owl:Class .
+bev:requiredAxis a owl:DatatypeProperty .
+bev:toleranceJson a owl:DatatypeProperty .
+bev:valueToleranceRelative a owl:DatatypeProperty .
+bev:claim a owl:ObjectProperty ;
+  rdfs:range bev:TechnicalClaim .
+bev:publisher a owl:DatatypeProperty .
+bev:document a owl:DatatypeProperty .
+bev:revision a owl:DatatypeProperty .
+bev:sourceLocator a owl:DatatypeProperty .
+bev:testId a owl:DatatypeProperty .
+bev:method a owl:DatatypeProperty .
+bev:source a owl:DatatypeProperty .
+bev:appliesToSubject a owl:DatatypeProperty .
+bev:input a owl:DatatypeProperty .
+bev:unit a owl:DatatypeProperty .
+
+bev:policyId a owl:DatatypeProperty .
+bev:outcome a owl:DatatypeProperty .
+bev:comparability a owl:DatatypeProperty .
+bev:checksJson a owl:DatatypeProperty .
+bev:missing a owl:DatatypeProperty .
+
+bev:assessmentId a owl:DatatypeProperty .
+
+# W1.6: terms used by v2 shapes but not previously declared in the v1 profile.
+bev:hash a owl:DatatypeProperty .
+bev:unitIri a owl:ObjectProperty .
+bev:temperatureC a owl:DatatypeProperty .
+bev:cRate a owl:DatatypeProperty .
+bev:socWindow a owl:DatatypeProperty .
+
+bev:origin a owl:DatatypeProperty .

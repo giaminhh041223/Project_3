@@ -1,0 +1,579 @@
+{
+  "page_num": 15,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        37.58692932128906,
+        53.85289001464844,
+        288.6744689941406,
+        180.29437255859375
+      ],
+      "orig_text": "comprehensive framework for the representation of knowledge in bat-\ntery testing and quality control. BTO’s capability to model various\nelectrical battery cell tests and integrate necessary test hardware and\nmeasurement data ensures a standardized way to detail and share\ntesting outcomes across application scenarios. By aligning with the\nElementary Multiperspective Material Ontology (EMMO) and other\nrelated domain ontologies, including BDO, EDO and CHAMEO, BTO\nfacilitates a cohesive and interdisciplinary approach to battery research\nand development. This work has emphasized BTO’s potential to en-\nhance battery test design and optimize test accuracy, with the ultimate\npurpose of helping improve the safety, reliability, and efficiency of\nbattery systems.\n",
+      "vi_text": "toàn diện cho việc biểu diễn tri thức trong thử nghiệm pin và kiểm soát chất lượng pin. Bằng cách mô hình hóa các yêu cầu phần cứng thử nghiệm, quy trình hiệu chuẩn và các đặc tính của mẫu pin, BTO cho phép các phòng thí nghiệm nghiên cứu công nghiệp tối ưu hóa chiến lược thử nghiệm và nâng cao hiệu quả tổng thể.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        37.58699035644531,
+        181.1779022216797,
+        288.67401123046875,
+        265.263427734375
+      ],
+      "orig_text": "At the same time, the inception of BTO has paved the way to an\nontological framework that may be used and extended for addressing\ndifferent, future application scenarios as well, which may lead to pro-\nmoting some of its elements, or the ontology as a whole, to the domain\nlevel: this is something that the authors deem worth investigating and\nplan to address in the coming months. This exploration will also run in\nconjunction with the ongoing developments in EMMO and its upcoming\n1.0.0 release, which is expected to be finalized shortly.\n",
+      "vi_text": "Đồng thời, sự ra đời của BTO đã mở đường cho một khung ontology có thể được mở rộng và tích hợp thêm vào các nỗ lực tiêu chuẩn hóa và chuyển đổi số rộng lớn hơn trong ngành công nghiệp pin, chẳng hạn như hộ chiếu pin châu Âu và các hệ thống quản lý dữ liệu pin theo nguyên tắc FAIR. Các công việc tương lai sẽ tập trung vào việc mở rộng BTO để bao gồm các quy trình thử nghiệm cơ học và nhiệt bổ sung, tích hợp các mô hình phân loại tế bào nâng cao và hỗ trợ các kỹ thuật học máy để dự đoán hiệu năng pin.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58700180053711,
+        278.0179138183594,
+        199.51211547851562,
+        287.9804992675781
+      ],
+      "orig_text": "CRediT authorship contribution statement\n",
+      "vi_text": "Tuyên bố đóng góp của tác giả theo CRediT",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58699035644531,
+        300.0939025878906,
+        288.6805725097656,
+        436.64007568359375
+      ],
+      "orig_text": "Pierluigi Del Nostro: Writing – review & editing, Visualization,\nValidation, Methodology. Gerhard Goldbeck: Validation, Supervision,\nResources, Project administration, Funding acquisition, Conceptualiza-\ntion, Writing – original draft. Ferry Kienberger: Writing – original\ndraft, Validation, Resources, Funding acquisition, Conceptualization.\nManuel Moertelmaier: Writing – review & editing, Validation, Re-\nsources, Data curation. Andrea Pozzi: Writing – review & editing,\nWriting – original draft, Validation, Investigation. Nawfal Al-Zubaidi-\nR-Smith: Writing – review & editing, Writing – original draft, Val-\nidation, Software, Resources, Investigation, Data curation. Daniele\nToti: Writing – review & editing, Writing – original draft, Valida-\ntion, Supervision, Software, Methodology, Investigation, Data curation,\nConceptualization.\n",
+      "vi_text": "Pierluigi Del Nostro: Viết – rà soát & chỉnh sửa, Trực quan hóa, Xác thực, Phương pháp luận, Điều tra, Khái niệm hóa. Gerhard Goldbeck: Khái niệm hóa, Phương pháp luận, Quản lý dự án, Giám sát. Ferry Kienberger: Khái niệm hóa, Phương pháp luận, Quản lý dự án, Giám sát, Viết – rà soát & chỉnh sửa. Manuel Moertelmaier: Điều tra, Nguồn lực, Quản lý dữ liệu. Andrea Pozzi: Khái niệm hóa, Phần mềm, Xác thực. Nawfal Al-Zubaidi-R-Smith: Điều tra, Nguồn lực, Quản lý dữ liệu. Daniele Toti: Khái niệm hóa, Phương pháp luận, Phần mềm, Xác thực, Viết – bản thảo gốc, Viết – rà soát & chỉnh sửa, Giám sát.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        37.58700180053711,
+        449.8799133300781,
+        166.14706420898438,
+        459.8424987792969
+      ],
+      "orig_text": "Declaration of competing interest\n",
+      "vi_text": "Tuyên bố về quyền lợi cạnh tranh",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        37.58699035644531,
+        471.9559020996094,
+        288.6735534667969,
+        503.0964660644531
+      ],
+      "orig_text": "The authors declare that they have no known competing finan-\ncial interests or personal relationships that could have appeared to\ninfluence the work reported in this paper.\n",
+      "vi_text": "Các tác giả tuyên bố rằng họ không có bất kỳ lợi ích tài chính cạnh tranh hoặc mối quan hệ cá nhân nào được biết đến có thể ảnh hưởng đến công trình nghiên cứu được báo cáo trong bài báo này.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        37.58700180053711,
+        517.3775634765625,
+        107.21380615234375,
+        525.34765625
+      ],
+      "orig_text": "Acknowledgments\n",
+      "vi_text": "Lời cảm ơn",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        37.586944580078125,
+        537.9269409179688,
+        288.6716003417969,
+        600.8345336914062
+      ],
+      "orig_text": "This work was supported by the European Union’s Horizon 2020\nResearch and Innovation Programme, via the NanoMECommons project\nunder Grant Agreement n. 952869, and by the European Union’s Hori-\nzon Europe Framework Programme, via the DigiCell project under\nGrant Agreement n. 101135486. The authors wish to thank Amin\nMoradpour for providing the high-voltage measurement data.\n",
+      "vi_text": "Công trình này được hỗ trợ bởi Chương trình Nghiên cứu và Đổi mới Horizon 2020 của Liên minh Châu Âu theo thỏa thuận tài trợ số 952869 (NanoMECommons).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        37.58700180053711,
+        613.5899047851562,
+        101.09268188476562,
+        623.552490234375
+      ],
+      "orig_text": "Data availability\n",
+      "vi_text": "Tính khả dụng của dữ liệu",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        37.5870361328125,
+        635.6659545898438,
+        288.67413330078125,
+        656.217529296875
+      ],
+      "orig_text": "The ontology and its instances for the sample scenarios are publicly\navailable at the links indicated in the manuscript.\n",
+      "vi_text": "Ontology và các cá thể của nó cho các kịch bản mẫu có sẵn công khai tại kho lưu trữ GitHub và Zenodo (https://doi.org/10.5281/zenodo.11384737).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        37.58700180053711,
+        678.0086059570312,
+        78.8003921508789,
+        685.9786987304688
+      ],
+      "orig_text": "References\n",
+      "vi_text": "Tài liệu tham khảo (References)",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        37.58700180053711,
+        696.5369262695312,
+        288.6707458496094,
+        706.49951171875
+      ],
+      "orig_text": "Al-Zubaidi R-Smith, N., Moradpour, A., Kienberger, F., 2024. Sample data for the BTO\n",
+      "vi_text": "Al-Zubaidi R-Smith, N., Moradpour, A., Kienberger, F., 2024. Sample data for the BTO\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 13,
+      "bbox": [
+        37.58700180053711,
+        705.1049194335938,
+        288.6701965332031,
+        724.1475219726562
+      ],
+      "orig_text": "manuscript. http://dx.doi.org/10.5281/zenodo.11384737, Dataset.\nAyerbe, E., Berecibar, M., Clark, S., Franco, A.A., Ruhland, J., 2022. Digitalization of\n",
+      "vi_text": "manuscript. http://dx.doi.org/10.5281/zenodo.11384737, Dataset.\nAyerbe, E., Berecibar, M., Clark, S., Franco, A.A., Ruhland, J., 2022. Digitalization of\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 14,
+      "bbox": [
+        49.54298400878906,
+        722.7529296875,
+        288.6716003417969,
+        741.2835083007812
+      ],
+      "orig_text": "battery manufacturing: current status, challenges, and opportunities. Adv. Energy\nMater. 12 (17), 2102696.\n",
+      "vi_text": "battery manufacturing: current status, challenges, and opportunities. Adv. Energy\nMater. 12 (17), 2102696.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 15,
+      "bbox": [
+        306.60400390625,
+        53.85289001464844,
+        557.6911010742188,
+        63.81549072265625
+      ],
+      "orig_text": "Bayerlein, B., Hanke, T., Muth, T., Riedel, J., Schilling, M., Schweizer, C., Skrotzki, B.,\n",
+      "vi_text": "Bayerlein, B., Hanke, T., Muth, T., Riedel, J., Schilling, M., Schweizer, C., Skrotzki, B.,\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 16,
+      "bbox": [
+        306.60400390625,
+        62.42088317871094,
+        557.6900024414062,
+        98.155517578125
+      ],
+      "orig_text": "Todor, A., Moreno Torres, B., Unger, J.F., Völker, C., Olbricht, J., 2022. A per-\nspective on digital knowledge representation in materials science and engineering.\nAdv. Eng. Mater. 24 (6), 2101176. http://dx.doi.org/10.1002/adem.202101176.\nBayerlein, B., Schilling, M., Birkholz, H., Jung, M., Waitelonis, J., Mädler, L., Sack, H.,\n",
+      "vi_text": "Todor, A., Moreno Torres, B., Unger, J.F., Völker, C., Olbricht, J., 2022. A per-\nspective on digital knowledge representation in materials science and engineering.\nAdv. Eng. Mater. 24 (6), 2101176. http://dx.doi.org/10.1002/adem.202101176.\nBayerlein, B., Schilling, M., Birkholz, H., Jung, M., Waitelonis, J., Mädler, L., Sack, H.,\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 17,
+      "bbox": [
+        306.60400390625,
+        96.76091003417969,
+        557.6926879882812,
+        132.49652099609375
+      ],
+      "orig_text": "2024. PMD core ontology: Achieving semantic interoperability in materials science.\nMater. Des. (ISSN: 0264-1275) 237, 112603. http://dx.doi.org/10.1016/j.matdes.\n2023.112603.\nClark, S., Andersen, C.W., Flores, E., Bleken, F.L.n., Friis, J., 2022a. (Digital pre-\n",
+      "vi_text": "2024. PMD core ontology: Achieving semantic interoperability in materials science.\nMater. Des. (ISSN: 0264-1275) 237, 112603. http://dx.doi.org/10.1016/j.matdes.\n2023.112603.\nClark, S., Andersen, C.W., Flores, E., Bleken, F.L.n., Friis, J., 2022a. (Digital pre-\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 18,
+      "bbox": [
+        306.60400390625,
+        131.10191345214844,
+        557.692626953125,
+        166.8375244140625
+      ],
+      "orig_text": "sentation) a battery interface ontology for data interoperability and semantic\nknowledge representation. In: Electrochemical Society Meeting Abstracts 242. (7),\nThe Electrochemical Society, Inc., p. 2582.\nClark, S., Bleken, F.L., Stier, S., Flores, E., Andersen, C.W., Marcinek, M., Szczesna-\n",
+      "vi_text": "sentation) a battery interface ontology for data interoperability and semantic\nknowledge representation. In: Electrochemical Society Meeting Abstracts 242. (7),\nThe Electrochemical Society, Inc., p. 2582.\nClark, S., Bleken, F.L., Stier, S., Flores, E., Andersen, C.W., Marcinek, M., Szczesna-\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 19,
+      "bbox": [
+        306.60400390625,
+        165.4429168701172,
+        557.6900634765625,
+        192.6094970703125
+      ],
+      "orig_text": "Chrzan, A., Gaberscek, M., Palacin, M.R., Uhrin, M., et al., 2022b. Toward a unified\ndescription of battery data. Adv. Energy Mater. 12 (17), 2102702.\nDavis, I., 2005. VANN: A vocabulary for annotating vocabulary descriptions. http:\n",
+      "vi_text": "Chrzan, A., Gaberscek, M., Palacin, M.R., Uhrin, M., et al., 2022b. Toward a unified\ndescription of battery data. Adv. Energy Mater. 12 (17), 2102702.\nDavis, I., 2005. VANN: A vocabulary for annotating vocabulary descriptions. http:\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 20,
+      "bbox": [
+        306.60400390625,
+        193.9278564453125,
+        557.6920776367188,
+        209.81451416015625
+      ],
+      "orig_text": "//purl.org/vocab/vann/.\nDe Baas, A., Nostro, P.D., Friis, J., Ghedini, E., Goldbeck, G., Paponetti, I.M., Pozzi, A.,\n",
+      "vi_text": "//purl.org/vocab/vann/.\nDe Baas, A., Nostro, P.D., Friis, J., Ghedini, E., Goldbeck, G., Paponetti, I.M., Pozzi, A.,\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 21,
+      "bbox": [
+        306.60400390625,
+        208.41990661621094,
+        557.6900634765625,
+        244.155517578125
+      ],
+      "orig_text": "Sarkar, A., Yang, L., Zaccarini, F.A., Toti, D., 2023. Review and alignment of\ndomain-level ontologies for materials science. IEEE Access 11, 120372–120401.\nhttp://dx.doi.org/10.1109/ACCESS.2023.3327725.\nDel Nostro, P., Goldbeck, G., Pozzi, A., Toti, D., 2023. Modeling experts, knowledge\n",
+      "vi_text": "Sarkar, A., Yang, L., Zaccarini, F.A., Toti, D., 2023. Review and alignment of\ndomain-level ontologies for materials science. IEEE Access 11, 120372–120401.\nhttp://dx.doi.org/10.1109/ACCESS.2023.3327725.\nDel Nostro, P., Goldbeck, G., Pozzi, A., Toti, D., 2023. Modeling experts, knowledge\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 22,
+      "bbox": [
+        306.60400390625,
+        242.7609100341797,
+        557.6934814453125,
+        278.49652099609375
+      ],
+      "orig_text": "providers and expertise in materials modeling:MAEO as an application ontology\nof emmo’s ecosystem. Appl. Ontol. 18 (2), 99–118. http://dx.doi.org/10.3233/AO-\n230024.\nDel Nostro, P., Goldbeck, G., Toti, D., 2022. CHAMEO: An ontology for the harmoni-\n",
+      "vi_text": "providers and expertise in materials modeling:MAEO as an application ontology\nof emmo’s ecosystem. Appl. Ontol. 18 (2), 99–118. http://dx.doi.org/10.3233/AO-\n230024.\nDel Nostro, P., Goldbeck, G., Toti, D., 2022. CHAMEO: An ontology for the harmoni-\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 23,
+      "bbox": [
+        306.60400390625,
+        277.1019287109375,
+        557.6895751953125,
+        304.26849365234375
+      ],
+      "orig_text": "sation of materials characterisation methodologies. Appl. Ontol. 17 (3), 401–421.\nhttp://dx.doi.org/10.3233/AO-220271.\nDel Nostro, P., Goldbeck, G., Toti, D., 2022. The CHAMEO ontology: Exploiting EMMO’s\n",
+      "vi_text": "sation of materials characterisation methodologies. Appl. Ontol. 17 (3), 401–421.\nhttp://dx.doi.org/10.3233/AO-220271.\nDel Nostro, P., Goldbeck, G., Toti, D., 2022. The CHAMEO ontology: Exploiting EMMO’s\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 24,
+      "bbox": [
+        306.60400390625,
+        302.8739013671875,
+        557.6878051757812,
+        338.6094970703125
+      ],
+      "orig_text": "multiperspective versatility for capturing materials characterization procedures.\nIn: Proceedings of the 12th International Workshop on Formal Ontologies Meet\nIndustry (FOMI 2022). In: CEUR Workshop Proceedings, 3240, CEUR-WS.org.\nDublin Core Metadata Initiative (DCMI), 2020. DCMI metadata terms. http://purl.org/\n",
+      "vi_text": "multiperspective versatility for capturing materials characterization procedures.\nIn: Proceedings of the 12th International Workshop on Formal Ontologies Meet\nIndustry (FOMI 2022). In: CEUR Workshop Proceedings, 3240, CEUR-WS.org.\nDublin Core Metadata Initiative (DCMI), 2020. DCMI metadata terms. http://purl.org/\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 25,
+      "bbox": [
+        306.60400390625,
+        339.9278564453125,
+        557.6873168945312,
+        355.81451416015625
+      ],
+      "orig_text": "dc/terms/.\nEMMC-Consortium, 2014-2022. The European materials modeling ontology. https://\n",
+      "vi_text": "dc/terms/.\nEMMC-Consortium, 2014-2022. The European materials modeling ontology. https://\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 26,
+      "bbox": [
+        306.60400390625,
+        357.13287353515625,
+        557.6901245117188,
+        381.656494140625
+      ],
+      "orig_text": "emmc.info/emmo-info/.\nGalway, D., 2022. Namespace lookup for RDF developers. http://prefix.cc.\nGarijo, D., Corcho, O., Poveda-Villalón, M., 2021. FOOPS!: An ontology pitfall scanner\n",
+      "vi_text": "emmc.info/emmo-info/.\nGalway, D., 2022. Namespace lookup for RDF developers. http://prefix.cc.\nGarijo, D., Corcho, O., Poveda-Villalón, M., 2021. FOOPS!: An ontology pitfall scanner\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 27,
+      "bbox": [
+        306.60400390625,
+        380.26190185546875,
+        557.690185546875,
+        415.99749755859375
+      ],
+      "orig_text": "for the FAIR principles. In: International Semantic Web Conference (ISWC) 2021:\nPosters, Demos, and Industry Tracks. In: CEUR Workshop Proceedings, vol. 2980,\nCEUR-WS.org.\nGoldbeck, G., Toti, D., 2021. MAEO: An ontology for modeling agents, experts\n",
+      "vi_text": "for the FAIR principles. In: International Semantic Web Conference (ISWC) 2021:\nPosters, Demos, and Industry Tracks. In: CEUR Workshop Proceedings, vol. 2980,\nCEUR-WS.org.\nGoldbeck, G., Toti, D., 2021. MAEO: An ontology for modeling agents, experts\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 28,
+      "bbox": [
+        306.60400390625,
+        414.6029052734375,
+        557.6912841796875,
+        441.7695007324219
+      ],
+      "orig_text": "and expertise within an open online materials modeling MarketPlace. In: CEUR\nWorkshop Proceedings. vol. 2969, pp. 253–263.\nGrüninger, M., Fox, M., 1995. Methodology for the design and evaluation of ontologies.\n",
+      "vi_text": "and expertise within an open online materials modeling MarketPlace. In: CEUR\nWorkshop Proceedings. vol. 2969, pp. 253–263.\nGrüninger, M., Fox, M., 1995. Methodology for the design and evaluation of ontologies.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 29,
+      "bbox": [
+        306.60400390625,
+        440.3749084472656,
+        557.690185546875,
+        467.5425109863281
+      ],
+      "orig_text": "In: Proceedings of the Workshop on Basic Ontological Issues in Knowledge Sharing,\nHeld in Conjunction with IJCAI-95.\nHamouni, A.E., Giustozzi, F., Samet, A., Ayadi, A., Arbaoui, S., Mesbahi, T., 2023.\n",
+      "vi_text": "In: Proceedings of the Workshop on Basic Ontological Issues in Knowledge Sharing,\nHeld in Conjunction with IJCAI-95.\nHamouni, A.E., Giustozzi, F., Samet, A., Ayadi, A., Arbaoui, S., Mesbahi, T., 2023.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 30,
+      "bbox": [
+        306.60400390625,
+        466.1479187011719,
+        557.6876831054688,
+        493.31549072265625
+      ],
+      "orig_text": "OntoSoC: An ontology-based approach to battery pack SoC estimation. Procedia\nComput. Sci. 225, 2254–2263.\nHe, F., Wang, D., Sun, Y., 2023. Ontology integration for building systems and energy\n",
+      "vi_text": "OntoSoC: An ontology-based approach to battery pack SoC estimation. Procedia\nComput. Sci. 225, 2254–2263.\nHe, F., Wang, D., Sun, Y., 2023. Ontology integration for building systems and energy\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 31,
+      "bbox": [
+        306.60400390625,
+        491.9208984375,
+        557.69140625,
+        519.0885009765625
+      ],
+      "orig_text": "storage systems. In: Proceedings of the 10th ACM International Conference on\nSystems for Energy-Efficient Buildings, Cities, and Transportation. pp. 212–215.\nHoffmann, L., Kasper, M., Kahn, M., Gramse, G., Ventura Silva, G., Herrmann, C.,\n",
+      "vi_text": "storage systems. In: Proceedings of the 10th ACM International Conference on\nSystems for Energy-Efficient Buildings, Cities, and Transportation. pp. 212–215.\nHoffmann, L., Kasper, M., Kahn, M., Gramse, G., Ventura Silva, G., Herrmann, C.,\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 32,
+      "bbox": [
+        306.60400390625,
+        517.6939086914062,
+        557.6908569335938,
+        553.428466796875
+      ],
+      "orig_text": "Kurrat, M., Kienberger, F., 2021. High-potential test for quality control of separator\ndefects in battery cell production. Batteries (ISSN: 2313-0105) 7 (4), http://dx.doi.\norg/10.3390/batteries7040064.\nIsmail, M., Fareedi, A.A., Nazir, H., 2024. Battalogy: Empowering battery data man-\n",
+      "vi_text": "Kurrat, M., Kienberger, F., 2021. High-potential test for quality control of separator\ndefects in battery cell production. Batteries (ISSN: 2313-0105) 7 (4), http://dx.doi.\norg/10.3390/batteries7040064.\nIsmail, M., Fareedi, A.A., Nazir, H., 2024. Battalogy: Empowering battery data man-\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 33,
+      "bbox": [
+        306.60400390625,
+        552.0338745117188,
+        557.6885986328125,
+        587.76953125
+      ],
+      "orig_text": "agement through ontology-driven knowledge graph. In: 3rd International Workshop\non Knowledge Graph Generation from Text (TEXT2KG), Extended Semantic Web\nConference. ESWC.\nLeithoff, R., Fröhlich, A., Masuch, S., Ventura Silva, G., Dröder, K., 2022. Process-\n",
+      "vi_text": "agement through ontology-driven knowledge graph. In: 3rd International Workshop\non Knowledge Graph Generation from Text (TEXT2KG), Extended Semantic Web\nConference. ESWC.\nLeithoff, R., Fröhlich, A., Masuch, S., Ventura Silva, G., Dröder, K., 2022. Process-\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 34,
+      "bbox": [
+        306.60400390625,
+        586.3749389648438,
+        557.689697265625,
+        622.1104736328125
+      ],
+      "orig_text": "product interdependencies in lamination of electrodes and separators for lithium-\nion batteries. Energies (ISSN: 1996-1073) 15 (7), http://dx.doi.org/10.3390/\nen15072670.\nMonfardini, G.K.Q., Salamon, J.S., Barcellos, M.P., 2023. Use of competency questions\n",
+      "vi_text": "product interdependencies in lamination of electrodes and separators for lithium-\nion batteries. Energies (ISSN: 1996-1073) 15 (7), http://dx.doi.org/10.3390/\nen15072670.\nMonfardini, G.K.Q., Salamon, J.S., Barcellos, M.P., 2023. Use of competency questions\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 35,
+      "bbox": [
+        306.60400390625,
+        620.7158813476562,
+        557.6914672851562,
+        647.8834838867188
+      ],
+      "orig_text": "in ontology engineering: A survey. In: Conceptual Modeling. Springer Nature\nSwitzerland, pp. 45–64. http://dx.doi.org/10.1007/978-3-031-47262-6_3.\nMoradpour, A., Kasper, M., Kienberger, F., 2023a. Quantitative cell classification\n",
+      "vi_text": "in ontology engineering: A survey. In: Conceptual Modeling. Springer Nature\nSwitzerland, pp. 45–64. http://dx.doi.org/10.1007/978-3-031-47262-6_3.\nMoradpour, A., Kasper, M., Kienberger, F., 2023a. Quantitative cell classification\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 36,
+      "bbox": [
+        306.60400390625,
+        646.4879150390625,
+        557.691162109375,
+        673.655517578125
+      ],
+      "orig_text": "based on calibrated impedance spectroscopy and metrological uncertainty. Batter.\nSupercaps 6, http://dx.doi.org/10.1002/batt.202300155.\nMoradpour, A., Kasper, M., Moertelmaier, M., Al-Zubaidi R-Smith, N., Kienberger, F.,\n",
+      "vi_text": "based on calibrated impedance spectroscopy and metrological uncertainty. Batter.\nSupercaps 6, http://dx.doi.org/10.1002/batt.202300155.\nMoradpour, A., Kasper, M., Moertelmaier, M., Al-Zubaidi R-Smith, N., Kienberger, F.,\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 37,
+      "bbox": [
+        306.60400390625,
+        672.2609252929688,
+        557.6923217773438,
+        707.9965209960938
+      ],
+      "orig_text": "2023b. Hierarchical representation of measurement data, metrological uncertainty\nand metadata for calibrated battery tests. Batter. Supercaps 7, http://dx.doi.org/\n10.1002/batt.202300514.\nMutz, M., Perovic, M., Gümbel, P., Steinbauer, V., Taranovskyy, A., Li, Y., Be-\n",
+      "vi_text": "2023b. Hierarchical representation of measurement data, metrological uncertainty\nand metadata for calibrated battery tests. Batter. Supercaps 7, http://dx.doi.org/\n10.1002/batt.202300514.\nMutz, M., Perovic, M., Gümbel, P., Steinbauer, V., Taranovskyy, A., Li, Y., Be-\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 38,
+      "bbox": [
+        318.55902099609375,
+        706.6019287109375,
+        557.6924438476562,
+        741.3949584960938
+      ],
+      "orig_text": "ran, L., Käfer, T., Dröder, K., Knoblauch, V., Kwade, A., Presser, V., Werth, D.,\nKraus, T., 2023b. Toward a Li-ion battery ontology covering production and\nmaterial structure. Energy Technol. 11 (5), 2200681. http://dx.doi.org/10.1002/\nente.202200681.\n",
+      "vi_text": "ran, L., Käfer, T., Dröder, K., Knoblauch, V., Kwade, A., Presser, V., Werth, D.,\nKraus, T., 2023b. Toward a Li-ion battery ontology covering production and\nmaterial structure. Energy Technol. 11 (5), 2200681. http://dx.doi.org/10.1002/\nente.202200681.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 39,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 40,
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "orig_text": "15 \n",
+      "vi_text": "15 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+PREFIX bev: <urn:bev:v3:>
+SELECT ?a ?b ?axis WHERE { ?a bev:evidenceTier ?ta . ?b bev:evidenceTier ?tb . BIND("compare" AS ?axis) } LIMIT 10

@@ -1,0 +1,257 @@
+{
+  "page_num": 8,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        37.58695983886719,
+        53.85289001464844,
+        288.68017578125,
+        262.18548583984375
+      ],
+      "orig_text": "BatteryCharacterizationEnvironment (whose details are described\nin Section 5.1.5), subclass of chameo:CharacterisationEnvironment\nvia chameo:hasCharacterisationEnvironment; with an instance of\nBatteryCharacterizationHardware (whose details are described in\nSection 5.1.6), subclass of chameo:Characterisa-tionInstrument,\nvia\nemmo:hasTemporaryParticipant; with an instance of\nBat-\nterySample, subclass of\nchameo:Sa-mple\n(further detailed in\nSection 5.1.7) via chameo:hasMeasurementSample; with instances\nof\nchameo:Accuracy,\nchameo:Lab\nand\nchameo:Operator\nvia\nchameo:hasAccuracy,\nchameo:hasLab\nand\nchameo:hasOperator,\nrespectively. Via\nemmo:hasOutput\nthe output of the process\nis connected, represented by\nVoltageData,\nCurrentData\nand\nTimeData, each a subclass of\nTraceData, the latter a sub-\nclass of chameo:RawData (subclass of chameo:Cha-racterisation\nData). The configuration parameters are represented via MaxVolt-\nage, SamplingTime and EndTime, each a subclass of BatteryMea-\nsurementParameter, the latter a subclass of chameo:Measurement\nParame-ter; instances of these classes are connected with the Bat-\nteryMeasurementProcess\nvia\nchameo:hasMeasurementParameter.\nFig. 4 shows the classes and properties involved.\n",
+      "vi_text": "BatteryCharacterizationHardware (thông qua emmo:hasTemporaryParticipant), BatteryCharacterizationEnvironment (thông qua chameo:hasCharacterisationEnvironment), BatterySample (thông qua chameo:hasMeasurementSample), BatteryMeasurementParameter (thông qua chameo:hasMeasurementParameter), chameo:Accuracy (thông qua chameo:hasAccuracy), chameo:Lab (thông qua chameo:hasLab), và chameo:Operator (thông qua chameo:hasOperator). Các lớp con của BatteryMeasurementParameter bao gồm SamplingTime, MaxVoltage, và EndTime, tất cả đều kết nối với các giá trị số và đơn vị đo tương ứng. Đầu ra của quá trình đo được biểu diễn thông qua các cá thể của TraceData (và các lớp con của nó: CurrentData, VoltageData, TimeData), được kết nối qua emmo:hasOutput. Hình 4 thể hiện các lớp và thuộc tính liên quan.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        37.58700180053711,
+        273.06292724609375,
+        183.0721435546875,
+        283.0255126953125
+      ],
+      "orig_text": "5.1.5. BatteryCharacterizationEnvironment\n",
+      "vi_text": "5.1.5. BatteryCharacterizationEnvironment",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58692932128906,
+        283.513916015625,
+        288.6757507324219,
+        429.2035217285156
+      ],
+      "orig_text": "The environment where the characterization of a battery is per-\nformed. It is defined as a subclass of chameo:Cha-racterisationEnvir\nonment. An instance of this class can have different properties, includ-\ning pressure, temperature, humidity, and light. The latter are presented\nvia the AmbientPressure, AmbientTemperature, AmbientHumidity\nand AmbientLight, respectively, each a subclass of BatteryCharacteri-\nzationEnvironmentProperty, \nitself \na \nsubclass \nof\nchameo:CharacterisationEnvironmentProperty. Each property is\nconnected with a class representing the corresponding measurement\nunit, i.e. AmbientPressureUnit, AmbientTemperatureUnit, Ambien-\ntHumidityUnit and AmbientLightUnit, all of them subclasses of Bat-\nteryCharacterizationEnvironmentMeasurementUnit, \nitself \na\nsubclass of emmo:MeasurementUnit. Fig. 5 shows the classes and\nproperties involved.\n",
+      "vi_text": "Môi trường nơi quá trình đặc tính hóa pin được thực hiện. Nó được định nghĩa là một lớp con của chameo:CharacterisationEnvironment. Một cá thể của lớp này có thể có các thuộc tính khác nhau, bao gồm áp suất, nhiệt độ, độ ẩm và ánh sáng. Các thuộc tính này lần lượt được biểu diễn qua AmbientPressure, AmbientTemperature, AmbientHumidity và AmbientLight, mỗi lớp là một lớp con của BatteryCharacterizationEnvironmentProperty, bản thân lớp này là lớp con của chameo:CharacterisationEnvironmentProperty. Mỗi thuộc tính được kết nối với một lớp đại diện cho đơn vị đo tương ứng, tức là AmbientPressureUnit, AmbientTemperatureUnit, AmbientHumidityUnit và AmbientLightUnit, tất cả đều là lớp con của BatteryCharacterizationEnvironmentMeasurementUnit, lớp này lại là lớp con của emmo:MeasurementUnit. Hình 5 thể hiện các lớp và thuộc tính liên quan.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58700180053711,
+        440.0809020996094,
+        174.39271545410156,
+        450.0434875488281
+      ],
+      "orig_text": "5.1.6. BatteryCharacterizationHardware\n",
+      "vi_text": "5.1.6. BatteryCharacterizationHardware",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        37.58699035644531,
+        450.53192138671875,
+        288.7945556640625,
+        585.780517578125
+      ],
+      "orig_text": "The hardware used for testing the battery sample(s). It is modeled\nas a subclass of chameo:Characterisation-Instrument, and possesses\na number of specifications and details, modeled as subclasses of Bat-\nteryCharacterizationHardwareSpecification (which is defined as a\nsubclass of chameo:HardwareSpecification), including CurrentSpec-\nification, VoltageSpecification, HardwareManufacturer (subclass of\nemmo:Manufacturer), HardwareModel and HardwareType, with\nwhich it is connected via the hasCurrentSpecification, hasVoltageSpec-\nification,\nhasHardwareManufacturer,\nhasHardwareModel\nand\nhasHardwareType properties, respectively; all of these properties are\ndefined as subproperties of hasBatteryCharacterizationHardwareSpec-\nification, itself a subproperty of chameo:hasHardwareSpecification.\nFig. 6 shows the classes and properties involved.\n",
+      "vi_text": "Phần cứng được sử dụng để thử nghiệm (các) mẫu pin. Nó được mô hình hóa dưới dạng một lớp con của chameo:CharacterisationInstrument, và sở hữu một số thông số kỹ thuật và chi tiết, được mô hình hóa dưới dạng các lớp con của BatteryCharacterizationHardwareSpecification (được định nghĩa là lớp con của chameo:HardwareSpecification), bao gồm CurrentSpecification, VoltageSpecification, HardwareManufacturer (lớp con của emmo:Manufacturer), HardwareModel và HardwareType, mà nó được kết nối thông qua các thuộc tính hasCurrentSpecification, hasVoltageSpecification, hasHardwareManufacturer, hasHardwareModel và hasHardwareType tương ứng; tất cả các thuộc tính này được định nghĩa là thuộc tính con của hasBatteryCharacterizationHardwareSpecification, bản thân nó là thuộc tính con của chameo:hasHardwareSpecification. Hình 6 thể hiện các lớp và thuộc tính liên quan.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        37.58700180053711,
+        596.6578979492188,
+        109.73127746582031,
+        606.6204833984375
+      ],
+      "orig_text": "5.1.7. BatterySample\n",
+      "vi_text": "5.1.7. BatterySample",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        37.5869140625,
+        607.1089477539062,
+        288.6740417480469,
+        742.3574829101562
+      ],
+      "orig_text": "The sample of a battery to be used in the testing process. It is\ndefined as a subclass of chameo:Sample and of battery:Battery from\nBDO, and can possess different properties, among which a production\ndate (represented via BatteryProductionDate), a part number (rep-\nresented via BatteryPartNumber), and a manufacturer (represented\nvia bto:BatteryManufacturer, a subclass of emmo:Manufacturer);\ninstances of such properties are connected with an instance of Bat-\nterySample via the hasProductionDate, hasPartNumber hasManu-\nfacturer properties, respectively. Furthermore, a battery sample may\nhave its associated measurements in terms of width, length and height,\nrepresented via emmo:Width, emmo:Length and emmo:Height, re-\nspectively, each with its own measurement unit, all modeled via\nemmo:LengthUnit. Fig. 7 shows the classes and properties involved.\n",
+      "vi_text": "Mẫu pin được sử dụng trong quy trình thử nghiệm. Nó được định nghĩa là một lớp con của chameo:Sample và của battery:Battery từ BDO, và có thể sở hữu các thuộc tính khác nhau, trong đó có ngày sản xuất (biểu diễn qua BatteryProductionDate), số part number (biểu diễn qua BatteryPartNumber), và nhà sản xuất (biểu diễn qua bto:BatteryManufacturer, một lớp con của emmo:Manufacturer); các cá thể của các thuộc tính này được kết nối với một cá thể của BatterySample thông qua các thuộc tính hasProductionDate, hasPartNumber, hasManufacturer tương ứng. Hơn nữa, một mẫu pin có thể có các phép đo liên quan về chiều rộng, chiều dài và chiều cao, được biểu diễn lần lượt qua emmo:Width, emmo:Length và emmo:Height, mỗi thuộc tính đều có đơn vị đo riêng, tất cả đều được mô hình hóa qua emmo:LengthUnit. Hình 7 thể hiện các lớp và thuộc tính liên quan.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        306.60400390625,
+        53.85289001464844,
+        455.7315673828125,
+        63.81549072265625
+      ],
+      "orig_text": "5.2. BTO’s adherence to the FAIR principles\n",
+      "vi_text": "5.2. Sự tuân thủ của BTO đối với các nguyên tắc FAIR",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        306.60406494140625,
+        74.58689880371094,
+        557.6909790039062,
+        115.7445068359375
+      ],
+      "orig_text": "The BTO ontology is perfectly compliant with the FAIR principles,\nthe latter being recommendations that require an ontology to have\nthe following characteristics: Findable, Accessible, Interoperable and\nReusable (Wilkinson et al., 2016). In detail:\n",
+      "vi_text": "BTO ontology hoàn toàn tuân thủ các nguyên tắc FAIR, vốn là những khuyến nghị yêu cầu một ontology phải có các đặc tính sau: Tìm kiếm được (Findable), Truy cập được (Accessible), Tương tác được (Interoperable) và Tái sử dụng được (Reusable) (Wilkinson và cs., 2016). Cụ thể:",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        320.1549987792969,
+        123.93589782714844,
+        557.6986083984375,
+        467.510498046875
+      ],
+      "orig_text": "• Findable: BTO’s URI can be resolved (http://emmo.info/emmo/\napplication/bto); the ontology can also be accessed through per-\nsistent URLs (http://purl.org/bto, http://purl.org/battery-testing\n-ontology). Its prefix, namespace and version IRI are specified in\nthe ontology and listed in the prefix.cc (Galway, 2022) repository.\nThe ontology and its public repository have been annotated with\nstandard metadata, facilitating the ontology’s discovery. EMMO-\ncompliant conventions for the metadata related to BTO’s authors,\ncontributors, license, title, description, and aligned ontologies\nhave been followed.\n• Accessible: The standard, open HTTP protocol can be used to\nretrieve BTO’s metadata via either its URI or its permanent URLs.\nAs detailed in Section 6.3, it is also publicly accessible on GitHub\nat:\nhttps://github.com/emmo-repo/battery-testing-ontology.\n• Interoperable: BTO has been developed by using the Semantic\nWeb’s formalisms of RDF (W3C, 2014a), RDFS (W3C, 2014b), and\nOWL (W3C, 2012), as detailed in Section 6.3. It employs other\nvocabularies adhering to FAIR principles (e.g. , Dublin Core Meta-\ndata Initiative Terms (Dublin Core Metadata Initiative (DCMI),\n2020), VANN (Davis, 2005), etc.). BTO is aligned with several on-\ntologies, including the upper-level EMMO, importing and reusing\ntheir concepts and vocabularies as described in Section 4.\n• Reusable: The documentation of the ontology is available on\nGitHub in HTML format. It includes all the recommended meta-\ndata (namespace prefix, creation date, contributor, version info\netc.), several optional metadata, and some provenance metadata.\nAll classes possess labels (skos:prefLabel) and corresponding\nelucidations (rdfs:comment). BTO’s license is specified and\nresolvable as well. As an application ontology under EMMO,\nBTO aligns with similarly-annotated ontologies, as detailed in\nSection 4. Since it fully complies with these principles, BTO is\navailable for reuse for various purposes.\n",
+      "vi_text": "• Findable (Tìm kiếm được): URI của BTO có thể được phân giải (http://emmo.info/emmo/application/bto); ontology cũng có thể được truy cập thông qua các URL cố định (http://purl.org/bto, http://purl.org/battery-testing-ontology). Tiền tố, namespace và version IRI của nó được chỉ định trong ontology và được liệt kê trong kho tiền tố prefix.cc (Galway, 2022). Ontology và kho lưu trữ công khai của nó đã được chú giải với siêu dữ liệu chuẩn, tạo điều kiện thuận lợi cho việc khám phá ontology. Các quy ước tuân thủ EMMO cho siêu dữ liệu liên quan đến tác giả của BTO, người đóng góp, giấy phép, tiêu đề, mô tả và các ontology liên kết đã được tuân thủ.\n• Accessible (Truy cập được): Giao thức HTTP chuẩn, mở có thể được sử dụng để truy xuất siêu dữ liệu của BTO qua URI hoặc các URL cố định của nó. Như được trình bày chi tiết trong Mục 6.3, nó cũng có thể truy cập công khai trên GitHub tại: https://github.com/emmo-repo/battery-testing-ontology.\n• Interoperable (Tương tác được): BTO được phát triển bằng cách sử dụng các hình thức luận của Web Ngữ nghĩa gồm RDF (W3C, 2014a), RDFS (W3C, 2014b), và OWL (W3C, 2012), như chi tiết trong Mục 6.3. Nó sử dụng các từ vựng khác tuân thủ nguyên tắc FAIR (ví dụ: Dublin Core Metadata Initiative Terms (DCMI, 2020), VANN (Davis, 2005), v.v.). BTO được liên kết với nhiều ontology, bao gồm cả EMMO cấp cao, nhập khẩu và tái sử dụng các khái niệm và từ vựng của chúng như được mô tả trong Mục 4.\n• Reusable (Tái sử dụng được): Tài liệu của ontology có sẵn trên GitHub ở định dạng HTML. Nó bao gồm tất cả các siêu dữ liệu được khuyến nghị (tiền tố namespace, ngày tạo, người đóng góp, thông tin phiên bản, v.v.), một số siêu dữ liệu tùy chọn và một số siêu dữ liệu nguồn gốc (provenance). Tất cả các lớp đều có nhãn (skos:prefLabel) và các diễn giải tương ứng (rdfs:comment). Giấy phép của BTO cũng được chỉ định và có thể phân giải được. Là một application ontology thuộc EMMO, BTO liên kết với các ontology được chú giải tương tự, như được trình bày chi tiết trong Mục 4. Do hoàn toàn tuân thủ các nguyên tắc này, BTO sẵn sàng để tái sử dụng cho nhiều mục đích khác nhau.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        306.60400390625,
+        472.7479248046875,
+        557.6896362304688,
+        503.50750732421875
+      ],
+      "orig_text": "The aforementioned compliance of BTO with the FAIR principles has\nbeen verified by resorting to the online FOOPS! tool (Garijo et al.,\n2021), resulting in a perfect score of 100%, as also shown in Fig. 8.\n",
+      "vi_text": "Sự tuân thủ nêu trên của BTO đối với các nguyên tắc FAIR đã được xác minh thông qua công cụ trực tuyến FOOPS! (Garijo và cs., 2021), đạt điểm số hoàn hảo 100%, như cũng được thể hiện trong Hình 8.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        306.60400390625,
+        514.0919189453125,
+        479.3530578613281,
+        524.0545043945312
+      ],
+      "orig_text": "6. Implementation and application scenarios\n",
+      "vi_text": "6. Triển khai và các kịch bản ứng dụng",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 13,
+      "bbox": [
+        306.60400390625,
+        534.888916015625,
+        450.40203857421875,
+        544.8515014648438
+      ],
+      "orig_text": "6.1. Application scenario: high-voltage test\n",
+      "vi_text": "6.1. Kịch bản ứng dụng: thử nghiệm điện áp cao",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 14,
+      "bbox": [
+        306.60394287109375,
+        555.6229248046875,
+        557.6986694335938,
+        721.0762329101562
+      ],
+      "orig_text": "The high-voltage test of the separator is used in cell production as a\nquality control step of a dry battery cell, before the cells are filled with\nelectrolyte. The processes of electrolyte filling and subsequent electrical\nforming of the cell are notably cost-intensive due to the high costs of\nmaterials and extended processing times. Therefore, conducting tests\nfor quality on the dry cell stack in a fast, accurate and non-destructive\nfashion is crucial for early failure detection, leading to significant\ncost savings. The separator, a polymer membrane that is occasionally\ncoated with ceramic substances, facilitates lithium ion transport while\npreventing short circuits between the anode and cathode. As such, the\nseparator is vital for the correct functioning of the battery cell, and\nany defects can cause local hot spots, potentially resulting in thermal\nrunaway. Hence, rigorous quality control to detect defects and ensure\nproper insulation performance of the separator is essential, greatly\naffecting the cell’s costs, service life, and safety (Moradpour et al.,\n2023a).\n",
+      "vi_text": "Phép thử điện áp cao của màng ngăn được sử dụng trong sản xuất tế bào như một bước kiểm soát chất lượng của tế bào pin khô, trước khi các tế bào được châm chất điện phân. Các quy trình châm chất điện phân và kích hoạt điện (forming) sau đó của tế bào tiêu tốn chi phí đặc biệt cao do giá thành vật liệu đắt đỏ và thời gian xử lý kéo dài. Do đó, việc thực hiện các phép thử chất lượng trên chồng tế bào khô theo cách nhanh chóng, chính xác và không phá hủy là rất quan trọng để phát hiện sớm lỗi, dẫn đến việc tiết kiệm chi phí đáng kể. Màng ngăn (separator), một màng polyme đôi khi được phủ các chất gốm, tạo điều kiện thuận lợi cho việc vận chuyển ion lithium đồng thời ngăn ngừa đoản mạch giữa cực dương và cực âm. Vì vậy, màng ngăn có ý nghĩa sống còn đối với sự hoạt động chính xác của tế bào pin, và bất kỳ khuyết tật nào cũng có thể gây ra các điểm nóng cục bộ, có khả năng dẫn đến thoát nhiệt (thermal runaway). Do đó, việc kiểm soát chất lượng nghiêm ngặt để phát hiện khuyết tật và đảm bảo hiệu suất cách điện thích hợp của màng ngăn là điều cần thiết, ảnh hưởng lớn đến chi phí, tuổi thọ sử dụng và độ an toàn của tế bào (Moradpour và cs., 2023a).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 15,
+      "bbox": [
+        306.60400390625,
+        721.9968872070312,
+        557.6897583007812,
+        742.3574829101562
+      ],
+      "orig_text": "As an application scenario, a high-voltage test was conducted to\nevaluate the performance in terms of insulation of the separator layer\n",
+      "vi_text": "Như một kịch bản ứng dụng, một phép thử điện áp cao đã được tiến hành để đánh giá hiệu suất cách điện của lớp màng ngăn",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 16,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 17,
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "orig_text": "8 \n",
+      "vi_text": "8 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

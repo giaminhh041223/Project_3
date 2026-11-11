@@ -1,0 +1,1 @@
+Fig. 8. Results from the OOPS! (https://oops.linkeddata.es/index.jsp) and FOOPS! https://foops.linkeddata.es/FAIR_validator.html tools.

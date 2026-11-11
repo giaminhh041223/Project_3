@@ -1,0 +1,209 @@
+{
+  "page_num": 8,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58695983886719,
+        53.85289001464844,
+        288.68017578125,
+        262.18548583984375
+      ],
+      "text": "BatteryCharacterizationEnvironment (whose details are described\nin Section 5.1.5), subclass of chameo:CharacterisationEnvironment\nvia chameo:hasCharacterisationEnvironment; with an instance of\nBatteryCharacterizationHardware (whose details are described in\nSection 5.1.6), subclass of chameo:Characterisa-tionInstrument,\nvia\nemmo:hasTemporaryParticipant; with an instance of\nBat-\nterySample, subclass of\nchameo:Sa-mple\n(further detailed in\nSection 5.1.7) via chameo:hasMeasurementSample; with instances\nof\nchameo:Accuracy,\nchameo:Lab\nand\nchameo:Operator\nvia\nchameo:hasAccuracy,\nchameo:hasLab\nand\nchameo:hasOperator,\nrespectively. Via\nemmo:hasOutput\nthe output of the process\nis connected, represented by\nVoltageData,\nCurrentData\nand\nTimeData, each a subclass of\nTraceData, the latter a sub-\nclass of chameo:RawData (subclass of chameo:Cha-racterisation\nData). The configuration parameters are represented via MaxVolt-\nage, SamplingTime and EndTime, each a subclass of BatteryMea-\nsurementParameter, the latter a subclass of chameo:Measurement\nParame-ter; instances of these classes are connected with the Bat-\nteryMeasurementProcess\nvia\nchameo:hasMeasurementParameter.\nFig. 4 shows the classes and properties involved.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        273.06292724609375,
+        183.0721435546875,
+        283.0255126953125
+      ],
+      "text": "5.1.5. BatteryCharacterizationEnvironment\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58692932128906,
+        283.513916015625,
+        288.6757507324219,
+        429.2035217285156
+      ],
+      "text": "The environment where the characterization of a battery is per-\nformed. It is defined as a subclass of chameo:Cha-racterisationEnvir\nonment. An instance of this class can have different properties, includ-\ning pressure, temperature, humidity, and light. The latter are presented\nvia the AmbientPressure, AmbientTemperature, AmbientHumidity\nand AmbientLight, respectively, each a subclass of BatteryCharacteri-\nzationEnvironmentProperty, \nitself \na \nsubclass \nof\nchameo:CharacterisationEnvironmentProperty. Each property is\nconnected with a class representing the corresponding measurement\nunit, i.e. AmbientPressureUnit, AmbientTemperatureUnit, Ambien-\ntHumidityUnit and AmbientLightUnit, all of them subclasses of Bat-\nteryCharacterizationEnvironmentMeasurementUnit, \nitself \na\nsubclass of emmo:MeasurementUnit. Fig. 5 shows the classes and\nproperties involved.\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        440.0809020996094,
+        174.39271545410156,
+        450.0434875488281
+      ],
+      "text": "5.1.6. BatteryCharacterizationHardware\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58699035644531,
+        450.53192138671875,
+        288.7945556640625,
+        585.780517578125
+      ],
+      "text": "The hardware used for testing the battery sample(s). It is modeled\nas a subclass of chameo:Characterisation-Instrument, and possesses\na number of specifications and details, modeled as subclasses of Bat-\nteryCharacterizationHardwareSpecification (which is defined as a\nsubclass of chameo:HardwareSpecification), including CurrentSpec-\nification, VoltageSpecification, HardwareManufacturer (subclass of\nemmo:Manufacturer), HardwareModel and HardwareType, with\nwhich it is connected via the hasCurrentSpecification, hasVoltageSpec-\nification,\nhasHardwareManufacturer,\nhasHardwareModel\nand\nhasHardwareType properties, respectively; all of these properties are\ndefined as subproperties of hasBatteryCharacterizationHardwareSpec-\nification, itself a subproperty of chameo:hasHardwareSpecification.\nFig. 6 shows the classes and properties involved.\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        596.6578979492188,
+        109.73127746582031,
+        606.6204833984375
+      ],
+      "text": "5.1.7. BatterySample\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.5869140625,
+        607.1089477539062,
+        288.6740417480469,
+        742.3574829101562
+      ],
+      "text": "The sample of a battery to be used in the testing process. It is\ndefined as a subclass of chameo:Sample and of battery:Battery from\nBDO, and can possess different properties, among which a production\ndate (represented via BatteryProductionDate), a part number (rep-\nresented via BatteryPartNumber), and a manufacturer (represented\nvia bto:BatteryManufacturer, a subclass of emmo:Manufacturer);\ninstances of such properties are connected with an instance of Bat-\nterySample via the hasProductionDate, hasPartNumber hasManu-\nfacturer properties, respectively. Furthermore, a battery sample may\nhave its associated measurements in terms of width, length and height,\nrepresented via emmo:Width, emmo:Length and emmo:Height, re-\nspectively, each with its own measurement unit, all modeled via\nemmo:LengthUnit. Fig. 7 shows the classes and properties involved.\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        53.85289001464844,
+        455.7315673828125,
+        63.81549072265625
+      ],
+      "text": "5.2. BTO’s adherence to the FAIR principles\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60406494140625,
+        74.58689880371094,
+        557.6909790039062,
+        115.7445068359375
+      ],
+      "text": "The BTO ontology is perfectly compliant with the FAIR principles,\nthe latter being recommendations that require an ontology to have\nthe following characteristics: Findable, Accessible, Interoperable and\nReusable (Wilkinson et al., 2016). In detail:\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        320.1549987792969,
+        123.93589782714844,
+        557.6986083984375,
+        467.510498046875
+      ],
+      "text": "• Findable: BTO’s URI can be resolved (http://emmo.info/emmo/\napplication/bto); the ontology can also be accessed through per-\nsistent URLs (http://purl.org/bto, http://purl.org/battery-testing\n-ontology). Its prefix, namespace and version IRI are specified in\nthe ontology and listed in the prefix.cc (Galway, 2022) repository.\nThe ontology and its public repository have been annotated with\nstandard metadata, facilitating the ontology’s discovery. EMMO-\ncompliant conventions for the metadata related to BTO’s authors,\ncontributors, license, title, description, and aligned ontologies\nhave been followed.\n• Accessible: The standard, open HTTP protocol can be used to\nretrieve BTO’s metadata via either its URI or its permanent URLs.\nAs detailed in Section 6.3, it is also publicly accessible on GitHub\nat:\nhttps://github.com/emmo-repo/battery-testing-ontology.\n• Interoperable: BTO has been developed by using the Semantic\nWeb’s formalisms of RDF (W3C, 2014a), RDFS (W3C, 2014b), and\nOWL (W3C, 2012), as detailed in Section 6.3. It employs other\nvocabularies adhering to FAIR principles (e.g. , Dublin Core Meta-\ndata Initiative Terms (Dublin Core Metadata Initiative (DCMI),\n2020), VANN (Davis, 2005), etc.). BTO is aligned with several on-\ntologies, including the upper-level EMMO, importing and reusing\ntheir concepts and vocabularies as described in Section 4.\n• Reusable: The documentation of the ontology is available on\nGitHub in HTML format. It includes all the recommended meta-\ndata (namespace prefix, creation date, contributor, version info\netc.), several optional metadata, and some provenance metadata.\nAll classes possess labels (skos:prefLabel) and corresponding\nelucidations (rdfs:comment). BTO’s license is specified and\nresolvable as well. As an application ontology under EMMO,\nBTO aligns with similarly-annotated ontologies, as detailed in\nSection 4. Since it fully complies with these principles, BTO is\navailable for reuse for various purposes.\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        472.7479248046875,
+        557.6896362304688,
+        503.50750732421875
+      ],
+      "text": "The aforementioned compliance of BTO with the FAIR principles has\nbeen verified by resorting to the online FOOPS! tool (Garijo et al.,\n2021), resulting in a perfect score of 100%, as also shown in Fig. 8.\n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        514.0919189453125,
+        479.3530578613281,
+        524.0545043945312
+      ],
+      "text": "6. Implementation and application scenarios\n",
+      "block_no": 12,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        534.888916015625,
+        450.40203857421875,
+        544.8515014648438
+      ],
+      "text": "6.1. Application scenario: high-voltage test\n",
+      "block_no": 13,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60394287109375,
+        555.6229248046875,
+        557.6986694335938,
+        721.0762329101562
+      ],
+      "text": "The high-voltage test of the separator is used in cell production as a\nquality control step of a dry battery cell, before the cells are filled with\nelectrolyte. The processes of electrolyte filling and subsequent electrical\nforming of the cell are notably cost-intensive due to the high costs of\nmaterials and extended processing times. Therefore, conducting tests\nfor quality on the dry cell stack in a fast, accurate and non-destructive\nfashion is crucial for early failure detection, leading to significant\ncost savings. The separator, a polymer membrane that is occasionally\ncoated with ceramic substances, facilitates lithium ion transport while\npreventing short circuits between the anode and cathode. As such, the\nseparator is vital for the correct functioning of the battery cell, and\nany defects can cause local hot spots, potentially resulting in thermal\nrunaway. Hence, rigorous quality control to detect defects and ensure\nproper insulation performance of the separator is essential, greatly\naffecting the cell’s costs, service life, and safety (Moradpour et al.,\n2023a).\n",
+      "block_no": 14,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        721.9968872070312,
+        557.6897583007812,
+        742.3574829101562
+      ],
+      "text": "As an application scenario, a high-voltage test was conducted to\nevaluate the performance in terms of insulation of the separator layer\n",
+      "block_no": 15,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 16,
+      "type": 0
+    },
+    {
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "text": "8 \n",
+      "block_no": 17,
+      "type": 0
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "file": "external/data_src/oxford_v1/exampledc_c1/ExampleDC_C1.mat",
+  "sha256": "144cdf5aec7467bcce5445e132495e8477f4e08d9963c221d8ba5d7970a7a97d",
+  "header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Mon Jun 19 10:15:15 2017",
+  "variables": {
+    "ExampleDC_C1.ch.t": {
+      "dtype": "int32",
+      "n": 840,
+      "nan": 0,
+      "min": 188484.0,
+      "max": 189322.0,
+      "first": 188484.0,
+      "last": 189322.0,
+      "median": 188903.5,
+      "step_min": 0.0,
+      "step_median": 1.0,
+      "step_max": 1.0,
+      "zero_steps": 1
+    },
+    "ExampleDC_C1.ch.v": {
+      "dtype": "float64",
+      "n": 840,
+      "nan": 0,
+      "min": 3.77971,
+      "max": 4.19986,
+      "first": 3.77971,
+      "last": 4.19986,
+      "median": 3.97182,
+      "step_min": -0.00016000000000016001,
+      "step_median": 0.000440000000000218,
+      "step_max": 0.032079999999999664,
+      "zero_steps": 11
+    },
+    "ExampleDC_C1.ch.q": {
+      "dtype": "float64",
+      "n": 840,
+      "nan": 0,
+      "min": 0.0,
+      "max": 345.193,
+      "first": 0.0,
+      "last": 345.193,
+      "median": 172.7915,
+      "step_min": 0.031999999999982265,
+      "step_median": 0.41199999999999903,
+      "step_max": 0.41210000000000235,
+      "zero_steps": 0
+    },
+    "ExampleDC_C1.ch.T": {
+      "dtype": "float64",
+      "n": 840,
+      "nan": 0,
+      "min": 40.1388,
+      "max": 40.9626,
+      "first": 40.1887,
+      "last": 40.663,
+      "median": 40.663,
+      "step_min": -0.14970000000000283,
+      "step_median": 0.0,
+      "step_max": 0.14980000000000615,
+      "zero_steps": 79
+    },
+    "ExampleDC_C1.ch.i": {
+      "dtype": "float64",
+      "n": 840,
+      "nan": 0,
+      "min": 0.0,
+      "max": 1483.28,
+      "first": 0.0,
+      "last": 1482.74,
+      "median": 1482.88,
+      "step_min": -0.1799999999998363,
+      "step_median": 0.0,
+      "step_max": 1409.63,
+      "zero_steps": 64
+    },
+    "ExampleDC_C1.dc.t": {
+      "dtype": "int32",
+      "n": 3145,
+      "nan": 0,
+      "min": 189322.0,
+      "max": 192466.0,
+      "first": 189322.0,
+      "last": 192466.0,
+      "median": 190894.0,
+      "step_min": 1.0,
+      "step_median": 1.0,
+      "step_max": 1.0,
+      "zero_steps": 0
+    },
+    "ExampleDC_C1.dc.v": {
+      "dtype": "float64",
+      "n": 3145,
+      "nan": 0,
+      "min": 3.60439,
+      "max": 4.18354,
+      "first": 4.18354,
+      "last": 3.62865,
+      "median": 3.81588,
+      "step_min": -0.07295000000000007,
+      "step_median": 0.00012000000000034206,
+      "step_max": 0.07257999999999987,
+      "zero_steps": 61
+    },
+    "ExampleDC_C1.dc.q": {
+      "dtype": "float64",
+      "n": 3145,
+      "nan": 0,
+      "min": -483.44,
+      "max": 0.0,
+      "first": 0.0,
+      "last": -483.44,
+      "median": -241.8,
+      "step_min": -1.3885000000000005,
+      "step_median": 0.0,
+      "step_max": 0.4440000000000168,
+      "zero_steps": 198
+    },
+    "ExampleDC_C1.dc.T": {
+      "dtype": "float64",
+      "n": 3145,
+      "nan": 0,
+      "min": 39.9266,
+      "max": 41.0874,
+      "first": 40.9286,
+      "last": 40.7379,
+      "median": 40.2761,
+      "step_min": -0.32800000000000296,
+      "step_median": 0.0,
+      "step_max": 0.18719999999999715,
+      "zero_steps": 327
+    },
+    "ExampleDC_C1.dc.i": {
+      "dtype": "float64",
+      "n": 3145,
+      "nan": 0,
+      "min": -4998.73,
+      "max": 1595.76,
+      "first": -10.2088,
+      "last": -2446.99,
+      "median": 2.13674,
+      "step_min": -3092.381,
+      "step_median": -0.0013100000000001444,
+      "step_max": 3194.063,
+      "zero_steps": 0
+    }
+  },
+  "coulomb_check": {
+    "ExampleDC_C1.dc": {
+      "q_last": -483.44,
+      "q_integrated_last": -483.1015091166667,
+      "max_abs_diff_mAh": 0.6928874222217587
+    },
+    "ExampleDC_C1.ch": {
+      "q_last": 345.193,
+      "q_integrated_last": 344.9546222222225,
+      "max_abs_diff_mAh": 0.2383777777774867
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bev:v3:claim_trajectory_v3",
+  "title": "v3 trajectory claim (backlink to v2 claimId)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["claimId", "claimIdV2", "trajectoryId", "stageAtCycle", "window", "definitionId"],
+  "properties": {
+    "claimId": { "type": "string", "pattern": "^C3-[a-z0-9-]+$" },
+    "claimIdV2": { "type": "string", "minLength": 1 },
+    "trajectoryId": { "type": "string", "pattern": "^T3-[a-z0-9-]+$" },
+    "stageAtCycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cycle", "stage", "soh"],
+      "properties": {
+        "cycle": { "type": "integer", "minimum": 1 },
+        "stage": { "enum": ["BOL", "MOL", "EOL"] },
+        "soh": { "type": "number", "exclusiveMinimum": 0, "maximum": 1.5 }
+      }
+    },
+    "window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fromCycle", "toCycle"],
+      "properties": {
+        "fromCycle": { "type": "integer", "minimum": 1 },
+        "toCycle": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "definitionId": { "const": "DEC-V3-002" }
+  }
+}

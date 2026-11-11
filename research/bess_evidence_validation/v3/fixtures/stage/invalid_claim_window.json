@@ -1,0 +1,15 @@
+{
+  "claimId": "C3-bad-window",
+  "claimIdV2": "v2-claim-example",
+  "trajectoryId": "T3-severson-c48",
+  "stageAtCycle": {
+    "cycle": 400,
+    "stage": "MOL",
+    "soh": 0.942314
+  },
+  "window": {
+    "fromCycle": 1,
+    "toCycle": 500
+  },
+  "definitionId": "DEC-V3-002"
+}

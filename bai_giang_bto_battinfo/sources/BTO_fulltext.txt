@@ -1,0 +1,872 @@
+=== PDF PAGE 1 ===
+                                                   Computers in Industry 164 (2025) 104203
+
+
+                                                 Contents lists available at ScienceDirect
+
+                          Computers in Industry
+
+
+                                journal homepage: www.sciencedirect.com/journal/computers-in-industry
+
+
+
+Battery testing ontology: An EMMO-based semantic framework for
+representing knowledge in battery testing and battery quality control
+
+Pierluigi Del Nostro a, Gerhard Goldbeck a, Ferry Kienberger b, Manuel Moertelmaier b,
+Andrea Pozzi c, Nawfal Al-Zubaidi-R-Smith b, Daniele Toti a,c,d,∗
+
+a Goldbeck Consulting Limited, St. John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, United Kingdom
+b Keysight Technologies GmbH, Gruberstrasse 40, Linz, 4020, Austria
+c Faculty of Mathematical, Physical and Natural Sciences, Catholic University of the Sacred Heart, via della Garzetta 48, Brescia, 25133, Italy
+d Department of Sciences, Roma Tre University, viale Marconi 446, Roma, 00146, Italy
+
+
+A R T I C L E   I N F O            A B S T R A C T
+
+
+Keywords:                                  The demand for advanced battery management systems (BMSs) and battery test procedures is growing due
+Application ontology                                 to the rising importance of electric vehicles (EVs) and energy storage systems. The diversity of battery types,
+Battery quality control                               chemistries and application scenarios presents challenges in designing and optimizing BMSs and determining
+Battery testing                                   optimal battery test strategies. To address these challenges, semantic web technologies and ontologies offer a
+Materials modeling
+                                                   structured and common vocabulary for information sharing and reuse in battery management and testing. This
+Semantic framework
+                                         work introduces the Battery Testing Ontology (BTO), a standardized, comprehensive, and semantically flexible
+                                           framework for representing knowledge in electrical battery testing and quality control. BTO models a variety of
+                                                         electrical battery cell tests, specifying required test hardware and calibration procedures, mechanical fixturing
+                                                     of batteries, and referencing electrical measurement data. For example, it supports electrochemical impedance
+                                                  spectroscopy, self-discharge and high-voltage separator tests, the latter specifically demonstrating separator
+                                                 requirements, hardware specifications, and measurement details. Positioned within the ontology ecosystem of
+                                                  materials science, BTO aligns with the Elementary Multiperspective Material Ontology (EMMO) and related
+                                         domain ontologies such as the Characterization Methodology Ontology (CHAMEO). This work elaborates on
+                                            BTO’s development, structure, components and applications, highlighting its significant contributions to the
+                                                          field of battery testing.
+
+
+
+1. Introduction                                                              In this context, the present paper introduces a new application
+                                                                     ontology – Battery Testing Ontology (BTO) – which aims to provide
+   The importance of developing advanced and intelligent battery    a unified, extensive, and semantically versatile structure for organizing
+management systems (BMSs) along with effective battery quality test-    knowledge and information in the areas of battery testing and battery
+ing procedures  is rapidly increasing for electric vehicles (EVs) and     quality control. BTO’s purpose is to model a range of electrical battery
+energy storage systems. Specifically, the BMS plays a pivotal role      cell tests, including impedance spectroscopy (current and voltage over
+in ensuring safety, reliability, and longevity, thereby influencing the     time), self-discharge (current over time), and high-voltage tests (voltage
+performance and the overall cost efficiency of Lithium-ion-based bat-     over time). BTO is able to model testing hardware requirements for
+tery systems. However, the variety of battery types and application    a given set of battery cell properties, e.g. the separator layer quality
+scenarios pose challenges in designing, understanding, and optimizing     in the high-voltage test (Hoffmann et al., 2021; Leithoff et al., 2022),
+the BMSs, as well as finding the best battery test strategy. To mitigate     etc.BTO references electrical measurement data like voltage, current,
+the issues in battery testing and BMSs, the semantic web and ontologies    and elapsed time on the test hardware. Also, it includes the mechanical
+provide a structured common vocabulary for sharing and reusing infor-     fixturing of the battery  cell to the  test hardware, as well as any
+mation in the battery management field and for battery quality testing.     required electrical calibration procedures. In the high voltage separator
+
+
+
+  ∗Corresponding author at: Faculty of Mathematical, Physical and Natural Sciences, Catholic University of the Sacred Heart, via della Garzetta 48, Brescia,
+25133, Italy.
+     E-mail addresses:  pierluigi@goldbeck-consulting.com (P. Del Nostro), gerhard@goldbeck-consulting.com (G. Goldbeck), ferry_kienberger@keysight.com
+(F. Kienberger), manuel_moertelmaier@keysight.com (M. Moertelmaier), andrea.pozzi@unicatt.it (A. Pozzi), nawfal.al-zubaidi-r-smith@keysight.com
+(N. Al-Zubaidi-R-Smith), daniele.toti@unicatt.it (D. Toti).
+
+https://doi.org/10.1016/j.compind.2024.104203
+Received 1 July 2024; Received in revised form 12 September 2024; Accepted 26 October 2024
+Available online 8 November 2024
+0166-3615/© 2024 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC-ND license ( http://creativecommons.org/licenses/by-
+nc-nd/4.0/).
+
+=== PDF PAGE 2 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+test application, BTO allows to specify which hardware can be used     of traditional scientific domains with cutting-edge fields such as artifi-
+for a particular battery separator test. In addition, it allows to check      cial intelligence. However, a major impediment to this advancement is
+whether the user can measure with their test hardware and the given     the absence of standardized data and vocabulary, which are crucial for
+voltage specifications a certain battery sample (e.g. separator layers     interoperability and the effective integration of artificial intelligence
+with different thicknesses), given the maximum voltage of the test     technologies in battery development. The authors emphasize that a
+and the required accuracy. As a specific example, BTO can help de-     well-structured and expansive battery ontology is not only fundamental
+sign a high-voltage separator test experiment, combining the separator     for supporting digital transformation and standardization initiatives,
+requirements (e.g. thicker separators require a higher maximum test    such as the battery passport (Clark et al., 2022b), but also vital for
+voltage), the hardware requirements (e.g. via the voltage specifications     accelerating knowledge transfer in a format that is accessible to both
+of the tester), and the required accuracy from the measurement process.    humans and machines. This review aptly summarizes the current state
+  BTO lies at the application level of the ecosystem for materials     of ontology development, underlining the pressing need for compre-
+science and engineering (MSE) of the Elementary Multiperspective     hensive ontological frameworks in the battery sector and highlighting
+Material Ontology (EMMO). EMMO is a multidisciplinary ontology that    ongoing efforts to address these needs.
+encompasses fundamental concepts and relations, in order to model       Wessel et al. introduce an ontology-based traceability system for
+chemistry, materials, products, and related processes. BTO is closely     data acquisition across the battery  cell manufacturing process. By
+aligned with EMMO itself and with the Characterization Methodol-     establishing interoperable data acquisition, their methodology aids in
+ogy Ontology (CHAMEO) (Del Nostro et al., 2022; Del Nostro et al.,     reducing costs and environmental impacts by improving transparency
+2022), the latter being a domain-level ontology, based on EMMO (De    and efficiency in manufacturing (Wessel et al., 2021).
+Baas et al., 2023), providing concepts for characterization methods        Clark et al. (2022a) introduce the Battery Interface Ontology (Bat-
+and experiments. As an application ontology belonging to the domain     tINFO), which is meant to address the fragmented battery data land-
+addressed by CHAMEO (characterization of materials), BTO thus sig-     scape by enabling interoperability and semantic knowledge represen-
+nificantly draws from CHAMEO’s, and in turn, EMMO’s classes and     tation. This open-source ontology, developed under the EU H2020
+properties. This will be apparent when the ontology is described in     project BIG-MAP, has the purpose of enabling standardized data ex-
+Section 5. BTO  is also connected and aligned with other relevant    change among more than thirty European research institutes and com-
+domain-level ontologies from EMMO’s ecosystem, including the Battery     panies. By providing a common vocabulary and the ability to construct
+Domain Ontology (BDO), and the Electrochemistry Domain Ontology     queryable data graphs, BattINFO should enhance collaborative research
+(EDO). As  it stands, BTO places itself as one of the many applica-    and accelerate battery development. BattINFO integrates a range of
+tion ontologies within EMMO’s ecosystems, which include the MAEO     relevant domain ontologies and terminologies, including the Battery
+ontology (Del Nostro et al., 2023; Goldbeck and Toti, 2021), among    Domain Ontology, featuring a taxonomical description of different
+others.                                                                  types of batteries and related domain concepts based on IEC Termi-
+   This work details the development of BTO, its structure and compo-     nology,1 the Electrochemistry and the Chemical Substances Domain
+nents, and its potential applications, underlining its significant contri-     Ontologies.2 It supports the creation of linked data and compliance with
+butions to the battery testing area, and is made up of the following    FAIR data guidelines.3
+sections: Section 2 discusses related work. Section 3 provides the        In a similar vein, Wessel et al. (2023) discuss a traceability system
+evidence for the ontology’s scope presenting a  list of competency     tailored for lithium-ion battery (LiB) cell production. This system is part
+questions. Section 4 lists the ontologies with which BTO is aligned,     of a quality management strategy designed to optimize the interdepen-
+                                                                        dencies of manufacturing processes and improve inline quality controls.among which lies EMMO and related domain ontologies. Section 5
+                                                           By enabling detailed tracking and analysis at the electrode-sheet level,describes the ontology thoroughly, with its classes and properties, and
+                                                                        the system improves quality and efficiency, helping to reduce costsunderlines how BTO complies with the FAIR principles of ontologies,
+                                                              and environmental impact in LiB manufacturing. In a recent workfour characteristics that an ontology must possess: Findable, Accessible,
+                                                              by Moradpour et al. (2023b), an interoperable hierarchical data formatInteroperable and Reusable. Section 6 reports a battery testing applica-
+                                                                                for battery testing is introduced, which enhances scalability and access.tion scenario and the corresponding implementation of the ontology,
+                                                             The data format encompasses raw electrical data, calibration data,with its instances defined and stored in a triplestore, against which a
+                                                                     metadata, and processed data, ensuring reproducibility.number of queries are performed and discussed. Finally, in Section 8
+                                                                            Building on the theme of unification, Mutz et al. present an on-conclusions are drawn.
+                                                                         tology tailored for lithium-ion battery production, emphasizing the
+                                                                         systematic linkage of material attributes and production stages. This
+2. Related work
+                                                                     ontology not only fosters the structured storage and retrieval of data
+                                                                     but also enhances predictive analytics capabilities within the battery
+   The integration of ontological frameworks within battery research
+                                                                    manufacturing workflow (Mutz et al., 2023a).
+and management systems  is increasingly recognized as pivotal for
+                                                                               In the context of battery management systems, Hamouni et al. detail
+advancing battery technologies and optimizing battery production pro-
+                                                               an ontology-based model for estimating the State of Charge (SoC) in
+cesses. This recognition is highlighted across several studies, which
+                                                                           lithium-ion battery packs used in electric vehicles. This model leverages
+contribute diverse perspectives on the implementation and potential
+                                                                         various computational methods and real-world data simulations to
+of battery ontologies. In the following paragraphs, the main related
+                                                                 enhance SoC estimation accuracy, illustrating the practical applications
+works that specifically pertain to the development and application of
+                                                                              of ontologies in enhancing battery management practices (Hamouni
+ontologies in battery testing and management systems are discussed. A
+                                                                                 et al., 2023).
+more thorough discussion of the contribution and effectiveness of the
+                                                           Yu et al. explore the application of ontologies in automating dis-
+present work within the context of materials science and engineering
+                                                                   assembly tasks for end-of-life automotive traction batteries. By inte-
+can be found in Section 7. For additional details and a broader context                                                                           grating ontology with artificial intelligence technologies, the study pro-
+on battery ontologies, readers are referred to the comprehensive review                                                                       poses efficient methodologies for planning the disassembly of diverse
+in Clark et al. (2022b).
+   The above mentioned review outlines the significant challenges
+and opportunities within the realm of battery research and ontology         1 https://electropedia.org/
+development. According to the findings of the review’s authors, the         2 https://github.com/BIG-MAP/BattINFO
+modern landscape of battery development is marked by an intersection         3 https://big-map.github.io/BattINFO/getstarted.html
+
+                                                                        2
+
+=== PDF PAGE 3 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+battery types, addressing the challenges posed by the heterogeneous     to support these activities. LOT was developed based on insights from
+nature of retired batteries (Yu et al., 2022).                               multiple real-world projects that involved both domain experts and
+  He et al. (2023) demonstrate how ontology integration can bridge     software engineers. The results of these projects were consolidated into
+the gap between building systems and energy storage systems. This    LOT, forming a framework that integrates both methodological and
+integration addresses the need for a cohesive framework that encom-     technological aspects (Poveda-Villalón et al., 2022).
+passes both domains, facilitating data-driven applications such as peak       As such, the development of BTO has complied with the following
+load shaving.                                                                  practices:
+   Additionally,  it  is worth mentioning the  so-called  ‘‘Battalogy’’
+project, recently introduced by Ismail et al. where an ontology-driven             • Within the NanoMECommons project, use cases have been de-
+knowledge graph  is proposed to manage and share critical battery          scribed and discussed in natural language, providing the basis for
+data. This initiative  is particularly timely given the projected  sig-          the decision to create the BTO as discussed together among the
+nificant growth in battery market revenue, necessitating improved         academic and the industrial partners of the project, each of which
+data management strategies to optimize battery production and de-          represented by at least one of the authors of the present work.
+sign (Ismail et  al., 2024). Finally,  it  is interesting to consider also             • Metadata tables in the form of Matlab and JSON files describing
+the work in Ayerbe et al. (2022), which presents a survey on digital        some application scenarios have been provided by one of the
+transformation in battery manufacturing, with Section 2.1.3 conducting           industrial partners (Keysight Technologies GmbH) as a starting
+a review of the main contributions in the development of battery          point for the development of the ontology (the dataset (Al-Zubaidi
+ontologies.                                                              R-Smith et al., 2024) containing them can be found at the fol-
+   These studies collectively illustrate the broad and impactful appli-         lowing URL: https://doi.org/10.5281/zenodo.11384737, as also
+cations of ontologies in various facets of battery research and manage-         mentioned further down in Section 6.3).
+                                                                                                                      • A set of CQs has been defined and answered; each question in-ment. They not only underscore the critical role of a structured, seman-
+tic framework in enhancing the interoperability and efficacy of battery          cludes a numerical ID, its text, how the ontology with its elements
+systems but also highlight the growing intersection of information          addresses it, and whether the question is in the ontological scope
+technology and traditional battery science.                                     or not. Table 1 presents the complete  list of the competency
+   The ontology proposed in this paper, BTO, is uniquely contributing           questions. The set of CQs has been chosen based on the technical
+to the testing of batteries across the full value chain, ranging from indi-          requirements of electrical battery testing in industrial research
+vidual cell production (prismatic cells, pouch cells, cylindrical cells) to            labs. CQ1 relates to the electrical parameters that are typically de-
+                                                                                rived in a battery test and the corresponding electrical quantitiesthe evaluation of the module’s and pack’s State of Health (SoH), while
+                                                                                   in CQ2. The calibration (CQ3) is needed for accurate and reliablealso including quality control for second life use cases. In particular,
+                                                                   measurement results, that are also related to the measurementthe advanced battery tests that are considered are those based on cur-
+                                                                     hardware (CQ4) and the measurement parameters (CQ5). Therent and voltage time-series measurements, including electrochemical
+                                                                                    definition of the battery itself, the device under test (DUT), isimpedance spectroscopy, self-discharge, and high-voltage tests. BTO
+                                                                                     typically done in a higher domain ontology (CQ6). However,is able to model test hardware requirements for the measurement of
+                                                                             the detailed mechanical fixturing of the battery that connects toa given battery cell properties, including electrical calibration of the
+                                                                             the measurement system (CQ7) and the actual thickness of thetest system (test hardware and mechanical fixtures) and metrological
+                                                      DUT (CQ8) are covered. While the overall environmental param-uncertainty of the measurement process. Based on the metrological
+                                                                                      eters are covered in CQ10, the specific impact of the pressuretraceability of the electrical tests, BTO is optimally suited to be in-
+                                                                 on the measurement results (CQ9), for instance, is not covered,tegrated into the larger battery ontology ecosystem providing a solid
+                                                                         because advanced models would be required. Similarly, post-basis for high-fidelity battery tests.
+                                                                              processing analytics and battery classification models (CQ11) are
+                                                                           not covered in BTO. Overall, the set of 11 CQs gives the basis3. Competency questions as evidence for modeling choices and
+                                                                                      for proper battery testing, which in a subsequent step allows forscope
+                                                                     advanced evaluations, e.g. modeling and post-processing together
+                                                                         with aligned ontologies. Based on this approach, improved SoH   BTO, as it stands, is intended to be an application ontology, that is,
+                                                                       measures and classifications for second-life use cases of batteriesan ontology pertaining to a given domain (the Battery domain, in this
+                                                                       can be obtained, for example in the field of electric mobility andcase), with the objective of tackling determined application scenarios
+                                                                         energy storage applications.for battery testing.
+   The scope of the ontology and the underlying choices that have led
+to its modeling and development have been established within the con-     4. Alignment with other ontologies
+text of the NanoMECommons project (NanoMECommons, 2021-2025),
+where requirements have been analyzed.                                As briefly mentioned in the Introduction, BTO is an application on-
+   In this regard, a standard methodology in ontology development for     tology placed within the ecosystem of the Elementary Multiperspective
+discussing and presenting requirements is the definition and use of com-     Material Ontology (EMMO) (EMMC-Consortium, 2014-2022), and as
+petency questions (CQs), as originally discussed in Gruninger’s seminal    such provides an inherent alignment with the latter that is structural
+work (Grüninger and Fox, 1995). Nowadays, a significant number of     to the ontology itself. Furthermore, BTO makes extensive use of the
+works discussing ontologies have followed this approach (Monfardini     Characterization Methodology Ontology (CHAMEO) (Del Nostro et al.,
+et al., 2023), including recent entries in literature either outside or    2022; Del Nostro et al., 2022), a domain ontology under EMMO as well,
+inside EMMO’s ecosystem (Nasrabadi et al., 2023; Del Nostro et al.,    meant to describe the broader area of the characterization of materials.
+2022, 2023).                                                                Therefore,  several BTO’s  classes and properties are  related  to
+  A recent approach (Poveda-Villalón et al., 2022) argued that CQs    EMMO’s and CHAMEO’s classes and properties, mostly via subsumption
+should also be complemented with other specifications of requirements     relationships, and a number of owl:Restrictions are specified in
+in the form of natural language statements and tables, thus bringing     order to connect instances of BTO’s classes via properties from either
+about a more comprehensive methodology for eliciting requirements   CHAMEO or EMMO.
+in ontology development. This methodology, known as Linked Open      BTO  is also somewhat aligned with BDO via the definition of
+Terms (LOT), outlined the activities required for the ontology devel-     subclass relationships between some of BTO’s and BDO’s classes (for
+opment process and provided recommendations, suggestions, and tools     instance, the battery:Battery class, see Fig. 7). Similarly, BTO
+
+                                                                        3
+
+=== PDF PAGE 4 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+Table 1
+Competency questions.
+
+ Competency questions
+
+ ID               Question                                                            Addressed by/comments                                                   In scope
+
+ CQ1           What is being measured in the battery test (current, voltage,             This can be verified by the presence of instances of                    Yes
+                   temperature, power, time, impedance, capacitance, pressure)?            CurrentData, VoltageData and TimeData, which refer to the
+                                                                                                 respective quantities to be measured, whose actual values
+                                                                                    can be found in the associated dataset(s). Pressure is a
+                                                                                           property of the battery testing environment (see CQ9 and
+                                                                                  CQ10). Power, impedance and capacitance are not
+                                                                                          considered in BTO at the moment.
+
+ CQ2           Which measurement quantity is selected in the battery test               Instances of the subclasses of TraceData, namely CurrentData            Yes
+                         (e.g. current, voltage)?                                           and VoltageData, with their references, as a property, to the
+                                                                                                actual experiment’s datasets.
+
+ CQ3                  Is the electrical measurement instrument calibrated, e.g. for               Instances of CalibrationForBatteryCharacterization, whose               Yes
+                   the high-voltage separator test, impedance, or self-discharge?             presence and corresponding connected instances and
+                                                                                                properties define the calibration process; this is agnostic to
+                                                                                            the specific battery test performed.
+
+ CQ4           What are the hardware instrument’s characteristics (current               Instances of the CurrentSpecification and VoltageSpecification            Yes
+                 and voltage specifications)?                                                     classes.
+
+ CQ5           What are the measurement parameters (max of applied                   Subclasses and instances of BatteryMeasurementParameter,              Yes
+                     voltage, time of applied voltage, sampling time) and the               namely MaxVoltage, EndTime and Sampling-Time, and
+                 measurement accuracy?                                                   instance of the Accuracy class.
+
+ CQ6                  Is the sample a cell, module, or pack. For the high-voltage               This information is related to the nature of the battery itself,         No
+                         test, is it a single-layer or multiple-layered separator cell?              which in principle should be addressed by a higher-level
+                                                                                    (domain) ontology, e.g. the Battery Domain Ontology.
+
+ CQ7         How was the battery (sample, e.g. the separator layer) placed            These details are modeled via instances of the                         Yes
+                 and the mechanical fixtures connected?                                 BatterySamplePreparation class and its connected classes,
+                                                                                                         specifically BatteryHolder and BatteryHolderComponent,
+                                                                                        along with their subclasses (Fixture, BatteryConnector,
+                                                                                                Cable).
+
+ CQ8           What is the thickness of the sample (separator)?                         This can be measured via EMMO’s Height property                     Yes
+                                                                                               associated with an individual of BatterySample via the
+                                                                                         hasProperty statement.
+
+ CQ9            Does the applied pressure on the fixture of the separator              The pressure considered is the one from the ambient, i.e. a           No
+                    layer affect the results?                                                 property of the BatteryCharacterizationEnvironment.
+                                                                                 However, evaluating its impact on the measurement results is
+                                                                                              outside the scope of the ontology and would require complex
+                                                                                      mathematical processes upon the actual measurement data.
+
+ CQ10          What is the characterization environment (temperature,                 Temperature, humidity, light and pressure are captured via              Yes
+                   humidity, light, pressure, air, noise)?                                      instances of the subclasses of
+                                                                                           BatteryCharacterizationEnvironmentProperty, namely
+                                                                                    AmbientTemperature, AmbientHumidity, AmbientLight and
+                                                                                         AmbientPressure; air and noise are not captured or modeled
+                                                                                                   in BTO.
+
+ CQ11          What is the sample classification after the post-processing                 Post-processing can be modeled via concepts from CHAMEO;          No
+                   (good, medium, bad)?                                           no classification of the sample is considered in BTO at the
+                                                                             moment.
+
+
+also aligns with EDO, via the definition of subclass relationships be-    on parthood and causation as foundational principles, on which a
+tween some EDO’s and BTO’s classes. Besides, individuals in BTO     four-dimensional (space–time) ontology is built. In addition, a science-
+can be connected with BDO’s and EDO’s classes (see for instance     centric foundation for all items establishes clear criteria for identity,
+Fig. 13, where the individuals for the application scenario described    which are enriched by a range of ‘‘perspectives’’ — these are compat-
+in Section 6 are depicted; in particular, there is an instance of bat-     ible conceptual frameworks that enhance the ontology’s capability to
+tery:BatteryTimeSeriesDataSet   and   an   instance   of     express complex phenomena.
+elchem:FormFactor).                               EMMO  is stored in the GitHub repository: https://github.com/
+   Further information about EMMO, CHAMEO, BDO and EDO  is    emmo-repo/EMMO, and is accessible and resolvable via the following
+reported in the following subsections, whereas a more detailed descrip-    URL: https://w3id.org/emmo/.
+tion of what elements from those ontologies are connected and aligned
+with BTO can be found in Section 5, where BTO’s classes and properties
+                                                                                 4.2. Characterization Methodology Ontology (CHAMEO)
+are listed and discussed.
+
+4.1. Elementary Multiperspective Material Ontology (EMMO)                 The Characterization Methodology Ontology (CHAMEO) (Del Nos-
+                                                                               tro et  al., 2022; Del Nostro et  al., 2022), a domain-level ontology
+  EMMO (EMMC-Consortium, 2014-2022) is a foundational, top-level    based on EMMO, is designed to unify the varying terminologies and
+ontology, designed to  fulfill the need for a knowledge framework     approaches to data management for the characterization of materials.
+that may reflect the core principles and general perspective that are     This initiative springs from the CEN Workshop Agreement n. 17815,
+fundamental to the applied sciences. As such, its applications are in     with CHAMEO building its foundation on a set of standardized ter-
+particular in scientific research and development in areas such as chem-     minologies and the CHADA (Characterization Data) documentation
+istry, materials sciences and engineering. In essence, EMMO builds     strategy. Its main aim is to provide a cohesive framework that brings
+
+                                                                        4
+
+=== PDF PAGE 5 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+
+
+
+Fig.  1. The  core  classes and  properties  of  the  Battery  Testing  Ontology  for  describing  the  overall  battery  testing  process. The  process  is  represented  as  a  Bat-
+teryCharacterizationMethod,  which  is  a  subclass  of  chameo:CharacterisationMethod;  instances  of  this  process may  have  different  steps,  or  tasks,  including  the
+calibration  (CalibrationForBatteryCharacterization, a  subclass  of chameo:CalibrationProcess),  the  preparation  of  the sample (BatterySamplePreparation,  subclass  of
+chameo:SamplePreparation), and the actual measurement process (BatteryMeasurementProcess, subclass of chameo:CharacterisationMeasurementProcess). The latter  is
+temporally subsequent with respect to the former two (calibration and sample preparation, if any, must occur before the measurement).
+
+
+
+
+
+                                                         Fig. 2. The task of calibration of the overall battery testing process.
+
+
+together different method-specific ontologies by adapting and refin-     CHAMEO  is stored in the following GitHub repository: https://
+                                                                   github.com/emmo-repo/domain-characterisation-methodology and  ising its broad constructs. Initiated under the NanoMECommons Euro-
+                                                                             accessible and resolvable via the following URL:https://w3id.org/em
+pean project (NanoMECommons, 2021-2025), CHAMEO’s purpose is to                                                                   mo/domain/characterisation-methodology/chameo.
+streamline characterization methods. Additionally, it is in line with the
+                                                                                 4.3. Battery Domain Ontology (BDO)development of new EMMO-based domain ontologies that categorize
+
+materials, models, manufacturing methods, and software applications                                                                The Battery Domain Ontology (BDO) is a domain ontology under
+essential for materials modeling.                         EMMO that includes basic terms and properties for battery systems,
+
+                                                                        5
+
+=== PDF PAGE 6 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+materials, methods and data. It is meant to be an essential resource     5.1.1. BatteryCharacterizationMethod
+for representing knowledge in the battery domain in a standardized        This is one of the most important concepts in BTO. It describes
+way, improving interoperability and advancing battery research and     the overall process of battery testing, represented as a characterization
+development.                                                     method, and as such  it can be made up of different steps, or tasks
+  BDO is stored in the following GitHub repository: https://github.     (calibration, sample preparation, measurement process). It is defined as
+com/emmo-repo/domain-battery and  its modules are accessible via    a subclass of chameo:CharacterizationMethod. Instances of this class
+the following URLs: https://w3id.org/emmo/domain/battery/battery,    can be connected with instances of BatteryMeasurementProcess, Bat-
+https://w3id.org/emmo/domain/battery/batteryquantities.              terySamplePreparation, and CalibrationForBatteryMeasurement,
+                                                                            via the emmo:hasTask property; the emmo:hasNext property is used
+4.4. Electrochemistry Domain Ontology (EDO)                                to establish a temporal order between the tasks: the calibration and
+                                                                        the preparation of the sample,  if any, must occur before the actual
+   The Electrochemistry Domain Ontology (EDO) is another domain    measurement. Fig. 1 shows the core classes and properties of the Bat-
+ontology under EMMO, covering basic terms and properties related to     tery Testing Ontology for describing the overall battery testing process.
+electrochemical systems, materials, methods and data. Its main objec-     Fig. 2, 3 and 4 depict the tasks of calibration, sample preparation, and
+tive is to facilitate the modeling of linked, FAIR data and to promote    measurement process, respectively; their corresponding description is
+advancements in electrochemical research and innovation. Similarly to     reported below.
+what the BDO is for the battery domain, EDO acts as a foundational
+resource for modeling knowledge in the electrochemical domain.           5.1.2. CalibrationForBatteryCharacterization
+  EDO is stored in the following GitHub repository: https://github.        This class represents the calibration process for battery characteriza-
+com/emmo-repo/domain-electrochemistry and its modules are acces-     tion hardware related to a voltage source, resulting in reference voltage
+sible via the following URLs: https://w3id.org/emmo/domain/electroc     data as the output. Instances of this class, defined as a subclass of
+hemistry/electrochemistry, https://w3id.org/emmo/domain/electroch                                                               chameo:Ca-librationMeasurementProcess can thus be connected via
+emistry/electrochemicalquantities.                                                                 emmo:hasTemporaryParticipant with instances of BatteryCharacter-
+                                                                 izationHardware, subclass of chameo:CharacterisationInstrument,
+5. BTO: ontological structure, formalisms, and elements                                                              and of VoltageSource, subclass of chameo:ReferenceSample. The
+                                                                     output of this process are instances of VoltageData, connected via
+   This section discusses the structure of the BTO ontology, focusing on
+                                                                emmo:-hasOutput; VoltageData is a subclass of TraceData, the latter a
+its components, their hierarchical organization, and their interrelations.
+                                                                           subclass    of   chameo:RawData,     itself    a    subclass    of
+The BTO ontology is built on RDF/RDFS and OWL standards (W3C,
+                                                                  chameo:CharacterisationData. Fig. 2 shows the classes and properties
+2014a,b, 2012). In this structure:
+                                                                       involved from BTO, CHAMEO and EMMO.
+      • Every ontological entity is modeled as an owl:Class.
+      • Every    inter-entity    relationship     is   modeled    as   an     5.1.3. BatterySamplePreparation
+    owl:ObjectProperty.                                             This is the task of preparing a battery sample for testing, which as
+                                                                             stated before is a step in the overall battery characterization method. In      • Relationships   between   an   entity   and   a   value   are
+    owl:DataTypeProperty.                                             this step, the unprepared or ‘‘raw’’ battery sample is the input, and the
+                                                                    prepared battery sample is the output. The holding device temporarily
+   The upcoming subsection employs the following conventions:           participates in this process. The task also involves a battery holder (typ-
+                                                                                    ically made up of a battery connector and a cable). The main concept is
+      • Entities of type owl:Class are highlighted in bold.                                                                        defined as a subclass of chameo:SamplePreparation, whose instances
+      • Every class’ description includes its potential subclasses, its Ob-                                                                  can be connected with instances of a BatteryHolder (or its subclass
+      jectProperties and DataTypeProperties. ObjectProperties are pre-                                                                         Fixture, for instance), which  is a subclass of chameo:Holder, via
+     sented in bold and italic, followed by the class label from their
+                                                                 emmo:hasTemporaryParticipant; the components of a BatteryHolder
+    rdfs:range  in  parentheses,  whereas  DataTypeProperties,                                                                         are   BatteryConnector   and   Cable,   each   a   subclass   of
+     where present, are in italic.
+                                                        emmo:Component. The sample to be tested  is modeled as a Bat-
+      • Entities without an explicit prefix are those properly defined in
+                                                                  terySample, subclass of chameo:Sample with two subclasses, Raw-
+     and belonging to BTO; when prefixes are present, entities clearly
+                                                                  BatterySample, subclass of chameo:RawSample and PreparedBat-
+      refer to those defined in other ontologies (e.g. chameo:, emmo:,                                                                  terySample, subclass of chameo:PreparedSample, representing  its
+       etc.)
+                                                             two  states as input and output  of the  process,  respectively. Via
+   In the text, the term ‘‘property’’ is used distinctively:                emmo:hasInput     and     emmo:hasOutput      instances      of
+                                                                BatterySamplePreparation are connected with the respective states
+      • In the context of OWL elements (ObjectProperty, DataTypeProp-     of the battery sample, which need to occur in a temporal sequence that
+      erty), it is in camel-case.                                           obviously has the prepared version of the sample as subsequent to its
+      • When referring to a RDF property in general, it is in normal font.    raw version: this is specified via the emmo:hasNext property between
+                                                                           instances of raw and prepared battery sample. Fig. 3 shows the classes
+      • When ‘‘property’’ signifies a feature or characteristic within the    and properties involved.
+     ontology, possibly qualifying as an entity or class (like a hard-
+     ware’s attribute), it is enclosed between quotes when not referring                                                                                 5.1.4. BatteryMeasurementProcess
+      to a specific class name or label. If it pertains to a specific name                                                                The measurement step in a battery characterization method. This
+     or label of a class, the specific reference is employed instead for                                                                            step involves several key components: a characterization hardware,
+     the sake of clarity.                                                               an environment, a battery sample, some configuration parameters,
+                                                                        the accuracy level, the measurement location, and an operator. The
+5.1. Classes and properties                                              output of this step is the trace data of the measurement. It is defined
+                                                                          as  a  subclass  of  chameo:CharacterizationMeasurementProcess
+  A detailed description of the ontology is provided as follows. For    and  as  an  equivalent  class  of  BatteryMeasurement  from  the
+a summary of BTO’s classes and properties, see Fig. 12, where the     Battery  Domain  Ontology.  An   instance   of  BatteryMeasure-
+corresponding taxonomical views are shown.                         mentProcess  can  thus  be  connected  with  an  instance   of
+
+                                                                        6
+
+=== PDF PAGE 7 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+
+
+
+                                      Fig. 3. The classes and properties involved in the process of preparing a battery sample for the testing.
+
+
+
+
+
+                               Fig. 4. The battery measurement process. The prefix ‘‘battery’’ in the diagram refers to the Battery Domain Ontology.
+
+
+                                                                        7
+
+=== PDF PAGE 8 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+BatteryCharacterizationEnvironment (whose details are described     5.2. BTO’s adherence to the FAIR principles
+in Section 5.1.5), subclass of chameo:CharacterisationEnvironment
+via chameo:hasCharacterisationEnvironment; with an  instance  of       The BTO ontology is perfectly compliant with the FAIR principles,
+BatteryCharacterizationHardware (whose details are described in     the latter being recommendations that require an ontology to have
+Section  5.1.6),  subclass  of  chameo:Characterisa-tionInstrument,     the following characteristics: Findable, Accessible, Interoperable and
+via  emmo:hasTemporaryParticipant;  with  an  instance  of  Bat-     Reusable (Wilkinson et al., 2016). In detail:
+terySample,  subclass  of  chameo:Sa-mple  (further  detailed  in
+                                                                                                                      • Findable: BTO’s URI can be resolved (http://emmo.info/emmo/Section  5.1.7) via chameo:hasMeasurementSample; with instances
+                                                                                  application/bto); the ontology can also be accessed through per-of  chameo:Accuracy,  chameo:Lab  and  chameo:Operator  via
+                                                                                         sistent URLs (http://purl.org/bto, http://purl.org/battery-testingchameo:hasAccuracy,  chameo:hasLab  and  chameo:hasOperator,
+                                                                                  -ontology). Its prefix, namespace and version IRI are specified inrespectively.  Via  emmo:hasOutput  the  output  of  the  process
+                                                                             the ontology and listed in the prefix.cc (Galway, 2022) repository.is  connected,  represented  by  VoltageData,  CurrentData  and
+                                                                 The ontology and its public repository have been annotated withTimeData,  each  a  subclass  of  TraceData,  the  latter  a  sub-
+                                                                           standard metadata, facilitating the ontology’s discovery. EMMO-class of chameo:RawData (subclass of chameo:Cha-racterisation
+                                                                          compliant conventions for the metadata related to BTO’s authors,Data). The configuration parameters are represented via MaxVolt-
+                                                                                   contributors, license,  title, description, and aligned ontologiesage, SamplingTime and EndTime, each a subclass of BatteryMea-
+                                                                     have been followed.surementParameter, the latter a subclass of chameo:Measurement
+                                                                                                                      • Accessible: The standard, open HTTP protocol can be used toParame-ter; instances of these classes are connected with the Bat-
+                                                                                     retrieve BTO’s metadata via either its URI or its permanent URLs.teryMeasurementProcess  via  chameo:hasMeasurementParameter.
+                                                                    As detailed in Section 6.3, it is also publicly accessible on GitHubFig. 4 shows the classes and properties involved.
+                                                                                                at:
+                                                                            https://github.com/emmo-repo/battery-testing-ontology.5.1.5. BatteryCharacterizationEnvironment
+                                                                                                                      • Interoperable: BTO has been developed by using the Semantic   The environment where the characterization of a battery is per-
+                                                                     Web’s formalisms of RDF (W3C, 2014a), RDFS (W3C, 2014b), andformed. It is defined as a subclass of chameo:Cha-racterisationEnvir
+                                                  OWL (W3C, 2012), as detailed in Section 6.3. It employs otheronment. An instance of this class can have different properties, includ-
+                                                                              vocabularies adhering to FAIR principles (e.g. , Dublin Core Meta-ing pressure, temperature, humidity, and light. The latter are presented
+                                                                           data Initiative Terms (Dublin Core Metadata Initiative (DCMI),via the AmbientPressure, AmbientTemperature, AmbientHumidity
+                                                                           2020), VANN (Davis, 2005), etc.). BTO is aligned with several on-and AmbientLight, respectively, each a subclass of BatteryCharacteri-
+                                                                                        tologies, including the upper-level EMMO, importing and reusingzationEnvironmentProperty,        itself     a      subclass      of
+                                                                                      their concepts and vocabularies as described in Section 4.chameo:CharacterisationEnvironmentProperty. Each  property  is
+                                                                                                                      • Reusable: The documentation of the ontology  is available onconnected with a class representing the corresponding measurement
+                                                                    GitHub in HTML format. It includes all the recommended meta-unit, i.e. AmbientPressureUnit, AmbientTemperatureUnit, Ambien-
+                                                                           data (namespace prefix, creation date, contributor, version infotHumidityUnit and AmbientLightUnit, all of them subclasses of Bat-
+                                                                                                       etc.), several optional metadata, and some provenance metadata.teryCharacterizationEnvironmentMeasurementUnit,      itself    a
+                                                                                      All classes possess labels (skos:prefLabel) and correspondingsubclass of emmo:MeasurementUnit. Fig. 5 shows the classes and
+                                                                                 elucidations (rdfs:comment). BTO’s license  is specified andproperties involved.
+                                                                                 resolvable as well. As an application ontology under EMMO,
+                                                        BTO aligns with similarly-annotated ontologies, as detailed in5.1.6. BatteryCharacterizationHardware
+                                                                               Section 4. Since it fully complies with these principles, BTO is   The hardware used for testing the battery sample(s). It is modeled
+                                                                                  available for reuse for various purposes.as a subclass of chameo:Characterisation-Instrument, and possesses
+a number of specifications and details, modeled as subclasses of Bat-    The aforementioned compliance of BTO with the FAIR principles has
+teryCharacterizationHardwareSpecification (which is defined as a    been verified by resorting to the online FOOPS! tool (Garijo et al.,
+subclass of chameo:HardwareSpecification), including CurrentSpec-     2021), resulting in a perfect score of 100%, as also shown in Fig. 8.
+ification, VoltageSpecification, HardwareManufacturer (subclass of
+emmo:Manufacturer), HardwareModel and HardwareType, with     6. Implementation and application scenarios
+which it is connected via the hasCurrentSpecification, hasVoltageSpec-
+ification,   hasHardwareManufacturer,  hasHardwareModel   and     6.1. Application scenario: high-voltage test
+hasHardwareType properties, respectively; all of these properties are
+defined as subproperties of hasBatteryCharacterizationHardwareSpec-       The high-voltage test of the separator is used in cell production as a
+ification, itself a subproperty of chameo:hasHardwareSpecification.     quality control step of a dry battery cell, before the cells are filled with
+Fig. 6 shows the classes and properties involved.                             electrolyte. The processes of electrolyte filling and subsequent electrical
+                                                                   forming of the cell are notably cost-intensive due to the high costs of
+5.1.7. BatterySample                                                      materials and extended processing times. Therefore, conducting tests
+   The sample of a battery to be used in the testing process.  It is     for quality on the dry cell stack in a fast, accurate and non-destructive
+defined as a subclass of chameo:Sample and of battery:Battery from     fashion  is crucial for early failure detection, leading to significant
+BDO, and can possess different properties, among which a production     cost savings. The separator, a polymer membrane that is occasionally
+date (represented via BatteryProductionDate), a part number (rep-     coated with ceramic substances, facilitates lithium ion transport while
+resented via BatteryPartNumber), and a manufacturer (represented     preventing short circuits between the anode and cathode. As such, the
+via bto:BatteryManufacturer, a subclass of emmo:Manufacturer);     separator is vital for the correct functioning of the battery cell, and
+instances of such properties are connected with an instance of Bat-    any defects can cause local hot spots, potentially resulting in thermal
+terySample via the hasProductionDate, hasPartNumber hasManu-    runaway. Hence, rigorous quality control to detect defects and ensure
+facturer properties, respectively. Furthermore, a battery sample may     proper insulation performance of the separator  is essential, greatly
+have its associated measurements in terms of width, length and height,     affecting the cell’s costs, service  life, and safety (Moradpour et al.,
+represented via emmo:Width, emmo:Length and emmo:Height, re-     2023a).
+spectively, each with  its own measurement  unit,  all modeled via       As an application scenario, a high-voltage test was conducted to
+emmo:LengthUnit. Fig. 7 shows the classes and properties involved.      evaluate the performance in terms of insulation of the separator layer
+
+                                                                        8
+
+=== PDF PAGE 9 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+
+
+
+                                    Fig. 5. The classes and properties used for representing the characterization environment for battery testing.
+
+
+in a single LiB and to identify various defects in dry cell stacks under      test, whereas the sample length and width are relevant for using the
+electric voltage stress (Hoffmann et al., 2021). In order to carry out     proper mechanical and electrical fixtures to connect the separator to
+the test, the partial discharge was measured with the Keysight B2985A     the hardware tester.
+current meter which has an inner 1000 V source and a minimum         Fig. 11 shows a query for retrieving the properties of the charac-
+current specification of 0.01 fA. The dry battery cell stacks were built     terization hardware used for testing the battery separator. Particularly
+up with a 70 mm 𝑥50 mm separator that has a height/thickness of 23 μ     relevant are the current and voltage specifications of the tester; for
+m; the electrodes and the separator were without pouch foil housings.     example, the maximum voltage of 1000 V  is required to measure
+Partial discharge was measured under ambient conditions (15 degrees     different separators with different thicknesses.
+Celsius temperature and 65% humidity).
+                                                                                 6.3. Availability of the ontology and technical specifications
+6.2. Implementation
+                                                       BTO has been created by resorting to the formalisms of RDF (W3C,
+   The aforementioned application scenario has been modeled via     2014a), RDFS (W3C, 2014b) and OWL (W3C, 2012), and has been
+the BTO by instantiating the corresponding named individuals (the    implemented and experimented upon in a StarDog triplestore, ver-
+instances shown in Fig. 13) within a StarDog 7+ triplestore. A number     sion 7 (StarDog, 2019-2022). Java, version 1.8+, has been used to
+of queries have been executed in StarDog Studio against the triplestore,     develop supporting software tools. The asserted version of the on-
+in order to showcase BTO’s capabilities in addressing the scenario’s     tology is openly available on GitHub at: https://github.com/emmo-
+needs. Fig. 9, 10 and 11 show example queries where quantitative and     repo/battery-testing-ontology, and is also accessible via the following
+qualitative properties of samples, testing environment and hardware    URL: http://w3id.org/emmo-bto/bto, which redirects to the TTL file of
+are retrieved.                                                           the ontology (https://raw.githubusercontent.com/emmo-repo/battery-
+    Fig. 9 shows a query for retrieving the properties of the battery char-     testing-ontology/main/battery-testing-ontology.ttl). The ontology has
+acterization environment for a battery testing experiment, for example,    been tested for pitfalls and issues via the OOPS tool (Poveda-Villalón
+the ambient temperature that is relevant for the accurate calibration of     et al., 2014), and no pitfalls were detected; please note that the OOPS
+voltage and current.                                                         tool requires the direct URL of the TTL file to be input. Fig. 8 shows
+    Fig. 10 shows a query for retrieving the properties of the battery     the screenshots of the results from the OOPS! and the FOOPS! tools.
+sample (only one such individual  is featured in the triplestore, as    The dataset (Al-Zubaidi R-Smith et al., 2024) containing the metadata
+per the instance data available). For example, the thickness of the    and data derived from the application scenario reported in Section 6
+separator (‘sample height’; here 23 μ m) is particularly relevant for    and used for instantiating the ontology’s individuals can be found at
+selecting the proper voltages of the hardware tester for the high-voltage     the following URL: https://doi.org/10.5281/zenodo.11384737.
+
+                                                                        9
+
+=== PDF PAGE 10 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+
+
+
+                                     Fig. 6. The classes and properties used for representing the characterization hardware for battery testing.
+
+
+
+
+
+                                                                    Fig. 7. The representation of a battery sample.
+
+
+7. Discussion                                                      As discussed by Nasrabadi et al. (2023), a large amount of data
+
+                                                                      generated for example in materials testing labs does not meet the FAIR
+
+                                                                                principles, and thus the opportunities of data-driven product develop-
+   The present work stands in the general context of digitalization
+approaches that support the realization of the FAIR data principles in    ment cannot be fulfilled. Likewise, Pelkie and Pozzo (2023) argue that
+the materials science and engineering domain (MSE) (see for exam-        ‘‘if our data management practices do not keep pace with progress in
+ple Bayerlein et al. (2022)).                                            automation, this revolution threatens to drown us in unusable data’’.
+
+                                                                        10
+
+=== PDF PAGE 11 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+
+
+
+                      Fig. 8. Results from the OOPS! (https://oops.linkeddata.es/index.jsp) and FOOPS! https://foops.linkeddata.es/FAIR_validator.html tools.
+
+
+
+
+
+Fig. 9. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of battery characterization environment for a battery testing experiment.
+The query has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’
+level for reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.
+
+
+  On the other hand, while tools and methods based on semantic        In this regard, as explored in the present work, BTO makes a distinct
+web technologies provide a promising approach to overcoming the     contribution to battery testing throughout the entire value chain. It
+data management and digitalization issues, the field of materials sci-     spans from the production of individual  cells, including prismatic,
+ence and engineering has until recently been lacking suitable ontology     pouch, and cylindrical types, to assessing the State of Health (SoH)
+frameworks.                                                                 of battery modules and packs, as well as incorporating quality control
+   Nasrabadi et al. (2023) and also Bayerlein et al. (2024) discuss     for second-life applications. BTO focuses on advanced battery testing
+the diversity of the field and its wide range of disciplinary viewpoints    methods that utilize current and voltage time-series data, such as
+as a significant challenge. While the MSE field has started adopting     electrochemical impedance spectroscopy, self-discharge tests, and high-
+systems of Top-Level Ontologies (TLOs) and Middle-Level Ontologies     voltage tests. It effectively models the requirements for test hardware
+(MSOs) (De Baas et al., 2023), such as EMMO, to improve integration     necessary to measure specific battery cell properties, addressing as-
+of the wide range of disciplines the issues of terminologies and the     pects like the electrical calibration of test systems (including hardware
+lack of widely agreed or even standardized vocabularies remain. The    and mechanical fixtures) and the uncertainty in measurements due to
+work presented is very much in line with Mutz et al. (2023b), in that     metrological factors. With its emphasis on metrological traceability for
+it places existing metadata into an ontology framework as a means to      electrical tests, BTO is well-suited for integration into the wider battery
+provide better conceptualization and ‘meaning’ to terms beyond the use     ontology ecosystem, providing a reliable framework for conducting
+of certain ‘names’ or labels. Hence, in accordance with Nasrabadi et al.     high-precision battery testing.
+(2023), BTO is able to provide ‘‘testing results that are represented digi-        For the specific application of a high-voltage experiment, BTO has
+tally and expressively’’, i.e. based on common ontologies and expressing    been used to retrieve the battery characterization environment, in
+certain testing protocols and standards. BTO will hence contribute to     particular the temperature and humidity for testing the insulation of
+easier access to relevant data by materials engineers, and thereby to     the separator layer in a single LiB (Fig. 9). Also, the battery sample
+digital product design.                                                     properties were retrieved, in particular the sample dimensions that are
+
+                                                                        11
+
+=== PDF PAGE 12 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+
+
+
+Fig. 10. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of battery samples for a battery testing experiment. The query has been
+carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’ level for reasoning.
+The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.
+
+
+
+
+
+Fig. 11. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of the characterization hardware for a battery testing experiment. The
+query has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’ level
+for reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.
+
+
+relevant to identify defects in the dry cell stacks under electric voltage     battery tests, thereby increasing the efficiency of the tests and reducing
+                                                                             potential experimental failures and down-time of lab equipment.stress (Fig. 10). The hardware specifications, for example the tester
+
+model number and corresponding voltage specifications are relevant in
+                                                                           8. Conclusion
+order to carry out the test, in particularly the maximum voltage range
+
+and minimum current specification (Fig. 11). This set of information                                                                           This work has detailed the Battery Testing Ontology (BTO), whose
+supports industrial research labs in planning and executing electrical     introduction offers a promising solution by providing a standardized,
+
+                                                                        12
+
+=== PDF PAGE 13 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+                                                                                                                                                                                                                                                                                                                                                                               (EMMO,
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ontologies
+                                                                                                                                                                                                                                                                                                                                                                                                                                            aligned
+                                                                                                                                                                                       the
+                                                                                                                                                                                                                                                    from
+                                                                                                                                                                                                                                                                                                                 those
+                                                                                                                                                                                       are
+                                                                                                                                                                                                                                                    font
+                                                                                                                                                                                                                                                                                                                 plain
+                                                                                                                          in
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         elements
+                                                                                                                                                                                       the
+                                                                                                                                                                                                                                                    BTO;
+                                                                                                                          in
+                                                                                                                                                                                                                                                                                                                                                                                                                                            defined
+                                                                                                                                                                                                                                                                                                                 those
+                                                                                                                                                                                       are
+                                                                                                                                                                                                                                                    bold
+                                                                                                                          in
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         elements
+                                                                                                                                                                                       the
+                                                                                                                          of
+                                                                                                                                                                                       All
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         display.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                taxonomical
+
+                                                             a
+                                                                                                                          in
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   properties
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         datatype
+                                                                                                                                                                                       and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   properties
+                                                                                                                                                                                                                                                                                                                                                                               object
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         classes,
+                                                                                                                                                                                                                                                                                                                 BTO’s
+                                                                                                                          of
+
+                                                                                                                                                                                                                                                                                                                                                                                      etc.).                                                                                                                                                                                                                                                                                                                                                                                                                                            Summary
+                                                                                                                                                                                       12.                                                                                                                                                                                                                                                    Fig.  CHAMEO,
+
+
+                                                                        13
+
+=== PDF PAGE 14 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         scenario.
+                                                                                                                                                                                                                                                                    test
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         discharge
+                                                                                                                                                                                                                                                                                                                                                                                                      sample
+
+                                                                 a
+                                                                                                                                                                                                   for
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          properties
+                                                                                                                                                                                                   and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                       classes
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ontological
+                                                                                                                                  of
+                                                                                                                                                                                                                                                                                                                                                                                                      number
+
+                                                                 a
+                                                                                                                                  of
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Instantiation
+                                                                                                                                                                                                   13.
+                                                                                                                                                                                                                                                                    Fig.
+
+
+
+
+
+                                                                        14
+
+=== PDF PAGE 15 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+comprehensive framework for the representation of knowledge in bat-      Bayerlein, B., Hanke, T., Muth, T., Riedel, J., Schilling, M., Schweizer, C., Skrotzki, B.,
+tery testing and quality control. BTO’s capability to model various          Todor, A., Moreno Torres, B., Unger, J.F., Völker, C., Olbricht, J., 2022. A per-
+electrical battery cell tests and integrate necessary test hardware and          spective on digital knowledge representation in materials science and engineering.
+                                                                                      Adv. Eng. Mater. 24 (6), 2101176. http://dx.doi.org/10.1002/adem.202101176.
+measurement data ensures a standardized way to detail and share      Bayerlein, B., Schilling, M., Birkholz, H., Jung, M., Waitelonis, J., Mädler, L., Sack, H.,
+testing outcomes across application scenarios. By aligning with the         2024. PMD core ontology: Achieving semantic interoperability in materials science.
+Elementary Multiperspective Material Ontology (EMMO) and other          Mater. Des. (ISSN: 0264-1275) 237, 112603. http://dx.doi.org/10.1016/j.matdes.
+related domain ontologies, including BDO, EDO and CHAMEO, BTO         2023.112603.
+                                                                                                Clark,  S., Andersen, C.W., Flores,  E., Bleken,  F.L.n.,  Friis,  J., 2022a. (Digital pre-
+facilitates a cohesive and interdisciplinary approach to battery research           sentation) a battery  interface ontology  for data  interoperability and semantic
+and development. This work has emphasized BTO’s potential to en-         knowledge representation. In: Electrochemical Society Meeting Abstracts 242. (7),
+hance battery test design and optimize test accuracy, with the ultimate        The Electrochemical Society, Inc., p. 2582.
+purpose of helping improve the safety, reliability, and efficiency of      Clark, S., Bleken, F.L., Stier, S., Flores, E., Andersen, C.W., Marcinek, M., Szczesna-
+                                                                                          Chrzan, A., Gaberscek, M., Palacin, M.R., Uhrin, M., et al., 2022b. Toward a unified
+battery systems.
+                                                                                                  description of battery data. Adv. Energy Mater. 12 (17), 2102702.
+   At the same time, the inception of BTO has paved the way to an      Davis,  I., 2005. VANN: A vocabulary for annotating vocabulary descriptions. http:
+ontological framework that may be used and extended for addressing          //purl.org/vocab/vann/.
+different, future application scenarios as well, which may lead to pro-     De Baas, A., Nostro, P.D., Friis, J., Ghedini, E., Goldbeck, G., Paponetti, I.M., Pozzi, A.,
+                                                                                                  Sarkar, A., Yang,  L., Zaccarini, F.A., Toti, D., 2023. Review and alignment of
+moting some of its elements, or the ontology as a whole, to the domain
+                                                                                            domain-level ontologies for materials science. IEEE Access 11, 120372–120401.
+level: this is something that the authors deem worth investigating and         http://dx.doi.org/10.1109/ACCESS.2023.3327725.
+plan to address in the coming months. This exploration will also run in      Del Nostro, P., Goldbeck, G., Pozzi, A., Toti, D., 2023. Modeling experts, knowledge
+conjunction with the ongoing developments in EMMO and its upcoming          providers and expertise in materials modeling:MAEO as an application ontology
+1.0.0 release, which is expected to be finalized shortly.                              of emmo’s ecosystem. Appl. Ontol. 18 (2), 99–118. http://dx.doi.org/10.3233/AO-
+                                                                                    230024.
+                                                                                     Del Nostro, P., Goldbeck, G., Toti, D., 2022. CHAMEO: An ontology for the harmoni-
+CRediT authorship contribution statement                                          sation of materials characterisation methodologies. Appl. Ontol. 17 (3), 401–421.
+                                                                                          http://dx.doi.org/10.3233/AO-220271.
+                                                                                     Del Nostro, P., Goldbeck, G., Toti, D., 2022. The CHAMEO ontology: Exploiting EMMO’s
+   Pierluigi Del Nostro: Writing – review & editing, Visualization,          multiperspective  versatility  for capturing materials characterization procedures.
+Validation, Methodology. Gerhard Goldbeck: Validation, Supervision,            In: Proceedings of the 12th International Workshop on Formal Ontologies Meet
+Resources, Project administration, Funding acquisition, Conceptualiza-          Industry (FOMI 2022). In: CEUR Workshop Proceedings, 3240, CEUR-WS.org.
+tion, Writing – original draft. Ferry Kienberger: Writing – original      Dublin Core Metadata Initiative (DCMI), 2020. DCMI metadata terms. http://purl.org/
+                                                                                             dc/terms/.
+draft, Validation, Resources, Funding acquisition, Conceptualization.                                                                              EMMC-Consortium, 2014-2022. The European materials modeling ontology. https://
+Manuel Moertelmaier: Writing – review & editing, Validation, Re-         emmc.info/emmo-info/.
+sources, Data curation. Andrea Pozzi: Writing – review & editing,     Galway, D., 2022. Namespace lookup for RDF developers. http://prefix.cc.
+Writing – original draft, Validation, Investigation. Nawfal Al-Zubaidi-       Garijo, D., Corcho, O., Poveda-Villalón, M., 2021. FOOPS!: An ontology pitfall scanner
+                                                                                                         for the FAIR principles. In: International Semantic Web Conference (ISWC) 2021:
+R-Smith: Writing – review & editing, Writing – original draft, Val-
+                                                                                                       Posters, Demos, and Industry Tracks. In: CEUR Workshop Proceedings, vol. 2980,
+idation, Software, Resources, Investigation, Data curation. Daniele         CEUR-WS.org.
+Toti: Writing – review & editing, Writing – original draft, Valida-      Goldbeck,  G.,  Toti,  D., 2021. MAEO: An ontology  for modeling  agents,  experts
+tion, Supervision, Software, Methodology, Investigation, Data curation,         and expertise within an open online materials modeling MarketPlace. In: CEUR
+Conceptualization.                                                            Workshop Proceedings. vol. 2969, pp. 253–263.
+                                                                                        Grüninger, M., Fox, M., 1995. Methodology for the design and evaluation of ontologies.
+                                                                                                                In: Proceedings of the Workshop on Basic Ontological Issues in Knowledge Sharing,
+Declaration of competing interest                                              Held in Conjunction with IJCAI-95.
+                                                                             Hamouni, A.E., Giustozzi, F., Samet, A., Ayadi, A., Arbaoui,  S., Mesbahi, T., 2023.
+                                                                                     OntoSoC: An ontology-based approach to battery pack SoC estimation. Procedia
+   The authors declare that they have no known competing finan-         Comput. Sci. 225, 2254–2263.
+cial interests or personal relationships that could have appeared to      He, F., Wang, D., Sun, Y., 2023. Ontology integration for building systems and energy
+influence the work reported in this paper.                                             storage systems. In: Proceedings of the 10th ACM International Conference on
+                                                                                       Systems for Energy-Efficient Buildings, Cities, and Transportation. pp. 212–215.
+                                                                                 Hoffmann,  L., Kasper, M., Kahn, M., Gramse, G., Ventura Silva, G., Herrmann, C.,
+Acknowledgments                                                                          Kurrat, M., Kienberger, F., 2021. High-potential test for quality control of separator
+                                                                                                    defects in battery cell production. Batteries (ISSN: 2313-0105) 7 (4), http://dx.doi.
+   This work was supported by the European Union’s Horizon 2020          org/10.3390/batteries7040064.
+                                                                                                    Ismail, M., Fareedi, A.A., Nazir, H., 2024. Battalogy: Empowering battery data man-
+Research and Innovation Programme, via the NanoMECommons project                                                                                  agement through ontology-driven knowledge graph. In: 3rd International Workshop
+under Grant Agreement n. 952869, and by the European Union’s Hori-        on Knowledge Graph Generation from Text (TEXT2KG), Extended Semantic Web
+zon Europe Framework Programme, via the DigiCell project under          Conference. ESWC.
+Grant Agreement n. 101135486. The authors wish to thank Amin       Leithoff, R., Fröhlich, A., Masuch,  S., Ventura Silva, G., Dröder, K., 2022. Process-
+                                                                                          product interdependencies in lamination of electrodes and separators for lithium-
+Moradpour for providing the high-voltage measurement data.
+                                                                                             ion  batteries.  Energies  (ISSN: 1996-1073) 15  (7),  http://dx.doi.org/10.3390/
+                                                                                   en15072670.
+Data availability                                                                    Monfardini, G.K.Q., Salamon, J.S., Barcellos, M.P., 2023. Use of competency questions
+                                                                                                     in ontology engineering: A survey.  In: Conceptual Modeling. Springer Nature
+                                                                                                Switzerland, pp. 45–64. http://dx.doi.org/10.1007/978-3-031-47262-6_3.
+   The ontology and its instances for the sample scenarios are publicly     Moradpour,  A., Kasper, M., Kienberger,  F., 2023a. Quantitative  cell  classification
+available at the links indicated in the manuscript.                                based on calibrated impedance spectroscopy and metrological uncertainty. Batter.
+                                                                                         Supercaps 6, http://dx.doi.org/10.1002/batt.202300155.
+                                                                                 Moradpour, A., Kasper, M., Moertelmaier, M., Al-Zubaidi R-Smith, N., Kienberger, F.,
+                                                                                      2023b. Hierarchical representation of measurement data, metrological uncertainty
+References
+                                                                                 and metadata for calibrated battery tests. Batter. Supercaps 7, http://dx.doi.org/
+                                                                                        10.1002/batt.202300514.
+Al-Zubaidi R-Smith, N., Moradpour, A., Kienberger, F., 2024. Sample data for the BTO      Mutz, M.,  Perovic, M., Gümbel,  P.,  Steinbauer,  V., Taranovskyy,  A.,  Li,  Y., Be-
+    manuscript. http://dx.doi.org/10.5281/zenodo.11384737, Dataset.                            ran, L., Käfer, T., Dröder, K., Knoblauch, V., Kwade, A., Presser, V., Werth, D.,
+Ayerbe, E., Berecibar, M., Clark, S., Franco, A.A., Ruhland, J., 2022. Digitalization of          Kraus,  T., 2023b. Toward a  Li-ion battery ontology covering production and
+    battery manufacturing: current status, challenges, and opportunities. Adv. Energy          material structure. Energy Technol. 11 (5), 2200681. http://dx.doi.org/10.1002/
+    Mater. 12 (17), 2102696.                                                             ente.202200681.
+
+                                                                        15
+
+=== PDF PAGE 16 ===
+P. Del Nostro et al.                                                                                                                Computers in Industry 164 (2025) 104203
+
+
+Mutz, M., Perovic, M., Gümbel, P., Steinbauer, V., Taranovskyy, A., Li, Y., Beran, L.,      StarDog, 2019-2022. StarDog enterprise knowledge graph.. https://www.stardog.com/
+    Käfer, T., Dröder, K., Knoblauch, V., et al., 2023a. Toward a Li-ion battery ontology          platform/.
+    covering production and material structure. Energy Technol. 11 (5), 2200681.       W3C, 2012. Web ontology language.. https://www.w3.org/OWL/.
+NanoMECommons, 2021-2025. Harmonisation of EU-wide nanomechanics protocols and     W3C, 2014a. RDF resource description framework.. http://www.w3.org/RDF/.
+    relevant data exchange procedures, across representative cases; standardisation,     W3C, 2014b. RDF schema.. http://www.w3.org/TR/rdf-schema/.
+    interoperability, data workflow, grant agreement n. 952869. https://cordis.europa.      Wessel,  J., Schoo, A., Kwade, A., Herrmann, C., 2023. Traceability in battery  cell
+    eu/project/id/952869.                                                                     production. Energy Technol. 11 (5), 2200911.
+Nasrabadi, H.B., Hanke, T., Weber, M., Eisenbart, M., Bauer,  F., Meissner, R., Dzi-      Wessel, J., Turetskyy, A., Wojahn, O., Abraham, T., Herrmann, C., 2021. Ontology-based
+    wis,  G., Tikana,  L., Chen,  Y.,  Skrotzki,  B., 2023. Toward a  digital materials           traceability system for interoperable data acquisition in battery cell manufacturing.
+    mechanical testing  lab. Comput. Ind. (ISSN: 0166-3615) 153, 104016. http://          Procedia CIRP 104, 1215–1220.
+    dx.doi.org/10.1016/j.compind.2023.104016, URL: https://www.sciencedirect.com/      Wilkinson, M.D., Dumontier, M., Aalbersberg, I.J., Appleton, G., Axton, M., Baak, A.,
+    science/article/pii/S0166361523001665.                                               Blomberg, N., Boiten, J.-W., da Silva Santos, L.B., Bourne, P.E., et al., 2016. The
+Pelkie,  B.G., Pozzo,  L.D., 2023. The laboratory  of babel: highlighting community         FAIR guiding principles for scientific data management and stewardship. Sci. Data
+    needs for integrated materials data management. Digit. Discov. 2, 544–556. http:           3, http://dx.doi.org/10.1038/sdata.2016.18.
+    //dx.doi.org/10.1039/D3DD00022B.                                                Yu,  J., Zhang, H., Jiang, Z., Yan, W., Wang, Y., Zhou, Q., 2022. Disassembly task
+Poveda-Villalón, M., Fernández-Izquierdo, A., Fernández-López, M., García-Castro, R.,          planning for end-of-life automotive traction batteries based on ontology and partial
+    2022. LOT: An industrial oriented ontology engineering framework. Eng. Appl.           destructive rules. J. Manuf. Syst. 62, 347–366.
+     Artif. Intell. (ISSN: 0952-1976) 111, 104755. http://dx.doi.org/10.1016/j.engappai.
+    2022.104755.
+Poveda-Villalón, M., Gómez-Pérez, A., Suárez-Figueroa, M.C., 2014. Oops! (OntOlogy
+     pitfall scanner!): An on-line tool for ontology evaluation. Int. J. Semant. Web and
+     Inf. Syst. 10 (2), 7–34.
+
+
+
+
+
+                                                                        16

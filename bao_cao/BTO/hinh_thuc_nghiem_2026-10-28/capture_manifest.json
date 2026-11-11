@@ -1,0 +1,85 @@
+{
+  "date": "2026-10-28",
+  "timezone": "Asia/Saigon",
+  "software": "Protege 5.6.5",
+  "sparql_plugin": "3.0.0",
+  "input_wrapper": "D:\\Project_3\\research\\bto_reproduction\\protege\\bto_protege_wrapper.ttl",
+  "baseline_B_sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+  "query_counts_observed_in_GUI_before_HermiT": {
+    "9": 3,
+    "10": 3,
+    "11": 1
+  },
+  "GUI_scope": "OWL API-loaded ontology with pinned catalog; SPARQL before starting HermiT. Not RDFLib strict RDFS or Stardog SL.",
+  "HermiT": {
+    "version": "1.4.3.456",
+    "classification": "cancelled while building class hierarchy",
+    "subsequent_initialization": "active with nine precomputations disallowed; 218 ms in native log",
+    "explicit_isConsistent_result": null,
+    "final_state": "stopped",
+    "precomputation_preferences": "restored to initial default all unchecked"
+  },
+  "warnings": [
+    "Native OWL API parser logs unrecognized entities and unparsed triples; do not assume all source triples become logical axioms.",
+    "Known import closure gaps remain.",
+    "Initializing a reasoner is not evidence of complete OWL consistency or coherence."
+  ],
+  "screenshots": [
+    {
+      "file": "01_protege_bto_overview.png",
+      "bytes": 171661,
+      "sha256": "530362be174311288b5f9df7e9dad0411cc5f0b2c862f567eeb2e754cd9cf5b8",
+      "method": "Unedited PNG data from sky.get_window_state of native Protege window"
+    },
+    {
+      "file": "02_protege_sparql_hinh9.png",
+      "bytes": 155091,
+      "sha256": "ec07d119a035513bc5b47fd98f1fa8638cf6815317c76ab6c0f855355573cada",
+      "method": "Unedited PNG data from sky.get_window_state of native Protege window"
+    },
+    {
+      "file": "03_protege_sparql_hinh10.png",
+      "bytes": 160926,
+      "sha256": "d4cc4855020326aec56c8bd925647d5681c492da935427bb7317e1ed3bb12418",
+      "method": "Unedited PNG data from sky.get_window_state of native Protege window"
+    },
+    {
+      "file": "04_protege_sparql_hinh11.png",
+      "bytes": 136479,
+      "sha256": "f08fc591b94da364e26633f31c2bcce903b125af8f7a8da72f7933eb4609ddc0",
+      "method": "Unedited PNG data from sky.get_window_state of native Protege window"
+    },
+    {
+      "file": "05_protege_hermit_classification_in_progress.png",
+      "bytes": 139228,
+      "sha256": "1872942b28b5727822e525346c5897583a84a1c2c8a8147b4f9ad8c84cb118f8",
+      "method": "Unedited PNG data from sky.get_window_state of native Protege window"
+    },
+    {
+      "file": "06_protege_hermit_consistency_configuration.png",
+      "bytes": 202804,
+      "sha256": "39bdd4ce45d7bf7aea7cb7e37f55e32b8646fc9a0c63f7e30dbb7f2da9560df0",
+      "method": "Unedited PNG data from sky.get_window_state of native Protege window"
+    },
+    {
+      "file": "07_protege_hermit_active.png",
+      "bytes": 123933,
+      "sha256": "9daa11053c64a84f438ecb5d8bccda27cd641aa73597b0ec843bc5f0a46c09b5",
+      "method": "Unedited PNG data from sky.get_window_state of native Protege window"
+    }
+  ],
+  "query_sources": [
+    {
+      "file": "research\\bto_reproduction\\queries\\figure09_environment.rq",
+      "sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480"
+    },
+    {
+      "file": "research\\bto_reproduction\\queries\\figure10_sample.rq",
+      "sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e"
+    },
+    {
+      "file": "research\\bto_reproduction\\queries\\figure11_hardware.rq",
+      "sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5"
+    }
+  ]
+}

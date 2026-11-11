@@ -1,0 +1,68 @@
+[
+  {
+    "contextId": "c1",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-temp-crate"
+  },
+  {
+    "contextId": "c2",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 15,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-temp-crate"
+  },
+  {
+    "contextId": "c3",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-temp-crate"
+  },
+  {
+    "contextId": "c4",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": null,
+    "socWindow": "100%DOD",
+    "policyId": "policy-temp-crate"
+  },
+  {
+    "contextId": "c5",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "test",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-method"
+  },
+  {
+    "contextId": "c6",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-method"
+  },
+  {
+    "contextId": "c7",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "policyId": "policy-general"
+  },
+  {
+    "contextId": "c8",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "policyId": "policy-general"
+  }
+]

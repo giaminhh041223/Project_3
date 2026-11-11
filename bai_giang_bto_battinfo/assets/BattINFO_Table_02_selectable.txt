@@ -1,0 +1,45 @@
+Table 2. Overview of public domain and application ontologies based using the EMMO as top-level ontology.
+Ontology
+Description
+Atomistic and electronic modelling domain ontology
+An EMMO-based domain ontology for atomistic and electronic modelling.
+Battery interface ontology (BattINFO)
+A domain ontology for battery cells and their material interfaces.
+Battery value chain ontology (BVCO)
+A domain ontology for the battery value chain, including raw materials, manufacturing, and recycling.
+Crystallography domain ontology
+A crystallography domain ontology based on EMMO and the CIF-ontology. It is implemented as a formal language.
+Data model ontology
+An ontological description of a simple data model aimed to make application specific data semantic interoperable.
+Mechanical testing
+A domain ontology for mechanical testing based on EMMO.
+General process ontology (GPO)
+Describes processes as holistic perspective elements that transform inputs/educts (matter, energy, information)  
+into output/products (matter, energy, information) with the help of tools (devices, algorithms).
+Mappings domain ontology
+Ontology for mapping to domains and ontological concepts.
+Marketplace-accessible computational resource 
+ontology (MACRO)
+Ontology for data and hardware related resources and infrastructure.
+Materials modelling translation ontology (MMTO)
+Ontological formalization of the EMMC translation case template (ETCT).
+Mechanical testing domain ontology
+A domain ontology for mechanical testing based on EMMO.
+Microstructure domain ontology
+The microstructure domain ontology is intended to be a domain ontology for physical metallurgy.
+Ontology for simulation, modelling, and  
+optimization (OSMO)
+Ontological formalization of the EMMC model data (MODA) template.
+Ontology for training services (OTRAS)
+Ontology including a taxonomy of topics in materials modelling and a formalism by which learning  
+outcomes and expert competencies can be described.
+VIMMP communication ontology (VICO)
+Ontology describing metadata on messages exchanged at the VIMMP and participants that interact with the platform.
+VIMMP software ontology (VISO)
+Ontology describing features and properties, including licensing aspects, that can be specified for software  
+packages offered on VIMMP.
+VIMMP validation ontology (VIVO)
+Ontology addressing model, solver, and processor errors, assessments of computational resource  
+requirements, and benchmarking.
+VIMMP ontology of variables (VOV)
+Ontology relating physical properties to models, solvers, and the variables occurring in them.

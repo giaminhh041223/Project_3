@@ -1,0 +1,4 @@
+@prefix bev: <urn:bev:v3:> .
+
+<urn:bev:v3:claim:bad-soc-estimate> a bev:EstimatedStateClaim ;
+    bev:claimId "bad-soc-estimate" .

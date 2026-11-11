@@ -1,0 +1,50 @@
+[
+  {
+    "claimId": "b-08-c1",
+    "trajectoryId": "T3-sev-1",
+    "kind": "fade",
+    "claimClass": "trajectory",
+    "window": {
+      "fromCycle": 1,
+      "toCycle": 500
+    },
+    "definitionId": "DEC-V3-002",
+    "claimedFadePct": 22.54
+  },
+  {
+    "claimId": "b-08-c2",
+    "trajectoryId": "T3-sev-1",
+    "kind": "fade",
+    "claimClass": "trajectory",
+    "window": {
+      "fromCycle": 1,
+      "toCycle": 500
+    },
+    "definitionId": "DEC-V3-002",
+    "claimedFadePct": 27.54
+  },
+  {
+    "claimId": "b-08-c3",
+    "trajectoryId": "T3-sev-1",
+    "kind": "fade",
+    "claimClass": "absoluteCapacity",
+    "window": {
+      "fromCycle": 1,
+      "toCycle": 500
+    },
+    "definitionId": "DEC-V3-002",
+    "claimedFadePct": 22.54
+  },
+  {
+    "claimId": "b-08-c4",
+    "trajectoryId": "T3-sev-1",
+    "kind": "fade",
+    "claimClass": "trajectory",
+    "window": {
+      "fromCycle": 1,
+      "toCycle": 1499
+    },
+    "definitionId": "DEC-V3-002",
+    "claimedFadePct": 22.54
+  }
+]

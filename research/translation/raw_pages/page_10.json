@@ -1,0 +1,154 @@
+{
+  "page_num": 10,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        142.48199462890625,
+        371.96490478515625,
+        452.7956848144531,
+        381.927490234375
+      ],
+      "text": "Fig. 6. The classes and properties used for representing the characterization hardware for battery testing.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        228.28399658203125,
+        644.6688842773438,
+        366.9923400878906,
+        654.6314697265625
+      ],
+      "text": "Fig. 7. The representation of a battery sample.\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        667.3298950195312,
+        89.08082580566406,
+        677.29248046875
+      ],
+      "text": "7. Discussion\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        697.8229370117188,
+        288.674560546875,
+        742.3574829101562
+      ],
+      "text": "The present work stands in the general context of digitalization\napproaches that support the realization of the FAIR data principles in\nthe materials science and engineering domain (MSE) (see for exam-\nple Bayerlein et al. (2022)).\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        318.5589904785156,
+        667.3298950195312,
+        557.6934814453125,
+        677.29248046875
+      ],
+      "text": "As discussed by Nasrabadi et al. (2023), a large amount of data\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        680.3428955078125,
+        557.6893920898438,
+        690.3054809570312
+      ],
+      "text": "generated for example in materials testing labs does not meet the FAIR\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        693.3558959960938,
+        557.6885375976562,
+        703.3184814453125
+      ],
+      "text": "principles, and thus the opportunities of data-driven product develop-\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        706.368896484375,
+        557.6902465820312,
+        716.3314819335938
+      ],
+      "text": "ment cannot be fulfilled. Likewise, Pelkie and Pozzo (2023) argue that\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        719.3818969726562,
+        557.6869506835938,
+        729.344482421875
+      ],
+      "text": "‘‘if our data management practices do not keep pace with progress in\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        732.3948974609375,
+        552.5733642578125,
+        742.3574829101562
+      ],
+      "text": "automation, this revolution threatens to drown us in unusable data’’.\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "text": "10 \n",
+      "block_no": 12,
+      "type": 0
+    }
+  ]
+}

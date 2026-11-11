@@ -1,0 +1,65 @@
+{
+  "purpose": "Definition lookup only; snapshots not imported into pilot or merged into BTO. CC BY 4.0 as declared in source headers.",
+  "sources": [
+    {
+      "file": "reference_terms/battery.ttl",
+      "repo": "emmo-repo/domain-battery",
+      "commit": "1b4e96c0667ed86d5e1e30d2ba4ef6f8a7937cb5",
+      "repo_path": "battery.ttl",
+      "sha256": "955e72b8c8ea80e2310a362ef814caa5934ee1272fe0f88173406a1b834d0884",
+      "bytes": 263953,
+      "version_iris": [
+        "https://w3id.org/emmo/domain/battery/0.9.0-beta/battery"
+      ],
+      "url": "https://github.com/emmo-repo/domain-battery/blob/1b4e96c0667ed86d5e1e30d2ba4ef6f8a7937cb5/battery.ttl"
+    },
+    {
+      "file": "reference_terms/electrochemicalquantities.ttl",
+      "repo": "emmo-repo/domain-electrochemistry",
+      "commit": "e6edd0f75c6add4937248abc204934e9c121034b",
+      "repo_path": "electrochemicalquantities.ttl",
+      "sha256": "3ca8c5c7010abf527ac37ef1b36ca38e0359a05c3668c8b5f2543952716f0566",
+      "bytes": 257746,
+      "version_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities"
+      ],
+      "url": "https://github.com/emmo-repo/domain-electrochemistry/blob/e6edd0f75c6add4937248abc204934e9c121034b/electrochemicalquantities.ttl"
+    },
+    {
+      "file": "reference_terms/isq.ttl",
+      "repo": "emmo-repo/EMMO",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "repo_path": "disciplines/isq.ttl",
+      "sha256": "a81213f2f1373bc6995f583c14265360665e00186dfffa4d7ff3b02bcb598bfa",
+      "bytes": 655140,
+      "version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq"
+      ],
+      "url": "https://github.com/emmo-repo/EMMO/blob/515f2663708bd7017abe614c3017cde66e027dc7/disciplines/isq.ttl"
+    },
+    {
+      "file": "reference_terms/siunits.ttl",
+      "repo": "emmo-repo/EMMO",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "repo_path": "disciplines/units/siunits.ttl",
+      "sha256": "4aeab026387cfa23444c6cafe1b22cf42c7fb80d6fdd13508af75b0d75fd0bfd",
+      "bytes": 115980,
+      "version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/units/siunits"
+      ],
+      "url": "https://github.com/emmo-repo/EMMO/blob/515f2663708bd7017abe614c3017cde66e027dc7/disciplines/units/siunits.ttl"
+    },
+    {
+      "file": "reference_terms/prefixedunits.ttl",
+      "repo": "emmo-repo/EMMO",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "repo_path": "disciplines/units/prefixedunits.ttl",
+      "sha256": "0085f0a789d3773f4cc5c71c27549e32054bdb2d7a8cc8772da5fd07bf6139ff",
+      "bytes": 931480,
+      "version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/prefixedunits"
+      ],
+      "url": "https://github.com/emmo-repo/EMMO/blob/515f2663708bd7017abe614c3017cde66e027dc7/disciplines/units/prefixedunits.ttl"
+    }
+  ]
+}

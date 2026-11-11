@@ -1,0 +1,55 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix constant: <http://qudt.org/vocab/constant/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qkdv: <http://qudt.org/vocab/dimensionvector/> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix si-quantity: <https://si-digital-framework.org/quantities/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix voag: <http://voag.linkedmodel.org/schema/voag#> .
+
+quantitykind:Voltage
+  a qudt:QuantityKind ;
+  dcterms:description """$\\textit{Voltage}$, also referred to as $\\textit{Electric Tension}$, is the difference between
+    electrical potentials of two points. For an electric field within a medium, $U_{ab} = - \\int_{r_a}^{r_b} E . {dr}$, where $E$
+    is electric field strength. For an irrotational electric field, the voltage is independent of the path between the two points
+    $a$ and $b$.
+  """^^qudt:LatexString ;
+  qudt:applicableUnit unit:ExaV ;
+  qudt:applicableUnit unit:FemtoV ;
+  qudt:applicableUnit unit:GigaV ;
+  qudt:applicableUnit unit:KiloV ;
+  qudt:applicableUnit unit:MegaV ;
+  qudt:applicableUnit unit:MicroV ;
+  qudt:applicableUnit unit:MilliV ;
+  qudt:applicableUnit unit:NanoV ;
+  qudt:applicableUnit unit:PetaV ;
+  qudt:applicableUnit unit:PicoV ;
+  qudt:applicableUnit unit:PlanckVolt ;
+  qudt:applicableUnit unit:TeraV ;
+  qudt:applicableUnit unit:V ;
+  qudt:applicableUnit unit:V_Ab ;
+  qudt:applicableUnit unit:V_Stat ;
+  qudt:eclassCode "0173-1#Z4-BAJ267#005" ;
+  qudt:exactMatch quantitykind:ElectricPotential ;
+  qudt:exactMatch quantitykind:ElectricPotentialDifference ;
+  qudt:exactMatch quantitykind:EnergyPerElectricCharge ;
+  qudt:hasDimensionVector qkdv:A0E-1L2I0M1H0T-3D0 ;
+  qudt:iec61360Code "0112/2///62720#UAD237" ;
+  qudt:informativeReference "http://www.electropedia.org/iev/iev.nsf/display?openform&ievref=121-11-27"^^xsd:anyURI ;
+  qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/ListsOfUnitsAllVersions/0112-2---62720%23UAD237"^^xsd:anyURI ;
+  qudt:informativeReference "https://webstore.iec.ch/en/publication/60010"^^xsd:anyURI ;
+  qudt:latexDefinition "$U_{ab} = V_a - V_b$, where $V_a$ and $V_b$ are electric potentials at points $a$ and $b$, respectively."^^qudt:LatexString ;
+  qudt:latexSymbol "$U_{ab}$"^^qudt:LatexString ;
+  qudt:symbol "U" ;
+  qudt:wikidataMatch <http://www.wikidata.org/entity/Q25428> ;
+  rdfs:comment "Applicable units are those of quantitykind:Voltage" ;
+  rdfs:isDefinedBy <http://qudt.org/3.5.3/vocab/quantitykind> ;
+  rdfs:label "Voltage"@en .

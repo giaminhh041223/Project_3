@@ -1,0 +1,2 @@
+PREFIX bev: <urn:bev:v3:>
+SELECT ?a ?b WHERE { ?a bev:measurementRate ?ra . ?b bev:measurementRate ?rb . FILTER(?ra != ?rb) } LIMIT 10

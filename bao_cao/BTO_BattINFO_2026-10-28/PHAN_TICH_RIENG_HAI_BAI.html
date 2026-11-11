@@ -1,0 +1,780 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Phân tích sâu hai bài báo</title><style>*{box-sizing:border-box}body{margin:0;font:17px/1.7 "Segoe UI",Arial,sans-serif;color:#20394c;background:#eef3f6}a{color:#176b99;overflow-wrap:anywhere}header{background:#123a5a;color:white;padding:20px 30px}header a{color:#d5eefc;margin-right:24px}main{max-width:1080px;margin:24px auto;background:white;padding:45px 58px}h1,h2,h3{line-height:1.35;color:#123a5a}h1{font-size:32px;border-bottom:3px solid #2e7f83;padding-bottom:16px}h2{font-size:26px;margin-top:44px}h3{font-size:21px;margin-top:30px}p{margin:14px 0}table{border-collapse:collapse;width:100%;font-size:14px;margin:22px 0;display:block;overflow:auto}td,th{padding:10px 12px;border-bottom:1px solid #d4dfe6;vertical-align:top}th{background:#123a5a;color:white}tr:nth-child(even){background:#f3f7fa}img{max-width:100%;height:auto;display:block;margin:20px auto;cursor:zoom-in}figure{margin:30px 0;padding:15px;border-bottom:1px solid #d0dfe6}figcaption{font-size:14px}summary{cursor:pointer;font-size:14px;color:#3b6079}details p{font-size:14px}pre{white-space:pre-wrap;background:#f0f5f8;padding:15px;font-size:13px;overflow-wrap:anywhere}code{font-size:.88em;overflow-wrap:anywhere}dialog{width:96vw;max-width:1500px;height:94vh;border:0;padding:16px;background:white}dialog::backdrop{background:#0c2439dd}.zoom-tools{display:flex;gap:12px;align-items:center}.zoom-tools button{padding:8px 18px}.zoom-wrap{overflow:auto;height:83vh}.zoom-wrap img{max-width:none;cursor:default}nav{padding:12px 0}nav a{display:inline-block;margin-right:15px}input{padding:8px 12px;min-width:250px}section{scroll-margin-top:15px}.muted{color:#527087}@media(max-width:750px){main{margin:10px;padding:24px}header{padding:16px}h1{font-size:27px}table{font-size:12px}}@media print{header,dialog{display:none}body{background:white}main{padding:0}h1{page-break-before:always}img,figure{break-inside:avoid}}</style></head><body><header><b>BTO và BattINFO: phân tích hai bài báo</b><nav><a href="index.html">Bộ báo cáo</a><a href="output/BTO_BattINFO_PHAN_TICH_CHUYEN_SAU_20_PHUT.pptx">PowerPoint 20 phút</a><a href="GALLERY_HINH_GOC.html">Hình gốc</a></nav></header><main><h1 id="brief-cho-powerpoint-phan-tich-hoc-thuat-bai-bto">Brief cho PowerPoint: phân tích học thuật bài BTO</h1>
+<p>Nguồn duy nhất cho các mục gắn nhãn <strong>[PAPER]</strong>: Del Nostro et al., <em>Battery testing ontology: An EMMO-based semantic framework for representing knowledge in battery testing and battery quality control</em>, Computers in Industry 164 (2025), 104203. DOI: <a href="https://doi.org/10.1016/j.compind.2024.104203">10.1016/j.compind.2024.104203</a>. Locator dưới đây dùng số trang PDF 1-16, trùng trang bài. Các mục <strong>[PHẢN BIỆN]</strong> và <strong>[ĐỀ XUẤT]</strong> là phân tích/phát triển mới, không phải kết quả tác giả đã công bố.</p>
+<p>Brief này tập trung vào nội dung paper. Không sử dụng số liệu replay, checkpoint hay tiến độ của Project 3 làm kết quả bài báo.</p>
+<h2 id="1-domain-oi-tuong-va-bai-toan">1. Domain, đối tượng và bài toán</h2>
+<p><strong>[PAPER | trang 1-3]</strong> Domain là <strong>battery testing và battery quality control</strong>, đặc biệt thử nghiệm điện dựa trên dữ liệu dòng/áp theo thời gian. Bối cảnh nhu cầu gồm sản xuất cell, kiểm tra module/pack và ứng dụng second-life; use case được trình diễn cụ thể là <strong>high-voltage test của separator trong dry cell stack</strong>. BTO được đặt ở <strong>application level</strong> của hệ sinh thái EMMO, không phải một ontology nền tảng bao trùm mọi battery chemistry hoặc mọi nhiệm vụ BMS.</p>
+<p>Đối tượng mô tả chính không chỉ là “pin” mà là <strong>một phép thử có ngữ cảnh</strong>: sample, preparation/fixture, instrument, calibration, environment, measurement parameters, accuracy, operator/lab, trace output và dataset. Đây là điểm cần làm rõ trên slide đầu: tên gọi Battery Testing Ontology nói đến <strong>knowledge of testing</strong>, không có nghĩa mọi chức năng điều khiển pin đều đã được xây dựng.</p>
+<p><strong>[PAPER | trang 1-2, 8-9]</strong> Vấn đề thực tế: một kết quả thử không thể diễn giải chỉ từ số dòng/áp. Thử separator dày khác nhau có yêu cầu điện áp khác nhau; khả năng và calibration của tester, cách gá mẫu và điều kiện môi trường ảnh hưởng cách sử dụng kết quả. Metadata rời rạc trong file và vocabulary khác nhau làm khó chia sẻ, truy vấn và tái sử dụng.</p>
+<p><strong>[PHẢN BIỆN]</strong> Paper diễn đạt lợi ích rộng tới safety, reliability, SoH và second-life, nhưng phép trình diễn không đo những outcome ấy. Cần phân biệt <strong>domain motivation</strong>, <strong>modeled coverage</strong> và <strong>evaluated application</strong>. Một slide tốt có thể đặt ba dòng này cạnh nhau, tránh biến tham vọng ứng dụng thành bằng chứng thành công.</p>
+<h2 id="2-muc-tieu-va-ong-gop-chinh">2. Mục tiêu và đóng góp chính</h2>
+<p><strong>[PAPER | trang 1-3, 6-9]</strong> Mục tiêu là cung cấp một framework ngữ nghĩa có cấu trúc, có vocabulary dùng chung và tái sử dụng được để biểu diễn kiến thức thử nghiệm điện và quality-control. Bài phát triển:</p>
+<ol>
+<li>Phạm vi và modeling choices được giải thích qua <strong>11 competency questions</strong>.</li>
+<li>Ontology RDF/RDFS/OWL chuyên biệt hóa EMMO, CHAMEO và liên kết BDO/EDO.</li>
+<li>Mô hình liên kết quy trình thử, thiết bị, mẫu, môi trường, tham số và dữ liệu.</li>
+<li>Một bộ individuals cho use case cao áp separator cùng <strong>ba SPARQL queries</strong> trong Stardog.</li>
+<li>Tài liệu, metadata, persistent identifiers và đánh giá OOPS/FOOPS phục vụ FAIR/reuse.</li>
+</ol>
+<p><strong>[PHẢN BIỆN]</strong> Contribution có thể bảo vệ là <strong>thiết kế conceptual model và semantic integration cho test metadata</strong>. Paper không đưa thuật toán tối ưu lịch sạc/xả, không trình bày một mô hình mới tính SoH, không đánh giá nhãn good/medium/bad và không so sánh thực nghiệm ontology với rule-based.</p>
+<p><strong>Câu chốt slide:</strong> “Giá trị trung tâm của BTO là làm cho kết quả thử có nghĩa và có bối cảnh truy xuất được; việc dùng tri thức đó để tính toán hay điều khiển là tầng ứng dụng kế tiếp.”</p>
+<h2 id="3-xay-dung-dua-tren-nhung-gi">3. Xây dựng dựa trên những gì?</h2>
+<h3 id="31-ontology-architecture">3.1. Ontology architecture</h3>
+<table>
+<thead>
+<tr>
+<th>Thành phần</th>
+<th>Vai trò trong bài</th>
+<th>Locator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EMMO</td>
+<td>Top-level framework: vật thể/quá trình, không-thời gian, parthood/causation, quantity, unit, data và các perspectives</td>
+<td>§4.1, trang 4</td>
+</tr>
+<tr>
+<td>CHAMEO</td>
+<td>Domain ontology cho characterization method/process: preparation, calibration, measurement, instrument, sample, raw data, environment, accuracy, operator/lab</td>
+<td>§4.2 trang 4-5; §5.1 trang 6-8</td>
+</tr>
+<tr>
+<td>Battery Domain Ontology (BDO)</td>
+<td>Battery systems/materials/methods/data; cung cấp <code>Battery</code>, <code>BatteryMeasurement</code>, <code>BatteryTimeSeriesDataSet</code> và tầng phân loại domain</td>
+<td>§4.3 trang 5-6; Fig. 4, 7, 13</td>
+</tr>
+<tr>
+<td>Electrochemistry Domain Ontology (EDO)</td>
+<td>Electrochemical systems/materials/methods/data; các khái niệm như <code>FormFactor</code>, <code>OutputCable</code></td>
+<td>§4.4 trang 6; Fig. 3, 13</td>
+</tr>
+<tr>
+<td>BTO</td>
+<td>Application ontology chuyên biệt hóa các khái niệm trên cho battery testing và quality-control</td>
+<td>§3-5, trang 3-8</td>
+</tr>
+<tr>
+<td>BattINFO</td>
+<td>Bài đặt BattINFO trong related work như battery-interface ontology tích hợp vocabulary domain-battery/electrochemistry/chemical substances</td>
+<td>§2, trang 2; không đồng nhất BTO với BattINFO</td>
+</tr>
+</tbody>
+</table>
+<p><strong>[PAPER]</strong> BTO dùng subclass relations và <code>owl:Restriction</code> để căn chỉnh/tái sử dụng các lớp/quan hệ. Vai trò của BDO/EDO là cung cấp nghĩa ở tầng domain; CHAMEO cung cấp cấu trúc của một phép characterization; BTO thêm chi tiết application. Điều này giải thích tại sao CQ6 về cell/module/pack được coi là ngoài phạm vi BTO: bản chất/loại pin được giao cho ontology domain.</p>
+<p><strong>[PHẢN BIỆN]</strong> Không nên vẽ BattINFO như một “engine tối ưu” bên cạnh BTO. Liên hệ học thuật đúng hơn là <strong>vocabulary/interface cho battery data</strong> và những domain modules liên quan. “Cùng dựa EMMO” không tự chứng minh mọi release imports có thể merge an toàn. Alignment cần được đánh giá ở cấp IRI, phiên bản và axioms, không chỉ nhìn tên lớp giống nhau.</p>
+<h3 id="32-chuan-bieu-dien-metadata-du-lieu-va-cong-cu">3.2. Chuẩn biểu diễn, metadata, dữ liệu và công cụ</h3>
+<table>
+<thead>
+<tr>
+<th>Nhóm</th>
+<th>Bài sử dụng/báo cáo</th>
+<th>Phạm vi của bằng chứng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semantic Web standards</td>
+<td>RDF, RDFS, OWL; SPARQL cho truy vấn</td>
+<td>Formal representation/query; không thay mô hình vật lý</td>
+</tr>
+<tr>
+<td>Requirement methodology</td>
+<td>Competency questions, LOT-inspired practices, thảo luận use case với academic/industrial partners NanoMECommons</td>
+<td>Giải thích nguồn gốc modeling choices; chưa có external CQ test benchmark</td>
+</tr>
+<tr>
+<td>Metadata/documentation</td>
+<td>Dublin Core Terms, VANN, labels/elucidations, namespace/version IRI, GitHub HTML documentation, persistent URLs</td>
+<td>Hỗ trợ discovery/access/reuse</td>
+</tr>
+<tr>
+<td>Scenario input</td>
+<td>Keysight cung cấp metadata MATLAB/JSON; sample dataset tại Zenodo DOI <strong>10.5281/zenodo.11384737</strong></td>
+<td>Một tình huống công nghiệp cụ thể</td>
+</tr>
+<tr>
+<td>Implementation</td>
+<td>Stardog version 7+, Stardog Studio, reasoning <strong>SL</strong>; supporting tools Java 1.8+</td>
+<td>Thực thi ontology individuals và example queries</td>
+</tr>
+<tr>
+<td>Ontology checks</td>
+<td>OOPS và FOOPS</td>
+<td>Paper báo no pitfalls và 100% FAIR score; không là kiểm định vật lý</td>
+</tr>
+</tbody>
+</table>
+<p>Locator: §3 trang 3; §5 trang 6; §5.2 trang 8; §6.2-6.3 trang 9; Fig. 8-11 trang 11-12.</p>
+<h2 id="4-methodology-lotcq-bai-i-tung-buoc-nhu-the-nao">4. Methodology LOT/CQ: bài đi từng bước như thế nào?</h2>
+<p><strong>[PAPER | §3 trang 3-4; §4-6]</strong> Bài không trình bày một experimental pipeline thống kê, mà là ontology-engineering workflow. Có thể tái cấu trúc thành sáu bước dễ giảng; cần ghi đây là <strong>sắp xếp lại nội dung paper để giải thích</strong>, không phải tác giả đưa đúng một flowchart sáu bước.</p>
+<ol>
+<li><strong>Elicit use case và yêu cầu công nghiệp.</strong> Đối tác học thuật và Keysight thảo luận use cases trong NanoMECommons. Metadata MATLAB/JSON là đầu vào cụ thể, tránh dựng taxonomy hoàn toàn tách thực tế.</li>
+<li><strong>Chốt phạm vi bằng CQ và lời giải thích.</strong> 11 CQ có ID, câu hỏi, cách ontology đáp ứng và nhãn in-scope. CQ được gắn với technical requirements của electrical battery testing. LOT được viện dẫn để bổ sung yêu cầu bằng natural language và tables, không chỉ CQ rời rạc.</li>
+<li><strong>Tái sử dụng domain/top-level ontology.</strong> Căn chỉnh với EMMO/CHAMEO, dùng BDO/EDO cho những khái niệm đã có. Chuyên biệt hóa bằng subclass/subproperty/restriction thay vì tạo lại toàn bộ miền battery.</li>
+<li><strong>Mô hình hóa class/property/process.</strong> Định nghĩa method, calibration, preparation, measurement, environment, hardware, sample và outputs; biểu diễn bằng RDF/RDFS/OWL; tổ chức thứ tự task và ngữ cảnh.</li>
+<li><strong>Instantiate và query use case.</strong> Tạo named individuals cho high-voltage test, nạp schema/instances vào Stardog 7+, chạy ba SPARQL queries với reasoning SL; Fig. 13 minh họa instance chain.</li>
+<li><strong>Công bố và kiểm FAIR/pitfalls.</strong> Tài liệu và code ontology được công khai, source dataset liên kết Zenodo; OOPS và FOOPS cung cấp một loại structural/FAIR check.</li>
+</ol>
+<p><strong>[PHẢN BIỆN]</strong> CQ giúp truy từ requirement sang model nhưng chưa đủ để đánh giá: bài chưa đưa <strong>bộ input/expected output có oracle độc lập cho từng CQ</strong>, chưa đo coverage theo từng thành phần câu hỏi, và ba query minh họa không bao phủ đồng đều 8 CQ trong phạm vi. Nếu trình bày “methodology”, nên dành một bullet cho <strong>traceability của thiết kế</strong> và một bullet riêng cho <strong>giới hạn validation</strong>.</p>
+<h2 id="5-11-cq-pham-vi-cau-truc-va-iem-gay">5. 11 CQ: phạm vi, cấu trúc và điểm gãy</h2>
+<p><strong>[PAPER | Table 1 trang 4]</strong> 8 câu nằm trong phạm vi: CQ1, CQ2, CQ3, CQ4, CQ5, CQ7, CQ8, CQ10. Ngoài phạm vi: CQ6, CQ9, CQ11. <strong>8 Yes không có nghĩa 8/8 câu được kiểm thử thành công</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>CQ</th>
+<th>Yêu cầu nghiệp vụ</th>
+<th>Cách paper đáp ứng/phạm vi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CQ1</td>
+<td>Phép thử đo đại lượng gì?</td>
+<td>Current/Voltage/TimeData và dataset references. Power, impedance, capacitance chưa được xem xét; pressure thuộc environment. Yes nhưng bao phủ một phần danh sách câu hỏi</td>
+</tr>
+<tr>
+<td>CQ2</td>
+<td>Quantity nào được lựa chọn?</td>
+<td>Loại trace/data và tham chiếu dữ liệu; không đồng nhất với instrument specification</td>
+</tr>
+<tr>
+<td>CQ3</td>
+<td>Instrument đã hiệu chuẩn chưa?</td>
+<td>Calibration process, các participants và output data; không chỉ một field boolean</td>
+</tr>
+<tr>
+<td>CQ4</td>
+<td>Specs current/voltage của instrument?</td>
+<td>CurrentSpecification và VoltageSpecification</td>
+</tr>
+<tr>
+<td>CQ5</td>
+<td>Measurement parameters và accuracy?</td>
+<td>MaxVoltage, EndTime, SamplingTime, Accuracy; các tham số của lần đo khác specs thiết bị</td>
+</tr>
+<tr>
+<td>CQ6 - No</td>
+<td>Cell/module/pack, separator single/multilayer?</td>
+<td>Giao mô tả bản chất pin cho domain ontology, chẳng hạn BDO</td>
+</tr>
+<tr>
+<td>CQ7</td>
+<td>Mẫu được đặt/gá/kết nối ra sao?</td>
+<td>SamplePreparation, Holder/Fixture, Cable, Connector và states raw/prepared</td>
+</tr>
+<tr>
+<td>CQ8</td>
+<td>Độ dày separator?</td>
+<td>Height property của sample; phải biết ngữ cảnh để diễn giải Height là thickness</td>
+</tr>
+<tr>
+<td>CQ9 - No</td>
+<td>Áp lực trên fixture ảnh hưởng kết quả thế nào?</td>
+<td>Cần mô hình toán và dữ liệu; pressure mô tả trong BTO là ambient pressure, không phải causal model</td>
+</tr>
+<tr>
+<td>CQ10</td>
+<td>Environment ra sao?</td>
+<td>Ambient temperature/humidity/light/pressure. Air/noise không được mô hình; Yes nhưng bao phủ một phần</td>
+</tr>
+<tr>
+<td>CQ11 - No</td>
+<td>Mẫu sau xử lý là good/medium/bad?</td>
+<td>Post-processing có thể mô tả bằng CHAMEO; BTO chưa cung cấp classification model</td>
+</tr>
+</tbody>
+</table>
+<p><strong>[PHẢN BIỆN]</strong> Câu hỏi ghép nhiều yêu cầu dẫn tới binary label Yes khá thô. Ví dụ CQ1 liệt kê impedance nhưng paper nói chưa xét, còn introduction nhắc EIS. Không phải mâu thuẫn tuyệt đối: framework có thể tham chiếu dữ liệu phép thử EIS nhưng chưa mô hình rõ impedance quantity/derived result. Nên giải thích mức hỗ trợ: <strong>test metadata</strong>, <strong>raw signals</strong>, <strong>derived quantities</strong>, <strong>decision/classification</strong> là các tầng khác nhau.</p>
+<p><strong>[ĐỀ XUẤT]</strong> Tách CQ1/CQ10 thành sub-CQ atomic, mỗi sub-CQ có schema path, mandatory/optional fields, SPARQL/shape, oracle và trạng thái supported/partial/out-of-scope. Cách này biến phạm vi thành framework evaluation có thể tái dùng.</p>
+<h2 id="6-mo-hinh-cot-loi-nen-boc-hinh-theo-thu-tu-nao">6. Mô hình cốt lõi: nên bóc hình theo thứ tự nào?</h2>
+<h3 id="61-quy-trinh-khong-chi-taxonomy-fig-1-3-trang-5-va-7">6.1. Quy trình, không chỉ taxonomy (Fig. 1-3, trang 5 và 7)</h3>
+<p><strong>[PAPER]</strong> Fig. 1 cho thấy <code>BatteryCharacterizationMethod</code> có calibration, sample preparation và measurement là tasks; <code>hasNext</code> thể hiện thứ tự. Fig. 2 làm rõ calibration có instrument/reference voltage source và output VoltageData. Fig. 3 tách raw sample/prepared sample với holder/cable/connector tham gia.</p>
+<p><strong>Điểm hay có thể kế thừa:</strong> mô tả sự kiện/quá trình giúp bảo toàn vai trò và thời điểm; cùng một cell trong preparation và measurement không phải chỉ một hàng chứa mọi thuộc tính bất biến. Khả năng trace task order rất có ích khi giải thích vì sao một kết quả đo được chấp nhận.</p>
+<p><strong>Điểm cần phản biện:</strong> quan hệ <code>hasNext</code> không tự xác minh execution log, calibration validity hay đúng kết nối vật lý. Một graph có thể ghi đúng thứ tự nhưng dữ liệu không chứng minh task đã diễn ra.</p>
+<h3 id="62-measurement-la-truc-tich-hop-fig-4-trang-7-514-trang-68">6.2. Measurement là trục tích hợp (Fig. 4, trang 7; §5.1.4 trang 6,8)</h3>
+<p><strong>[PAPER]</strong> Process nối hardware, environment, sample, parameters, accuracy, operator/lab và output Current/Voltage/TimeData. Đây là hình quan trọng nhất cho câu hỏi “ontology thêm gì so với lưu CSV?”: nó làm rõ <strong>quan hệ giữa dữ liệu và hoàn cảnh tạo dữ liệu</strong>.</p>
+<p><strong>Counterexample [PHẢN BIỆN]:</strong> dòng dữ liệu có voltage=450 V, instrument max=1000 V. Nếu pipeline lấy 1000 V làm điện áp đã áp vào sample thì mọi node/đơn vị có thể hợp lệ về cú pháp, nhưng ý nghĩa sai. Ontology chỉ giúp khi quantity role và query path đúng.</p>
+<p><strong>Khắc phục [ĐỀ XUẤT]:</strong> tách instrument capability, configured setpoint, actual measured value và approved operating constraint; mỗi assertion có subject, quantity kind, role, value/unit, thời điểm và source evidence. Validation cần kiểm đúng role và đúng chủ thể trước khi cấp dữ liệu cho model/optimizer.</p>
+<h3 id="63-environment-va-hardware-fig-5-6-trang-9-10">6.3. Environment và hardware (Fig. 5-6, trang 9-10)</h3>
+<p><strong>[PAPER]</strong> Environment properties có đơn vị liên quan. Hardware có specifications/model/manufacturer/type. Property hierarchy giúp truy vấn general <code>hasHardwareSpecification</code> từ các relation chuyên biệt.</p>
+<p><strong>Counterexample [PHẢN BIỆN]:</strong> chamber 40 °C và cell surface 47 °C cùng unit °C nhưng không thể thay nhau. Không map chỉ theo nhãn “temperature” hoặc đơn vị. Tương tự “minimum current specification 0.01 fA” không phải maximum permissible cell current.</p>
+<p><strong>Khắc phục [ĐỀ XUẤT]:</strong> bắt buộc measurement subject/sensor placement, quantity role, validity interval và unit conversion rule có căn cứ. Một hệ rule-based mạnh có thể thực hiện kiểm này; lợi ích ontology cần đo ở reuse/traceability/integration effort, không giả định chỉ ontology biết kiểm.</p>
+<h3 id="64-sample-va-attributes-reified-fig-7-trang-10">6.4. Sample và attributes reified (Fig. 7, trang 10)</h3>
+<p><strong>[PAPER]</strong> Sample liên kết manufacturer/part number/production date và quantity objects width/length/height có value/unit. Cách mô hình quantity thành object giúp gắn ngữ cảnh thay vì một literal không unit.</p>
+<p><strong>Counterexample [PHẢN BIỆN]:</strong> đối với separator, Height=23 µm được diễn giải là thickness; đối với một pack, height là chiều cao hình học chứ không phải độ dày separator. Cùng nhãn Height và unit length chưa đủ nối ngữ cảnh.</p>
+<p><strong>Khắc phục [ĐỀ XUẤT]:</strong> dùng subject type/part-of có nguồn và quantity role; tách geometry của thành phần với geometry hệ thống. Domain battery/BattINFO phù hợp bổ sung bản chất đối tượng theo CQ6.</p>
+<h3 id="65-instance-chain-va-truy-van-fig-9-1113-trang-11-1214">6.5. Instance chain và truy vấn (Fig. 9-11,13; trang 11-12,14)</h3>
+<p><strong>[PAPER]</strong> Fig. 13 nối instance của method, fixture, sample, hardware, environment và traces/dataset. Fig. 9 truy môi trường; Fig. 10 truy thuộc tính liên quan mẫu; Fig. 11 truy hardware specification/calibration date. Các screenshot là evidence về <strong>retrieval trong một example graph</strong>.</p>
+<p><strong>[PHẢN BIỆN]</strong> Fig. 10 không ràng buộc subject phải có type BatterySample nên kết quả có cả instrument specs. Đây là warning về query scope: nhãn Figure “properties of battery samples” rộng hơn dữ liệu trả về thực tế. <code>OPTIONAL</code> giữ row khi thiếu unit; <code>DISTINCT</code> chỉ xóa binding trùng, không làm dữ liệu đúng nghĩa. Đọc kết quả phải theo query semantics, không chỉ caption.</p>
+<p><strong>[ĐỀ XUẤT]</strong> Mỗi CQ nên có query có scope đối tượng/role rõ ràng, expected output và giải thích row provenance. Khi cho demo visual, một click từ object -&gt; assertion -&gt; source/query path giúp giải thích tốt hơn một scene 3D đẹp nhưng không có evidence chain.</p>
+<h2 id="7-ket-qua-paper-thuc-su-a-cong-bo">7. Kết quả paper thực sự đã công bố</h2>
+<p><strong>[PAPER]</strong> Có thể trình bày slide “Kết quả và mức bằng chứng” như sau:</p>
+<table>
+<thead>
+<tr>
+<th>Kết quả</th>
+<th>Bằng chứng trong paper</th>
+<th>Kết luận được phép nói</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ontology design cho battery-testing</td>
+<td>Các lớp/quan hệ/diagrams và §5; Fig. 1-7,12</td>
+<td>Có một conceptual/formal representation với domain alignment</td>
+</tr>
+<tr>
+<td>Use-case instantiation</td>
+<td>High-voltage separator scenario và Fig. 13</td>
+<td>Một tình huống thử nghiệm được biểu diễn bằng individuals</td>
+</tr>
+<tr>
+<td>Example retrieval</td>
+<td>SPARQL screenshots Fig. 9-11: 3,8,6 rows</td>
+<td>Môi trường, metadata mẫu và hardware có thể được truy vấn với reasoning trong example setup</td>
+</tr>
+<tr>
+<td>FAIR/pitfall assessment</td>
+<td>Fig. 8, §5.2 và §6.3</td>
+<td>Tác giả báo OOPS no pitfalls và FOOPS100% tại thời điểm kiểm</td>
+</tr>
+<tr>
+<td>Public availability</td>
+<td>GitHub/persistent URLs, Zenodo dataset</td>
+<td>Có artifact chia sẻ cho kiểm tra/tái sử dụng</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Không có kết quả trong paper về:</strong> mức giảm chi phí năng lượng, giảm đỉnh tải, phần trăm tăng tuổi thọ, tỷ lệ tăng accuracy SoH, precision/recall phân loại good/bad, hay ưu thế định lượng trước baseline rule-based. Query timings hiện trong ảnh là quan sát giao diện ở một lần minh họa, không phải benchmark hiệu năng có repeats, phân phối dữ liệu và cấu hình hardware kiểm soát.</p>
+<p><strong>[PHẢN BIỆN]</strong> Evidence mạnh về “mô hình và ví dụ retrieval”, còn các hiệu quả vận hành/quality improvement là <strong>promising application/argument</strong>, chưa là experimental outcome. Nên tránh slide “Ontology giúp tối ưu X%” nếu số đó chỉ do demo sau này tạo ra.</p>
+<h2 id="8-iem-hay-co-the-ke-thua">8. Điểm hay có thể kế thừa</h2>
+<ol>
+<li><strong>Use-case grounded ontology.</strong> Bắt đầu từ metadata và needs của đối tác thử nghiệm thay vì chỉ tổng hợp danh sách thuật ngữ. Kế thừa bằng cách khóa một operational decision và yêu cầu dữ liệu cần cho quyết định ấy.</li>
+<li><strong>Tách test process khỏi battery taxonomy.</strong> CHAMEO giải quyết cách thực hiện phép đo; BDO/EDO giải quyết bản chất đối tượng/đại lượng; BTO nối vào application. Kiến trúc này giúp phân vai khi nối BattINFO.</li>
+<li><strong>Quantity/context modeling.</strong> Value/unit gắn qua đối tượng quantity/specification, hỗ trợ mở rộng source/conditions thay vì literal trần.</li>
+<li><strong>Metrology perspective.</strong> Instrument, calibration, accuracy, fixtures và môi trường trở thành một phần của tri thức thử nghiệm, không phải chú thích tùy ý bị bỏ đi.</li>
+<li><strong>CQ làm cầu nối requirements-model.</strong> Table1 cho thấy modeling choices và giới hạn; giữ No/partial rõ có giá trị hơn tuyên bố comprehensive không có ranh giới.</li>
+<li><strong>Interoperability qua standards/ontology reuse.</strong> RDF/RDFS/OWL và ontology alignment cho phép data graph truy vấn qua cấu trúc chung.</li>
+<li><strong>Artifacts công khai.</strong> Tăng khả năng kiểm tra, chẩn đoán khác biệt phiên bản và kế thừa thiết kế.</li>
+</ol>
+<h2 id="9-iem-yeuiem-gay-counterexample-va-huong-sua">9. Điểm yếu/điểm gãy, counterexample và hướng sửa</h2>
+<p>Các nhận xét sau là <strong>[PHẢN BIỆN]</strong>; sửa đổi là <strong>[ĐỀ XUẤT]</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Điểm gãy</th>
+<th>Counterexample cụ thể</th>
+<th>Cách khắc phục và thí nghiệm kiểm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CQ “Yes” quá thô với câu hỏi nhiều thành phần</td>
+<td>CQ1 hỏi impedance nhưng chỉ raw current/voltage/time được mô hình rõ; CQ10 không có air/noise</td>
+<td>Atomic sub-CQ, coverage matrix, query/shape và oracle cho từng output</td>
+</tr>
+<tr>
+<td>Thiếu benchmark CQ độc lập</td>
+<td>Ba query trả đúng example metadata nhưng calibration validity hoặc chuẩn bị mẫu vẫn chưa được test end-to-end</td>
+<td>Bộ multi-case với source records, expected results độc lập; positive/negative/missing/contradictory cases</td>
+</tr>
+<tr>
+<td>Ontology consistency/FAIR khác data completeness</td>
+<td>Một process thiếu named accuracy/environment assertion vẫn không bị closed-world check tự động</td>
+<td>Tách OWL reasoning với SHACL/application validation; công bố cả consistency, completeness và semantic correctness</td>
+</tr>
+<tr>
+<td>Thông số cùng unit nhưng khác role</td>
+<td>Maximum tester voltage bị dùng thay setpoint/approved safe limit</td>
+<td>Role-aware assertions và query; kiểm false acceptance khi role swapped</td>
+</tr>
+<tr>
+<td>Context/environment chưa đủ cho interpretation</td>
+<td>Ambient/chamber/cell temperatures trộn lẫn</td>
+<td>Subject/sensor placement, time, protocol, uncertainty; oracle context incompatibility</td>
+</tr>
+<tr>
+<td>Query scope rộng</td>
+<td>Fig10 có metadata thiết bị trong truy vấn gắn nhãn sample</td>
+<td>Query templates theo subject/quantity role; test output scope và row-level provenance</td>
+</tr>
+<tr>
+<td>Calibration chỉ được truy ngày trong minh họa</td>
+<td>Ngày calibration cũ vẫn được trả, nhưng không biết certificate/range/uncertainty/expiry</td>
+<td>Calibration evidence object, validity policy có nguồn, range compatibility; abstain nếu thiếu</td>
+</tr>
+<tr>
+<td>Classification/causality ngoài phạm vi</td>
+<td>102kPa ambient không chứng minh fixture force làm thay đổi kết quả; current spike không tự good/bad</td>
+<td>Physics/statistical/classification model riêng, protocol-controlled data và ground truth; không suy causal từ relation</td>
+</tr>
+<tr>
+<td>Một use case chưa chứng minh generalization</td>
+<td>Mô hình separator dry-stack có thể không đủ mô tả EIS hoặc pack thermal test</td>
+<td>Thêm use cases có stress conditions, external dataset/vendor, holdout evaluation</td>
+</tr>
+<tr>
+<td>Chưa tách lợi ích ontology khỏi normalization/rules</td>
+<td>Ontology adapter được cấp đầy metadata còn baseline chỉ dùng raw numbers</td>
+<td>Cùng data/knowledge/optimizer; normalized rule baseline mạnh, ablation theo mechanism, đo effort khi đổi schema</td>
+</tr>
+<tr>
+<td>Reuse phụ thuộc versions/imports</td>
+<td>Cùng nhãn nhưng thay IRI/axiom giữa releases làm query/reasoning khác</td>
+<td>Pin commit/version/import closure; migration mapping và regression suite, không chỉ vocabulary names</td>
+</tr>
+</tbody>
+</table>
+<p>Không nên trình bày rằng mỗi điểm gãy là một bug thực nghiệm tác giả đã chứng minh. Nhiều điểm là <strong>khoảng trống thiết kế/evaluation hoặc failure mode có thể xảy ra</strong>, cần thí nghiệm mới xác nhận tần suất/tác hại.</p>
+<h2 id="10-tiem-nang-tai-cau-truc-thanh-framework-nghien-cuu">10. Tiềm năng tái cấu trúc thành framework nghiên cứu</h2>
+<p><strong>[ĐỀ XUẤT]</strong> Có thể nâng BTO từ application vocabulary + example graph thành <strong>framework về khả năng sử dụng bằng chứng thử nghiệm</strong>:</p>
+<h3 id="layer-1-domain-identity-va-quantity-vocabulary">Layer 1 - Domain identity và quantity vocabulary</h3>
+<p>Bổ sung bản chất cell/module/pack/component và quantity kinds bằng domain-battery/electrochemistry/BattINFO theo phiên bản khóa. Không suy identity/part-of từ tên file hay model number. Giữ battery object, instrument, sample description và dataset object khác nhau.</p>
+<h3 id="layer-2-test-protocolcontext-cua-bto-chameo">Layer 2 - Test protocol/context của BTO-CHAMEO</h3>
+<p>Giữ measurement event liên kết preparation/calibration, subject, instrument, parameters, environment, uncertainty và outputs. Tách actual measurement khỏi specification. Test result phải gắn đúng protocol/condition, không chỉ cùng unit.</p>
+<h3 id="layer-3-evidenceassertion-model">Layer 3 - Evidence/assertion model</h3>
+<p>Mỗi phát biểu có quantity kind, role, subject scope, raw value/unit, normalized representation, source URI/hash/locator, extraction/transformation provenance, time/validity và interpretation status. Ba trạng thái useful: <strong>đủ điều kiện sử dụng</strong>, <strong>không tương thích</strong>, <strong>chưa đủ bằng chứng</strong>. Đây là vocabulary ứng dụng mới, không nói BTO gốc đã có đầy đủ.</p>
+<h3 id="layer-4-validation-va-reasoning-tach-trach-nhiem">Layer 4 - Validation và reasoning tách trách nhiệm</h3>
+<p>OWL thực hiện class/property entailment; shapes/application rules kiểm mandatory fields, role/scope/unit/validity; mathematical model xử lý uncertainty, physics và derived metrics. Một hệ có thể reasoning-consistent nhưng validation-fail hoặc evidence-insufficient; nên hiển thị riêng các trạng thái.</p>
+<h3 id="layer-5-decision-model-va-explanation">Layer 5 - Decision model và explanation</h3>
+<p>Sau validation mới cấp constraints/data cho rule/controller/optimizer chung. Mỗi quyết định giữ evidence chain và lý do từ chối/chờ dữ liệu. 3D thể hiện subject/location và diễn tiến trạng thái, không thay mô hình số hoặc bằng chứng thực nghiệm.</p>
+<h3 id="layer-6-evaluation-framework">Layer 6 - Evaluation framework</h3>
+<p>Thiết kế một dataset benchmark có oracle độc lập và holdout nguồn/schema. Baselines:</p>
+<ul>
+<li>raw rule adapter như cách tích hợp tối thiểu;</li>
+<li>normalized structured/rule adapter đủ thông tin;</li>
+<li>ontology + SPARQL/validation adapter;</li>
+<li>các ablation bỏ context, bỏ provenance, bỏ inference hoặc bỏ validity.</li>
+</ul>
+<p>Giữ cùng raw data, optimizer, objective, numerical dynamics, horizon và information budget. Outcome chính: semantic/role/unit errors, false accept/reject, abstention đúng, provenance completeness, adaptation time/rules changed. Chỉ đo cost/energy/peak nếu simulation/physical model và constraints có nguồn; phải công bố uncertainty và model limits.</p>
+<p><strong>Hypothesis có thể bác bỏ:</strong> “Khi đổi vendor/schema hoặc thiếu ngữ cảnh, evidence-aware ontology giảm false acceptance và công tích hợp so với normalized rules mà không tăng abstention quá mức.” Nếu normalized rules cho kết quả tương đương và maintenance effort ngang nhau, hypothesis không được xác nhận; vẫn là kết quả có giá trị.</p>
+<h2 id="11-10-luan-iem-manh-nhat-cho-slide-kem-hinhtrang">11. 10 luận điểm mạnh nhất cho slide, kèm hình/trang</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Luận điểm</th>
+<th>Locator và hình gốc ưu tiên</th>
+<th>Cách phát biểu ngắn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Domain là kiến thức battery testing, không phải mọi nhiệm vụ BMS</td>
+<td>Abstract/§1 trang1-2; §3 trang3</td>
+<td>“Đơn vị kiến thức trung tâm là một phép thử có ngữ cảnh.”</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Requirements đến từ use case+metadata công nghiệp, được scope bằng CQ/LOT</td>
+<td>§3 trang3; Table1 trang4</td>
+<td>“11 CQ giải thích vì sao mô hình có những thành phần này và bỏ những phần khác.”</td>
+</tr>
+<tr>
+<td>3</td>
+<td>8 Yes là scope, 3 No bảo vệ ranh giới</td>
+<td>Table1 trang4</td>
+<td>“Cell/module/pack, pressure-effect và quality classification chưa phải đóng góp BTO đã giải quyết.”</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Architecture tái sử dụng top/domain/application ontologies</td>
+<td>§4 trang3-6; Fig1/4/7/13</td>
+<td>“CHAMEO cho cách đo; BDO/EDO cho đối tượng/đại lượng; BTO cho application.”</td>
+</tr>
+<tr>
+<td>5</td>
+<td>BTO mô hình process và context, hơn một taxonomy tên gọi</td>
+<td>Fig1 trang5 và Fig4 trang7</td>
+<td>“Hardware, sample, environment, accuracy và output được nối với measurement event.”</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Hardware capability khác measurement setting</td>
+<td>§5.1.4/5.1.6 trang6,8; Fig4/6</td>
+<td>“Cùng đơn vị V không có nghĩa maximum tester voltage là setpoint hay safe limit.”</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Kết quả trực tiếp là ontology+example retrieval</td>
+<td>§6 trang8-9; Fig9-11 trang11-12; Fig13 trang14</td>
+<td>“Paper chứng minh mô tả/truy xuất metadata; chưa có benchmark ontology-vs-rules về tối ưu vận hành.”</td>
+</tr>
+<tr>
+<td>8</td>
+<td>FAIR/pitfall check không thay scientific validity</td>
+<td>§5.2 trang8; Fig8 trang11</td>
+<td>“FOOPS100% và OOPS no pitfalls là một lớp QA, không chứng nhận physics hay control.”</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Điểm gãy lớn là role/context/evidence và evaluation</td>
+<td>Table1; Fig4,9-11; discussion trang10-12</td>
+<td>“Query hợp lệ vẫn có thể trả thông tin sai chủ thể hoặc sai vai trò đối với quyết định.”</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Hướng mới mạnh là evidence-aware validation với strong baselines</td>
+<td>Căn cứ scope Table1 + structure Fig4; nhãn ĐỀ XUẤT</td>
+<td>“Đo false acceptance và effort khi mở rộng nguồn trước khi tuyên bố ontology tối ưu hơn.”</td>
+</tr>
+</tbody>
+</table>
+<h2 id="12-goi-y-5-slide-bto-trong-talk-20-phut-hai-paper">12. Gợi ý 5 slide BTO trong talk 20 phút hai paper</h2>
+<ol>
+<li><strong>Bài toán và ranh giới:</strong> domain/mục tiêu; hình Table1 hoặc Fig1. Nêu paper contribution và không có điều khiển tối ưu.</li>
+<li><strong>BTO được xây như thế nào:</strong> workflow LOT/CQ -&gt; EMMO/CHAMEO/BDO/EDO -&gt; RDF/OWL -&gt; instances/SPARQL -&gt; OOPS/FOOPS. Dùng Fig1 kèm sơ đồ typography do người trình bày giải thích, không gắn sơ đồ mới là hình paper.</li>
+<li><strong>Bóc measurement model:</strong> Fig4 nguyên bản, giải thích task/context/outputs; một counterexample voltage-role/temperature-subject.</li>
+<li><strong>Kết quả thực sự và giới hạn đánh giá:</strong> Fig9-11 chọn một hoặc hai hình query; bảng evidence level. Không đưa replay Project3 vào paper-results slide.</li>
+<li><strong>Kế thừa và tái cấu trúc:</strong> evidence/context layer, validation, mathematical model và baseline công bằng. Gắn nhãn phản biện/đề xuất rõ; nối sang BattINFO bằng domain quantity/identity vocabulary.</li>
+</ol>
+<p>Các hình nguồn đã xác minh trong <code>D:\Project_3\bai_giang_bto_battinfo\assets\</code>; dùng nguyên bản kèm caption/trang/DOI. Nếu quá nhỏ trên slide, dùng một hình riêng mỗi slide hoặc phóng vùng trong animation, không ghép cả 13 hình vào montage khó đọc.</p><h1 id="clark-2022-phan-tich-battinfo-tu-bai-bao-en-kha-nang-ke-thua">Clark 2022: phân tích BattINFO từ bài báo đến khả năng kế thừa</h1>
+<p><strong>Nguồn chính:</strong> Simon Clark và cộng sự, <em>Toward a Unified Description of Battery Data</em>, <em>Advanced Energy Materials</em> 12(17), 2102702 (2022), DOI <a href="https://doi.org/10.1002/aenm.202102702">10.1002/aenm.202102702</a>. Dùng publisher PDF 28 trang trong <code>bai_giang_bto_battinfo/sources/BattINFO_Clark_2022.pdf</code>; SHA-256 <code>96a04a269bad619a039a23d76f2d775be88345cec7c7000db173cd3811ad3bdb</code>. PDF 1 là bìa DTU, PDF 2 là quảng cáo dạng ảnh, PDF 3–28 là 26 trang bài. Trong brief này <code>PDF 13 / bài 11</code> nghĩa vị trí trong tệp và số trang article in dưới chân trang.</p>
+<p><strong>Cách đọc nhãn:</strong> <strong>[Bài báo]</strong> là điều tác giả trình bày trong main paper; <strong>[Phê bình]</strong> là phân tích của người đọc; <strong>[Đề xuất]</strong> là thiết kế phát triển, chưa phải kết quả trong bài. <strong>[Tái cấu trúc để giải thích]</strong> là trình tự do người đọc tổng hợp từ nhiều section; không khẳng định tác giả đã công bố một pipeline thực thi có đúng từng bước ấy.</p>
+<p>Đây là brief về chính paper và kiến trúc miền. Các bằng chứng triển khai hay tiến độ của một dự án riêng không được dùng để thay cho kết quả của Clark. Main paper đã được đọc đầy đủ, gồm 10 hình và 4 bảng. Supporting Information được main paper dẫn tới nhưng chưa thu nhận; không khẳng định đã phân tích các bảng SI.</p>
+<h2 id="1-bai-nay-nghien-cuu-mien-nao-va-at-van-e-o-au">1. Bài này nghiên cứu miền nào và đặt vấn đề ở đâu?</h2>
+<p><strong>[Bài báo; Abstract/Section 1, PDF 3–5 / bài 1–3]</strong> Miền lớn là số hóa dữ liệu pin, từ nghiên cứu vật liệu và thiết kế cell đến chế tạo, sử dụng và tái chế. Bài chọn hai nhánh cụ thể: BattINFO tập trung cell, thành phần, vật liệu và interface điện hóa; BVCO tập trung quá trình và chuỗi giá trị. Cả hai cùng xuất phát từ EMMO để dùng một nền khái niệm tương thích với các miền khoa học khác.</p>
+<p>Vấn đề xuất phát là dữ liệu nhiều nhưng khó kết hợp: tên gọi không thống nhất, một tên có nhiều nghĩa, metadata thiếu điều kiện, file và phần mềm dùng các định dạng khác nhau. Một nhà máy phải hiểu cả dữ liệu của nhà cung cấp, thiết bị đo và dây chuyền; một nghiên cứu AI phải phối hợp dữ liệu nhiều lab. Chỉ có file CSV dễ đọc chưa giải quyết được nghĩa của từng giá trị.</p>
+<p>Ví dụ mở đầu có sức thuyết phục nhất là từ “battery”: một nơi chỉ cell, nơi khác chỉ pack. Đó là mâu thuẫn <strong>phạm vi đối tượng</strong>, không phải lỗi chính tả. Việc đồng nhất nhãn mà bỏ cấp vật lý sẽ tạo một bảng sạch về cú pháp nhưng sai về khoa học. Figure 5 cung cấp cấu trúc để giải quyết khác biệt này.</p>
+<p><strong>[Phê bình]</strong> Bài nhắm vào interoperability ngữ nghĩa. Nó không xác lập rằng ontology là giải pháp duy nhất cho mọi lỗi tích hợp; schema dữ liệu tốt, metadata chuẩn hóa và validation tường minh cũng có thể giải quyết nhiều trường hợp. Giá trị bổ sung của ontology cần được xét ở khả năng dùng chung nghĩa, nối các miền, suy luận theo quan hệ và quản trị tri thức khi hệ thống mở rộng.</p>
+<h2 id="2-muc-tieu-va-cau-hoi-ma-bai-thuc-su-tra-loi">2. Mục tiêu và câu hỏi mà bài thực sự trả lời</h2>
+<p><strong>[Bài báo; Section 1 và 7, PDF 4–5, 22–23 / bài 2–3, 20–21]</strong> Bài muốn giới thiệu cộng đồng pin về ontology, giải thích nền Semantic Web/EMMO, khảo sát các hoạt động ontology liên quan và cho thấy BattINFO/BVCO có thể tổ chức một ngôn ngữ chung cho dữ liệu pin. BattINFO được định hướng chemistry-neutral, phát triển mở và hỗ trợ interoperability cùng AI workflows.</p>
+<p><strong>[Tái cấu trúc để giải thích]</strong> Có thể chuyển luận đề của paper thành ba câu hỏi để thuyết trình:</p>
+<ol>
+<li>Cần mô tả những loại đối tượng, quá trình và đại lượng nào để dữ liệu pin từ nhiều bên giữ được ý nghĩa?</li>
+<li>Có thể dùng lại nền tảng/chuẩn nào để tránh mỗi nhóm tự định nghĩa toàn bộ thế giới pin?</li>
+<li>Một cách mô tả chung sẽ hỗ trợ truy xuất, trao đổi, modelling và vòng đời ra sao; còn những khó khăn gì để được sử dụng thực tế?</li>
+</ol>
+<p><strong>[Phê bình]</strong> Paper không trả lời câu hỏi “dùng BattINFO tiết kiệm bao nhiêu phần trăm điện năng”, “tối ưu SoC hơn bao nhiêu” hoặc “tăng độ chính xác AI bao nhiêu trên một benchmark”. Khi báo cáo cần giữ động từ “hỗ trợ”, “tạo điều kiện”, “đề xuất” cho các ứng dụng chưa được đo.</p>
+<h2 id="3-methodology-tac-gia-dung-phuong-phap-gi">3. Methodology: tác giả dùng phương pháp gì?</h2>
+<p><strong>[Bài báo]</strong> Đây là <strong>review có giải thích khái niệm, tổng hợp hệ sinh thái và giới thiệu thiết kế ontology</strong>. Tác giả dẫn các chuẩn thuật ngữ, ontology nền và các sáng kiến dữ liệu; so sánh định nghĩa điện hóa; minh họa quan hệ bằng sơ đồ; bàn về ứng dụng và thách thức. Cấu trúc main paper gồm Semantic Web → applied ontology/EMMO → battery domain ontologies → ứng dụng → thách thức → tổng kết.</p>
+<p><strong>[Phê bình về phương pháp]</strong> Main paper không trình bày protocol systematic review với database search, search string, số bài qua từng bước sàng lọc hoặc risk-of-bias. Nó cũng không trình bày thí nghiệm đối chứng có tập dữ liệu huấn luyện/kiểm tra, thuật toán tối ưu, baseline và significance test. Vì vậy nên đánh giá bằng tính rõ nghĩa, nguồn định nghĩa, sự nhất quán kiến trúc và khả năng ứng dụng được lập luận; không dùng tiêu chí của một benchmark paper rồi nói tác giả đã chứng minh các hiệu quả mà họ chỉ dự kiến.</p>
+<p><strong>[Bài báo; Section 4/Table 3, PDF 10–14 / bài 8–12]</strong> Phần phương pháp thiết kế đáng chú ý nhất là <strong>đối chiếu nhiều định nghĩa uy tín trước khi chọn mô hình</strong>. Một class không chỉ có label: tối thiểu phải có lời giải thích nghĩa, thuộc tính và quan hệ. Khi các định nghĩa khác nhau, tác giả chọn theo bản chất/khả năng tổng quát hóa và giữ các cách hiểu khác ở annotation để người dùng tra cứu.</p>
+<h2 id="4-battinfo-uoc-xay-dua-tren-nhung-gi">4. BattINFO được xây dựa trên những gì?</h2>
+<table>
+<thead>
+<tr>
+<th>Nền dùng trong paper</th>
+<th>Vai trò cụ thể</th>
+<th>Bằng chứng trong main paper</th>
+<th>Giới hạn cần giữ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RDF và định danh URI/IRI</td>
+<td>Biểu diễn assertion, khái niệm và quan hệ có hướng; liên kết các nguồn</td>
+<td>Section 2, PDF 5–6 / bài 3–4</td>
+<td>IRI không tự bảo đảm dữ liệu đúng hoặc hai nhãn tương đương</td>
+</tr>
+<tr>
+<td>OWL/Description Logic</td>
+<td>Biểu diễn class, restriction và axiom để máy suy luận hệ quả</td>
+<td>Section 3, PDF 6–7 / bài 4–5; Table 1</td>
+<td>Reasoning logic khác numerical simulation và kiểm đủ dữ liệu</td>
+</tr>
+<tr>
+<td>EMMO</td>
+<td>Nền top/middle-level cho vật lý, vật liệu, quá trình, phép đo, mô hình và đại lượng</td>
+<td>Section 3.2, PDF 8–9 / bài 6–7; Figure 3</td>
+<td>Chọn nền không tự chứng minh mọi module/release tương thích</td>
+</tr>
+<tr>
+<td>Bốn EMMO perspectives trong snapshot bài</td>
+<td>Phân loại theo direct parthood, vật lý, perception/symbol và process/role</td>
+<td>PDF 8 / bài 6</td>
+<td>Perspective là góc nhìn có cấu trúc, không cho phép diễn giải tùy ý</td>
+</tr>
+<tr>
+<td>IUPAC</td>
+<td>Định nghĩa và khuyến nghị điện hóa, quantity và thuật ngữ</td>
+<td>Section 4; Tables 3–4, PDF 12, 16 / bài 10, 14</td>
+<td>Cần kiểm tra convention, source/version và scope từng định nghĩa</td>
+</tr>
+<tr>
+<td>IEC, thêm ANSI/IEEE trong tổng quan</td>
+<td>Thuật ngữ battery/cell/pack, kích thước, nomenclature, characterization</td>
+<td>PDF 10–12, 15 / bài 8–10, 13</td>
+<td>Review không xác nhận một sản phẩm cụ thể tuân thủ tiêu chuẩn</td>
+</tr>
+<tr>
+<td>Sách điện hóa nền</td>
+<td>Bổ sung định nghĩa và physical meaning khi cần</td>
+<td>Table 3; PDF 12–14 / bài 10–12</td>
+<td>Nhiều định nghĩa gần nhau vẫn có commitments khác nhau</td>
+</tr>
+<tr>
+<td>MODA/OSMO, CHADA và hệ sinh thái EMMO</td>
+<td>Dùng lại metadata/workflow modelling và characterization, giảm xây lại từ đầu</td>
+<td>Section 3.3, PDF 9–10 / bài 7–8; Table 2</td>
+<td>CHADA không được trình bày như một validator hoàn chỉnh đang chạy</td>
+</tr>
+<tr>
+<td>BVCO và GPO</td>
+<td>Mô tả input/output/process và chuỗi chế tạo–sử dụng–tái chế</td>
+<td>Section 4.2, PDF 17–19 / bài 15–17; Figures 9–10</td>
+<td>Ontology chuỗi giá trị chưa tự tính LCA, lịch sản xuất hay hiệu quả kinh tế</td>
+</tr>
+<tr>
+<td>Protégé, reasoners, Python ontology tooling, Git</td>
+<td>Biên tập, duyệt ontology, reasoning, chia sẻ và quản lý phát triển</td>
+<td>Sections 3/4.1, PDF 6, 11–12, 17</td>
+<td>Danh sách tool không thay raw logs hoặc kiểm thử của một release</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dữ liệu sử dụng:</strong> main paper dùng khái niệm, định nghĩa, ontology và ví dụ minh họa; không có một tập time series vận hành BESS làm benchmark. Figure 4 là ảnh Protégé; Figures 3/5/7/8/10 là sơ đồ biểu diễn tri thức. Table 4 là danh mục quantity; nó không phải bảng kết quả đo hiệu suất pin.</p>
+<p><strong>Version trong bài:</strong> Section 4.1.6 ghi snapshot tháng 8/2021 gồm 271 terms, 205 tách vào nhánh electrochemistry và khoảng 30 generic terms ở nhánh riêng (PDF 17 / bài 15). Planned stable release tháng 2/2022 là kế hoạch thời điểm viết. Không thay các con số lịch sử này bằng số class của một repository hiện nay rồi gọi là tái lập bài.</p>
+<h2 id="5-dien-giai-trinh-tu-xay-ontology-thanh-bay-buoc">5. Diễn giải trình tự xây ontology thành bảy bước</h2>
+<p>Đây là <strong>[Tái cấu trúc để giải thích]</strong>, tổng hợp từ Sections 2–4. Tác giả không công bố trong main paper một script bảy bước hay benchmark chạy trọn pipeline.</p>
+<h3 id="buoc-1-chot-pham-vi-va-muc-hat">Bước 1 — Chốt phạm vi và mức hạt</h3>
+<p>Tách cấp cell/interface của BattINFO khỏi cấp process/value-chain của BVCO. Trong một phạm vi cần biết đối tượng là battery, pack, cell, electrochemical cell, electrode hay vật liệu. Figure 5, PDF 13 / bài 11, minh họa mô hình cấu tạo và phân lớp.</p>
+<p><strong>Tại sao cần:</strong> một điện áp của cell và một điện áp của pack có cùng dimension nhưng không dùng cùng limit. Không chốt đối tượng trước thì bước mapping unit có thể vẫn đúng mà quyết định sau đó sai.</p>
+<h3 id="buoc-2-chon-khai-niem-nen-va-quan-he-co-nghia">Bước 2 — Chọn khái niệm nền và quan hệ có nghĩa</h3>
+<p>Dùng EMMO để tổ chức physical entity, property, process, measurement, quantity, variable, equation và model. Figure 3, PDF 9 / bài 7, giải thích mối nối giữa vật thật, phép đo và mô hình. Table 1 phân biệt class/individual/relation/restriction/annotation/axiom.</p>
+<p><strong>Tại sao cần:</strong> một cell cụ thể không phải class BatteryCell; cell có electrode không có nghĩa cell là một electrode. Các phân biệt này quyết định truy vấn và suy luận.</p>
+<h3 id="buoc-3-chon-inh-nghia-ien-hoa-co-nguon-va-giu-chemistry-neutral">Bước 3 — Chọn định nghĩa điện hóa có nguồn và giữ chemistry-neutral</h3>
+<p>Đối chiếu IUPAC, IEC và sách chuyên ngành ở Table 3. Electrode phải được mô tả đủ rộng cho composite Li-ion hoặc kim loại đơn giản; electrolyte phải thể hiện vai trò ion/electron; electrochemical cell không bị ép chỉ đúng hai electrodes. Sections 4.1.1–4.1.3, PDF 12–14 / bài 10–12.</p>
+<p><strong>Tại sao cần:</strong> nếu định nghĩa electrode luôn bắt buộc current collector/binder/additive thì một zinc foil bị loại sai. Muốn chemistry-neutral phải bắt đầu từ nature/function tổng quát, thêm subclass cho kiến trúc chuyên biệt.</p>
+<h3 id="buoc-4-mo-hinh-hoa-component-role-va-trang-thai-chuc-nang">Bước 4 — Mô hình hóa component, role và trạng thái chức năng</h3>
+<p>Figure 5 nối battery, pack, cell, electrode và ion bridge. Tên positive/negative electrode được dùng để tránh đóng đinh anode/cathode của một chế độ cho mọi quá trình. Figure 10 nối fabricated parts trong BVCO với functional parts của BattINFO theo bước cell filling/electrolyte extraction.</p>
+<p><strong>Tại sao cần:</strong> một thành phần đã chế tạo để làm electrode và một electrode đang tương tác với electrolyte khác trạng thái/vai trò; thời điểm và process context có ý nghĩa.</p>
+<h3 id="buoc-5-noi-ket-qua-voi-phep-o-he-o-va-ai-luong">Bước 5 — Nối kết quả với phép đo, hệ đo và đại lượng</h3>
+<p>Figure 7, PDF 15 / bài 13, tách measurement, result, measuring system, instrument và property. Table 4, PDF 16 / bài 14, gắn quantity với definition, quan hệ và dimension. Tên instrument ở domain-level là class; một thiết bị ở lab cần individual/application model.</p>
+<p><strong>Tại sao cần:</strong> một giá trị 3.7 V chưa nói đó là voltage giữa terminal cell, electrode potential so với reference hay một đại lượng ước lượng. Unit giúp kiểm tương thích dimension, không xác nhận đầy đủ observable.</p>
+<h3 id="buoc-6-lien-ket-voi-mo-hinh-va-cac-mien-ke-can">Bước 6 — Liên kết với mô hình và các miền kế cận</h3>
+<p>Figure 8, PDF 17 / bài 15, biểu diễn phụ thuộc quantity trong Nernst và Butler–Volmer; BVCO/GPO nối process và vòng đời. EMMO/OSMO/CHADA là hướng dùng lại tri thức thay vì chép mới mọi khái niệm.</p>
+<p><strong>Tại sao cần:</strong> máy có thể tìm tham số/đại lượng liên quan; solver có thể được cấp đúng dữ liệu nếu các mapping và assumptions được kiểm. Graph không thay solver.</p>
+<h3 id="buoc-7-cong-bo-mo-duy-tri-cung-cong-ong-va-tich-hop-cong-cu">Bước 7 — Công bố mở, duy trì cùng cộng đồng và tích hợp công cụ</h3>
+<p>Paper mô tả repository công khai, annotations, Protégé/Python tooling, semantic wiki và nhu cầu UI/conversion tools (Sections 4.1.6 và 6). Phát triển tiếp cần người dùng miền và công cụ dữ liệu tham gia; chỉ ontology file sẽ khó được dùng rộng.</p>
+<p><strong>Tại sao cần:</strong> chi phí cung cấp metadata có thể làm người dùng bỏ qua chuẩn. Adoption là một phần phương pháp phát triển tri thức, không chỉ công việc giao diện sau cùng.</p>
+<h2 id="6-ket-qua-thuc-su-cua-paper-va-muc-chap-nhan-phu-hop">6. Kết quả thực sự của paper và mức chấp nhận phù hợp</h2>
+<table>
+<thead>
+<tr>
+<th>Kết quả đọc được</th>
+<th>Đã có loại bằng chứng nào?</th>
+<th>Chưa được main paper chứng minh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nền giải thích RDF/OWL/EMMO và ontology battery</td>
+<td>Diễn giải, dẫn tài liệu và sơ đồ</td>
+<td>Không là so sánh định lượng với mọi mô hình dữ liệu khác</td>
+</tr>
+<tr>
+<td>BattINFO có bộ khái niệm/quan hệ chemistry-neutral</td>
+<td>Định nghĩa, sơ đồ cấu trúc, Table 3 và snapshot số terms</td>
+<td>Không là chứng nhận đúng vật lý cho mọi chemistry</td>
+</tr>
+<tr>
+<td>Mô hình quantity/measurement/material relation</td>
+<td>Figures 3/7/8 và Table 4</td>
+<td>Không là solver thực thi Nernst/Butler–Volmer với dữ liệu đã kiểm định</td>
+</tr>
+<tr>
+<td>Nối BattINFO và BVCO theo functional/fabricated parts</td>
+<td>Figure 10 và giải thích process</td>
+<td>Không là một digital twin nhà máy đã đồng bộ sensor và hiệu chuẩn</td>
+</tr>
+<tr>
+<td>Ba nhóm ứng dụng interoperability</td>
+<td>Ví dụ neutral authoring, concept search, common access</td>
+<td>Không có retrieval precision/recall, chi phí integration hay hiệu quả điều khiển được đo</td>
+</tr>
+<tr>
+<td>Hướng cộng đồng/tool integration</td>
+<td>Thảo luận thách thức, repository và công cụ</td>
+<td>Không có thử nghiệm adoption người dùng hoặc effort study trong paper</td>
+</tr>
+</tbody>
+</table>
+<p><strong>[Phê bình]</strong> Một cách bảo vệ công bằng là gọi đây là đóng góp <strong>kiến trúc tri thức và nền tảng cộng đồng</strong>. Điều đó có giá trị khác với một đóng góp thuật toán điều khiển. Hạn chế về benchmark là khoảng trống để nghiên cứu tiếp, không làm mất đóng góp giải thích và mô hình hóa của paper.</p>
+<h2 id="7-nhung-ung-dung-nao-co-co-che-hop-ly">7. Những ứng dụng nào có cơ chế hợp lý?</h2>
+<p><strong>[Bài báo; Section 5, PDF 19–21 / bài 17–19]</strong> Ba nhóm ứng dụng chính:</p>
+<ol>
+<li><strong>Neutral authoring:</strong> mô tả dữ liệu/phần mềm theo một mô hình chung rồi chuyển tới các hệ đích. Cơ chế nằm ở mapping giữa concept và cấu trúc dữ liệu; parser/API vẫn cần được viết hoặc sinh và kiểm tra.</li>
+<li><strong>Concept-based search:</strong> truy vấn dựa lớp và quan hệ để tìm dữ liệu không trùng keyword. Ví dụ tomography/positive-electrode cho thấy class, partonomy và vocabulary hỗ trợ mở rộng truy xuất. Các synonym theo role cần ngữ cảnh.</li>
+<li><strong>Common access:</strong> nhiều người/phần mềm dùng một cách hiểu để truy cập dữ liệu, code và dịch vụ. Provenance, scope không gian/thời gian, observable và raw/processed status là điều kiện giúp tái sử dụng có ý nghĩa.</li>
+</ol>
+<p><strong>[Bài báo]</strong> Battery passport, workflows modelling nhiều mức hạt, AI và digital twins là các hướng paper thảo luận. Bài mô tả digital twin cần properties vật thật, performance models và sensor state; một scene 3D đẹp mới minh họa hình học/trạng thái, chưa xác nhận được mô hình hành vi hay liên kết với vật thật.</p>
+<p><strong>[Phê bình]</strong> Trong một hệ thống chỉ có một nguồn đã thống nhất và vài rules tĩnh, ontology có thể tăng độ phức tạp mà chưa mang lợi ích đáng kể. Lý do dùng ontology mạnh hơn khi cần nối nhiều nguồn/miền, giữ ngữ nghĩa qua version và truy nguyên chuỗi quyết định. Ứng dụng nên bắt đầu từ câu hỏi cần trả lời thay vì số class muốn có.</p>
+<h2 id="8-iem-manh-co-the-ke-thua-truc-tiep">8. Điểm mạnh có thể kế thừa trực tiếp</h2>
+<h3 id="81-inh-nghia-truoc-nhan">8.1. Định nghĩa trước nhãn</h3>
+<p><strong>[Bài báo; Table 3, Sections 4.1.1–4.1.3]</strong> Các từ gần nhau vẫn được đối chiếu nghĩa và nguồn. <strong>[Kế thừa]</strong> Mỗi term cần definition, source, intended scope và note về biến thể; mapping phải có người chịu trách nhiệm và bằng chứng, không chỉ từ điển đồng nghĩa.</p>
+<h3 id="82-phan-biet-isa-haspart-va-role">8.2. Phân biệt isA, hasPart và role</h3>
+<p><strong>[Bài báo; Figures 5 và 10]</strong> Taxonomy, cấu tạo và chức năng được thể hiện khác nhau. <strong>[Kế thừa]</strong> Dùng typed relations ngay từ schema; ghi rõ state/process/time cho role. Truy vấn có thể kiểm “thuộc loại gì”, “là bộ phận của gì” và “đang làm vai trò gì” riêng rẽ.</p>
+<h3 id="83-chemistry-neutral-nhung-co-subclass-chuyen-biet">8.3. Chemistry-neutral nhưng có subclass chuyên biệt</h3>
+<p><strong>[Bài báo; PDF 13–14]</strong> Không ép một architecture pin phổ biến thành định nghĩa cho mọi chemistry. <strong>[Kế thừa]</strong> Giữ lớp lõi ít commitments; thêm module theo chemistry/format/measurement khi cần. Mỗi extension có phạm vi và assumptions.</p>
+<h3 id="84-quantity-va-measurement-noi-du-lieu-voi-model">8.4. Quantity và measurement nối dữ liệu với model</h3>
+<p><strong>[Bài báo; Figures 3/7/8; Table 4]</strong> Các con số được đặt trong observable, quy trình và model dependency. <strong>[Kế thừa]</strong> Tách quantity kind, numeric value, unit, reference và context; giữ liên kết source process và model parameter. Đây là nền tốt để kiểm điều kiện trước khi tái sử dụng.</p>
+<h3 id="85-reuse-va-cong-ong-la-kien-truc-cot-loi">8.5. Reuse và cộng đồng là kiến trúc cốt lõi</h3>
+<p><strong>[Bài báo; Figure 2, Table 2, Sections 3.3/6]</strong> Module dùng lại và phát triển mở giúp tránh các “đảo” ontology. <strong>[Kế thừa]</strong> Pin release/imports, ghi license/attribution, quản lý deprecation/mapping và kiểm regression khi module nền đổi. UI tạo metadata phải giảm công nhập liệu.</p>
+<h2 id="9-iem-yeuiem-gay-counterexample-va-cach-khac-phuc">9. Điểm yếu/điểm gãy: counterexample và cách khắc phục</h2>
+<p>Các dòng sau là <strong>[Phê bình]</strong>; cột giải pháp là <strong>[Đề xuất]</strong>. Đây không phải những failure đã được chạy và đo trong paper.</p>
+<table>
+<thead>
+<tr>
+<th>Điểm gãy</th>
+<th>Counterexample cụ thể</th>
+<th>Vì sao ontology trong paper chưa tự giải quyết?</th>
+<th>Cách khắc phục có thể kiểm chứng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semantics chưa đủ validation</td>
+<td>Cell được assert kiểu BatteryCell nhưng file thiếu electrode/measurement source; hệ vẫn không có mâu thuẫn logic</td>
+<td>Open-world không xem thiếu assertion là sai; tồn tại logic không yêu cầu một field xuất hiện trong file</td>
+<td>Application profile với required fields, SHACL hoặc validator tương đương; tách <code>unknown</code>/<code>invalid</code>/<code>valid</code>; negative fixtures</td>
+</tr>
+<tr>
+<td>Unit/dimension chưa đủ meaning</td>
+<td>3.7 V electrode potential so với Li/Li+ bị dùng làm terminal voltage; hai kết quả capacity đo ở nhiệt độ khác nhau bị xếp chung</td>
+<td>Cùng V hoặc Ah không có nghĩa cùng observable/điều kiện</td>
+<td>Quantity kind + reference electrode + subject scope + protocol/context; test semantic mismatch với oracle</td>
+</tr>
+<tr>
+<td>Role thay đổi theo process</td>
+<td>Electrode dương đang charge bị rule gán cathode chỉ vì label positive electrode</td>
+<td>Role anode/cathode gắn quá trình phản ứng, không phải synonym bất biến</td>
+<td>Mô hình process occurrence/state và role có thời gian hiệu lực; query role với mode và context</td>
+</tr>
+<tr>
+<td>Physics-neutral bị hiểu thành physics-universal</td>
+<td>Dùng mô tả điện giải lý tưởng để suy mức electronic leakage bằng 0 trong một vật liệu thực không lý tưởng</td>
+<td>Ontological definition mô tả loại/chức năng, không cho phép suy mọi numerical property hoặc độ lý tưởng</td>
+<td>Tách chức năng intended khỏi measured performance; property kèm uncertainty, điều kiện và applicability; kiểm với chuyên gia chemistry</td>
+</tr>
+<tr>
+<td>Cấu trúc quá đặc thù loại bỏ hệ hợp lệ</td>
+<td>Bắt mọi electrode có binder/collector thì zinc foil không vào lớp; bắt đúng hai electrodes thì cell ba-electrode bị loại</td>
+<td>Generality bị phá khi extension riêng được nâng lên core</td>
+<td>Core tối thiểu chemistry-neutral, extension rõ scope; conformance cases cho architectures ngoài Li-ion</td>
+</tr>
+<tr>
+<td>Ontology dependencies thay đổi</td>
+<td>Import hai version có namespace hoặc property semantics khác nhau; label trùng tạo cảm giác cùng nghĩa</td>
+<td>Reuse cần version policy; cùng nền EMMO không là bằng chứng tự động tương thích release</td>
+<td>Lock imports/hash/IRI, migration mapping có review, CI profile/consistency/CQ regression; không khai equivalentClass chỉ bằng label</td>
+</tr>
+<tr>
+<td>Graph phương trình thiếu computational contract</td>
+<td>Có đủ node T và Q nhưng T được truyền dạng degC, Q bị lấy nhầm điện lượng, hoặc dùng sai reference/sign convention</td>
+<td>Dependency edges không xác định đầy đủ vai trò biến, unit conversion, assumptions hay numerical algorithm</td>
+<td>Model descriptor có inputs/outputs/units/assumptions/reference/domain, checked adapter và solver tests; từ chối khi context thiếu</td>
+</tr>
+<tr>
+<td>Provenance có nhưng chưa đủ reliability</td>
+<td>Hai nguồn khác nhau cung cấp limits mâu thuẫn; nguồn cũ hết hạn vẫn được dùng</td>
+<td>“Có nguồn” không giải quyết authority, validity window và uncertainty</td>
+<td>Source authority/quality policy, version/time validity, conflict resolution hoặc abstention; trace statement-level tới source passages</td>
+</tr>
+<tr>
+<td>Kết quả retrieval không tương đương scientific comparability</td>
+<td>Search tìm được hai curve của cùng class cell, nhưng một đo post-mortem, một operando</td>
+<td>Class match không xác nhận điều kiện/thí nghiệm tương thích</td>
+<td>Context-aware query; kết quả ba trạng thái compatible/incompatible/insufficient evidence; benchmark đánh giá cả false acceptance</td>
+</tr>
+<tr>
+<td>Chưa tách lợi ích ontology khỏi engineering tốt</td>
+<td>KG thắng một script không đổi mA→A, nhưng JSON chuẩn hóa có bảng unit/rules giống hệt cũng thắng như vậy</td>
+<td>Baseline yếu làm hiệu quả do chuẩn hóa bị gán cho representation ontology</td>
+<td>So ba baseline: raw rules, schema/JSON/SQL chuẩn hóa và ontology; cùng data/rules/solver/limits/budget; báo effort/maintenance bên cạnh accuracy</td>
+</tr>
+<tr>
+<td>Chi phí adoption có thể vượt lợi ích</td>
+<td>Lab phải nhập nhiều metadata nên dùng free-text hoặc bỏ source fields</td>
+<td>Vocabulary phong phú chưa làm thao tác dễ hơn</td>
+<td>UI theo workflow, templates, auto-capture từ thiết bị; đo thời gian nhập, tỷ lệ thiếu/sai và khả năng sửa đúng</td>
+</tr>
+</tbody>
+</table>
+<h3 id="luu-y-rieng-anodecathode-trong-nguon">Lưu ý riêng: anode/cathode trong nguồn</h3>
+<p><strong>[Bài báo có lỗi diễn đạt; PDF 13 / bài 11]</strong> Một câu ghép oxidation với cathode và reduction với anode bị đảo. Phần sau cùng trang mô tả positive electrode là cathode khi discharge và anode khi charge. <strong>[Đối chiếu nguồn sơ cấp]</strong> Theo IUPAC, anode gắn oxy hóa và cathode gắn khử (<a href="https://goldbook.iupac.org/terms/view/A00370">anode</a>, <a href="https://goldbook.iupac.org/terms/view/C00905">cathode</a>). Khi báo cáo không sao chép lỗi này. Sự tồn tại của lỗi câu chữ cũng chưa chứng minh một release ontology cụ thể chứa axiom sai; muốn kết luận phải kiểm TTL/OWL của release đó.</p>
+<h3 id="luu-y-rieng-owl-restrictions-va-quan-he-bo-phan">Lưu ý riêng: OWL restrictions và quan hệ bộ phận</h3>
+<p><strong>[Phê bình kỹ thuật; ví dụ ở PDF 6 / bài 4]</strong> Suy luận từ parts của parts cần biết property có bắc cầu hay một chain tương ứng. Trong OWL 2 DL, cardinality restrictions còn bị giới hạn bởi tính simple của property; không nên chép ví dụ giản lược thành property bắc cầu rồi dùng cardinality trên chính property ấy mà bỏ kiểm profile. <strong>[Đề xuất]</strong> Tách direct parthood dùng đếm và parthood rộng dùng truy vết; kiểm reasoner/profile theo release. Căn cứ: <a href="https://www.w3.org/TR/owl2-syntax/#Global_Restrictions_on_Axioms_in_OWL_2_DL">W3C OWL 2 Structural Specification, Section 11</a>.</p>
+<h2 id="10-tiem-nang-tai-cau-truc-giu-core-bo-sung-cac-lop-con-thieu">10. Tiềm năng tái cấu trúc: giữ core, bổ sung các lớp còn thiếu</h2>
+<p>Tất cả mục trong phần này là <strong>[Đề xuất]</strong>, không khẳng định main paper đã triển khai.</p>
+<h3 id="101-to-chuc-theo-cau-hoi-va-contract-thay-vi-mot-graph-lon-kho-kiem">10.1. Tổ chức theo câu hỏi và contract thay vì một graph lớn khó kiểm</h3>
+<p>Giữ vocabulary vật lý/điện hóa của BattINFO làm core. Tách tối thiểu năm module: object/partonomy; measurement/workflow; quantity/unit/reference; assertion/evidence/context; model/decision contract. Module value-chain/time-state liên kết chế tạo, sử dụng và recycling. Mỗi module có competency questions, fixtures, import lock và tiêu chí acceptance riêng.</p>
+<p>Điểm mới cần đo là <strong>một phát biểu có đủ điều kiện để được dùng cho tác vụ cụ thể hay không</strong>. Cùng một measurement có thể hợp lệ để vẽ curve nhưng chưa đủ để kết luận rated capacity, SoH, pack limit hay control authority. Validity phải được xét theo intended use.</p>
+<h3 id="102-bien-mot-so-o-thanh-assertion-co-scope-va-evidence">10.2. Biến “một số đo” thành assertion có scope và evidence</h3>
+<p>Mẫu assertion tối thiểu đề nghị gồm subject identity/scope; quantity kind; raw value/unit; canonical value/unit và phép đổi; measurement/protocol; context/time; source/version/locator; uncertainty; status và lý do unresolved. Không ghi đè raw data sau mapping. Khi có nhiều nguồn thì giữ các statement riêng và provenance riêng để không biến nguồn mâu thuẫn thành một giá trị duy nhất.</p>
+<p><strong>Counterexample dùng để kiểm:</strong> một q tích lũy trong nhánh sạc có unit Ah nhưng không phải dung lượng đầy đủ; một T có unit degC nhưng chưa biết sensor nằm cell hay chamber. Hệ nên trả thiếu bằng chứng ở tác vụ đòi cell temperature hoặc capacity, thay vì suy đúng chỉ từ unit.</p>
+<h3 id="103-noi-battinfo-voi-ontology-workflow-thu-nghiem">10.3. Nối BattINFO với ontology workflow thử nghiệm</h3>
+<p>BattINFO trả lời “đối tượng/đại lượng này là gì”; ontology testing như BTO/CHAMEO có thể bổ sung “đã đo bằng quy trình nào, thiết bị nào, calibration/preparation nào và output nào”. Phải lập mapping theo definition và version, không chỉ chép label. Các giai đoạn measurement và process context cung cấp điều kiện tái sử dụng.</p>
+<p><strong>Giá trị cần chứng minh:</strong> phát hiện một phép thử thiếu calibration evidence hoặc dữ liệu khác context trước khi dùng làm parameter/limit. Không khẳng định file ontology tự xác nhận calibration vật lý đã được thực hiện.</p>
+<h3 id="104-noi-mo-hinh-so-qua-adapter-co-kiem-inh">10.4. Nối mô hình số qua adapter có kiểm định</h3>
+<p>Figure 8 cung cấp cảm hứng cho dependency discovery. Phát triển tiếp cần descriptor cho numerical model với input/output, unit, reference/sign convention, applicability và uncertainty. Adapter mapping từ measurements sang model variables phải kiểm điều kiện; optimizer nhận dữ liệu đã đủ contract. Nếu thiếu, trả unresolved hoặc fallback có khai báo.</p>
+<p>Đối với phương trình trong bài: T của Nernst/Butler–Volmer là nhiệt độ nhiệt động; Q trong Nernst là reaction quotient, không phải điện lượng q. Cần giữ cả role và physical meaning bên cạnh ký hiệu biến để tránh ánh xạ sai.</p>
+<h3 id="105-thiet-ke-anh-gia-cong-bang-truoc-khi-tuyen-bo-loi-ich">10.5. Thiết kế đánh giá công bằng trước khi tuyên bố lợi ích</h3>
+<p>Một benchmark hợp lý gồm dữ liệu sạch; khác nhãn/đơn vị; scope cell/pack; reference mismatch; protocol/context mismatch; thiếu nguồn; nguồn mâu thuẫn và thay version. Có oracle được viết độc lập với pipeline. Baseline mạnh dùng JSON/SQL có cùng bảng mapping, rules, conversions và policies như KG. Cùng optimizer cho mọi nhánh nếu đo vận hành.</p>
+<p>Đo riêng: correctness của mapping/query/validation, false acceptance/abstention, provenance traceability; chi phí tạo/bảo trì mapping khi thêm nguồn; rồi mới đến chỉ số vật lý/kinh tế trong simulator có khai báo mô hình. Nếu hệ chuẩn hóa và KG cho cùng quyết định trên dữ liệu sạch, đó là tính công bằng cần có; lợi ích ontology có thể xuất hiện ở reuse, compositional queries, diagnostics và effort khi mở rộng.</p>
+<h2 id="11-muoi-luan-iem-manh-e-ua-vao-thuyet-trinh">11. Mười luận điểm mạnh để đưa vào thuyết trình</h2>
+<table>
+<thead>
+<tr>
+<th>Luận điểm</th>
+<th>Nhãn và bằng chứng</th>
+<th>Câu nói thuyết trình có thể dùng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Vấn đề chính là mất nghĩa khi dữ liệu đi qua ranh giới lab/phần mềm/cấp vật lý</td>
+<td><strong>[Bài báo]</strong> Section 1; PDF 4–5; Figure 5 PDF 13</td>
+<td>“Một từ battery có thể là cell hoặc pack. Nếu không giữ phạm vi, đổi file đúng định dạng vẫn có thể dùng dữ liệu sai.”</td>
+</tr>
+<tr>
+<td>2. Đóng góp của Clark là kiến trúc ngôn ngữ và tri thức chung</td>
+<td><strong>[Bài báo]</strong> Abstract, Sections 1/7</td>
+<td>“Đây là review xây nền interoperability; hiệu quả tối ưu vận hành là bước cần chứng minh sau.”</td>
+</tr>
+<tr>
+<td>3. Chemistry-neutral được thực hiện bằng chọn bản chất chung rồi mở rộng lớp chuyên biệt</td>
+<td><strong>[Bài báo]</strong> Section 4.1.1; Table 3; PDF 12–13</td>
+<td>“Nếu lấy điện cực composite Li-ion làm định nghĩa chung, zinc foil sẽ bị loại sai. BattINFO tránh lỗi đó bằng core tổng quát.”</td>
+</tr>
+<tr>
+<td>4. isA, hasPart và role trả lời ba câu hỏi khác nhau</td>
+<td><strong>[Bài báo]</strong> Figures 5/10; PDF 13/18</td>
+<td>“Cell là một loại battery; electrode là bộ phận; anode/cathode là vai trò gắn với quá trình.”</td>
+</tr>
+<tr>
+<td>5. EMMO nối ba thế giới vốn tách rời</td>
+<td><strong>[Bài báo]</strong> Figure 3; PDF 9</td>
+<td>“Vật thật có thuộc tính, phép đo tạo dữ liệu, mô hình chứa biến và phương trình. Ontology cung cấp cầu nối ý nghĩa giữa chúng.”</td>
+</tr>
+<tr>
+<td>6. Unit đúng vẫn có thể dùng dữ liệu sai</td>
+<td><strong>[Phê bình dựa mô hình paper]</strong> Table 4 và Figure 7; PDF 15–16</td>
+<td>“Các đại lượng cùng đơn vị V không tự là cùng observable; cần reference, đối tượng và điều kiện đo.”</td>
+</tr>
+<tr>
+<td>7. Graph phương trình giúp tìm phụ thuộc, chưa thay numerical solver</td>
+<td><strong>[Bài báo + phê bình]</strong> Figure 8 và Eq1–3; PDF 16–17</td>
+<td>“Biết Nernst và Butler–Volmer nối qua đại lượng nào chưa đủ để tính; còn cần unit, tham số, giả thiết và quy ước dấu.”</td>
+</tr>
+<tr>
+<td>8. Một vật có thể đổi trạng thái chức năng theo vòng đời</td>
+<td><strong>[Bài báo]</strong> Figure 10 và Section 4.2; PDF 18–19</td>
+<td>“Fabricated electrode chỉ trở thành functional electrode trong context phù hợp; passport và twin cần giữ thời điểm và quá trình.”</td>
+</tr>
+<tr>
+<td>9. Ontology cần validation, provenance và governance để được dùng an toàn cho tác vụ</td>
+<td><strong>[Phê bình/đề xuất]</strong> Sections 3/6; Figures 7/10</td>
+<td>“Thiếu metadata không tự thành sai trong OWL. Tôi đề xuất lớp kiểm hồ sơ và evidence theo intended use.”</td>
+</tr>
+<tr>
+<td>10. Cần đối chứng với engineering chuẩn hóa tốt</td>
+<td><strong>[Đề xuất đánh giá]</strong> Phát triển từ các ứng dụng Section 5</td>
+<td>“Tôi sẽ so với rule-base đã có cùng mapping và context, để không gán lợi ích của viết đúng quy tắc cho riêng ontology.”</td>
+</tr>
+</tbody>
+</table>
+<h2 id="12-goi-y-mach-slide-chi-ke-ve-paper">12. Gợi ý mạch slide chỉ kể về paper</h2>
+<p>Nếu dành khoảng 7–8 phút cho Clark trong báo cáo hai bài, có thể dùng năm slide. Slide 1 đặt vấn đề và mục tiêu bằng ví dụ battery cell/pack. Slide 2 giải thích methodology và stack RDF/OWL–EMMO–domain/application bằng Figure 2 hoặc 3. Slide 3 phân tích mô hình vật lý với Figure 5 và ví dụ chemistry-neutral. Slide 4 nối measurement/quantity/model bằng Figure 7; Figure 8 và Table 4 làm backup. Slide 5 nêu kết quả thật, ứng dụng, hai điểm gãy và hướng tái cấu trúc có benchmark công bằng. Figure 10 hỗ trợ phần temporal/context hoặc backup.</p>
+<p>Sáu ảnh gốc chọn sẵn trong <code>talk_assets/</code>: Figures 3, 5, 7, 8, 10 và Table 4. Caption gốc/locator/hash có trong <code>source_assets.json</code>; Eq1–3 có trong <code>equations/manifest.json</code>. Không cần trình chiếu mọi hình để chứng minh đã đọc toàn văn; phần phân tích sâu và backup chứa đủ 10 hình/4 bảng để trả lời.</p></main></body></html>

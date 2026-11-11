@@ -1,0 +1,198 @@
+{
+  "page_num": 2,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58695983886719,
+        53.85289001464844,
+        288.6737976074219,
+        158.87750244140625
+      ],
+      "text": "test application, BTO allows to specify which hardware can be used\nfor a particular battery separator test. In addition, it allows to check\nwhether the user can measure with their test hardware and the given\nvoltage specifications a certain battery sample (e.g. separator layers\nwith different thicknesses), given the maximum voltage of the test\nand the required accuracy. As a specific example, BTO can help de-\nsign a high-voltage separator test experiment, combining the separator\nrequirements (e.g. thicker separators require a higher maximum test\nvoltage), the hardware requirements (e.g. via the voltage specifications\nof the tester), and the required accuracy from the measurement process.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.586944580078125,
+        159.68089294433594,
+        288.6780700683594,
+        369.84521484375
+      ],
+      "text": "BTO lies at the application level of the ecosystem for materials\nscience and engineering (MSE) of the Elementary Multiperspective\nMaterial Ontology (EMMO). EMMO is a multidisciplinary ontology that\nencompasses fundamental concepts and relations, in order to model\nchemistry, materials, products, and related processes. BTO is closely\naligned with EMMO itself and with the Characterization Methodol-\nogy Ontology (CHAMEO) (Del Nostro et al., 2022; Del Nostro et al.,\n2022), the latter being a domain-level ontology, based on EMMO (De\nBaas et al., 2023), providing concepts for characterization methods\nand experiments. As an application ontology belonging to the domain\naddressed by CHAMEO (characterization of materials), BTO thus sig-\nnificantly draws from CHAMEO’s, and in turn, EMMO’s classes and\nproperties. This will be apparent when the ontology is described in\nSection 5. BTO is also connected and aligned with other relevant\ndomain-level ontologies from EMMO’s ecosystem, including the Battery\nDomain Ontology (BDO), and the Electrochemistry Domain Ontology\n(EDO). As it stands, BTO places itself as one of the many applica-\ntion ontologies within EMMO’s ecosystems, which include the MAEO\nontology (Del Nostro et al., 2023; Goldbeck and Toti, 2021), among\nothers.\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58695983886719,
+        371.1339111328125,
+        288.6802673339844,
+        528.9714965820312
+      ],
+      "text": "This work details the development of BTO, its structure and compo-\nnents, and its potential applications, underlining its significant contri-\nbutions to the battery testing area, and is made up of the following\nsections: Section 2 discusses related work. Section 3 provides the\nevidence for the ontology’s scope presenting a list of competency\nquestions. Section 4 lists the ontologies with which BTO is aligned,\namong which lies EMMO and related domain ontologies. Section 5\ndescribes the ontology thoroughly, with its classes and properties, and\nunderlines how BTO complies with the FAIR principles of ontologies,\nfour characteristics that an ontology must possess: Findable, Accessible,\nInteroperable and Reusable. Section 6 reports a battery testing applica-\ntion scenario and the corresponding implementation of the ontology,\nwith its instances defined and stored in a triplestore, against which a\nnumber of queries are performed and discussed. Finally, in Section 8\nconclusions are drawn.\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        541.3549194335938,
+        99.90477752685547,
+        551.3175048828125
+      ],
+      "text": "2. Related work\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58699035644531,
+        563.19189453125,
+        288.6766052246094,
+        699.9044799804688
+      ],
+      "text": "The integration of ontological frameworks within battery research\nand management systems is increasingly recognized as pivotal for\nadvancing battery technologies and optimizing battery production pro-\ncesses. This recognition is highlighted across several studies, which\ncontribute diverse perspectives on the implementation and potential\nof battery ontologies. In the following paragraphs, the main related\nworks that specifically pertain to the development and application of\nontologies in battery testing and management systems are discussed. A\nmore thorough discussion of the contribution and effectiveness of the\npresent work within the context of materials science and engineering\ncan be found in Section 7. For additional details and a broader context\non battery ontologies, readers are referred to the comprehensive review\nin Clark et al. (2022b).\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58697509765625,
+        700.7079467773438,
+        288.6786193847656,
+        742.3574829101562
+      ],
+      "text": "The above mentioned review outlines the significant challenges\nand opportunities within the realm of battery research and ontology\ndevelopment. According to the findings of the review’s authors, the\nmodern landscape of battery development is marked by an intersection\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60382080078125,
+        53.85289001464844,
+        557.6927490234375,
+        189.6304931640625
+      ],
+      "text": "of traditional scientific domains with cutting-edge fields such as artifi-\ncial intelligence. However, a major impediment to this advancement is\nthe absence of standardized data and vocabulary, which are crucial for\ninteroperability and the effective integration of artificial intelligence\ntechnologies in battery development. The authors emphasize that a\nwell-structured and expansive battery ontology is not only fundamental\nfor supporting digital transformation and standardization initiatives,\nsuch as the battery passport (Clark et al., 2022b), but also vital for\naccelerating knowledge transfer in a format that is accessible to both\nhumans and machines. This review aptly summarizes the current state\nof ontology development, underlining the pressing need for compre-\nhensive ontological frameworks in the battery sector and highlighting\nongoing efforts to address these needs.\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        190.1998748779297,
+        557.6942138671875,
+        242.10150146484375
+      ],
+      "text": "Wessel et al. introduce an ontology-based traceability system for\ndata acquisition across the battery cell manufacturing process. By\nestablishing interoperable data acquisition, their methodology aids in\nreducing costs and environmental impacts by improving transparency\nand efficiency in manufacturing (Wessel et al., 2021).\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60382080078125,
+        242.67088317871094,
+        557.6948852539062,
+        399.4184875488281
+      ],
+      "text": "Clark et al. (2022a) introduce the Battery Interface Ontology (Bat-\ntINFO), which is meant to address the fragmented battery data land-\nscape by enabling interoperability and semantic knowledge represen-\ntation. This open-source ontology, developed under the EU H2020\nproject BIG-MAP, has the purpose of enabling standardized data ex-\nchange among more than thirty European research institutes and com-\npanies. By providing a common vocabulary and the ability to construct\nqueryable data graphs, BattINFO should enhance collaborative research\nand accelerate battery development. BattINFO integrates a range of\nrelevant domain ontologies and terminologies, including the Battery\nDomain Ontology, featuring a taxonomical description of different\ntypes of batteries and related domain concepts based on IEC Termi-\nnology,1 the Electrochemistry and the Chemical Substances Domain\nOntologies.2 It supports the creation of linked data and compliance with\nFAIR data guidelines.3\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.6038818359375,
+        399.9879150390625,
+        557.6951293945312,
+        514.7965087890625
+      ],
+      "text": "In a similar vein, Wessel et al. (2023) discuss a traceability system\ntailored for lithium-ion battery (LiB) cell production. This system is part\nof a quality management strategy designed to optimize the interdepen-\ndencies of manufacturing processes and improve inline quality controls.\nBy enabling detailed tracking and analysis at the electrode-sheet level,\nthe system improves quality and efficiency, helping to reduce costs\nand environmental impact in LiB manufacturing. In a recent work\nby Moradpour et al. (2023b), an interoperable hierarchical data format\nfor battery testing is introduced, which enhances scalability and access.\nThe data format encompasses raw electrical data, calibration data,\nmetadata, and processed data, ensuring reproducibility.\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.6039733886719,
+        515.3659057617188,
+        557.6934814453125,
+        577.75146484375
+      ],
+      "text": "Building on the theme of unification, Mutz et al. present an on-\ntology tailored for lithium-ion battery production, emphasizing the\nsystematic linkage of material attributes and production stages. This\nontology not only fosters the structured storage and retrieval of data\nbut also enhances predictive analytics capabilities within the battery\nmanufacturing workflow (Mutz et al., 2023a).\n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        578.3218994140625,
+        557.6919555664062,
+        651.1915283203125
+      ],
+      "text": "In the context of battery management systems, Hamouni et al. detail\nan ontology-based model for estimating the State of Charge (SoC) in\nlithium-ion battery packs used in electric vehicles. This model leverages\nvarious computational methods and real-world data simulations to\nenhance SoC estimation accuracy, illustrating the practical applications\nof ontologies in enhancing battery management practices (Hamouni\net al., 2023).\n",
+      "block_no": 12,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        651.7619018554688,
+        557.6887817382812,
+        693.1785278320312
+      ],
+      "text": "Yu et al. explore the application of ontologies in automating dis-\nassembly tasks for end-of-life automotive traction batteries. By inte-\ngrating ontology with artificial intelligence technologies, the study pro-\nposes efficient methodologies for planning the disassembly of diverse\n",
+      "block_no": 13,
+      "type": 0
+    },
+    {
+      "bbox": [
+        314.260986328125,
+        713.0059814453125,
+        488.394287109375,
+        741.6780395507812
+      ],
+      "text": "1 https://electropedia.org/\n2 https://github.com/BIG-MAP/BattINFO\n3 https://big-map.github.io/BattINFO/getstarted.html\n",
+      "block_no": 14,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 15,
+      "type": 0
+    },
+    {
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "text": "2 \n",
+      "block_no": 16,
+      "type": 0
+    }
+  ]
+}

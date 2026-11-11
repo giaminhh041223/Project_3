@@ -1,0 +1,17 @@
+PREFIX p: <urn:project3:oxford-pilot:>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?recordId ?subject ?subjectKind ?identityStatus ?field ?rawValue ?rawUnit
+       ?origin ?status ?kind ?unitClass ?source ?sourceHash ?sourceLocator
+WHERE {
+  ?record a p:Record ; dcterms:identifier ?recordId ; p:subjectScope ?subject .
+  ?subject p:subjectKind ?subjectKind ; p:identityStatus ?identityStatus .
+  { ?record p:assertion ?assertion } UNION { ?subject p:assertion ?assertion }
+  ?assertion p:field ?field ; p:rawValue ?rawValue ; p:rawUnit ?rawUnit ;
+             p:origin ?origin ; p:status ?status ; p:sourceLocator ?sourceLocator ;
+             prov:wasDerivedFrom ?source .
+  ?source p:sha256 ?sourceHash .
+  OPTIONAL { ?assertion p:quantityKind ?kind }
+  OPTIONAL { ?assertion p:unitClass ?unitClass }
+}
+ORDER BY ?field

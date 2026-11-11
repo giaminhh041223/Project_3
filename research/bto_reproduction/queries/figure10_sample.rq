@@ -1,0 +1,17 @@
+# Transcribed from Fig. 10, p. 12. Deliberately keep the broad original query.
+# There is NO BatterySample type filter; it can also return hardware properties.
+PREFIX bto: <http://w3id.org/emmo-bto/bto#>
+PREFIX emmo: <https://w3id.org/emmo#>
+SELECT DISTINCT ?sampleProperty ?p ?value ?unitName
+WHERE {
+  ?sample ?sp ?sampleProperty .
+  FILTER (?sp = emmo:hasProperty || ?sp = bto:btoObjectProperty) .
+  ?sampleProperty ?p ?value .
+  FILTER (?p = emmo:hasStringValue || ?p = emmo:hasNumericalValue) .
+  OPTIONAL {
+    ?sampleProperty ?u ?unit .
+    ?unit a emmo:LengthUnit .
+    ?unit emmo:hasStringValue ?unitName .
+  }
+}
+ORDER BY ASC(?sampleProperty)

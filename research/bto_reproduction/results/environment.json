@@ -1,0 +1,16 @@
+{
+  "executed_at_utc": "2026-10-07T03:58:50.373961+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "repo_commit": "c4bcc82580861e18d08a6e3bebe893caf4c8c314",
+  "upstream_checkout_clean": true,
+  "packages": {
+    "rdflib": "7.6.0",
+    "owlrl": "7.6.2",
+    "pyshacl": "0.40.1"
+  },
+  "network_import_loading": false,
+  "full_import_closure_verified": false,
+  "inference_limit": "Only RDFS on selected local graphs; not Stardog SL, OWL RL or OWL DL.",
+  "comparison_limit": "Screenshot row counts only; binding/type equivalence and OWL consistency not certified."
+}

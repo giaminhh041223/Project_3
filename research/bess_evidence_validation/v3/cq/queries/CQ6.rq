@@ -1,0 +1,2 @@
+PREFIX bev: <urn:bev:v3:>
+SELECT ?evidence ?tier WHERE { ?evidence bev:evidenceTier ?tier } LIMIT 10

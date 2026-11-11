@@ -1,0 +1,805 @@
+@prefix bto: <http://w3id.org/emmo-bto/bto#> .
+@prefix chameo: <https://w3id.org/emmo/domain/characterisation-methodology/chameo#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix domain-battery: <https://w3id.org/emmo/domain/battery/battery#> .
+@prefix domain-electrochemistry: <https://w3id.org/emmo/domain/electrochemistry/electrochemistry#> .
+@prefix emmo: <https://w3id.org/emmo#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/ontology/bibo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bto:AlligatorClamps a owl:Class ;
+    rdfs:label "AlligatorClamps"@en ;
+    rdfs:comment "A specific type of battery connector."@en ;
+    rdfs:subClassOf bto:BatteryConnector ;
+    skos:prefLabel "AlligatorClamps"@en .
+
+bto:BatteryCharacterizationMethod a owl:Class ;
+    rdfs:label "BatteryCharacterizationMethod"@en ;
+    rdfs:comment "The description of the overall characterization method for a battery. It is usually made up of different steps, or tasks (e.g. battery measurement process, battery sample preparation)."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty emmo:hasTask ;
+            owl:someValuesFrom bto:BatterySamplePreparation ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:hasTask ;
+            owl:someValuesFrom bto:BatteryMeasurementProcess ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:hasTask ;
+            owl:someValuesFrom bto:CalibrationForBatteryCharacterization ],
+        bto:BatteryTestingOntology,
+        chameo:CharacterisationTechnique ;
+    skos:altLabel "BatteryCharacterisationMethod"@en,
+        "BatteryCharacterisationTechnique"@en,
+        "BatteryCharacterizationTechnique"@en ;
+    skos:prefLabel "BatteryCharacterizationMethod"@en .
+
+bto:BatteryProductionDate a owl:Class ;
+    rdfs:label "BatteryProductionDate"@en ;
+    rdfs:comment "The date reported as the one in which the battery sample has been produced. It is a property of the sample."@en ;
+    rdfs:subClassOf bto:BatterySampleProperty ;
+    skos:prefLabel "BatteryProductionDate"@en .
+
+bto:Fixture a owl:Class ;
+    rdfs:label "Fixture"@en ;
+    rdfs:comment "A type of holding device for a battery sample. It may consist of a battery connector and a cable."@en ;
+    rdfs:seeAlso domain-electrochemistry:OutputCable ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty emmo:hasProperPart ;
+            owl:someValuesFrom bto:BatteryConnector ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:hasProperPart ;
+            owl:someValuesFrom bto:Cable ],
+        bto:BatteryHolder ;
+    skos:prefLabel "Fixture"@en .
+
+bto:HipotCable a owl:Class ;
+    rdfs:label "HipotCable"@en ;
+    rdfs:comment "A specific type of cable."@en ;
+    rdfs:subClassOf bto:Cable ;
+    skos:prefLabel "HipotCable"@en .
+
+bto:hasBatteryManufacturer a owl:ObjectProperty ;
+    rdfs:label "hasBatteryManufacturer"@en ;
+    rdfs:comment "A specific object property that connects either battery sample with its manufacturer."@en ;
+    rdfs:range bto:BatteryManufacturer ;
+    rdfs:subPropertyOf bto:hasBatterySampleProperty ;
+    skos:altlabel "hasBatteryManufacturer"@en ;
+    skos:preflabel "hasBatteryManufacturer"@en .
+
+bto:hasCellForm a owl:ObjectProperty ;
+    rdfs:label "hasCellForm"@en ;
+    rdfs:comment "A specific object property that connects a battery sample with its cell form."@en ;
+    rdfs:range domain-electrochemistry:FormFactor ;
+    rdfs:subPropertyOf bto:hasBatterySampleProperty ;
+    skos:preflabel "hasCellForm"@en .
+
+bto:hasChemistryType a owl:ObjectProperty ;
+    rdfs:label "hasChemistryType"@en ;
+    rdfs:comment "A specific object property that connects a battery sample with its chemistry type."@en ;
+    rdfs:range bto:BatteryChemistryType ;
+    rdfs:subPropertyOf bto:hasBatterySampleProperty ;
+    skos:preflabel "hasChemistryType"@en .
+
+bto:hasCurrentSpecification a owl:ObjectProperty ;
+    rdfs:label "hasCurrentSpecification"@en ;
+    rdfs:comment "A specific object property that connects a battery characterization hardware with its current specification."@en ;
+    rdfs:range bto:CurrentSpecification ;
+    rdfs:subPropertyOf bto:hasBatteryCharacterizationHardwareSpecification ;
+    skos:preflabel "hasCurrentSpecification"@en .
+
+bto:hasElectrolyteType a owl:ObjectProperty ;
+    rdfs:label "hasElectrolyteType"@en ;
+    rdfs:comment "A specific object property that connects a battery sample with its electrolyte type."@en ;
+    rdfs:range bto:BatteryElectrolyteType ;
+    rdfs:subPropertyOf bto:hasBatterySampleProperty ;
+    skos:preflabel "hasElectrolyteType"@en .
+
+bto:hasHardwareManufacturer a owl:ObjectProperty ;
+    rdfs:label "hasHardwareManufacturer"@en ;
+    rdfs:comment "A specific object property that connects a battery characterization hardware with its manufacturer."@en ;
+    rdfs:range bto:HardwareManufacturer ;
+    rdfs:subPropertyOf bto:hasBatteryCharacterizationHardwareSpecification ;
+    skos:altlabel "hasHardwareManufacturer"@en ;
+    skos:preflabel "hasHardwareManufacturer"@en .
+
+bto:hasHardwareModel a owl:ObjectProperty ;
+    rdfs:label "hasHardwareModel"@en ;
+    rdfs:comment "A specific object property that connects a battery characterization hardware with its hardware model."@en ;
+    rdfs:range bto:HardwareModel ;
+    rdfs:subPropertyOf bto:hasBatteryCharacterizationHardwareSpecification ;
+    skos:preflabel "hasHardwareModel"@en .
+
+bto:hasHardwareType a owl:ObjectProperty ;
+    rdfs:label "hasHardwareType"@en ;
+    rdfs:comment "A specific object property that connects a battery characterization hardware with its hardware type."@en ;
+    rdfs:range bto:HardwareType ;
+    rdfs:subPropertyOf bto:hasBatteryCharacterizationHardwareSpecification ;
+    skos:preflabel "hasHardwareType"@en .
+
+bto:hasPartNumber a owl:ObjectProperty ;
+    rdfs:label "hasPartNumber"@en ;
+    rdfs:comment "A specific object property that connects a battery sample with its part number."@en ;
+    rdfs:range bto:BatteryPartNumber ;
+    rdfs:subPropertyOf bto:hasBatterySampleProperty ;
+    skos:preflabel "hasPartNumber"@en .
+
+bto:hasProductionDate a owl:DatatypeProperty ;
+    rdfs:label "hasProductionDate"@en ;
+    rdfs:comment "A specific datatype property that specifies a production date for a battery sample."@en ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf bto:btoDatatypeProperty ;
+    skos:preflabel "hasProductionDate" .
+
+bto:hasVoltageSpecification a owl:ObjectProperty ;
+    rdfs:label "hasVoltageSpecification"@en ;
+    rdfs:comment "A specific object property that connects a battery characterization hardware with its voltage specification."@en ;
+    rdfs:range bto:VoltageSpecification ;
+    rdfs:subPropertyOf bto:hasBatteryCharacterizationHardwareSpecification ;
+    skos:preflabel "hasVoltageSpecification"@en .
+
+emmo:Height a owl:Class ;
+    owl:equivalentClass emmo:EMMO_08bcf1d6_e719_46c8_bb21_24bc9bf34dba .
+
+emmo:Length a owl:Class ;
+    owl:equivalentClass emmo:EMMO_cd2cd0de_e0cc_4ef1_b27e_2e88db027bac .
+
+emmo:LengthUnit a owl:Class ;
+    owl:equivalentClass emmo:EMMO_b3600e73_3e05_479d_9714_c041c3acf5cc .
+
+emmo:Width a owl:Class ;
+    owl:equivalentClass emmo:EMMO_e4de48b1_dabb_4490_ac2b_040f926c64f0 .
+
+emmo:hasBeginTask a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_4ab7fb52_cec3_4c00_90c0_5648f01e3296 .
+
+emmo:hasDataValue a owl:DatatypeProperty ;
+    owl:equivalentProperty emmo:EMMO_b6292331_94af_4f00_976b_ea55960c2f1c .
+
+emmo:hasEndTask a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_92227f7f_22e9_4b19_a011_920eac3c7b75 .
+
+emmo:hasMeasurementUnit a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569 .
+
+emmo:hasNext a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_499e24a5_5072_4c83_8625_fe3f96ae4a8d .
+
+emmo:hasNumericalValue a owl:DatatypeProperty ;
+    owl:equivalentProperty emmo:EMMO_faf79f53_749d_40b2_807c_d34244c192f4 .
+
+emmo:hasStringValue a owl:DatatypeProperty ;
+    owl:equivalentProperty emmo:EMMO_02face50_43a1_40ce_a909_dfe54d5e186b .
+
+emmo:hasUriValue a owl:DatatypeProperty ;
+    owl:equivalentProperty emmo:EMMO_b35e92d7_7fa0_4661_aa5a_5cea7c8e6925 .
+
+domain-electrochemistry:Anode a owl:Class ;
+    rdfs:seeAlso domain-electrochemistry:electrochemistry_b6319c74_d2ce_48c0_a75a_63156776b302 ;
+    rdfs:subClassOf bto:BatteryComponent .
+
+domain-electrochemistry:Cathode a owl:Class ;
+    rdfs:seeAlso domain-electrochemistry:electrochemistry_35c650ab_3b23_4938_b312_1b0dede2e6d5 ;
+    rdfs:subClassOf bto:BatteryComponent .
+
+<urn:bev:v2:tbox:bto-subset> a owl:Ontology ;
+    rdfs:label "BEV-BESS v2 BTO profile subset" ;
+    dcterms:description "BTO namespace + external definitions in the BTO file + blank-node closure; not a full import closure." ;
+    owl:imports <https://w3id.org/emmo/1.0.2/reference/symbolic>,
+        <https://w3id.org/emmo/domain/battery/0.18.6/dependencies>,
+        <https://w3id.org/emmo/domain/battery/battery>,
+        <https://w3id.org/emmo/domain/battery/reference/battery-quantities>,
+        <https://w3id.org/emmo/domain/characterisation-methodology/chameo>,
+        <https://w3id.org/emmo/domain/electrochemistry/electrochemistry>,
+        <https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities> ;
+    prov:wasDerivedFrom <http://w3id.org/emmo-bto/bto> .
+
+<http://w3id.org/emmo-bto/bto> a owl:Ontology ;
+    dcterms:abstract "The Battery Testing Ontology (BTO) is an application-level ontology belonging to EMMO's ecosystem, meant to model battery testing methodologies and techniques, like the partial discharge test."@en ;
+    dcterms:bibliographicCitation "Work under review - not available yet" ;
+    dcterms:contributor <https://orcid.org/0000-0002-4181-2852>,
+        <https://orcid.org/0000-0002-5174-8508>,
+        <https://orcid.org/0000-0002-9668-6961> ;
+    dcterms:created "2023-03-09" ;
+    dcterms:creator <https://orcid.org/0000-0002-4181-2852>,
+        <https://orcid.org/0000-0002-5174-8508>,
+        <https://orcid.org/0000-0002-9668-6961> ;
+    dcterms:description "The Battery Testing Ontology (BTO) is an application-level ontology belonging to EMMO's ecosystem, meant to model battery testing methodologies and techniques, like the partial discharge test. BTO is connected and aligned with a number of EMMO-based ontologies, including CHAMEO, Battery Domain Ontology and Electrochemistry."@en ;
+    dcterms:issued "2024-04-12" ;
+    dcterms:license "https://creativecommons.org/licenses/by/4.0/legalcode" ;
+    dcterms:modified "2024-04-12" ;
+    dcterms:publisher "EMMC ASBL" ;
+    dcterms:source "" ;
+    dcterms:title "Battery Testing Ontology"@en ;
+    ns1:doi "" ;
+    ns1:status "" ;
+    vann:preferredNamespacePrefix "bto"@en ;
+    vann:preferredNamespaceUri "http://w3id.org/emmo-bto/bto" ;
+    rdfs:comment """Contacts:
+	Gerhard Goldbeck
+	Goldbeck Consulting Ltd (UK)
+	email: gerhard@goldbeck-consulting.com"""@en ;
+    owl:backwardCompatibleWith "" ;
+    owl:imports <https://w3id.org/emmo/1.0.2/reference/symbolic>,
+        <https://w3id.org/emmo/domain/battery/battery>,
+        <https://w3id.org/emmo/domain/battery/reference/battery-quantities>,
+        <https://w3id.org/emmo/domain/characterisation-methodology/chameo>,
+        <https://w3id.org/emmo/domain/electrochemistry/electrochemistry>,
+        <https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities> ;
+    owl:priorVersion "" ;
+    owl:versionIRI <http://w3id.org/emmo-bto/1.0.2/bto> ;
+    owl:versionInfo "1.0.0" ;
+    foaf:logo "" .
+
+bto:AmbientHumidity a owl:Class ;
+    rdfs:label "AmbientHumidity"@en ;
+    rdfs:comment "A specific property of a battery characterization environment, related to its level of humidity."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:AmbientHumidityUnit ;
+            owl:onProperty emmo:hasReferenceUnit ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryCharacterizationEnvironmentProperty ;
+    skos:prefLabel "AmbientHumidity"@en .
+
+bto:AmbientHumidityUnit a owl:Class ;
+    rdfs:label "AmbientHumidityUnit"@en ;
+    rdfs:comment "The measurement unit of the humidity of a battery characterization hardware."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationEnvironmentMeasurementUnit ;
+    skos:prefLabel "AmbientHumidityUnit"@en .
+
+bto:AmbientLight a owl:Class ;
+    rdfs:label "AmbientLight"@en ;
+    rdfs:comment "A specific property of a battery characterization environment, related to its level of luminosity (amount of light)."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:AmbientLightUnit ;
+            owl:onProperty emmo:hasReferenceUnit ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryCharacterizationEnvironmentProperty ;
+    skos:prefLabel "AmbientLight"@en .
+
+bto:AmbientLightUnit a owl:Class ;
+    rdfs:label "AmbientLightUnit"@en ;
+    rdfs:comment "The measurement unit of the light of a battery characterization hardware."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationEnvironmentMeasurementUnit ;
+    skos:prefLabel "AmbientLightUnit"@en .
+
+bto:AmbientPressure a owl:Class ;
+    rdfs:label "AmbientPressure"@en ;
+    rdfs:comment "A specific property of a battery characterization environment, related to its level of pressure."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:AmbientPressureUnit ;
+            owl:onProperty emmo:hasReferenceUnit ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryCharacterizationEnvironmentProperty ;
+    skos:prefLabel "AmbientPressure"@en .
+
+bto:AmbientPressureUnit a owl:Class ;
+    rdfs:label "AmbientPressureUnit"@en ;
+    rdfs:comment "The measurement unit of the pressure of a battery characterization hardware."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationEnvironmentMeasurementUnit ;
+    skos:prefLabel "AmbientPressureUnit"@en .
+
+bto:AmbientTemperature a owl:Class ;
+    rdfs:label "AmbientTemperature"@en ;
+    rdfs:comment "A specific property of a battery characterization environment, related to its level of temperature."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:AmbientTemperatureUnit ;
+            owl:onProperty emmo:hasReferenceUnit ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryCharacterizationEnvironmentProperty ;
+    skos:prefLabel "AmbientTemperature"@en .
+
+bto:AmbientTemperatureUnit a owl:Class ;
+    rdfs:label "AmbientTemperatureUnit"@en ;
+    rdfs:comment "The measurement unit of the temperature of a battery characterization hardware."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationEnvironmentMeasurementUnit ;
+    skos:prefLabel "AmbientTemperatureUnit"@en .
+
+bto:BatteryCharacterizationEnvironment a owl:Class ;
+    rdfs:label "BatteryCharacterizationEnvironment"@en ;
+    rdfs:comment "The environment in which a battery characterization takes place. It may have a number of properties, or specifications, including pressure, humidity, temperature and light."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:AmbientPressure ;
+            owl:onProperty chameo:hasCharacterisationEnvironmentProperty ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:AmbientHumidity ;
+            owl:onProperty chameo:hasCharacterisationEnvironmentProperty ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:AmbientTemperature ;
+            owl:onProperty chameo:hasCharacterisationEnvironmentProperty ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:AmbientLight ;
+            owl:onProperty chameo:hasCharacterisationEnvironmentProperty ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryTestingOntology,
+        chameo:CharacterisationEnvironment ;
+    skos:altLabel "Ambient"@en,
+        "BatteryCharacterisationEnvironment"@en,
+        "Environment"@en ;
+    skos:prefLabel "BatteryCharacterizationEnvironment"@en .
+
+bto:BatteryChemistryType a owl:Class ;
+    rdfs:label "BatteryChemistryType"@en ;
+    rdfs:comment "The type of chemistry in a battery sample. It is a property of the sample."@en ;
+    rdfs:subClassOf bto:BatterySampleProperty ;
+    skos:prefLabel "BatteryChemistryType"@en .
+
+bto:BatteryElectrolyteType a owl:Class ;
+    rdfs:label "BatteryElectrolyteType"@en ;
+    rdfs:comment "The type of electrolyte in a battery sample. It is a property of the sample."@en ;
+    rdfs:subClassOf bto:BatterySampleProperty ;
+    skos:prefLabel "BatteryElectrolyteType"@en .
+
+bto:BatteryManufacturer a owl:Class ;
+    rdfs:label "BatteryManufacturer"@en ;
+    rdfs:comment "The manufacturer of a battery sample. It is a property of the sample."@en ;
+    rdfs:subClassOf bto:BatterySampleProperty,
+        emmo:Manufacturer ;
+    skos:prefLabel "BatteryManufacturer"@en .
+
+bto:BatteryMeasurementProcessProperty a owl:Class ;
+    rdfs:label "BatteryMeasurementProcessProperty"@en ;
+    rdfs:comment "A characteristic of the battery measurement process. It is a super-class of more specific classes."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        emmo:Property ;
+    skos:prefLabel "BatteryMeasurementProcessProperty"@en .
+
+bto:BatteryPartNumber a owl:Class ;
+    rdfs:label "BatteryPartNumber"@en ;
+    rdfs:comment "The part number, or code, of a battery sample. It is a property of the sample."@en ;
+    rdfs:subClassOf bto:BatterySampleProperty ;
+    skos:prefLabel "BatteryPartNumber"@en .
+
+bto:BatterySamplePreparation a owl:Class ;
+    rdfs:label "BatterySamplePreparation"@en ;
+    rdfs:comment "A step in the battery characterization method, related to the preparation of the battery sample to be tested. The battery sample, unprepared, is input to this step; the battery sample, prepared, is the output of this step. The holding device is a temporary participant of this step."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:RawBatterySample ;
+            owl:onProperty emmo:hasInput ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:PreparedBatterySample ;
+            owl:onProperty emmo:hasOutput ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:BatteryHolder ;
+            owl:onProperty emmo:hasTemporaryParticipant ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryTestingOntology,
+        chameo:SamplePreparation ;
+    skos:prefLabel "BatterySamplePreparation"@en .
+
+bto:CalibrationForBatteryCharacterization a owl:Class ;
+    rdfs:label "CalibrationForBatteryCharacterization"@en ;
+    rdfs:comment "The process of calibration of a battery characterization hardware with reference to a voltage source, which produces as output a reference voltage data."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:BatteryCharacterizationHardware ;
+            owl:onProperty emmo:hasTemporaryParticipant ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:hasOutput ;
+            owl:someValuesFrom bto:VoltageData ],
+        [ a owl:Restriction ;
+            owl:onClass bto:VoltageSource ;
+            owl:onProperty emmo:hasTemporaryParticipant ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryTestingOntology ;
+    skos:altLabel "BatteryCharacterisationCalibration"@en,
+        "BatteryCharacterizationCalibration"@en,
+        "CalibrationForBatteryCharacterisation"@en ;
+    skos:prefLabel "CalibrationForBatteryCharacterization"@en .
+
+bto:CurrentData a owl:Class ;
+    rdfs:label "CurrentData"@en ;
+    rdfs:comment "A specific type of trace data output from a battery measurement process, related to the current measured."@en ;
+    rdfs:subClassOf bto:TraceData ;
+    skos:prefLabel "CurrentData"@en .
+
+bto:CurrentSpecification a owl:Class ;
+    rdfs:label "CurrentSpecification"@en ;
+    rdfs:comment "A specification of the battery characterization hardware, related to the current it can sustain."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationHardwareSpecification ;
+    skos:prefLabel "CurrentSpecification"@en .
+
+bto:EndTime a owl:Class ;
+    rdfs:label "EndTime"@en ;
+    rdfs:comment "A parameter in the battery measurement step. It specifies the end time of the measurement."@en ;
+    rdfs:subClassOf bto:BatteryMeasurementParameter ;
+    skos:prefLabel "EndTime"@en .
+
+bto:HardwareManufacturer a owl:Class ;
+    rdfs:label "HardwareManufacturer"@en ;
+    rdfs:comment "The manufacturer of the hardware used for the measurement process."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationHardwareSpecification,
+        emmo:Manufacturer ;
+    skos:prefLabel "HardwareManufacturer"@en .
+
+bto:HardwareModel a owl:Class ;
+    rdfs:label "HardwareModel"@en ;
+    rdfs:comment "The model of the hardware used for the measurement process."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationHardwareSpecification ;
+    skos:prefLabel "HardwareModel"@en .
+
+bto:HardwareType a owl:Class ;
+    rdfs:label "HardwareType"@en ;
+    rdfs:comment "The type of the hardware used for the measurement process."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationHardwareSpecification ;
+    skos:prefLabel "HardwareType"@en .
+
+bto:MaxVoltage a owl:Class ;
+    rdfs:label "MaxVoltage"@en ;
+    rdfs:comment "A parameter in the battery measurement step. It specifies the maximum voltage of the measurement."@en ;
+    rdfs:subClassOf bto:BatteryMeasurementParameter ;
+    skos:prefLabel "MaxVoltage"@en .
+
+bto:PreparedBatterySample a owl:Class ;
+    rdfs:label "PreparedBatterySample"@en ;
+    rdfs:comment "A battery sample that has been prepared for testing. It is thus the output of the process of preparing a battery sample."@en ;
+    rdfs:subClassOf bto:BatterySample,
+        chameo:PreparedSample ;
+    skos:prefLabel "PreparedBatterySample"@en .
+
+bto:RawBatterySample a owl:Class ;
+    rdfs:label "RawBatterySample"@en ;
+    rdfs:comment "A battery sample to be prepared for testing. It is thus the input of the process of preparing a battery sample."@en ;
+    rdfs:subClass chameo:RawSample ;
+    rdfs:subClassOf bto:BatterySample ;
+    skos:prefLabel "RawBatterySample"@en .
+
+bto:SamplingTime a owl:Class ;
+    rdfs:label "SamplingTime"@en ;
+    rdfs:comment "A parameter in the battery measurement step. It specifies the sampling time of the measurement."@en ;
+    rdfs:subClassOf bto:BatteryMeasurementParameter ;
+    skos:prefLabel "SamplingTime"@en .
+
+bto:TimeData a owl:Class ;
+    rdfs:label "TimeData"@en ;
+    rdfs:comment "A specific type of trace data output from a battery measurement process, related to the time intervals of the measurement."@en ;
+    rdfs:subClassOf bto:TraceData ;
+    skos:prefLabel "TimeData"@en .
+
+bto:VoltageSource a owl:Class ;
+    rdfs:label "VoltageSource"@en ;
+    rdfs:comment "A voltage source used as a reference for the calibration of a battery characterization hardware."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        chameo:ReferenceSample ;
+    skos:prefLabel "VoltageSource"@en .
+
+bto:VoltageSpecification a owl:Class ;
+    rdfs:label "VoltageSpecification"@en ;
+    rdfs:comment "A specification of the battery characterization hardware, related to the voltage it can provide."@en ;
+    rdfs:subClassOf bto:BatteryCharacterizationHardwareSpecification ;
+    skos:prefLabel "VoltageSpecification"@en .
+
+bto:btoDatatypeProperty a owl:DatatypeProperty ;
+    rdfs:label "btoDatatypeProperty"@en ;
+    rdfs:comment "This is the root datatype property of the BTO ontology, introduced for grouping all of BTO's datatype properties under a single parent datatype property."@en ;
+    skos:prefLabel "btoDatatypeProperty"@en .
+
+bto:hasAccuracy a owl:ObjectProperty ;
+    rdfs:label "hasAccuracy"@en ;
+    rdfs:comment "Object property that connects a battery measurement process with its accuracy."@en ;
+    rdfs:domain bto:BatteryMeasurementProcess ;
+    rdfs:range bto:Accuracy ;
+    rdfs:subPropertyOf bto:btoObjectProperty ;
+    skos:prefLabel "hasAccuracy"@en .
+
+emmo:MeasurementUnit a owl:Class ;
+    owl:equivalentClass emmo:EMMO_b081b346_7279_46ef_9a3d_2c088fcd79f4 .
+
+emmo:hasInput a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_36e69413_8c59_4799_946c_10b05d266e22 .
+
+emmo:hasProperty a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 .
+
+domain-battery:Battery a owl:Class ;
+    rdfs:seeAlso domain-battery:battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17 .
+
+domain-battery:BatteryMeasurement a owl:Class ;
+    rdfs:seeAlso domain-battery:battery_6c481323_498b_42c6_915a_53490f409430 .
+
+domain-battery:BatteryTimeSeriesDataSet a owl:Class ;
+    rdfs:seeAlso domain-battery:battery_d9b99b14_44e8_473b_af8f_2a160429df69 .
+
+chameo:hasCharacterisationEnvironment a owl:ObjectProperty ;
+    rdfs:label "hasCharacterisationEnvironment"@en ;
+    rdfs:comment "" ;
+    rdfs:domain chameo:CharacterisationProcedure ;
+    rdfs:range chameo:CharacterisationEnvironment ;
+    rdfs:subPropertyOf emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 ;
+    skos:altLabel "hasCharacterizationEnvironment"@en ;
+    skos:prefLabel "hasCharacterisationEnvironment"@en .
+
+chameo:hasDataset a owl:ObjectProperty ;
+    rdfs:label "hasDataset"@en ;
+    rdfs:comment "" ;
+    rdfs:range emmo:EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a ;
+    rdfs:subPropertyOf emmo:EMMO_60577dea_9019_4537_ac41_80b0fb563d41 ;
+    skos:prefLabel "hasDataset"@en .
+
+chameo:hasLaboratory a owl:ObjectProperty ;
+    rdfs:label "hasLaboratory"@en ;
+    rdfs:comment "" ;
+    rdfs:range chameo:Laboratory ;
+    rdfs:subPropertyOf emmo:EMMO_35c29eb6_f57e_48d8_85af_854f9e926e77 ;
+    skos:altLabel "hasLab"@en ;
+    skos:prefLabel "hasLaboratory"@en .
+
+chameo:hasMeasurementSample a owl:ObjectProperty ;
+    rdfs:label "hasMeasurementSample"@en ;
+    rdfs:comment "" ;
+    rdfs:domain chameo:CharacterisationMeasurementProcess ;
+    rdfs:range chameo:Sample ;
+    rdfs:subPropertyOf emmo:EMMO_35c29eb6_f57e_48d8_85af_854f9e926e77 ;
+    skos:prefLabel "hasMeasurementSample"@en .
+
+chameo:hasOperator a owl:ObjectProperty ;
+    rdfs:label "hasOperator"@en ;
+    rdfs:comment "" ;
+    rdfs:range chameo:Operator ;
+    rdfs:subPropertyOf emmo:EMMO_cd24eb82_a11c_4a31_96ea_32f870c5580a ;
+    skos:prefLabel "hasOperator"@en .
+
+domain-electrochemistry:FormFactor a owl:Class ;
+    rdfs:seeAlso domain-electrochemistry:electrochemistry_1586ef26_6d30_49e3_ae32_b4c9fc181941 .
+
+domain-electrochemistry:OutputCable a owl:Class ;
+    rdfs:seeAlso domain-electrochemistry:electrochemistry_76df6e7b_fc3b_4a1f_98b1_0ca9c0539e4c .
+
+bto:Accuracy a owl:Class ;
+    rdfs:label "Accuracy"@en ;
+    rdfs:comment "The level of accuracy of a battery measurement process. It is a property of the process."@en ;
+    rdfs:subClassOf bto:BatteryMeasurementProcessProperty ;
+    skos:prefLabel "Accuracy"@en .
+
+bto:BatteryComponent a owl:Class ;
+    rdfs:label "BatteryComponent"@en ;
+    rdfs:comment "A physical part of a battery."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        emmo:Component ;
+    skos:prefLabel "BatteryComponent"@en .
+
+bto:BatteryConnector a owl:Class ;
+    rdfs:label "BatteryConnector"@en ;
+    rdfs:comment "A physical connector that connects a battery sample for the testing procedure."@en ;
+    rdfs:subClassOf bto:BatteryHolderComponent ;
+    skos:prefLabel "BatteryConnector"@en .
+
+bto:BatteryHolder a owl:Class ;
+    rdfs:label "BatteryHolder"@en ;
+    rdfs:comment "The device that holds the battery in place for the testing procedure."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        chameo:Holder ;
+    skos:prefLabel "BatteryHolder"@en .
+
+bto:BatteryHolderComponent a owl:Class ;
+    rdfs:label "BatteryHolderComponent"@en ;
+    rdfs:comment "A physical part of the holding device."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        emmo:Component ;
+    skos:prefLabel "BatteryHolderComponent"@en .
+
+bto:BatteryMeasurementProcess a owl:Class ;
+    rdfs:label "BatteryMeasurementProcess"@en ;
+    rdfs:comment "The measurement step in a battery characterization method. It involves at least a characterization hardware, a characterization environment, a battery sample to be measured, the configuration parameters, the level of accuracy and the location of the measurement. Its output is the trace data of the measurement."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass bto:BatteryCharacterizationHardware ;
+            owl:onProperty emmo:hasTemporaryParticipant ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:hasOutput ;
+            owl:someValuesFrom bto:VoltageData ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:hasOutput ;
+            owl:someValuesFrom bto:CurrentData ],
+        [ a owl:Restriction ;
+            owl:onProperty emmo:hasOutput ;
+            owl:someValuesFrom bto:TimeData ],
+        [ a owl:Restriction ;
+            owl:onClass bto:BatterySample ;
+            owl:onProperty chameo:hasMeasurementSample ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:BatteryCharacterizationEnvironment ;
+            owl:onProperty chameo:hasCharacterisationEnvironment ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:MaxVoltage ;
+            owl:onProperty chameo:hasMeasurementParameter ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:SamplingTime ;
+            owl:onProperty chameo:hasMeasurementParameter ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:EndTime ;
+            owl:onProperty chameo:hasMeasurementParameter ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass bto:Accuracy ;
+            owl:onProperty bto:hasAccuracy ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass chameo:Laboratory ;
+            owl:onProperty chameo:hasLaboratory ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass chameo:Operator ;
+            owl:onProperty chameo:hasOperator ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        bto:BatteryTestingOntology,
+        domain-battery:BatteryMeasurement,
+        chameo:CharacterisationMeasurementProcess ;
+    skos:prefLabel "BatteryMeasurementProcess"@en .
+
+bto:Cable a owl:Class ;
+    rdfs:label "Cable"@en ;
+    rdfs:comment "A physical cable that connects a battery sample for the testing procedure."@en ;
+    rdfs:subClassOf bto:BatteryHolderComponent ;
+    skos:prefLabel "Cable"@en .
+
+bto:VoltageData a owl:Class ;
+    rdfs:label "VoltageData"@en ;
+    rdfs:comment "A specific type of trace data output from a battery measurement process, related to the voltage measured."@en ;
+    rdfs:subClassOf bto:TraceData ;
+    skos:prefLabel "VoltageData"@en .
+
+emmo:Component a owl:Class ;
+    owl:equivalentClass emmo:EMMO_f76884f7_964e_488e_9bb7_1b2453e9e817 .
+
+emmo:Manufacturer a owl:Class ;
+    owl:equivalentClass emmo:EMMO_c0afb341_7d31_4883_a307_ae4606df2a1b .
+
+emmo:hasProperPart a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_9380ab64_0363_4804_b13f_3a8a94119a76 .
+
+chameo:Laboratory a owl:Class ;
+    rdfs:label "Laboratory" ;
+    rdfs:comment "The laboratory where the whole characterisation process or some of its stages take place." ;
+    rdfs:subClassOf emmo:EMMO_65a007dc_2550_46b0_b394_3346c67fbb69 ;
+    skos:prefLabel "Laboratory" ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "The laboratory where the whole characterisation process or some of its stages take place." .
+
+chameo:Operator a owl:Class ;
+    rdfs:label "Operator"@en ;
+    rdfs:comment "The human operator who takes care of the whole characterisation method or sub-processes/stages."@en ;
+    rdfs:subClassOf emmo:EMMO_c130614a_2985_476d_a7ed_8a137847703c ;
+    skos:prefLabel "Operator"@en ;
+    emmo:EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9 "The human operator who takes care of the whole characterisation method or sub-processes/stages."@en .
+
+bto:BatteryCharacterizationHardware a owl:Class ;
+    rdfs:label "BatteryCharacterizationHardware"@en ;
+    rdfs:comment "The physical apparatus of the battery testing procedure. It is required in a battery measurement process."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        chameo:CharacterisationMeasurementInstrument ;
+    skos:altLabel "Hardware"@en ;
+    skos:prefLabel "BatteryCharacterizationHardware"@en .
+
+bto:BatteryMeasurementParameter a owl:Class ;
+    rdfs:label "BatteryMeasurementParameter"@en ;
+    rdfs:comment "A configuration parameter of a battery measurement step in the testing procedure."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        chameo:MeasurementParameter ;
+    skos:prefLabel "BatteryMeasurementParameter"@en .
+
+bto:TraceData a owl:Class ;
+    rdfs:label "TraceData"@en ;
+    rdfs:comment "The output of a battery measurement process in terms of raw data resulting from the measurement."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty chameo:hasDataset ;
+            owl:someValuesFrom domain-battery:BatteryTimeSeriesDataSet ],
+        bto:BatteryTestingOntology,
+        chameo:RawData ;
+    skos:prefLabel "TraceData"@en .
+
+bto:btoObjectProperty a owl:ObjectProperty ;
+    rdfs:label "btoObjectProperty"@en ;
+    rdfs:comment "This is the root object property of the BTO ontology, introduced for grouping all of BTO's object properties under a single parent object property."@en ;
+    skos:prefLabel "btoObjectProperty"@en .
+
+emmo:Property a owl:Class ;
+    owl:equivalentClass emmo:EMMO_b7bcff25_ffc3_474e_9ab5_01b1664bd4ba .
+
+emmo:hasTask a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_70da982d_1810_4b01_9630_a28e216ecd9a .
+
+chameo:hasMeasurementParameter a owl:ObjectProperty ;
+    rdfs:label "hasMeasurementParameter"@en ;
+    rdfs:comment "" ;
+    rdfs:domain chameo:CharacterisationProcedure ;
+    rdfs:range chameo:MeasurementParameter ;
+    rdfs:subPropertyOf emmo:EMMO_36e69413_8c59_4799_946c_10b05d266e22 ;
+    skos:prefLabel "hasMeasurementParameter"@en .
+
+bto:BatteryCharacterizationEnvironmentMeasurementUnit a owl:Class ;
+    rdfs:label "BatteryCharacterizationEnvironmentMeasurementUnit"@en ;
+    rdfs:comment "Measurement unit of a specification of a battery characterization hardware. It is a super-class of more specific classes."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        emmo:MeasurementUnit ;
+    skos:altLabel "BatteryAmbientMeasurementUnit"@en ;
+    skos:prefLabel "BatteryCharacterizationEnvironmentMeasurementUnit"@en .
+
+bto:BatteryCharacterizationEnvironmentProperty a owl:Class ;
+    rdfs:label "BatteryCharacterizationEnvironmentProperty"@en ;
+    rdfs:comment "A property of a battery characterization environment, e.g. temperature, pressure, humidity, light. It is a super-class of more specific classes."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        emmo:Property ;
+    skos:prefLabel "BatteryCharacterizationEnvironmentProperty"@en .
+
+bto:BatterySample a owl:Class ;
+    rdfs:label "BatterySample"@en ;
+    rdfs:comment "A battery selected from a larger set to be used in a battery testing procedure."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        domain-battery:Battery,
+        chameo:Sample ;
+    skos:prefLabel "BatterySample"@en .
+
+emmo:hasReferenceUnit a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_67fc0a36_8dcb_4ffa_9a43_31074efa3296 .
+
+emmo:hasTemporaryParticipant a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_35c29eb6_f57e_48d8_85af_854f9e926e77 .
+
+chameo:hasCharacterisationEnvironmentProperty a owl:ObjectProperty ;
+    rdfs:label "hasCharacterisationEnvironmentProperty"@en ;
+    rdfs:comment "" ;
+    rdfs:domain chameo:CharacterisationEnvironment ;
+    rdfs:range chameo:CharacterisationEnvironmentProperty ;
+    rdfs:subPropertyOf emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 ;
+    skos:altLabel "hasCharacterizationEnvironmentProperty"@en ;
+    skos:prefLabel "hasCharacterisationEnvironmentProperty"@en .
+
+bto:hasBatteryCharacterizationHardwareSpecification a owl:ObjectProperty ;
+    rdfs:label "hasBatteryCharacterizationHardwareSpecification"@en ;
+    rdfs:comment "Object property that connects a battery characterization hardware with its specifications. It is a super-property of more specific object properties."@en ;
+    rdfs:domain bto:BatteryCharacterizationHardware ;
+    rdfs:range bto:BatteryCharacterizationHardwareSpecification ;
+    rdfs:subPropertyOf bto:btoObjectProperty,
+        chameo:hasHardwareSpecification ;
+    skos:altLabel "hasBatteryCharacterisationHardwareProperty"@en,
+        "hasBatteryCharacterisationHardwareSpecification"@en,
+        "hasBatteryCharacterizationHardwareProperty"@en,
+        "hasHardwareProperty"@en,
+        "hasHardwareSpecification"@en ;
+    skos:prefLabel "hasBatteryCharacterizationHardwareSpecification"@en .
+
+bto:hasBatterySampleProperty a owl:ObjectProperty ;
+    rdfs:label "hasBatterySampleProperty"@en ;
+    rdfs:comment "Object property that connects a battery sample with its characteristics (BatterySampleProperties). It is the super-property of a number of more specific object properties."@en ;
+    rdfs:domain bto:BatterySample ;
+    rdfs:range bto:BatterySampleProperty ;
+    rdfs:subPropertyOf bto:btoObjectProperty,
+        emmo:hasProperty ;
+    skos:prefLabel "hasBatterySampleProperty" .
+
+emmo:hasOutput a owl:ObjectProperty ;
+    owl:equivalentProperty emmo:EMMO_c4bace1d_4db0_4cd3_87e9_18122bae2840 .
+
+bto:BatteryCharacterizationHardwareSpecification a owl:Class ;
+    rdfs:label "BatteryCharacterizationHardwareSpecification"@en ;
+    rdfs:comment "A characteristic or specification of a battery testing hardware"@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        chameo:CharacterisationHardwareSpecification ;
+    skos:altLabel "BatteryHardwareSpecification"@en ;
+    skos:prefLabel "BatteryCharacterizationHardwareSpecification"@en .
+
+bto:BatterySampleProperty a owl:Class ;
+    rdfs:label "BatterySampleProperty"@en ;
+    rdfs:comment "A characteristic of a battery sample."@en ;
+    rdfs:subClassOf bto:BatteryTestingOntology,
+        emmo:Property ;
+    skos:prefLabel "BatterySampleProperty"@en .
+
+bto:BatteryTestingOntology a owl:Class ;
+    rdfs:label "BatteryTestingOntology"@en ;
+    rdfs:comment "This is the root class of the BTO ontology, introduced for grouping all of BTO's classes under a single parent class, each at a different hierarchical position."@en ;
+    skos:prefLabel "BatteryTestingOntology"@en .
+

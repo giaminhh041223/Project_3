@@ -1,0 +1,22 @@
+source_term,target_term,relation,version_note,test
+BTO BatteryCharacterizationMethod,bev:context,uses,"BTO commit c4bcc825",ECQ2
+BTO calibration,bev:EvidenceItem,supports,"BTO calibration terms",R04
+BTO environment,bev:ComparisonContext,aligns,"BTO ambient temperature/humidity",R05
+BDO BatteryCell,bev:Asset,aligns,"BDO pin in manifest",R03
+BDO BatteryPack,bev:Asset,aligns,"BDO pin in manifest",R03
+BDO battery module,bev:Asset,aligns,"BDO pin in manifest",R03
+QUDT Energy,bev:quantityKind,aligns,"quantitykind:Energy",R02
+QUDT ElectricCharge,bev:quantityKind,aligns,"quantitykind:ElectricCharge",R02
+QUDT Voltage,bev:quantityKind,aligns,"quantitykind:Voltage",R02
+QUDT ElectricCurrent,bev:quantityKind,aligns,"quantitykind:ElectricCurrent",R02
+QUDT Temperature,bev:quantityKind,aligns,"quantitykind:Temperature",R02
+QUDT Length,bev:quantityKind,aligns,"quantitykind:Length",R02
+QUDT RelativeHumidity,bev:quantityKind,aligns,"quantitykind:RelativeHumidity",R02
+QUDT unit:KiloW-HR,bev:unitIri,aligns,"unit:KiloW-HR",R02
+QUDT unit:MilliA-HR,bev:unitIri,aligns,"unit:MilliA-HR",R02
+QUDT unit:V,bev:unitIri,aligns,"unit:V",R02
+QUDT unit:MilliA,bev:unitIri,aligns,"unit:MilliA",R02
+QUDT unit:DEG_C,bev:unitIri,aligns,"unit:DEG_C",R02
+QUDT unit:MilliM,bev:unitIri,aligns,"unit:MilliM",R02
+QUDT unit:MicroM,bev:unitIri,aligns,"unit:MicroM",R02
+PROV Entity,bev:EvidenceItem,aligns,"PROV-O",R04

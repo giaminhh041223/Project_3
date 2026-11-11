@@ -1,0 +1,10 @@
+{
+  "caseId": "B-001",
+  "bundleId": "B-001",
+  "origin": "real",
+  "stratum": "valid",
+  "split": "dev",
+  "familyId": "byd-hvs-5.1",
+  "labeler": "author",
+  "independentReview": false
+}

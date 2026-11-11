@@ -1,0 +1,91 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prefix: <http://qudt.org/vocab/prefix/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qkdv: <http://qudt.org/vocab/dimensionvector/> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix si-unit: <https://si-digital-framework.org/SI/units/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sou: <http://qudt.org/vocab/sou/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix voag: <http://voag.linkedmodel.org/schema/voag#> .
+
+unit:K
+  a qudt:Unit ;
+  dcterms:description """The unit $\\textit{Kelvin}$ is the SI base unit of temperature, previously called the degree Kelvin. One
+    kelvin represents the same temperature difference as one degree Celsius. In 1967 the General Conference on Weights and
+    Measures defined the temperature of the triple point of water (the temperature at which water exists simultaneously in the
+    gaseous, liquid, and solid states) to be exactly 273.16 kelvins. Since this temperature is also equal to 0.01 u00b0C, the
+    temperature in kelvins is always equal to 273.15 plus the temperature in degrees Celsius. The kelvin equals exactly 1.8
+    degrees Fahrenheit. The unit is named for the British mathematician and physicist William Thomson (1824-1907), later known as
+    Lord Kelvin after he was named Baron Kelvin of Largs.
+  """^^qudt:LatexString ;
+  qudt:applicableSystem sou:SI ;
+  qudt:conversionMultiplier 1.0 ;
+  qudt:conversionMultiplierSN 1.0E0 ;
+  qudt:dbpediaMatch "http://dbpedia.org/resource/Kelvin"^^xsd:anyURI ;
+  qudt:hasDimensionVector qkdv:A0E0L0I0M0H1T0D0 ;
+  qudt:hasQuantityKind quantitykind:BoilingPoint ;
+  qudt:hasQuantityKind quantitykind:CorrelatedColorTemperature ;
+  qudt:hasQuantityKind quantitykind:CurieTemperature ;
+  qudt:hasQuantityKind quantitykind:DebyeTemperature ;
+  qudt:hasQuantityKind quantitykind:FermiTemperature ;
+  qudt:hasQuantityKind quantitykind:FlashPoint ;
+  qudt:hasQuantityKind quantitykind:MeltingPoint ;
+  qudt:hasQuantityKind quantitykind:NeelTemperature ;
+  qudt:hasQuantityKind quantitykind:SuperconductionTransitionTemperature ;
+  qudt:hasQuantityKind quantitykind:Temperature ;
+  qudt:hasQuantityKind quantitykind:TemperatureDifference ;
+  qudt:hasQuantityKind quantitykind:ThermodynamicTemperature ;
+  qudt:iec61360Code "0112/2///62720#UAA185" ;
+  qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA185"^^xsd:anyURI ;
+  qudt:informativeReference "https://en.wikipedia.org/wiki/Kelvin?oldid=495075694"^^xsd:anyURI ;
+  qudt:omUnit <http://www.ontology-of-units-of-measure.org/resource/om-2/kelvin> ;
+  qudt:siExactMatch si-unit:kelvin ;
+  qudt:symbol "K" ;
+  qudt:ucumCode "K"^^qudt:UCUMcs ;
+  qudt:udunitsCode "K" ;
+  qudt:uneceCommonCode "KEL" ;
+  qudt:unitForQuantityKind quantitykind:BoilingPoint ;
+  qudt:unitForQuantityKind quantitykind:CorrelatedColorTemperature ;
+  qudt:unitForQuantityKind quantitykind:CurieTemperature ;
+  qudt:unitForQuantityKind quantitykind:DebyeTemperature ;
+  qudt:unitForQuantityKind quantitykind:FermiTemperature ;
+  qudt:unitForQuantityKind quantitykind:FlashPoint ;
+  qudt:unitForQuantityKind quantitykind:MeltingPoint ;
+  qudt:unitForQuantityKind quantitykind:NeelTemperature ;
+  qudt:unitForQuantityKind quantitykind:SuperconductionTransitionTemperature ;
+  qudt:unitForQuantityKind quantitykind:Temperature ;
+  qudt:unitForQuantityKind quantitykind:TemperatureDifference ;
+  qudt:unitForQuantityKind quantitykind:ThermodynamicTemperature ;
+  qudt:wikidataMatch <http://www.wikidata.org/entity/Q11579> ;
+  rdfs:isDefinedBy <http://qudt.org/3.5.3/vocab/unit> ;
+  rdfs:label "Kelvin"@cs ;
+  rdfs:label "Kelvin"@de ;
+  rdfs:label "Kelvin"@en ;
+  rdfs:label "Kelvin"@es ;
+  rdfs:label "Kelvin"@fr ;
+  rdfs:label "Kelvin"@hu ;
+  rdfs:label "Kelvin"@it ;
+  rdfs:label "Kelvin"@la ;
+  rdfs:label "Kelvin"@ms ;
+  rdfs:label "Kelvin"@pt ;
+  rdfs:label "Kelvin"@ro ;
+  rdfs:label "Kelvin"@sl ;
+  rdfs:label "Kelvin"@tr ;
+  rdfs:label "Kelwin"@pl ;
+  rdfs:label "Κέλβιν"@el ;
+  rdfs:label "Келвин"@bg ;
+  rdfs:label "Кельвин"@ru ;
+  rdfs:label "קלווין"@he ;
+  rdfs:label "كلفن"@ar ;
+  rdfs:label "کلوین"@fa ;
+  rdfs:label "कैल्विन"@hi ;
+  rdfs:label "ケルビン"@ja ;
+  rdfs:label "开尔文"@zh ;
+  rdfs:label "Kelvin" .

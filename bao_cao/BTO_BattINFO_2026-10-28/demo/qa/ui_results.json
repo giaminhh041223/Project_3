@@ -1,0 +1,93 @@
+{
+  "executed_utc": "2026-10-28T00:35:23.129275+00:00",
+  "checks": [
+    {
+      "name": "offline_loaded",
+      "pass": true
+    },
+    {
+      "name": "scenario_nominal_mode_raw",
+      "pass": true
+    },
+    {
+      "name": "scenario_nominal_mode_normalized",
+      "pass": true
+    },
+    {
+      "name": "scenario_nominal_mode_ontology",
+      "pass": true
+    },
+    {
+      "name": "scenario_units_mode_raw",
+      "pass": true
+    },
+    {
+      "name": "scenario_units_mode_normalized",
+      "pass": true
+    },
+    {
+      "name": "scenario_units_mode_ontology",
+      "pass": true
+    },
+    {
+      "name": "scenario_missing_mode_raw",
+      "pass": true
+    },
+    {
+      "name": "scenario_missing_mode_normalized",
+      "pass": true
+    },
+    {
+      "name": "scenario_missing_mode_ontology",
+      "pass": true
+    },
+    {
+      "name": "scenario_scope_mode_raw",
+      "pass": true
+    },
+    {
+      "name": "scenario_scope_mode_normalized",
+      "pass": true
+    },
+    {
+      "name": "scenario_scope_mode_ontology",
+      "pass": true
+    },
+    {
+      "name": "timeline_19h",
+      "pass": true
+    },
+    {
+      "name": "play_advances",
+      "pass": true
+    },
+    {
+      "name": "reset",
+      "pass": true
+    },
+    {
+      "name": "evidence_rejects_scope",
+      "pass": true
+    },
+    {
+      "name": "3d_drag_changes_projection",
+      "pass": true
+    },
+    {
+      "name": "mobile_no_body_overflow",
+      "pass": true
+    },
+    {
+      "name": "no_javascript_error",
+      "pass": true
+    },
+    {
+      "name": "no_network_request",
+      "pass": true
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "javascript_errors": [],
+  "network_requests": []
+}

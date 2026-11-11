@@ -1,0 +1,9 @@
+﻿cq_id,question,rq,answer_shape,primary_rules,implementation,test,status
+CQ1,"Claim thuộc asset nào, cấp cell/module/pack/stack nào, part-of ra sao?",RQ2.4,"subject, level, partOf, status, source",R03,rule:R03; planned v2/cq/queries/CQ1.rq,positive/negative entity case,MVP
+CQ2,Claim lấy từ method/calibration/evidence nào; profile evidence ra sao?,RQ2.1/RQ2.2,"method, calibration, evidence type, locator, profile, missing",R04,rule:R04; planned v2/cq/queries/CQ2.rq,BTO process 3-step fixture,MVP
+CQ3,Hai claim có đủ context để so sánh trực tiếp không?,RQ2.2,"comparable/not_comparable/unknown, mismatch, policy",R05,rule:R05; planned v2/cq/queries/CQ3.rq,T/C-rate/SOC window mismatch,MVP
+CQ4,Claim có lỗi structural/unit/entity nào?,RQ2.1/RQ2.2,"rule, focus, expected, actual, status","R01,R02,R03",rule:R01-R03; planned v2/cq/queries/CQ4.rq,negative/positive rule fixtures,MVP
+CQ5,"Nếu evidence đủ và comparable, claim có conflict không?",RQ2.2,"status, gap, tolerance, witness","R04,R05,R06",rule:R04-R06; planned v2/cq/queries/CQ5.rq,conflict/within-tolerance,MVP
+CQ6,Cần bổ sung gì để kiểm tra tiếp?,RQ2.3,"missing fields/evidence/context, abstain reason",R04,rule:R04; planned v2/cq/queries/CQ6.rq,unknown→insufficient,MVP
+CQ7,Module/pack/stack/BESS boundary có bị suy diễn từ cell không?,RQ2.4,"asset level, partOf, topology, no cell→pack finding","R03,R04",planned R03+R04+SPARQL join; W2.4,cell evidence vs pack claim,Target
+CQ8,Coverage/abstention có đủ để trả lời hay phải từ chối?,RQ2.3,"coverage, retained/abstained, reason",coverage-policy,coverage evaluator W5.6/W6.8; planned v2/cq/queries/CQ8.rq,coverage 60/80% + abstain,Target

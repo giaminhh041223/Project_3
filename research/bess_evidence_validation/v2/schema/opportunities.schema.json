@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bev:v2:opportunities",
+  "title": "BEV-BESS v2 opportunity label file",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "bundleId", "labelVersion", "rulesVersion",
+    "enumeratorVersion", "claimCount", "opportunityCount", "universeHash",
+    "opportunities"
+  ],
+  "properties": {
+    "schemaVersion": {"const": "bev-opportunity-1.0"},
+    "bundleId": {"type": "string", "minLength": 1},
+    "labelVersion": {"type": "integer", "minimum": 1},
+    "rulesVersion": {"type": "string", "minLength": 1},
+    "enumeratorVersion": {"type": "string", "minLength": 1},
+    "claimCount": {"type": "integer", "minimum": 1},
+    "opportunityCount": {"type": "integer", "minimum": 1},
+    "universeHash": {"type": "string", "pattern": "^sha256:[a-f0-9]{64}$"},
+    "opportunities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/opportunity"}
+    }
+  },
+  "$defs": {
+    "opportunity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["opportunityId", "ruleId", "focusType", "focusId", "expectedStatus", "errorType", "errorProvenance", "rationale"],
+      "properties": {
+        "opportunityId": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9_.:-]+$"
+        },
+        "claimId": {"type": "string", "minLength": 1},
+        "claimIds": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "comparisonGroupId": {"type": "string", "minLength": 1},
+        "ruleId": {"enum": ["R01", "R02", "R03", "R04", "R05", "R06"]},
+        "focusType": {"enum": ["claim", "comparison_pair"]},
+        "focusId": {"type": "string", "minLength": 1},
+        "expectedStatus": {
+          "enum": [
+            "consistent_with_checked_rules",
+            "inconsistent",
+            "insufficient_evidence",
+            "not_comparable",
+            "not_applicable"
+          ]
+        },
+        "errorType": {
+          "enum": ["structural", "unit", "entity", "evidence", "comparability", "conflict", "insufficient", null]
+        },
+        "errorProvenance": {
+          "enum": ["source_native", "authored", "mutation", null]
+        },
+        "rationale": {"type": "string", "minLength": 1},
+        "witness": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"ruleId": {"enum": ["R01", "R02", "R03", "R04"]}},
+            "required": ["ruleId"]
+          },
+          "then": {
+            "required": ["claimId"],
+            "properties": {
+              "focusType": {"const": "claim"},
+              "claimIds": false,
+              "comparisonGroupId": false
+            }
+          },
+          "else": {
+            "required": ["claimIds", "comparisonGroupId"],
+            "properties": {
+              "focusType": {"const": "comparison_pair"},
+              "claimId": false
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"expectedStatus": {"const": "consistent_with_checked_rules"}},
+            "required": ["expectedStatus"]
+          },
+          "then": {
+            "properties": {
+              "errorType": {"type": "null"},
+              "errorProvenance": {"type": "null"}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"expectedStatus": {"enum": ["inconsistent", "insufficient_evidence", "not_comparable"]}},
+            "required": ["expectedStatus"]
+          },
+          "then": {
+            "required": ["errorType", "errorProvenance"],
+            "properties": {
+              "errorType": {"enum": ["structural", "unit", "entity", "evidence", "comparability", "conflict", "insufficient"]},
+              "errorProvenance": {"enum": ["source_native", "authored", "mutation"]}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"expectedStatus": {"const": "not_applicable"}},
+            "required": ["expectedStatus"]
+          },
+          "then": {
+            "properties": {
+              "errorType": {"type": "null"},
+              "errorProvenance": {"type": "null"},
+              "ruleId": {"const": "R06"}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

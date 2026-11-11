@@ -1,0 +1,1452 @@
+{
+  "task": "T08",
+  "baseline": "B = battery-testing-ontology-schema-and-individuals.ttl @ c4bcc82 (last changed 95934b3)",
+  "baseline_sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+  "baseline_ontology_iris": [
+    "http://w3id.org/emmo-bto/bto"
+  ],
+  "baseline_version_iris": [
+    "http://w3id.org/emmo-bto/1.0.0-beta1/bto"
+  ],
+  "pin_date": "2024-06-05T23:59:59+02:00",
+  "pin_rule": "branch refs from w3id redirect pinned to last commit <= pin_date; tag refs kept; IRIs not rewritten",
+  "limits": [
+    "w3id redirect rules observed 2026-10-16, historical redirect rules not verified",
+    "pin date is B last-change date, not a confirmed snapshot of the authors Stardog database"
+  ],
+  "direct_imports_of_B": [
+    "http://w3id.org/emmo-chameo/chameo",
+    "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic",
+    "https://w3id.org/emmo/domain/battery/battery",
+    "https://w3id.org/emmo/domain/battery/batteryquantities",
+    "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities",
+    "https://w3id.org/emmo/domain/electrochemistry/electrochemistry"
+  ],
+  "status_counts": {
+    "resolved_file_but_declared_iri_differs": 3,
+    "resolved_exact_ontology_iri": 4,
+    "resolved_exact_version_iri": 44,
+    "unresolved_ref_or_path_absent": 1
+  },
+  "entries": [
+    {
+      "import_iri": "http://w3id.org/emmo-chameo/chameo",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://w3id.org/emmo-chameo/chameo",
+        "https://raw.githubusercontent.com/emmo-repo/domain-characterisation-methodology/main/chameo.ttl"
+      ],
+      "repo": "emmo-repo/domain-characterisation-methodology",
+      "redirect_ref": "main",
+      "path": "chameo.ttl",
+      "commit": "3ea9ff3de802a20b64b50d887d98400b1573a9e4",
+      "pin_rule": "branch_pinned_by_date",
+      "commit_date": "2024-06-05T13:09:28+02:00",
+      "sha256": "83c8dcfa57621dbe19adfe2cae83dae468505279fd056aafdf3a1a1e92c0fb13",
+      "bytes": 181308,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/characterisation-methodology/chameo"
+      ],
+      "declared_version_iris": [
+        "http://w3id.org/emmo-chameo/1.0.0-beta5/chameo"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/computerscience",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/manufacturing",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/math",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/metrology",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/models",
+        "https://w3id.org/emmo/1.0.0-beta7/mereocausality",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/persholistic",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/workflow",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/data",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/holistic",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/persistence",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/semiotics"
+      ],
+      "status": "resolved_file_but_declared_iri_differs",
+      "depth": 1,
+      "first_imported_by": "B"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta5/multiperspective/symbolic.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "multiperspective/symbolic.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "b9bad5739fe75be1f471811c20d5ed8c9531c8020c15a15bd68d8b5b27065e46",
+      "bytes": 14142,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/multiperspective/symbolic"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/data",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic"
+      ],
+      "status": "resolved_file_but_declared_iri_differs",
+      "depth": 1,
+      "first_imported_by": "B"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/battery/battery",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-battery/master/battery.ttl"
+      ],
+      "repo": "emmo-repo/domain-battery",
+      "redirect_ref": "master",
+      "path": "battery.ttl",
+      "commit": "1b4e96c0667ed86d5e1e30d2ba4ef6f8a7937cb5",
+      "pin_rule": "branch_pinned_by_date",
+      "commit_date": "2024-05-07T20:59:15Z",
+      "sha256": "955e72b8c8ea80e2310a362ef814caa5934ee1272fe0f88173406a1b834d0884",
+      "bytes": 263953,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/battery/battery"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/domain/battery/0.9.0-beta/battery"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/domain/battery/0.9.0-beta/batteryquantities",
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemistry"
+      ],
+      "status": "resolved_exact_ontology_iri",
+      "depth": 1,
+      "first_imported_by": "B"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/battery/batteryquantities",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-battery/master/batteryquantities.ttl"
+      ],
+      "repo": "emmo-repo/domain-battery",
+      "redirect_ref": "master",
+      "path": "batteryquantities.ttl",
+      "commit": "1b4e96c0667ed86d5e1e30d2ba4ef6f8a7937cb5",
+      "pin_rule": "branch_pinned_by_date",
+      "commit_date": "2024-05-07T20:59:15Z",
+      "sha256": "aca8aeb4b2765a86fe447170a35e496761f676f55c47ede4e083de201c31f083",
+      "bytes": 11650,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/battery/batteryquantities"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/domain/battery/0.9.0-beta/batteryquantities"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities"
+      ],
+      "status": "resolved_exact_ontology_iri",
+      "depth": 1,
+      "first_imported_by": "B"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/master/electrochemicalquantities.ttl"
+      ],
+      "repo": "emmo-repo/domain-electrochemistry",
+      "redirect_ref": "master",
+      "path": "electrochemicalquantities.ttl",
+      "commit": "e6edd0f75c6add4937248abc204934e9c121034b",
+      "pin_rule": "branch_pinned_by_date",
+      "commit_date": "2024-05-23T11:28:37+02:00",
+      "sha256": "3ca8c5c7010abf527ac37ef1b36ca38e0359a05c3668c8b5f2543952716f0566",
+      "bytes": 257746,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq"
+      ],
+      "status": "resolved_exact_ontology_iri",
+      "depth": 1,
+      "first_imported_by": "B"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/master/electrochemistry.ttl"
+      ],
+      "repo": "emmo-repo/domain-electrochemistry",
+      "redirect_ref": "master",
+      "path": "electrochemistry.ttl",
+      "commit": "e6edd0f75c6add4937248abc204934e9c121034b",
+      "pin_rule": "branch_pinned_by_date",
+      "commit_date": "2024-05-23T11:28:37+02:00",
+      "sha256": "0dad6b9c835f8e96a903a4d8d22ecac96b7940a3bcabe97398e03c135ff6a98a",
+      "bytes": 595347,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemistry"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo",
+        "https://w3id.org/emmo/domain/chemicalsubstance/0.4.0-beta/chemicalsubstance",
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities"
+      ],
+      "status": "resolved_exact_ontology_iri",
+      "depth": 1,
+      "first_imported_by": "B"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/computerscience",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/computerscience.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/computerscience.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "590083468f621cfda15efb650471ae2a041775ce612bd9f1e356bc57b3e978a4",
+      "bytes": 42252,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/computerscience"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/computerscience"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/models",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/symbolic",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/semiotics"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/isq.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/isq.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "a81213f2f1373bc6995f583c14265360665e00186dfffa4d7ff3b02bcb598bfa",
+      "bytes": 655140,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/isq"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/materials",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/units/sidimensionalunits",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/symbolic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/manufacturing",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/manufacturing.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/manufacturing.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "ca8c9894916b7c9eef167089f5a4fa172a495cbb07dee24af6a16c47a65d8f8c",
+      "bytes": 122400,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/manufacturing"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/manufacturing"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/materials",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/persholistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/math",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/math.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/math.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "9174d49ab7cce413bd7509f2e16664905736dfde0e02e2330cf80277fa8432ca",
+      "bytes": 27127,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/math"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/math"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/symbolic",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/data",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/semiotics"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/metrology",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/metrology.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/metrology.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "bc11842e81a4d00aa95c9b2ec4b65ff8e4f107a27ed78878d6c5da5611e1fdef",
+      "bytes": 71924,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/metrology"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/metrology"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/math",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/persholistic",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/properties",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/symbolic",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/workflow"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/models",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/models.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/models.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "f5f842d1ba336d6ffe6bf8adc0273c87544908b7a2683469b656dac592915b4b",
+      "bytes": 35114,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/models"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/models"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/computerscience",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/math",
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/metrology",
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/workflow",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/data",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/persistence"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/mereocausality",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/mereocausality/mereocausality.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "mereocausality/mereocausality.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "02c7d140d8b6adca0f9bd6211544faabead5a93c11178606a22dcda4cf711504",
+      "bytes": 70031,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/mereocausality"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/mereocausality"
+      ],
+      "imports": [],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/multiperspective/persholistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/persholistic.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "multiperspective/persholistic.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "779fd45fd7030880c5eec26f003a1fa95a735ed53189410de11d7971734772ab",
+      "bytes": 31322,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/multiperspective/persholistic"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/persholistic"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/holistic",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/persistence"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/multiperspective/workflow",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/workflow.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "multiperspective/workflow.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "66574a42cfc5c8f1e6777a7975877715017b2d413a25722fa6276442c5fc320c",
+      "bytes": 12719,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/multiperspective/workflow"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/workflow"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/persholistic",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/reductionistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/data",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/data.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/data.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "cb5f9f0c2b702873121dc2a33d67c78afd04b5a35bac14e27b53fd435700c2d7",
+      "bytes": 17549,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/data"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/data"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/holistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/holistic.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/holistic.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "cda190dd908e3992f838f793fc33062152b54e6476bb31d0c104182d7601c57b",
+      "bytes": 24338,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/holistic"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/holistic"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/persistence",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/persistence.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/persistence.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "a08db284fdc52c6adf3bc80042b5ee6f904f9af72ce1ec501168ed33f696a861",
+      "bytes": 8876,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/persistence"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/persistence"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/semiotics",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/semiotics.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/semiotics.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "69ae1962cea75b274220b3695f86b63c53936cfb133fe945209a5788743121f5",
+      "bytes": 68515,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/semiotics"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/semiotics"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "http://w3id.org/emmo-chameo/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/data",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/data"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/data.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "851c0dc33c7c738aee810bcc472c7413f7365bac82975f1a80e7fbeb65e5eb07",
+      "bytes": 17540,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/data"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/data"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/reductionistic.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "4783014a0ce22dfa56f0328470ecdf2d2190a0fa8e8f9a87fd7368933fcb72ea",
+      "bytes": 34781,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/reductionistic"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/battery/0.9.0-beta/batteryquantities",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.9.0-beta/batteryquantities.ttl"
+      ],
+      "repo": "emmo-repo/domain-battery",
+      "redirect_ref": "0.9.0-beta",
+      "path": "batteryquantities.ttl",
+      "commit": "1b4e96c0667ed86d5e1e30d2ba4ef6f8a7937cb5",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-05-07T20:59:15Z",
+      "sha256": "aca8aeb4b2765a86fe447170a35e496761f676f55c47ede4e083de201c31f083",
+      "bytes": 11650,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/battery/batteryquantities"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/domain/battery/0.9.0-beta/batteryquantities"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "https://w3id.org/emmo/domain/battery/battery"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemistry",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.12.1-beta/electrochemistry.ttl"
+      ],
+      "repo": "emmo-repo/domain-electrochemistry",
+      "redirect_ref": "0.12.1-beta",
+      "path": "electrochemistry.ttl",
+      "commit": "0a3c77f8981925ad5ee83b44a9b9342f72dbcb20",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-05-07T20:40:16Z",
+      "sha256": "0dad6b9c835f8e96a903a4d8d22ecac96b7940a3bcabe97398e03c135ff6a98a",
+      "bytes": 595347,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemistry"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo",
+        "https://w3id.org/emmo/domain/chemicalsubstance/0.4.0-beta/chemicalsubstance",
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "https://w3id.org/emmo/domain/battery/battery"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.12.1-beta/electrochemicalquantities.ttl"
+      ],
+      "repo": "emmo-repo/domain-electrochemistry",
+      "redirect_ref": "0.12.1-beta",
+      "path": "electrochemicalquantities.ttl",
+      "commit": "0a3c77f8981925ad5ee83b44a9b9342f72dbcb20",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-05-07T20:40:16Z",
+      "sha256": "3ca8c5c7010abf527ac37ef1b36ca38e0359a05c3668c8b5f2543952716f0566",
+      "bytes": 257746,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 2,
+      "first_imported_by": "https://w3id.org/emmo/domain/battery/batteryquantities"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-chameo/1.0.0-beta3/chameo.ttl"
+      ],
+      "repo": "emmo-repo/domain-chameo",
+      "redirect_ref": "1.0.0-beta3",
+      "path": "chameo.ttl",
+      "commit": "41397d556c3e625ebecf8e27a924f294a2f801fd",
+      "pin_rule": "branch_pinned_by_date",
+      "commit_date": "2023-10-30T19:06:03+01:00",
+      "sha256": "130baaf7a4deecf942ff03e483aa8774ce97ffe1eb166581b4388a83d5f76ae1",
+      "bytes": 4570,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/domain/chameo/chameo"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/domain/chameo/chameo/1.0.0-beta3"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience",
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/manufacturing",
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/materials",
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology",
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/models",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/data",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/holistic",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perceptual",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/persistence",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics"
+      ],
+      "status": "resolved_file_but_declared_iri_differs",
+      "depth": 2,
+      "first_imported_by": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/domain/chemicalsubstance/0.4.0-beta/chemicalsubstance",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/domain-chemicalsubstance/0.4.0-beta/chemicalsubstance.ttl"
+      ],
+      "repo": "emmo-repo/domain-chemicalsubstance",
+      "redirect_ref": "0.4.0-beta",
+      "path": "chemicalsubstance.ttl",
+      "status": "unresolved_ref_or_path_absent",
+      "depth": 2,
+      "first_imported_by": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/multiperspective/symbolic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/symbolic.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "multiperspective/symbolic.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "f3733e7934c06e99e1b1f6df9ab6dadb0b49825dd594c5a2474e7b66c10d368e",
+      "bytes": 14165,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/multiperspective/symbolic"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/symbolic"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/data",
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/reductionistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/disciplines/computerscience"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/materials",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/materials.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/materials.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "93618c7778f18ea7193641d9a1cb4010c5749214e33d255503b707a19ce6ab80",
+      "bytes": 14345,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/materials"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/materials"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/physicalistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/disciplines/units/sidimensionalunits",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/units/sidimensionalunits.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "disciplines/units/sidimensionalunits.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "b9f5d8c0414c71cd48d47c067b92c2300d89fc09fd5f0f46f8dded15324a2c64",
+      "bytes": 157423,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/disciplines/units/sidimensionalunits"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/units/sidimensionalunits"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/metrology"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/multiperspective/properties",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/properties.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "multiperspective/properties.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "80cf6c1b849d26b8c8beb6f35990bf97d6bab9c566a66e11855b728f7b5e0afa",
+      "bytes": 6310,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/multiperspective/properties"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/multiperspective/properties"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/semiotics"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/disciplines/metrology"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/reductionistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/reductionistic.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/reductionistic.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "ccc6e32eb82a071f4c9fbc0e57546bd255c3f170092477e2c0049da599de0f33",
+      "bytes": 34775,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/reductionistic"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/reductionistic"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/multiperspective/workflow"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/perspective.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/perspective.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "26598b7c1da636cf166a5cfbb18a83b7601a6736ad7ed8183793e1f4ab3fc0d6",
+      "bytes": 4193,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/perspective"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/mereocausality"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/perspectives/data"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/perspective.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "4f83c0cc4a817c9a8a2de482fd743dca1404391fdf9e53366e52e30e38d33f45",
+      "bytes": 4180,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/perspective"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/mereocausality"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/perspectives/data"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "disciplines/computerscience.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "53ab6dbf8be165749dfe2956854bf530fbf03b452b8d94f7b734f455ca462d7e",
+      "bytes": 42280,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/disciplines/computerscience"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/models",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/disciplines/manufacturing",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/disciplines/manufacturing"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "disciplines/manufacturing.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "3d3a2d12053613edffd8f0aff92e7fdd28713a06c081f30f31b47e6d06b9be98",
+      "bytes": 122400,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/disciplines/manufacturing"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/manufacturing"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/materials",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/disciplines/materials",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/disciplines/materials"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "disciplines/materials.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "ef78e19cda579c9f4d6a50bb8aca61d87e650c292bea2cfd58d083dde89987a5",
+      "bytes": 14352,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/disciplines/materials"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/materials"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/physicalistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/disciplines/metrology"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "disciplines/metrology.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "7dd97b4148f6a72a057b6c89c5d2c6d27ea1b338de5fb84ce9d69df32bafcb09",
+      "bytes": 72051,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/disciplines/metrology"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/math",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/properties",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/workflow"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/disciplines/models",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/disciplines/models"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "disciplines/models.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "c35ca872c83022950c44e95f0017d999ac6aa8af81eccdf048ae707de523b78d",
+      "bytes": 35133,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/disciplines/models"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/models"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience",
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/math",
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology",
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/workflow",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/data",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/persistence"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "multiperspective/persholistic.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "be685ac90f2a9a02ec999b4bdecf1d98022a300ead56a3ab674595449555cf64",
+      "bytes": 31309,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/multiperspective/persholistic"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/holistic",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/persistence"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/holistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/holistic"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/holistic.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "65f441f0d007d4d1815d43a4d896f3ce05daeba01c828d5d24c05194add2e03a",
+      "bytes": 24325,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/holistic"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/holistic"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/perceptual",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/perceptual"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/perceptual.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "0f30cdae11bfaebb0571480afddb90a45be7735ebd7f5710bc009052d0a2be61",
+      "bytes": 19221,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/perceptual"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perceptual"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/persistence",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/persistence"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/persistence.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "b697b7efcad8509bb0847131b1bd476287a865076e36f0f518fd767bcb97479d",
+      "bytes": 8863,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/persistence"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/persistence"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/semiotics.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "f751bbfb0dd91bba9b9efb701eeda2ef1b1894fa8ce351c6ce7e94505a13916f",
+      "bytes": 68502,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/semiotics"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 3,
+      "first_imported_by": "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/physicalistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/physicalistic.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/physicalistic.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "41b33c410c9ecb58dc2cf7d5208446d70559bd11e2f02b33e229b0b04588fde3",
+      "bytes": 76488,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/physicalistic"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/physicalistic"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/standardmodel"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 4,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/disciplines/materials"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/mereocausality",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/mereocausality"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "mereocausality/mereocausality.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "cd5e2ce112f1b50659143d37871bf40fe8511d621182c9cab4b223830d0e4ce1",
+      "bytes": 69822,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/mereocausality"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/mereocausality"
+      ],
+      "imports": [],
+      "status": "resolved_exact_version_iri",
+      "depth": 4,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "multiperspective/symbolic.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "b9bad5739fe75be1f471811c20d5ed8c9531c8020c15a15bd68d8b5b27065e46",
+      "bytes": 14142,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/multiperspective/symbolic"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/data",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 4,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/physicalistic",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/physicalistic"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/physicalistic.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "8f89a08be9b97a49cb51568df71f411a3c553925bd9b5b16221ad59c6c84d3af",
+      "bytes": 76489,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/physicalistic"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/physicalistic"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/standardmodel"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 4,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/disciplines/materials"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/disciplines/math",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/disciplines/math"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "disciplines/math.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "0eb0faa5d9186f72e25b4647b2450c738dca90c6b95b639542ed1a221ee17ca8",
+      "bytes": 27122,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/disciplines/math"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/disciplines/math"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/data",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 4,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/multiperspective/properties",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/multiperspective/properties"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "multiperspective/properties.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "9a650263e3fc0a285e26f336a0ed1e0b9e04b42410463e82e5bf797a2f08081b",
+      "bytes": 6310,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/multiperspective/properties"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/properties"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 4,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/multiperspective/workflow",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/multiperspective/workflow"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "multiperspective/workflow.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "3318de45388ce05b73731d93f9678441d7ce7269c23e8600def25b9141ec69ff",
+      "bytes": 12719,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/multiperspective/workflow"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/workflow"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic",
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 4,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology"
+    },
+    {
+      "import_iri": "https://w3id.org/emmo/1.0.0-beta7/perspectives/standardmodel",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/standardmodel.ttl"
+      ],
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta7",
+      "path": "perspectives/standardmodel.ttl",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-03-01T01:12:32+01:00",
+      "sha256": "5f7ea1b8a02f4b25fdbd77dd0545072c6facc00d3b45a28751e8fafe026ffb87",
+      "bytes": 67280,
+      "declared_ontology_iris": [
+        "https://w3id.org/emmo/perspectives/standardmodel"
+      ],
+      "declared_version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/perspectives/standardmodel"
+      ],
+      "imports": [
+        "https://w3id.org/emmo/1.0.0-beta7/mereocausality"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 5,
+      "first_imported_by": "https://w3id.org/emmo/1.0.0-beta7/perspectives/physicalistic"
+    },
+    {
+      "import_iri": "http://emmo.info/emmo/1.0.0-beta5/perspectives/standardmodel",
+      "w3id_redirect_chain_observed_2026_10_16": [
+        "https://emmo.info/emmo/1.0.0-beta5/perspectives/standardmodel"
+      ],
+      "fallback": "https://emmo.info TLS certificate expired (curl, 2026-10-16); path guessed in emmo-repo/EMMO at the same tag, accepted only if the file declares this exact IRI",
+      "repo": "emmo-repo/EMMO",
+      "redirect_ref": "1.0.0-beta5",
+      "path": "perspectives/standardmodel.ttl",
+      "commit": "90d2abe3833ad17c41f085b923e3ca76f8f3072c",
+      "pin_rule": "tag_kept",
+      "commit_date": "2024-02-16T17:43:57+01:00",
+      "sha256": "fc0ebe31ee107131200d26cc12d7feb13696d4dede21fd15f2375e0d1c9a709f",
+      "bytes": 67324,
+      "declared_ontology_iris": [
+        "http://emmo.info/emmo/perspectives/standardmodel"
+      ],
+      "declared_version_iris": [
+        "http://emmo.info/emmo/1.0.0-beta5/perspectives/standardmodel"
+      ],
+      "imports": [
+        "http://emmo.info/emmo/1.0.0-beta5/mereocausality"
+      ],
+      "status": "resolved_exact_version_iri",
+      "depth": 5,
+      "first_imported_by": "http://emmo.info/emmo/1.0.0-beta5/perspectives/physicalistic"
+    }
+  ]
+}

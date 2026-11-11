@@ -1,0 +1,12 @@
+{
+  "baseline": "D:\\Project_3\\external\\bto\\battery-testing-ontology-schema-and-individuals.ttl",
+  "baseline_sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+  "mode": "rdfs_strict_literals",
+  "imports_loaded": false,
+  "triples_before": 752,
+  "triples_after": 1573,
+  "inference_seconds": 0.15744209999684244,
+  "rdflib": "7.6.0",
+  "owlrl": "7.6.2",
+  "viewer_sha256": "00c32e5978b63d5b14429211e84ceb955c3b1fc654728469a3f88cd3a830f1ad"
+}

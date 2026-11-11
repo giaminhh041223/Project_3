@@ -1,0 +1,109 @@
+{
+  "baseline": "D:\\Project_3\\external\\bto\\battery-testing-ontology-schema-and-individuals.ttl",
+  "baseline_sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+  "mode": "rdfs_strict_literals",
+  "imports_loaded": false,
+  "triples_before": 752,
+  "triples_after": 1573,
+  "inference_seconds": 0.3140131999971345,
+  "rdflib": "7.6.0",
+  "owlrl": "7.6.2",
+  "viewer_sha256": "00c32e5978b63d5b14429211e84ceb955c3b1fc654728469a3f88cd3a830f1ad",
+  "run_number": 1,
+  "figure": "9",
+  "executed_at": "2026-10-28T10:25:19+07:00",
+  "query_file": "research\\bto_reproduction\\queries\\figure09_environment.rq",
+  "query_sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480",
+  "query": "# Transcribed from Fig. 9, p. 11, Del Nostro et al. (2025).\n# Prefixes supplied from the paper-era schema-and-individuals file.\nPREFIX bto: <http://w3id.org/emmo-bto/bto#>\nPREFIX chameo: <http://w3id.org/emmo-chameo/chameo#>\nPREFIX emmo: <https://w3id.org/emmo#>\nSELECT ?ambientSpecs ?value ?unitName\nWHERE {\n  ?ambient a bto:BatteryCharacterizationEnvironment .\n  ?ambient chameo:hasCharacterisationEnvironmentProperty ?ambientSpecs .\n  ?ambientSpecs emmo:hasReferenceUnit ?unit .\n  ?unit emmo:hasStringValue ?unitName .\n  ?ambientSpecs emmo:hasNumericalValue ?value .\n}\nORDER BY ASC(?unitName)\n",
+  "query_seconds": 0.2973852000432089,
+  "columns": [
+    "ambientSpecs",
+    "value",
+    "unitName"
+  ],
+  "rows": [
+    {
+      "ambientSpecs": "bto:AmbientHumidity1",
+      "value": "65",
+      "unitName": "\"%\""
+    },
+    {
+      "ambientSpecs": "bto:AmbientTemperature1",
+      "value": "15",
+      "unitName": "\"C\""
+    },
+    {
+      "ambientSpecs": "bto:AmbientPressure1",
+      "value": "102",
+      "unitName": "\"kPa\""
+    }
+  ],
+  "raw_terms": [
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#AmbientHumidity1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "65",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "%",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#AmbientTemperature1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "15",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "C",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#AmbientPressure1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "102",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "kPa",
+        "datatype": null,
+        "lang": null
+      }
+    ]
+  ],
+  "row_count": 3,
+  "matched": 3,
+  "expected_count": 3,
+  "missing": [],
+  "extra": [],
+  "comparison": "Displayed-string policy of T09; not exact RDF-term equality or Stardog SL reproduction."
+}

@@ -1,0 +1,2 @@
+PREFIX bev: <urn:bev:v3:>
+SELECT ?claim ?tier ?rate WHERE { ?claim bev:evidenceTier ?tier ; bev:measurementRate ?rate } LIMIT 10

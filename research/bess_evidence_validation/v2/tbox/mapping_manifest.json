@@ -1,0 +1,63 @@
+{
+  "mappingVersion": "2.2.0",
+  "candidateCount": 50,
+  "rowCount": 49,
+  "bySourceStack": {
+    "BTO": 22,
+    "BTO-legacy": 4,
+    "BattINFO-BDO": 23
+  },
+  "byTargetStack": {
+    "CHAMEO": 13,
+    "EMMO": 21,
+    "EDO": 4,
+    "BDO": 11
+  },
+  "deferredCount": 0,
+  "mappingCsv": "v2/tbox/mapping_v2.csv",
+  "mappingSha256": "6337d888d62e8a075ee4c553a1ead5c2ddab26eda4e967804d7b65474934cb18",
+  "inputSha256": {
+    "bto_subset": "d1c3b4c8c89a37fb7fded90830655dc1588f1218e70b7b3d53317e835c15c3ab",
+    "battinfo_bdo_subset": "df9284e373bfa1a6a3883dc07b86f5c9b4e2432ede195733aa1eac2c63f48fd5",
+    "emmo": "35e09d7cacf82ccd51b3c3bd254f52b28a31deef3fc3af3f2f664de33e4710d4",
+    "chameo": "16df89bfa2b31f5c43d59f1ee9b8046b450a91886ae24fc523c7aedd7fee2c53",
+    "edo_reference": "e6f3b777dd715e72884b31af64c263a0bcbe436b11cf167f9e46c9e5bd0d29b2",
+    "bdo_reference": "4616b1ce13d24c55d7261bef1d6fa23550a6863f95a91afcf141ce2e843b19ee",
+    "bdo_testing": "5737ec7e001f66dc08418facb47a6ac06718e5f32a95ddd1695f2c92c8276636",
+    "bdo_products": "d1ffc7b0c085691f39767fc1e72492b0825a635b260d5a40cb72e0128b5a7fc7",
+    "bridge_candidates": "18623ba0bf440e7264adecffed7e607492cde0ea171b6624d35061d90b57586a"
+  },
+  "buildScriptSha256": "2f10e87a695a32dbf439a2c95a78f63618a8ceec029d788bc81d07a91b2164c8",
+  "rdflibVersion": "7.6.0",
+  "pythonVersion": "3.13.0",
+  "unmappedBridgeCandidates": [
+    {
+      "source": "https://w3id.org/emmo/domain/battery/battery#Battery",
+      "candidate": "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17",
+      "status": "needs_w1_3_review"
+    },
+    {
+      "source": "https://w3id.org/emmo/domain/battery/battery#BatteryMeasurement",
+      "candidate": "https://w3id.org/emmo/domain/battery#battery_6c481323_498b_42c6_915a_53490f409430",
+      "status": "needs_w1_3_review"
+    },
+    {
+      "source": "https://w3id.org/emmo/domain/battery/battery#BatteryTimeSeriesDataSet",
+      "candidate": "https://w3id.org/emmo/domain/battery#battery_d9b99b14_44e8_473b_af8f_2a160429df69",
+      "status": "needs_w1_3_review"
+    }
+  ],
+  "excludedFromMapping": [
+    "BatteryEnergy (owl:deprecated)"
+  ],
+  "gaps": [
+    "Four EDO 0.39 bridge targets are pinned and defined, but semantic equivalence remains needs_review; no electrode-specific engine use",
+    "BatteryEnergy excluded because owl:deprecated; replacement TBD",
+    "QUDT quantity/unit terms not in exact-inheritance mapping; W1.5/W3"
+  ],
+  "selection": "asserted + alias + pinned/deferred bridge rows; BatteryEnergy explicitly excluded; 3 BDO bridge candidates listed separately; deterministic sort; no silent truncation",
+  "reviewStatus": {
+    "accepted": 44,
+    "needs_review": 5
+  }
+}

@@ -1,0 +1,1584 @@
+=== PDF PAGE 1 ===
+Downloaded from orbit.dtu.dk on: Oct 09, 2026
+
+
+
+
+
+Toward a Unified Description of Battery Data
+
+
+Clark, Simon; Bleken, Francesca L.; Stier, Simon; Flores, Eibar; Andersen, Casper Welzel; Marcinek,
+Marek; Szczesna‐Chrzan, Anna; Gaberscek, Miran; Palacin, M. Rosa; Uhrin, Martin
+Total number of authors:
+11
+
+Published in:
+Advanced Energy Materials
+
+Link to article, DOI:
+10.1002/aenm.202102702
+
+Publication date:
+2022
+
+Document Version
+Publisher's PDF, also known as Version of record
+
+Link back to DTU Orbit
+
+
+
+Citation (APA):
+Clark, S., Bleken, F. L., Stier, S., Flores, E., Andersen, C. W., Marcinek, M., Szczesna‐Chrzan, A., Gaberscek,
+M., Palacin, M. R., Uhrin, M., & Friis, J. (2022). Toward a Unified Description of Battery Data. Advanced Energy
+Materials, 12(17), Article 2102702. https://doi.org/10.1002/aenm.202102702
+
+
+
+
+
+General rights
+Copyright and moral rights for the publications made accessible in the public portal are retained by the authors and/or other copyright
+owners and it is a condition of accessing publications that users recognise and abide by the legal requirements associated with these rights.
+
+     Users may download and print one copy of any publication from the public portal for the purpose of private study or research.
+     You may not further distribute the material or use it for any profit-making activity or commercial gain
+     You may freely distribute the URL identifying the publication in the public portal
+
+If you believe that this document breaches copyright please contact us providing details, and we will remove access to the work immediately
+and investigate your claim.
+
+=== PDF PAGE 2 ===
+
+
+=== PDF PAGE 3 ===
+Review
+
+                                                                                                              www.advenergymat.de
+
+Toward a Unified Description of Battery Data
+
+Simon Clark,* Francesca L. Bleken, Simon Stier, Eibar Flores, Casper Welzel Andersen,
+Marek Marcinek, Anna Szczesna-Chrzan, Miran Gaberscek, M. Rosa Palacin, Martin Uhrin,
+and Jesper Friis
+
+
+                                                                         need batteries that are cheaper, safer, and
+Battery research initiatives and giga-scale production generate an abundance     more energy  dense.[2] The World  Eco-
+of diverse data spanning myriad fields of science and engineering. Modern       nomic Forum  projects  that the annual
+                                                                                           battery production revenue will grow tobattery development is driven by the confluence of traditional domains of
+                                                                           300 billion dollars per year by 2030.[3] This
+natural science with emerging fields like artificial intelligence and the vast                                                                 demand from the market is compounded
+engineering and logistical knowledge needed to sustain the global reach          by the ambitious goals of the Paris Agree-
+of battery Gigafactories. Despite the unprecedented volume of dedicated         ment on climate change, which require
+research targeting affordable, high-performance, and sustainable battery           the transition to renewable energy con-
+                                                                                     version and storage  technologies.[4] Thedesigns, these endeavours are held back by the lack of common battery data
+                                                                           development and  large-scale productionand vocabulary standards, as well as, machine readable tools to support inter-
+                                                                                          of sustainable high-performance batteries
+operability. An ontology is a data model that represents domain knowledge                                                                                                          is one of the most intensely pursued tech-
+as a map of concepts and the relations between them. A battery ontology           nical research topics in the world today.
+offers an effective means to unify battery-related activities across different         Bold action is needed to meet this chal-
+fields, accelerate the flow of knowledge in both human- and machine-read-         lenge. A coordinated and comprehensive
+                                                                                                  effort  spanning  research and  industryable formats, and support the integration of artificial intelligence in battery
+                                                                     must be undertaken  to develop  battery
+development. Furthermore, a logically consistent and expansive ontology is                                                                                     technologies that achieve the strict perfor-
+essential to support battery digitalization and standardization efforts, such as,    mance standards set by the market in a
+the battery passport. This review summarizes the current state of ontology         sustainable and cost-effective way.
+development, the needs for an ontology in the battery field, and current activi-        Battery  data  plays an  essential  role
+ties to meet this need.                                                               in accelerating the development of new
+                                                                                          materials, cell designs, models, operating
+                                                                                           protocols, and manufacturing processes.[5]
+1. Introduction                                           Recent advances in  artificial intelligence (AI) methods such
+                                                                            as, machine learning (ML) promise to greatly accelerate and
+Batteries are essential to technological progress in the 21st cen-   improve  insights  into  battery manufacturing, performance,
+tury.[1] Across the industrial landscape, designers and engineers   and lifetime.[6–9] AI methods require vast amounts of data to
+
+
+S. Clark                                                                         E. Flores, M. Uhrin
+New Energy Solutions                                             Department of Energy Conversion and Storage
+SINTEF Industry                                                           Technical University of Denmark
+Sem Sælands Vei 12, Trondheim 7034, Norway                           Anker Engelunds Vej 411, Building 301, Kgs. Lyngby DK-2800, Denmark
+E-mail: simon.clark@sintef.no                                             C. W. Andersen, J. Friis
+F. L. Bleken                                                               Materials and Nanotechnology
+Process Technology                                             SINTEF Industry
+SINTEF Industry                                                     Høgskoleringen 5, Trondheim 7034, Norway
+Forskningsveien 1, Oslo 0373, Norway                             M. Marcinek, A. Szczesna-Chrzan
+S. Stier                                                                       Faculty of Chemistry
+Fraunhofer Institute for Silicate Research ISC                         Warsaw University of Technology
+Digital Transformation                                                                  ul. Noakowskiego 3, Warsaw 00-664, Poland
+Neunerplatz 2, 97082 Würzburg, Germany                          M. Gaberscek
+                                                                Department for Materials Chemistry    The ORCID identification number(s) for the author(s) of this article
+                                                                       National Institute of Chemistry     can be found under https://doi.org/10.1002/aenm.202102702.
+                                                                     Hajdrihova 19, Ljubljana SI-1000, Slovenia
+© 2021 The Authors. Advanced Energy Materials published by Wiley-      M. R. Palacin
+VCH GmbH. This is an open access article under the terms of the Crea-       Institut de Ciència de Materials de Barcelona
+tive Commons Attribution License, which permits use, distribution and     ICMAB-CSIC
+reproduction in any medium, provided the original work is properly cited.   Campus UAB, Bellaterra, Catalonia 08193, Spain
+DOI: 10.1002/aenm.202102702
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (1 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 4 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+make meaningful predictions. Due to the sheer volume of data   should adhere to four core principles: Findability, accessibility,
+needed, datasets for AI may include data generated by different    interoperability, and reusability.[11] The FAIR principles are not
+laboratories or field sources, which may use different formats,   a formal standard and they do not establish specific technical
+terms, or metadata schemas. Although large amounts of rele-    requirements, rather they define guidelines.[12] Each of the core
+vant battery data exist, they are often distributed across a variety   FAIR principles is supported by a defined set of criteria that
+of online repositories, servers, or PCs, making it difficult to find   should be fulfilled, as shown in Table S1, Supporting Information.
+and access.[10] The concept of data interoperability refers to the    Among the criteria for FAIR data sharing are the require-
+needs to integrate from different sources and ensure that data   ments that: (meta)data use vocabularies that follow FAIR prin-
+can interoperate with applications or workflows for analysis,    ciples, (meta)data include qualified references to other (meta)
+storage, and processing.[11,12] Implementing reliable approaches    data, and (meta)data meet domain-relevant standards. Across
+for the interoperability of battery data is essential to fully exploit    the battery community, research groups and journals have
+AI workflows in battery research and development.                 started to propose recommendations for data  checklists,[13,14]
+  Far from being a purely academic exercise, the need for bat-    benchmarks,[15] and guidelines[16–21] to improve interoperability.
+tery data interoperability has a real and wide-ranging impact on   Some authoritative bodies maintain battery terminology glos-
+the battery industry. Industrial trends toward digitalization of    saries to manage battery and electrochemistry domain vocabu-
+batteries and manufacturing processes, such as, digital twins,    laries. The “Electrochemical Dictionary”, edited by Bard et al.,
+must efficiently bring together different types of data from    contains definitions for over 3000 terms in electrochemistry
+many sources into a coherent framework. Furthermore, bat-   and related fields.[22] These initiatives are helpful, but on their
+tery Gigafactories both require and generate an abundance of   own they are insufficient to fully realize the FAIR data vision.
+battery related data. Gigafactories must manage information   The development of community-driven ontologies offer a solu-
+coming from external suppliers, service providers, and equip-    tion well-suited to address these needs.[23,24]
+ment manufacturers. These factories also constantly generate      Put simply, an ontology  is a data model that represents
+their own wealth of data from sensors in the manufacturing   knowledge as a map of concepts within a domain and the rela-
+line, cell formation, quality control, and their own research    tionships between the concepts. Often taking the form an anno-
+and development laboratories. Achieving data interoperability    tated machine-readable knowledge graph, an ontology ascribes
+among these sources is necessary to both manage the complex   meaning to data, provides links to other pieces of data, and
+logistics within the factory and take full advantage of the gener-    allows for machine reasoning according to that meaning. An
+ated data to optimize the production process and cell design.      overview of the aspects and applications of an ontology is shown
+  As Gigafactory construction ramps up around the world    in Figure 1. At its core, an ontology is a model of knowledge that
+and  batteries become one  of the most widely researched    is formalized in machine-readable code. Aspects of an ontology
+topics, vast quantities of battery related data are being gener-    include annotations, which provide context and elucidations of
+ated. How can we distil this deluge of data into knowledge and    concept. Relations are then used to link concepts together into
+meaningful action? The answer is to create a universal way of   a logical hierarchy. An ontology provides a common conceptu-
+describing and sharing battery data, based on a common con-    alization and consistent vocabulary to describe a domain. That
+ceptualization. This conceptualization can be embodied in a   has applications that include (but are not limited to) software
+machine-readable battery language, containing both terms and    design, data interoperability, and automation.
+relations needed to describe batteries and their data. The lan-      Ontologies have been applied with great success in the life
+guage should be fully open-source and free-to-use so that it is    sciences. The most prominent example is the Gene Ontology
+accessible to the entire community. The development should    (GO).[25] The GO is an ontology of biology that provides struc-
+be transparent and engage experts, students, and technicians in    tured, computable knowledge regarding the functions of genes
+the battery space to ensure it reflects the current state of the art   and gene products.[26] Over more than 20 years, the GO has
+and responds to the needs of the community.                 grown to become the world’s largest source of information on
+  Consider the following simple example. If a battery cell man-    the function of genes and a cornerstone of bioinformatics.[27]
+ufacturer labels a piece of data with the English word “battery,”   Although the life sciences offer some of the most well-known
+they probably mean a battery cell. However, an EV manufac-   examples of applied ontologies, they have been widely developed
+turer might use the same term to label data from a battery pack.   and applied throughout many fields of science and engineering.
+In some countries, data might be tagged with a synonym like   One challenge is that, even though there are substantial on-going
+“accumulator,” or in a language other than English. Similarly,    efforts to develop new ontologies, the results are often piecemeal
+computers searching for data tagged with the term “battery”   and isolated. For example, ontologies may be developed for some
+might not even refer to an energy storage device at all; it could    specific factory, lab, or niche application without engaging with
+just as well describe a fortified emplacement for heavy guns or    the whole community or making the ontology openly available.
+a crime involving unlawful physical contact. Humans can often   As the battery community races to accelerate the discovery of
+infer the intended meaning from clues in the context or the   new energy storage materials and chemistries, it can learn from
+data, but machines need explicit and unambiguous descriptors    the community-driven development and adoption of free-to-use
+to efficiently interpret the meaning of data.                    and open-source ontologies in bioinformatics. There is a clear
+  The FAIR Guiding Principles for scientific data were created as   need for an analogous cheminformatics initiative to develop a
+a first step to help address these challenges. FAIR aims to enhance   comprehensive standard model of electrochemical systems.
+the ability of both humans and machines to (automatically) find      Until only recently, the ontologies needed to fulfil the FAIR
+and reuse data, and it stipulates that scientific data management    criteria and enable the large-scale interoperability of battery data
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (2 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 5 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+
+
+Figure 1.  Conceptual overview of an ontology, its aspects, and applications. The core of an ontology is knowledge, which can be expressed as a map
+of concepts and relations, expressed in machine-readable code. Aspects of an ontology include annotations, which provide context and elucidations
+of concepts and relations that support the arrangement of concepts in a logical hierarchy. An ontology defines a consistent vocabulary and common
+conceptualization, which has applications that include software design, data interoperability, and automation.
+
+
+simply did not exist. Furthermore, many scientists and engi-    for Nuclear Research (CERN) share information stored on
+neers in the battery community are unfamiliar with ontologies    different devices.[28] The concept used hypertext to link a sec-
+and unaware of the benefits they could bring to their research    tion of text to some cross-referenced content. Today, the Web
+or product development. This review introduces readers from   has gone on to revolutionize nearly every aspect of how people
+the battery community to the role of ontologies in the digitali-   communicate, and it is populated mostly with content that is
+zation of battery research and manufacturing. It summarizes   designed to be read, understood, and interpreted by humans.
+the overall role of FAIR data and ontologies in the Semantic     As trends such as, Artificial Intelligence and the Internet of
+Web, reviews the current state of ontology development, and   Things continue to grow, there is a need to share large amounts of
+discusses the suitability of existing ontologies to support the    information that can be interpreted not only by humans but also
+growing field of battery research and development.                  directly by computers. The World Wide Web Consortium (W3C)
+  The remainder of this review  is structured as follows. In     is tasked with developing Web standards that address these needs,
+Section 2, the review begins with a summary of the Semantic   and it has responded with the concept of the Semantic Web.[29]
+Web and introduces W3C concepts related to data interoper-     The Semantic Web is a “Web of Data” that allows computers
+ability. Section 3 provides an overview of the ontology field by    to interpret data and do some useful work, much in the same
+introducing fundamental ontological concepts, an example of a   way that a human would interact with the classic Web of Docu-
+widely used top-level ontology, and a review of current efforts to   ments. The term semantic refers to the branch of linguistics
+develop relevant domain ontologies. Section 4 reviews the status   and logic concerned with meaning. In this context, a piece of
+of dedicated battery domain ontologies, focusing on two on-going    data in the Semantic Web is supplemented with metadata that
+initiatives. Section 5 elaborates on the applications of ontologies    describes its meaning and relation to other pieces of data. By
+in battery research and development, and Section 6 discusses the    expressing or tagging data with semantic descriptors, com-
+challenges and outlook for future development. This review may    puters can interpret the information stored on the web to
+contain terms and phrases that are unfamiliar to some readers   respond to a query or to achieve a goal.
+new to the field of ontology. The Supporting Information contains     The Semantic Web is built on a set of fundamental stand-
+a glossary of terms in Table S1, Supporting Information.            ards adopted by the W3C, including the Resource Descrip-
+                                                                    tion Framework (RDF). The RDF is standard for describing
+                                                  web resources in a flexible and minimally constraining way. A
+2. The Semantic Web of Data                              “resource” can refer to anything from a real-world object to an
+                                                                     abstract concept if it can be uniquely identified. The RDF uses
+The World Wide Web project was originally developed as a “Web   a three-position statement, known as Triple, to formally express
+of Documents” to help scientists at the European Organization    the relationship between two resources.
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (3 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 6 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+  An RDF Triple contains three components: A subject, a   has the great advantage of being decidable and ensures that
+predicate, and an object. The subject and the object are nodes   computers can perform logical reasoning within a finite time
+that represent separable concepts, and the predicate is an arc    (given sufficient memory). This allows some ontologies to avoid
+that describes the relationship between the nodes. The direc-    asserting the full taxonomy in the declaration of the ontology,
+tion of the arc is significant and always point toward the object.   but rather infer it from logical reasoning. For example, if it is
+For example, a Triple could be a simple statement that a “Li-ion    defined that BatteryCell hasPart some ElectrochemicalCell and
+battery” (subject) “is a” (predicate) “battery” (object). Because of    ElectrochemicalCell hasPart min 2 Electrodes, then  it can be
+the directionality of the “is a” relation, it is known that all Li-ion    inferred that BatteryCell hasPart min 2 Electrodes.
+batteries are batteries but not all batteries are Li-ion batteries.       The W3C has developed a dedicated standard called the Web
+  Each of the components in an RDF Triple are referenced   Ontology Language (OWL) to integrate ontologies into the
+using a uniform resource identifier (URI). A URI is a unique   Semantic Web.[32] OWL is a computational logic-based language
+string  of characters designed  to unambiguously  identify a   such that knowledge expressed in OWL can be exploited by
+resource. While URIs are limited to US-ASCII characters, the   computer programs. OWL builds on the RDF concept of Tri-
+internationalized resource identifier (IRI) is a type of URI that    ples but has more extensive and versatile terms for expressing
+also supports non-Latin characters. Another common type of   meaning. This allows OWL to express machine-interpretable
+URI includes the uniform resource locator. The digital object   information that is more semantically rich. An extension of
+identifier system also allows objects to be represented as a URI.    the original OWL language known as OWL 2 was released by
+  RDF  Triples are  essential  to  create the building blocks    the W3C in 2009, and it has since become the most common
+of the Semantic Web, known as Linked Data. Linked Data is   ontology language in use.[33]
+structured data which adheres to a set of design principles for      Ontologies can be constructed, shared, and modified using
+sharing interlinked data on the web.[30] Linked Data includes    free open-source software. Protégé is an ontology editor and
+both factual data about some specific entities and semantic   browser developed by Stanford  University.[34]  It provides a
+metadata defining the classes of objects, relationship types,    graphical user  interface  to define ontologies and includes
+and attributes needed to describe the data. This collection of   semantic reasoner to make inferences from the asserted rela-
+semantic metadata is collectively referred to as an ontology.        tions and axioms. Protégé  is available both as a web-based
+                                                                   application and as a desktop application and provides a wealth
+                                                                    of documentation and tutorials to help orient new users.[35]
+3. Applied Ontology                                    Owlready2 is a package for ontology-oriented programming in
+                                                                         Python.[36] It can load OWL 2.0 ontologies as Python objects,
+Ontology is an intricate field that spans philosophy, logic, and   modify them,  save them, and perform reasoning  via  the
+computer science. Broadly defined, ontology is the field of phi-    HermiT[37] and Pellet reasoners.[38] Owlready2 is open-source
+losophy that studies existence, sometimes also referred to as   and available on Bitbucket under a GNU lesser general public
+the science of being. Ontologies for computer and information    license. Extensions of Owlready2 are available such as, EMMO-
+science began coming to prominence in the AI community in    Python,[39] which includes reasoning with FaCT++[40] and  is
+the 1970s and 1980s. Whereas normal software development    specifically dedicated  to providing  tools and  functionalities
+approaches might focus on describing information and con-    for developing and checking, but not restricted  to, EMMO-
+cepts, ontologies go deeper to describe things and their natures.   compliant ontologies.
+AI researchers  identified  ontologies  to both  store domain     Through these developments, the definitions of the scope
+knowledge in a machine-readable format and support auto-   and requirements  for  ontologies  in  the  technical domain
+mated semantic reasoning about the nature of things using that   become more formalized. Specifically, the essential points of
+knowledge. As digital information technologies grew into the    this definition of ontology are that i) an ontology defines the
+1990s, ontologies were adopted as a layer of knowledge systems    concepts, relationships, and other distinctions that are relevant
+to create interoperability standards.[31]                               for modelling a domain, and ii) the specification takes the form
+  Ontologies play a variety of roles within the scope of the    of representational vocabulary (classes, relations, etc.) which
+Semantic Web.[24] One role is to assist data integration when    provide meanings for the vocabulary and formal constraints on
+ambiguities exist on the terms used in different datasets. For     its coherent use.[41]
+example, when researchers report the fraction of electric cur-
+rent in an electrolyte carried by a certain ion, they might call
+that quantity the “ion transport number” or the “transference    3.1. Ontological Concepts
+number.” Ontologies resolve these issues by assigning a unique
+identifier, or URI, to a class describing some concept and then   An ontology divides a domain into classes that have attributes
+annotating that  class with information about  its definition   and are connected by relations. Classes can represent collec-
+along with alternative names and links to additional informa-    tions of individuals, other classes, or a combination of both.
+tion. Although ontologies can be used simply as technical dic-   For example, the battery domain ontology might define some
+tionaries for a domain, their scope extends much further.          classes for Battery (encompassing all self-contained contained
+  Another role of ontologies is to support semantic reasoning    electrochemical  energy  storage  devices),  LithiumIonBattery
+to infer new relationships in a dataset, which may yield novel    (describing a subclass of  Battery), and GraphiteLCOBattery
+insight to a given problem. Most ontologies applied in com-    (a subclass  of LithiumIonBattery containing some  specific
+puter science are based on so-called description logic, which    materials). These classes can be related to each other using
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (4 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 7 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+Table 1.  Primitive elements of ontologies.
+
+
+Ontological element                                                                    Elucidation
+
+Individuals                         Distinct basic entities in an ontology. Examples are a specific person, a specific version of a model, a specific dataset, etc.
+
+Classes               The collection of individuals that belong to the class. One can also think about individuals as instantiations of a class, for example, a specific
+                                       person is an instantiation of the class Person, the specific model is an instance of the class Model, etc.
+
+Relations                   Specifications of how classes and individuals are related to each other. An important relation is the isA or isSubclassOf relation, which is
+                                           used to provide a classification of classes into a hierarchy of subclasses (the taxonomy).
+
+Restrictions          A way to define a class by restricting which individuals that can belong to the class. They are often expressed as a relation combined with an
+                                                                                 existential, universal, or cardinality requirement.
+
+Annotations             Additional content to the entities in the ontology, without being a part of the logical framework itself. They are very important for making the
+                                                                         ontology human understandable.
+
+Axioms                                               Logical propositions that define the relations between the individuals and classes.
+
+isA relations to create a hierarchy (GraphiteLCOBattery isA    (singular). The development of a hierarchical  collection of
+LithiumIonBattery isA Battery). This assembly of classes into a    ontologies that all stem from the same root of basic knowledge
+logical hierarchy using isA relations is called a taxonomy. Tax-   and adhere to a set of governing standards can help address
+onomies are the backbone of ontologies, but ontologies also go    this challenge.
+beyond simple isA statements to define more relations, restric-      Figure 2 illustrates the concept of an ontology hierarchy
+tions, and axioms that enable a richer description of the system.   using the metaphor of a grapevine. This organizational hier-
+Some primitive elements of ontologies are described in Table 1,   archy is typically divided into four levels: top-level, middle-level,
+and descriptions of some common relations are provided in    domain-level, and application-level. Top-level ontologies contain
+Table S2, Supporting Information.                               the common definitions and theoretical foundations shared by
+  One  challenge  of  ontology  development  is  that some     all ontologies in the hierarchy. The top-level ontology is typically
+classes might need to appear in many different domains. For   small and includes only the essential concepts and well-defined
+example, an ontology of the battery domain also needs classes    logical theories. For example, definitions of SI units would be
+that describe fundamental concepts about physics, chemistry,   included in a top-level ontology. Middle-level (or mid-level)
+materials, etc. It is simply not feasible or desirable for a given    ontologies extend the top-level with concepts that are shared
+ontology to encapsulate every single aspect needed to describe   between several domains. For example, the concept of a meas-
+some domain. It is more practical to structure ontologies in   urement could be shared by many different domains. In that
+such a way that they interact with each other and re-use existing    case, the mid-level ontology might define how a measurement
+class definitions. It is for this reason that one often encounters    is related to properties, commonly used physical quantities, and
+a hierarchy  of ontologies  (plural) rather than an ontology    units, etc. Domain ontologies describe a particular discipline or
+
+
+
+
+
+Figure 2.  Overview of a hierarchical collection of ontologies, using the metaphor of a grapevine. The top-level contains relatively few core concepts,
+that are universally applicable, for example, physical units. Middle-level ontologies branch from the top-level and include concepts shared between
+many domains, for example, a measurement. Domain ontologies extend the middle level with concepts specific to some technical field, for example,
+a battery cycling measurement. The application ontology is the final level describing some specific use case for the ontology, for example, a specific
+laboratory with specific measurement equipment.
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (5 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 8 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+field. Domain ontologies provide a common language within    material, and continuum. The perceptual perspective catego-
+the domain, but stay generic, such that they can be used by all    rizes real world objects according to how they are perceived
+relevant applications within the domain. For example, while   by a user as a recognizable pattern in space or time. Examples
+the mid-level ontology describes the general concept of a meas-    of subclasses include symbols, sounds, and formal languages
+urement, a domain ontology might describe a domain-specific    like metrology or mathematics. The holistic perspective deals
+measurement like BatteryCycling. This means that, like top and   with processes that unfold in time and the role of the different
+middle level ontologies, they define classes but rarely individ-    participants in the process. Once such process is called a semi-
+uals. Application ontologies occupy the lowest level and define    osis. In a semiosis—also called a sign process—an interpreter
+application-specific concepts and individuals of limited generic   connects an object to some sign that gives  it meaning. One
+interest. For example, the application ontology might contain a   example of a semiosis is a researcher (the interpreter) seeing
+description of the specific equipment (CyclerX) used to perform   a cat (the object) in their chemistry lab and yelling, “Cat!” (the
+the BatteryCycling measurement. Within all these general cat-    sign). EMMO utilizes a special theory called Peirce semiotics,[45]
+egories, there may be sub-hierarchies of ontologies depending   which holds that there are three basic semiotic elements (the
+on each other.                                                           triadic model) connected by the interpreter: an object, sign, and
+  In 2020, United Kingdom Research and Innovation pub-    interpretant. The interpretant refers to the interpreter’s internal
+lished A Survey of Top-Level Ontologies[42] where they analyze    representation of the object. In the previous example, this is
+37 top-level ontologies to support choosing a suitable top-level    the thought of the cat in the researcher’s mind. Within the
+ontology for the development of a foundation data model. The    ontology, semiotic processes are used to define concepts like
+ontologies were characterized according to their ontological    properties, models, theories, experiments, and observations.
+commitments (e.g., whether space and time are unified or sepa-      Figure 3 shows a simplified conceptual overview of the
+rate, what mereological standard is being adapted, whether they    multidisciplinary links defined in EMMO. For the purpose of
+adapt materialism, etc.), formal structure and how they address    discussion, these disciplines are divided into three conceptual
+the individual universal choices. The development and distinc-    “worlds:” The physical world, the material characterization
+tions of top-level ontologies is an extensive topic unto itself,    world, and the modelling world. In the physical world, mate-
+and readers should refer to the above survey for more informa-    rials are described according to both their parthood and their
+tion. The main activities developing battery domain ontologies    physical properties. The material characterization world ontolo-
+today utilize the elementary multiperspective material ontology    gizes the general process of making a measurement. It uses the
+(EMMO) as the top-level ontology.                                     holistic perspective to consider a measurement to be a semiosis
+                                                               process an “Observer” perceives another “Object” through a
+                                                                        specific perception mechanism and produces some measure-
+3.2. Elementary Multiperspective Material Ontology            ment data that is a measure of a physical quantity. That, in turn,
+                                                          can be assigned as a physical property of the object. Finally, in
+The EMMO is a multidisciplinary top- and middle level ontolog-    the modelling world, models are defined as being comprised
+ical framework for applied sciences and engineering. EMMO is    of physics equations and material relations, which themselves
+designed to address the needs for a semantic description which    contain physical variables that estimate physical quantities.
+is deeply rooted in the physical sciences, incorporating:[43]  i)     The development and use of EMMO is supported by the
+Description of materials from a rigorous physics perspective;   European Materials Modelling Council (EMMC), which aims to
+ii) formal relations between granularity levels to facilitate multi-   bring materials modelling closer to the demands of industry.
+scale materials description; iii) definition of material processes   One core focus of the EMMC is to facilitate the interoper-
+to capture the changing and evolution of materials as chain of    ability of data and models across different technical domains.
+different states. The top level of EMMO is very small and con-   This is done by establishing common metadata schemas and
+cise, only providing the necessary philosophical foundation. A    roadmaps,[43] which can be used as a guide for EMMO domain
+detailed discussion of the structure of the top-level terms in    ontologies.
+EMMO is provided in the Supporting Information.
+  The  mid-level  of EMMO  extends  the  top-level  toward
+domains according to different perspectives. Currently four    3.3. Elementary Multiperspective Material Ontology Domain
+perspectives are defined: Reductionistic, physicalistic, percep-   Ontologies and Resources
+tual, and  holistic. The reductionistic perspective introduces
+a non-transitive direct parthood relation. Whereas a typical   Domain ontologies are designed as extensions of top- and mid-
+parthood relation is transitive (if x is a part of y and y is a part    level ontologies to act like plug-and-play libraries of knowledge
+of z then x is a part of z), direct parthood can describe more   about a specific topic. They should be specific enough to resolve
+nuanced situations. For example, we might say that a musi-    the necessary information and relationships to describe the
+cian is part of an orchestra and a left arm is part of the musi-    topic, but general enough to remain flexible for different appli-
+cian, but few people would say that a left arm is a part in an    cations within the domain.
+orchestra.[44] It provides a powerful way to declare a range of      Consider the example of battery development. To completely
+well-defined granularity levels and how to walk between them.    ontologize the process of designing and building a new battery,
+It also allows to define concepts like countability and ordering.   one would need information about not only  batteries and
+The physicalistic perspective categorizes the world according    electrochemistry, but also models, characterization tools, data
+to applied physics. Example of subclasses are atom, molecule,   management, manufacturing processes, raw material logistics,
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (6 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 9 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+
+
+Figure 3.  A simplified conceptual overview of the multidisciplinary links between the physical, material characterization, and modelling worlds in
+defined in EMMO. Terms are shown in blocks connected by arrows indicating relations. Arrows point from the subject to the object.
+
+recycling, and much more. Even with well-developed top- and    software developers, and end-users. The common modelling
+mid-level ontologies in place, ontologizing every aspect of battery   language can be used to create metadata definitions that sup-
+development from scratch would quickly grow to become a her-    port the goal of generating linked open data in the Semantic
+culean task. This challenge can be addressed by a well-managed   Web. The RoMM vocabulary is used as a basis for the Model
+ecosystem of coherent and consistent domain ontologies. For   Data (MODA) template.[50]
+this reason, EMMC strives after keeping an overview over dif-    MODA is a metadata schema for the standardized description
+ferent initiatives developing EMMO-based domain ontologies    of materials models. It was developed with the goal of helping
+(as listed in Table 2) and guide their harmonization.             modelers generate high-level documentation for the models, pro-
+  The development of domain ontologies is not an isolated    viding all the information necessary to both reproduce the model
+exercise; rather it should be done in close collaboration with   and integrate it with other models. Metadata in MODA is defined
+relevant domain experts and consider existing standards, check-   using plain-text tables and graph notation that is intended to be
+lists, and templates used in the domain community. Before   human-readable. The definition of metadata using the MODA
+starting a new domain ontology, an ontologist should first check    template  has become  a  requirement  in many EU-funded
+what is already available and determine to what extent existing    research projects to improve model standardization and inter-
+domain ontologies can be reused. Table 2 presents an over-    operability. MODA supports modelers in creating standardized
+view of public domain and application ontologies utilizing an    high-level documentation that describes all aspects of the model
+EMMO top-level ontology. As the EMMO was originally devel-     itself and the relevant computational details needed to reproduce
+oped to support physics-based modelling activities, a variety of    the work or interface it to other models.
+domain ontologies exist to support modelling, simulation, and     Although these EMMC initiatives standardizing the meta-
+software development.                                           data have been successful in improving communication and
+  In the remainder of this section, we discuss efforts to create    interoperability among humans, they have some shortcomings
+EMMO-based domain ontologies for two key topics relevant   regarding machine-readable semantic interoperability. Descrip-
+for battery development: modelling and characterization. More    tors in MODA are plain-text labels and do not support the inte-
+information on other ongoing initiatives developing domain    gration of linked RDF resources. In MODA, the connections
+ontologies is available in the Supporting Information.[46–48]       between steps in a modelling workflow are shown using blue
+  The European Union maintains  a Review  of  Materials    arrows, which are ambiguous and can undermine technical
+Models,[49] which monitors the progress of model develop-    reproducibility. The development of an ontological version of
+ment in research and innovation projects funded under the  MODA could help not only support machine-readable interop-
+Horizon 2020 program. Now in its sixth edition, the RoMM    erability but also improve the templates by introducing more
+aims to define and classify the concepts necessary to describe    extensive semantic descriptors. The VIMMP project created
+common modelling methods used in industry and research.   an ontology with the goal of addressing this need, called the
+These definitions form the basis of a harmonized modelling   Ontology for Simulation, Modelling and Optimization (OSMO).
+language  to  help  bridge  the  gaps between  theoreticians,   The OSMO is an ontological version of the MODA template[51]
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (7 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 10 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+Table 2.  Overview of public domain and application ontologies based using the EMMO as top-level ontology.
+
+
+Ontology                                                                                           Description
+
+Atomistic and electronic modelling domain ontology                An EMMO-based domain ontology for atomistic and electronic modelling.
+
+Battery interface ontology (BattINFO)                             A domain ontology for battery cells and their material interfaces.
+
+Battery value chain ontology (BVCO)                 A domain ontology for the battery value chain, including raw materials, manufacturing, and recycling.
+
+Crystallography domain ontology                A crystallography domain ontology based on EMMO and the CIF-ontology. It is implemented as a formal language.
+
+Data model ontology                          An ontological description of a simple data model aimed to make application specific data semantic interoperable.
+
+Mechanical testing                                            A domain ontology for mechanical testing based on EMMO.
+
+General process ontology (GPO)                     Describes processes as holistic perspective elements that transform inputs/educts (matter, energy, information)
+                                                                 into output/products (matter, energy, information) with the help of tools (devices, algorithms).
+
+Mappings domain ontology                                              Ontology for mapping to domains and ontological concepts.
+
+Marketplace-accessible computational resource                          Ontology for data and hardware related resources and infrastructure.
+ontology (MACRO)
+
+Materials modelling translation ontology (MMTO)                       Ontological formalization of the EMMC translation case template (ETCT).
+
+Mechanical testing domain ontology                               A domain ontology for mechanical testing based on EMMO.
+
+Microstructure domain ontology                         The microstructure domain ontology is intended to be a domain ontology for physical metallurgy.
+
+Ontology for simulation, modelling, and                                  Ontological formalization of the EMMC model data (MODA) template.
+optimization (OSMO)
+
+Ontology for training services (OTRAS)                    Ontology including a taxonomy of topics in materials modelling and a formalism by which learning
+                                                                    outcomes and expert competencies can be described.
+
+VIMMP communication ontology (VICO)            Ontology describing metadata on messages exchanged at the VIMMP and participants that interact with the platform.
+
+VIMMP software ontology (VISO)                     Ontology describing features and properties, including licensing aspects, that can be specified for software
+                                                                                     packages offered on VIMMP.
+
+VIMMP validation ontology (VIVO)                        Ontology addressing model, solver, and processor errors, assessments of computational resource
+                                                                                        requirements, and benchmarking.
+
+VIMMP ontology of variables (VOV)                         Ontology relating physical properties to models, solvers, and the variables occurring in them.
+
+
+and serves as a metadata standard for modelling and simula­    popularity of battery development and the need to support
+tion  workflows  in  computational  engineering. OSMO  is    interoperable data. The term “battery” appears in some domain
+developed with the goal of both making MODA metadata    ontologies, but these make no attempt to address the whole of
+machine-readable and addressing its semantic shortcomings.      the battery domain itself.[53–55] Dedicated battery domain ontol-
+  Experimental characterization of materials is also the focus    ogies can build on the existing initiatives to ontologize mate-
+of ongoing efforts to standardize data and metadata formats.    rials modelling and characterization workflows described in
+The Characterization Data (CHADA) template  is designed    the previous section, but there is at least one under-developed
+to standardize terminology,  classification, and metadata for   domain that is needed: electrochemistry.
+materials characterization methods.[52] It is analogous to the    A domain  ontology  of  electrochemistry  can  build on
+MODA template for modelling workflows and takes a similar    existing standards that are widely used and agreed upon in
+structure, consisting of plain-text tables and graph notation to    the  community.[22] The  International Union  of Pure and
+describe materials characterization workflows. As in the case of   Applied Chemistry (IUPAC) maintains recommendations for
+the MODA templates, the lack of semantic descriptors in the    terminology. The  latest IUPAC recommendations for elec-
+CHADA template limits its direct use in the creation of Linked   trochemical methods of analysis were published in 2020,[56]
+Data. Early efforts have been made to ontologize aspects of the   and serve as an extension of the more general Compendium
+CHADA and it is currently under evaluation as source material    of Chemical Terminology (also known as the Gold Book).[57]
+for a dedicated domain ontology of the EMMO.               The Electrochemical Society (ECS) has created an online dic-
+  Domain ontologies like OSMO and others listed in Table 2    tionary and encyclopaedia of electrochemistry, which contains
+offer some examples that can support the development of   over 1000 terms and uses hypertext links to couple entries.[58]
+ontologies for battery digitalization. In the following section,   The International Electrotechnical Commission (IEC) main-
+current efforts to ontologize the battery domain are reviewed.      tains an active international standard governing the vocabu-
+                                                                        lary of electrochemistry,[59] which is also available as an online
+                                                                          digital reference available in a variety of European and Asian
+4. Battery Domain Ontologies                               languages.[60] While the terminology recommendations from
+                                                          each of these sources are very similar, there do exist some
+There have been relatively few attempts to develop dedicated    deviations that should be elucidated in a formal ontology of
+ontologies  for  the  battery  domain,  despite  the immense    the electrochemistry domain.
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (8 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 11 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+  A  first attempt to represent electrochemistry as an inde-    intelligence workflows. It is defined as a domain ontology of the
+pendent domain ontology was proposed by Deepak et al. in  EMMO, which provides an extensive top-level library of classes
+2019.[61] Their ontology includes 18 terms describing different   and quantities. BattINFO is developed by the BIG-MAP consor-
+electrochemical cells and reactions. This provides a first intro-    tium[66] with the short-term goal of supporting data interoper-
+duction and proof-of-concept  for how one might approach    ability and artificial intelligence workflows within the battery
+ontologizing the electrochemistry domain. However, the scope    materials discovery and cell design process.
+of the ontology is limited. A more extensive description stem-     BattINFO is intended to be a resource available to the whole
+ming from an established top-level ontology is needed to fully    battery community, free of charge. It is hosted in a public git
+develop an electrochemistry domain ontology.                     repository on GitHub and licensed under a creative commons
+  A potential domain ontology for battery technology can also   CC-BY-4.0 license. Development of BattINFO began in Sep-
+build on a rich existing standardization landscape. Many bat-   tember 2020. The first version was made public in February
+tery cell sizes and formats have been standardized for over    2021, and it is scheduled to have its first stable release in Feb-
+100 years. The IEC 60 050 standardizes terminology for primary    ruary 2022. This review presents a snapshot of the content and
+and secondary cells and batteries and is also available as an online    features of BattINFO. Development is on-going, and readers are
+digital reference. The IEC 60 086 series standardizes primary   encouraged to interact directly with the BattINFO source code
+batteries with respect to dimensions, nomenclature, terminal   shared in the public git repository with for instance the free
+configurations, markings, test methods, typical performance,   ontology editor Protégé or the python package EMMO-python.
+safety, and environmental aspects.[62] While the IEC standards      Figure 4 shows an example of a term from BattINFO viewed
+take precedence for establishing worldwide requirements, the    in the Protégé environment. This example shows the annota-
+American National Standards Institute (ANSI) maintains bat-    tions for the Battery entity. The top row shows that the pre-
+tery standards for the United States. The Institute of Electrical    ferred label for the entity (skos:prefLabel) is “Battery,” with
+and Electronics Engineers (IEEE) standards association has   two alternative labels (skos:altLabel) “ElectricBattery” or the
+published a glossary of stationary battery terminology.[63] An   German word “Batterie” that could also be used. Although
+overview of relevant standards for battery technology is avail-    the primary development of BattINFO is in English, there are
+able in Table S3, Supporting Information.                      planned extensions to support labelling in other languages. The
+  A battery ontology was recently proposed by the German   annotations provide links to the dbpedia and Wikipedia entries
+battery research cluster ProZell to target knowledge-based life    for the term, and provides the elucidation “One or more electro-
+cycle engineering.[64] They adopted a single-ontology approach   chemical cells fitted with devices necessary for use, for example
+for the whole system and has BatteryDataObject as central    case, terminals, marking and protective devices” taken from the
+term, which refers to the Battery being handled, the current   IEC standard 60050–482 for electrotechnical vocabulary.[60]
+LifeCyleStage, the origin of the data object, AnalysisMethod      At the heart of BattINFO, a domain ontology for electro-
+used and TargetInfluence. This ontology is designed to capture   chemistry encapsulates fundamental concepts common to
+life-cycle-oriented information, but also contains basic battery     all electrochemical systems. Electrochemistry  is an  intri-
+descriptions connected to the BatteryDataObject through the    cate and nuanced field. To create a robust and consistent
+Battery which hasComponent Component. Although it is pub-   domain ontology, care must be taken to adhere closely to
+licly described, the ontology itself is not yet openly available.       well-established and  agreed  standards. The  foundational
+  There are currently two major ongoing initiatives dedicated    classes and elucidations included in the electrochemistry
+to  ontologizing the  battery domain: The  Battery  Interface   ontology are based on the recommendations of the Interna-
+Ontology (BattINFO) and the Battery Value Chain Ontology    tional Union of Pure and Applied Chemistry (IUPAC)[56] and
+(BVCO). BattINFO describes batteries on the  cell level and   the International Electrotechnical Commission (IEC). Where
+below, including not only components, materials, and their    necessary, these are supplemented with information from
+interfaces, but also electrochemical processes, models, and   preeminent electrochemistry textbooks.[67–69]
+characterization data. The objective of BattINFO  is to sup-      Electrochemistry  is often framed within the scope of  its
+port AI workflows and interoperability of battery data in the   coupled and  foundational  electrochemical components: an
+research and development community. On the other hand,    electrode, an electrolyte, and an electrochemical cell. It is at
+BVCO describes aspects of the battery value chain with a strong    the electrode-electrolyte interface that many phenomena deter-
+focus on battery manufacturing and recycling. Both BattINFO   mining the behavior of the electrochemical  cell occur. The
+and BVCO stem from the top-level ontology EMMO and are    electrodes and electrolytes exhibit intrinsic material properties,
+publicly available under open-source licenses. The remainder   which determine observable cell-level quantities.[70] A compre-
+of this section provides an overview of the status of BattINFO   hensive and well-grounded ontological description of an elec-
+and BVCO.                                                          trode, an electrolyte, and an electrochemical cell are essential to
+                                                       an electrochemistry ontology. Ontological descriptions should,
+                                                                           at a minimum, include an i) elucidation of the meaning of the
+4.1. Battery Interface Ontology                               term and information about ii) its properties and iii) relation-
+                                                                ships with other terms.
+The BattINFO is a domain ontology for battery cells, compo-      Table 3 compares definitions of some foundational terms in
+nents, materials, and their interfaces.[65] It is developed with    electrochemistry from four authoritative sources. Even among
+the goal of creating a chemistry-neutral formalized descrip-    these widely respected references, there is some significant var-
+tion of batteries to support data interoperability and artificial    iation in the definitions.
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (9 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 12 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+
+
+Figure 4.  Example of annotations for an entity in BattINFO as visualized in Protégé.
+
+4.1.1. Electrode                                                   or material with certain properties but as a physical space at
+                                                       which electrochemical processes take place. Only the defini-
+An ontological description of an electrode must first contain    tion from the IEC highlights that the electrode must share an
+a natural language elucidation of the term. Definitions from    interface with a separate medium and exchange charge carriers
+authoritative sources are compared in Table 3. The IUPAC    to function. Recalling that ontological definitions should aim
+definition focuses on the ability of an electrode to conduct elec-    to encompass the nature of things (not only their properties)
+trons between the electrochemical cell and the external circuit;    the definition from the IEC is most appropriate. It is accepted
+a similar definition from Electrochemical Systems highlights    in BattINFO with the clarification that the term “conductive”
+that the electrons must be the mobile species in the material.    refers to electronic conductivity. The other definitions are still
+The Handbook of Batteries views the electrode not as a part   included as comments in the entity to provide context to users.
+
+Table 3.  Definitions of some foundational terms in electrochemistry from authoritative sources.
+
+
+Term                                                                      Definition                                                            Source
+
+Electrode                     An electron conductor in an electrochemical cell connected to the external circuit.                                IUPAC[56]
+               A conductive part in electric contact with a medium of lower conductivity and intended to perform one or more of the           IEC 60 050[60]
+                   functions of emitting charge carriers to or receiving charge carriers from that medium or to establish an electric field in
+                                                                          that medium.
+                A material in which electrons are the mobile species and therefore can be used to sense the potential of electrons       Electrochemical systems[67]
+                                   The site, area, or location at which electrochemical processes take place.                      Handbook of Batteries[69]
+Electrolyte                 Conducting medium in which the flow of electric current is accompanied by the movement of ions.                       IUPAC[56]
+                                         Liquid or solid substance containing mobile ions that render it conductive.                             IEC 60 050[60]
+                        A material in which the mobile species are ions and free movement of electrons is blocked.                  Electrochemical systems[67]
+                   The medium which provides the ion transport mechanism between the positive and negative electrodes of a cell.       Handbook of Batteries[69]
+Electrochemical   A system that consists of at least two electron conductors (electrodes) in contact with ionic conductors (electrolytes).              IUPAC[56]
+cell
+             A composite system in which the supplied electric energy mainly produces chemical reactions or, conversely, in which the         IEC 60 050[60]
+                                energy released by chemical reactions is mainly delivered by the system as electric energy.
+              A system containing two electrodes that allow transport of electrons, separated by an electrolyte that allows movement     Electrochemical systems[67]
+                                                            of ions but blocks movement of electrons.
+                 The basic electrochemical unit providing a source of electrical energy by direct conversion of chemical energy. The cell     Handbook of Batteries[69]
+                         consists of an assembly of electrodes, separators, electrolyte, container and terminals. (Definition of “Cells”)
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (10 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 13 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+
+
+Figure 5.  Simplified overview of some core concepts describing a battery in BattINFO. Arrows point from the subject to the object.
+
+
+  Figure 5 shows the basic relations for an electrode in Bat-    is defined as the electrode with the higher electric potential
+tINFO. From the elucidation,  it is known that the electrode   under open-circuit conditions, and it fills the role of cathode
+must contain one or more parts that support the conduction   during discharging and anode during charging.
+of electrons,  it must have contact with an adjacent medium
+(electrolyte), and it must support the exchange of charge car-
+riers across the interface (i.e., via an electrochemical reaction).    4.1.2. Electrolyte
+It can be assumed that the electrode must remain physically
+intact to function. Therefore, the electrode must contain some   The definition of electrolyte is more consistent across sources,
+part of a material that is electronically conductive and partici-    as shown by the comparison in Table 3. Each of the four con-
+pates in an electrochemical reaction with the adjacent medium.    sidered sources highlights  that the  essential aspect  is the
+In BattINFO, this material is termed the active electrochemical   presence and movement of ions in the material. The Electro-
+material.                                                    chemical Systems definition includes the caveat that the mate-
+   Ontological descriptions must take care  to be sure that     rial must also block the movement of electrons. This definition
+the defined concepts and relations are not too restrictive. For    is accepted in BattINFO. The electrolyte is essential to the func-
+example, when asked to describe a battery electrode, many    tion of an electrochemical cell and is therefore classified as an
+researchers from the Li-ion battery field describe it as a com-    electrochemical component in BattINFO. A simplified overview
+posite having parts current collector, active material, binder,    of some Electrolyte relations in BattINFO is shown in Figure 6.
+and additives. That is a valid description of one type of elec-     The electrolyte is among the most important and complex
+trode. However, a battery electrode could also be a simple piece    materials in an electrochemical system. It can take many dif-
+of zinc  foil. BattINFO is designed to be chemistry neutral.    ferent forms  including  electrolytic  solutions  (using  either
+Therefore, it is necessary to start by defining general descrip-   aqueous or organic solvents), ion-conducting  gels, polymer
+tions of the nature of things and adding layers of subclasses to   membranes, or solid-state ceramic materials.[71] However, there
+achieve the required level of detail.                                are some aspects of electrolyte design that are common to all
+   Electrodes are often  classified according  to whether the    electrolytes regardless of their exact composition.
+dominant electrochemical reaction  is an oxidation (cathode)       Electrolytes are electronically insulating and ionically con-
+or a reduction (anode). For electrically rechargeable electro-   ducting materials. They must resist the flow of electrons to
+chemical cells, the electrodes assuming the roles of anode and    force them through the external circuit while also shuttling
+cathode change between the discharging and charging process.    ions to sustain the electrochemical reactions at the electrodes.
+Although the common practice in the battery field is to refer to   An electrolyte must contain at least one mobile ion, known as
+the electrodes by their function during the discharging process,    the charge carrier ion, to shuttle charge between electrodes. To
+this introduces a semantic inconsistency in the description. For   maintain charge-neutrality in the electrolyte, the charge carrier
+this reason, BattINFO distinguishes electrodes using the terms   ion must be accompanied by a counter ion of opposite charge.
+positive electrode and negative electrode. The positive electrode   The sum of positive charges, either mobile or immobile, must
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (11 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 14 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+
+
+Figure 6.  Overview of some electrolyte relations in BattINFO.
+
+
+be equal to the sum of negative charges to maintain the electro-   community, the physical space between the electrodes is often
+neutrality of the whole electrolyte. For an electrochemical cell to    informally referred to as the “separator.” The same word is also
+function, at least one type of the mobile ions in the electrolyte   used to describe a material (e.g., a porous polymer film) that
+should participate as an electroactive substance electrochemical    is soaked with electrolyte and placed between the electrodes to
+reaction at the electrode. For example, in the case of Li-ion bat-   prevent an internal short-circuit. There must be a distinction
+tery electrolytes, the charge carrier ion is Li+ and the counter   between the region called a separator and the material called a
+ion is usually PF6–.                                                  separator. Second, the implication inherent in the word “sep-
+                                                                     arator” as a description the domain between the electrodes is
+                                                               incomplete. It conveys the idea that the electrodes must not
+4.1.3. Electrochemical Cell                                         touch, but it does not convey the idea that the domain must
+                                                                     also shuttle ions between the electrodes. The term salt bridge
+Definitions for an electrochemical  cell usually describe  it in    is also sometimes used to describe this domain. A salt bridge
+terms of an assembly of some required parts, as shown by the    is defined by IUPAC as the means of making an electrolytic
+comparison in Table 3. For example, IUPAC defines an electro-   connection between two half cells without inducing a signifi-
+chemical cell as a system that consists of at least two electron    cant liquid junction potential.[56] But again, this introduces a
+conductors (electrodes) in contact with ionic conductors (elec-   semantic inconsistency as there is also a specific electrochem-
+trolytes);[56] Electrochemical Systems defines it as a system con-    ical device called a salt bridge. Furthermore, the term salt is
+taining two electrodes that allow transport of electrons, separated   misleading because not all ion transport is achieved using dis-
+by an electrolyte that allows movement of ions but blocks move-    solved salts. To circumvent these challenges, BattINFO desig-
+ment of electrons.[67] Although they seem quite similar, both    nates the domain forming an ionic connection between two
+definitions have different benefits and shortcomings. On the    electrodes (or half cells) as an ion bridge. The word “bridge”
+one hand, the IUPAC version is preferable because it highlights    implies separation between two places and the word “ion”
+that the cell must contain at least two electrodes, while Electro-    implies that ions travel across the bridge. A “separator” can
+chemical Systems implies that it contains exactly two electrodes.   then be described as a component in a particular type of “ion
+Although most electrochemical cells have two electrodes, there    bridge.” Both “ion bridge” and “separator” retain unique IRIs
+do exist three-electrode electrochemical cells in which a third    for unambiguous referencing.
+electrode is included to act as a reference to for electric potential     The ion bridge fulfils two essential roles in the cell: i) It pro-
+measurement. On the other hand, the Electrochemical Systems    vides physical separation between the two half cells (thus pre-
+definition is preferable because it states that the electrodes must   venting an internal short circuit) and ii) it provides a means
+be separated (i.e., not in contact with each other).                    to conduct charge carrier ions between the half cells. An ion
+  The requirement that the electrodes in an electrochemical    bridge must contain some electrolyte material and may also
+cell be separated is potentially a source of a semantic incon-    contain an electrochemically inert component to provide struc-
+sistency, which should be addressed. First, among the battery    tural stability or physical separation.
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (12 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 15 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+4.1.4. Battery                                                       quantities obtained from the measurement, and how these
+                                                                         relate to object properties.
+The battery domain ontology in BattINFO builds on electro-    A measurement in EMMO is a semiosis process that results
+chemical knowledge to express information about the whole    in a quantitative comparison of a property of an object with a
+battery. Even the top class, Battery, can be the source of some   standard reference. Semiosis is a process in which an inter-
+semantic inconsistencies between different fields.                  preter creates a sign to represent some object. EMMO contains
+  As mentioned above, a  cell manufacturer might use the   terms for expressing the fundamental aspects of a measure-
+word “battery” to refer to a battery cell, while an EV manufac-   ment as a process involving some measurement system and
+turer could use the same word to mean a battery pack. While   generating a measurement result. There is an ongoing effort
+humans might easily understand the difference from the con-    to create an EMMO domain ontology for characterization based
+text, machines are not able to make that distinction. To address   on the CHADA template. BattINFO intends to support the
+this issue, BattINFO defines both BatteryPack and BatteryCell   development of this ontology and import it when completed. In
+as a subclass of Battery, with the relationship noting that a    the meantime, development in BattINFO is focused on creating
+BatteryPack hasPart some BatteryCell and BatteryCell hasPart    classes to ontologize battery measurement equipment and the
+some ElectrochemicalCell, as shown in Figure 3.                   resulting physical quantities and properties.
+  There are a few ways to classify a type of battery cell. It can be     Measurements generating battery-related data can come
+classified according to its ability to be recharged (i.e., primary,   from a wide variety of instruments, from common labora-
+secondary), the battery chemistry (e.g., Li-ion, Zn-air, etc.), or    tory instruments like galvanostats, potentiostats, and cyclers,
+the format of the cell (e.g., cylindrical, pouch, etc.). BattINFO    to equipment in Gigafactory production lines or large-scale
+offers a flexible set of battery classification descriptors that are   nation  research  infrastructure  like  synchrotrons.  Ontolo-
+in alignment with common battery standards (e.g., IEC 60 086).   gizing the whole of this diverse field necessitates collabora-
+                                                                  tions with other domain ontologies. In its early development,
+                                                      BattINFO is focused on ontologizing measuring instruments
+4.1.5. Measurements, Properties, and Material Relations            needed to support the research and industry infrastructure
+                                                        used in the BIG-MAP consortium. Battery measuring instru-
+Battery data expresses information describing some observ-   ment classes in BattINFO define the roles and properties
+able properties of a battery obtained from a real or simulated    of the instruments in a measurement process, from which
+measurement. For example, an engineer might generate data    individual instances of the instruments can be declared in an
+about a specific battery cell using a cycler to measure the nom-    application ontology. Within the context of a measurement,
+inal capacity. The nominal capacity is a property of the battery   these instruments interact with some sample to produce a
+that can be expressed in terms of a physical quantity (i.e., elec-   measurement result, which must be quantified. An overview
+tric charge with SI base units A∙s). A battery domain ontology    of relations ontologizing the measurement process in Bat-
+should be able to describe the measurement process, the physical   tINFO is shown in Figure 7.
+
+
+
+
+
+Figure 7.  Overview of relations ontologizing the measurement process in BattINFO. Arrows point from the subject to the object.
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (13 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 16 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+Table 4.  Overview of selected quantities used in the battery domain, as defined in BattINFO; A more extensive list and a guide to interpreting the
+physical dimensions are provided in Tables S4 and S5, Supporting Information.
+
+
+Class                                     Relations                                        Elucidation                               Physical Dimension     Source
+
+ChargeNumber                              isA                 Number of electrons transferred in a charge transfer        T0 L0 M0 I0 Θ0 N0 J0       [56]
+                                ElectrochemicalKineticQuantity         reaction between an electrode and a single entity (ion,
+                                                                              radical-ion, or molecule) of an electroactive substance,
+                                                                 whose identity must be specified.
+ChargeTransferCoefficient                     isA                 The fraction of the electrostatic potential energy affecting      T0 L0 M0 I0 Θ0 N0 J0        [73]
+                                ElectrochemicalKineticQuantity    the reduction rate in an electrode reaction, with the remaining
+                                                                              fraction affecting the corresponding oxidation rate.
+ElectrodePotential                    isA ElectricPotential             Electric potential at an electrode, reported as the difference     T-3 L+2 M+1 I-1 Θ0 N0 J0     [56]
+                                                                                  in potential relative to a reference electrode.
+ElectrodeSurfaceArea             isA ElectrochemicalQuantity                Area of electrode—solution interface.             T0 L+2 M0 I0 Θ0 N0 J0      [56]
+EquilibriumElectrodePotential      isA OpenCircuitPotential               Potential of an electrode when no electric current          T-3 L+2 M+1 I-1 Θ0 N0 J0     [56]
+                                                                        flows through the cell and all local charge transfer
+                                                                              equilibria across phase boundaries that are represented
+                                                                          in the cell diagram (except at possible electrolyte-electrolyte
+                                                                             junctions) and local chemical equilibria are
+                                                                                              established.
+ExchangeCurrent                     isA ElectricCurrent           The common value (i0) of the anodic and cathodic partial      T0 L0 M0 I+1 Θ0 N0 J0       [57]
+                                                                           currents when the reaction is at equilibrium.
+FaradaicCurrent                       isA ElectricCurrent                Electric current that results from the electrooxidation or      T0 L0 M0 I+1 Θ0 N0 J0       [56]
+                                                                           electroreduction of an electroactive substance.
+OpenCircuitPotential                 isA ElectricPotential              Electrode potential of working electrode relative to the       T-3 L+2 M+1 I-1 Θ0 N0 J0     [56]
+                                                                      reference electrode when no potential or electric current
+                                                                                              is being applied to the electrochemical cell.
+Overpotential                        isA ElectricPotential             Electrode potential (E) minus the equilibrium electrode       T-3 L+2 M+1 I-1 Θ0 N0 J0     [56]
+                                                                              potential (Eeq) of an electrochemical reaction.
+SurfaceOverpotential                  isA Overpotential               The potential of a working electrode relative to a          T-3 L+2 M+1 I-1 Θ0 N0 J0      [67]
+                                                                     reference electrode of the same kinds placed in the solution
+                                                                  adjacent to the surface of the working electrode (just outside
+                                                                                      the double layer).
+TransportNumber                            isA                    Quotient of the current carried by an ionic component       T0 L0 M0 I0 Θ0 N0 J0        [57]
+                              ElectrochemicalTransportQuantity                   and the total current.
+
+
+   Table 4 presents an overview of selected quantities used   and the Butler–Volmer equation. The Nernst equation is an
+in the battery domain, listing the name of the class, its rela-    expression derived from the law of mass action that describes
+tions, elucidation, and physical dimension used in BattINFO.    the effects of concentration and temperature variations on the
+The information needed to ontologize these quantities is taken   equilibrium potential of an electrochemical reaction:
+mostly from the IUPAC recommendations on Terminology
+for electrochemical methods of analysis[56] and standards for         RT                                                 E eq = E −    ln (Q )                                                   (1)Quantities, Units and Symbols in Physical Chemistry.[72,73] A           nF
+more extensive list is available in Table S4, Supporting Infor-
+mation. Ontologizing quantities used in electrochemical and   where Eeq  is the equilibrium electrode potential, E○  is the
+battery measurements allows the resulting data to be tagged   standard electrode potential, R is the molar gas constant, T is
+with appropriate labels. Additional insight can be obtained by    the temperature, n is the charge number, F is the Faraday con-
+describing how quantities are related to each other through    stant, and Q is the reaction quotient.
+equations.                                              The Butler–Volmer equation, sometimes  also  called the
+  A material relation in EMMO is an equation that stands for   Butler–Volmer approximation or the Erdy–Gruz–Volmer equa-
+a physical assumption specific to a material and provides an    tion,  is a phenomenological model  for  electrode  kinetics,
+expression for a “physics_quantity” (the dependent variable)    describing the relation between the electrode current from an
+as function of other variables, physics_quantity or data (inde-    electrochemical charge-transfer reaction and the surface over-
+pendent variables).[74] Equations that form the foundation of    potential of the electrode:
+electrochemical and battery analysis can then be ontologized as
+material relations, using the hasSpatialDirectPart relationship
+                                                                                    αnF               ( 1 − α) nF      
+to form links between quantities. For example, consider two      i = i0  exp  RT ηsurf − exp  −  RT  ηsurf                   (2)equations often used in electrochemistry: The Nernst equation
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (14 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 17 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+
+
+Figure 8.  Simplified overview of quantities coupling the electrochemical relations in the Butler–Volmer equation and the Nernst equation.
+
+
+where  i is the electrode current,  i0 is the exchange current,   web browser. The BattINFO repository is available to the public
+α is the charge transfer coefficient, and ηsurf is the surface   on GitHub. The repository facilitates public comment and is
+overpotential:                                                 intended to support open development of the ontology. The
+                                                                                     first stable release of BattINFO is planned for February 2022.[65]
+ηsurf = E elde − E elyte − E eq                                            (3)
+
+   Figure 8 shows a simplified overview of the relationships    4.2. Battery Value Chain Ontology
+used to ontologize the Nernst and Butler–Volmer equations.
+Including these descriptions in BattINFO allows machines   The BVCO is a sister ontology of BattINFO, which aims to
+to reason about the quantities involved. For example, even    ontologize essential parts of the battery value chain.[75] BVCO
+though the quantity electrode equilibrium potential does not    is dedicated to the higher-level process chains for material pro-
+appear explicitly in the Butler–Volmer equation, using relation-    cessing and manufacturing. It imports BattINFO and applies
+ships over the surface overpotential clarifies that this quantity    the basic definition of the battery as a system made in that
+is a point of coupling with the Nernst equation. Although this    ontology. The BVCO also interacts directly with the General
+is clear to humans working in the field of electrochemistry,   Process Ontology (GPO),[76] which describes terms common
+expressing these relations in a machine-readable format paves    across different process engineering domains. The BVCO is
+the way for future work in computational battery research.        being developed under the coordination of Fraunhofer ISC as
+                                                                    part of both EU and national research projects. It is hosted in
+                                                              a public repository on GitLab[75] and available for use under a
+4.1.6. Battery Interface Ontology Outlook                              creative commons CC-BY-4.0 license.
+                                                           To define the battery value chain, BVCO expands the EMMO
+BattINFO is a living repository of battery knowledge, and  it   process definition to include concepts such as, inputs and out-
+will continue to grow and develop through both the work of   puts as well as predecessor and successor. Furthermore, where
+the BIG-MAP consortium and its engagement with the larger  EMMO limits process participants to matter, BVCO introduces
+battery community. As of August 2021, BattINFO contains    the use of energy and information as process participants.
+271 terms, and many of these (205) are factored out into an   Thus, the processes in BVCO are holistic perspective elements
+“electrochemistry” branch for easier distinction between these    that transform inputs/educts (matter, energy, information) into
+domains  if necessary. Furthermore, around 30 more generic   output/products (matter, energy, information) with the help of
+terms that might be found in the EMMO ontology itself at a    tools (devices, algorithms). They can be decomposed into sub-
+later stage are factored out into a sub-branch.                     processes and have predecessor and successor processes. Infor-
+  Readers are encouraged to use the free ontology editor Pro-   mation as process output plays an important role especially for
+tégé to interact directly with BattINFO.[34] A Semantic Medi-   measurement processes while energy is of central importance
+aWiki is also in development for users to view BattINFO in a    for the LCA evaluation of process chain.
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (15 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 18 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+
+
+Figure 9.  Overview of the battery value chain definition. Arrows point from the subject to the object.
+
+
+  Figure 9 shows an overview of the process steps of the battery   At the end of their lifespan, the spent battery is sent to the bat-
+value chain, as defined in the BVCO. The value chain begins    tery recycling process to recover raw materials, refined mate-
+with the mining of battery raw materials such as, lithium and    rials or even components, and the cycle begins again. Each of
+cobalt ores. The battery raw material is then passed to the bat-    these high-level processes consists of many sub-processes.
+tery raw material refining process, in which it is refined and      Figure 10 shows a simplified overview of some of the bat-
+purified for use in battery manufacturing. The manufactured    tery manufacturing sub-processes, which are aligned with the
+batteries are used in some application, such as electric vehicles.   BattINFO definition of a battery. The essential steps of battery
+
+
+
+
+
+Figure 10.  BVCO-BattINFO alignment.
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (16 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 19 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+manufacturing, common to all chemistries and cell types, are     Going beyond the life sciences, the use of ontologies in tech-
+the production of the base components: Electrodes, electrolyte,    nical and software domains is also growing. One area which
+and  separator. BVCO  distinguishes  fabricated components   has received recent interest is ontology-based multi-scale mod-
+from the components themselves. For example, according to    elling workflows. The concept of multi-scale modelling is appli-
+the definition of an electrode in BattINFO, the active electro-    cable to a variety of systems, whose performance is determined
+chemical material in the electrode must have contact with some   by processes occurring on different time and length scales.
+electrolyte. Within the scope of the manufacturing process, the   While there exist well-developed methods to model individual
+manufacturing object that is intended to be used as an elec-    processes on their own characteristic scales, establishing links
+trode is known as a “fabricated electrode.” It only becomes an   between the scales has proved difficult.[78] An interoperability
+electrode after the electrolyte is injected during the cell filling   framework for computational tools spanning different time
+step.                                                  and length scales was recently proposed by Mir et al. and dem-
+  For the manufacturing of simple battery cells, only an enclo-    onstrated by modelling steel corrosion in concrete.[79] In that
+sure is added to the cells made from these components (com-   example, the authors linked DFT simulations of material prop-
+pare simple cylindrical consumer batteries). In more complex    erties performed in VASP to continuum-scale simulations of
+systems, such as an EV battery, the cells are bundled into mod-    the corrosion process performed in COMSOL Multiphysics by
+ules and packs and assembled into a battery system. In addition   passing data inputs and outputs in JSON files and storing the
+to the actual cells and an enclosure, this then also includes sup-    results in a common HDF5 file format. Multi-scale modelling
+porting components such as, electronic battery management    is an essential tool in battery development, and the inefficiency
+systems or cooling systems.                                        of coupling scales is one of the main challenges slowing its use.
+  In summary, BVCO defines physical material parts as the  A battery ontology that builds on these activities ontologizing
+result of manufacturing processes (fabricated parts). BattINFO   modelling workflows could have great impact facilitating not
+defines functional parts within the functional electrochemical    only multi-scale couplings, but also linking to parameter data-
+system (functional parts with a role). At certain points in time   bases and open-source modelling frameworks to reduce the
+there is a transition between the two ontologies and concepts,   time and cost needed to parameterize models.[80]
+such as during manufacturing when the cell is filled with elec-       Digital twins are another area that have seen recent pro-
+trolyte or when the electrolyte is removed during battery recy-    gress in ontology-driven approaches. A digital twin is a virtual
+cling (see Figure 10).                                             representation of some real component or system.  It must
+                                                               contain information about the properties of the real compo-
+                                                                 nent, models that describe its performance, and sensor data
+5. Applications of a Battery Ontology                    describing the state of the system (often in real time). The
+                                                                    vision for smart manufacturing in modern factories  is one
+The fundamental application of an ontology  is to improve    area that has seen concerted efforts to develop ontology-driven
+communication  between  humans  and/or  computers.[31,77]    digital twins.[81–83] Implementing standards for reliable and effi-
+Before discussing the details of specific applications of a bat-    cient interoperability of data and tools is essential to the func-
+tery ontology, we first highlight some prominent examples of    tionality of digital twins. Furthermore, the meaning of the data
+ontological applications in other fields to provide context and     itself must be correctly understood. Ontologies help make this
+guidance. These examples include: i) Comparison to the Gene   happen. In the scientific literature, there are many recent exam-
+Ontology resource, ii) multi-scale modelling workflows, and iii)    ples demonstrating the development of ontology-based digital
+digital twins.                                                  twins for manufacturing and other cyber physical systems.[84–86]
+  Applied ontology has been used to great effect in the life   Ontology-based approaches are also integrated into commercial
+sciences, with the most well-known example being the Gene    digital twin platforms, such as Microsoft Azure which imple-
+Ontology (GO) resource. The GO resource provides a computa-   ments customized ontologies in  its JSON-LD based Digital
+tional representation of current scientific knowledge about the   Twin Definition Language.
+functions of genes from many different organisms.[27] The GO     The rest of this section discusses potential applications of
+offers two primary resources: i) The GO itself, which provides   a battery ontology, which can be grouped into three broad cat-
+a logical structure describing the full complexity of biology,    egories: i) Neutral authoring, ii) concept-based search, and iii)
+and  ii) the body of GO annotations which provide traceable,  common access to information.
+evidence-based statements relating a specific gene product to
+specific ontology terms to describe its normal biological role.
+GO annotations are statements about how a gene functions    5.1. Neutral Authoring
+at the molecular level, where in the cell it functions, and what
+biological processes it helps carry out. A battery ontology like   The concept of neutral authoring is to describe an artifact (e.g.,
+BattINFO could provide similar resources. The ontology itself   a dataset, software, or other domain ontology) using a single
+offers a logical structure describing electrochemistry, which   language, such that it can be converted into a different form to
+could be of great  utility to research and development in a   be used by multiple target systems.[77]
+variety of fields beyond batteries (e.g., fuel cells, electrolyzers,      Data stored and exchanged following a neutral format out-
+corrosion, etc.). Creating and compiling BattINFO annotations    lined by a battery ontology improve compliance with FAIR data
+could, for example, relate specific molecules to the roles they    principles. The ability to reuse data beyond its initial scope
+play in battery systems.                                            benefits i) academic researchers, by maximizing the visibility
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (17 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 20 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+of their results, ii) data scientists, by unlocking access to new   proposed focusing on sharing data across the battery supply
+sources of data, and iii) industries, by minimizing redundant    chain[88] or monitoring performance data.[89] A battery passport
+activities and so the costs of generating data. However, in large    requires, at a minimum, a standardized language for describing
+research projects or battery Gigafactory supply chains, the    data based on a shared concept of a battery. However, to reach
+absence of commonly defined data descriptors and exchange     its full potential, a battery passport must be based on a lan-
+formats are large barriers in the development of an interop-   guage that is machine-readable and enhanced with semantic
+erable data infrastructure. As an example, a computational    descriptions.
+chemist might state that an infrared spectrum of a positive
+electrode active material must include some measure of sample
+purity, to assess deviations between simulated and measured    5.2. Concept-Based Search
+spectra. For an experimental electrochemist, the same dataset
+must specify the sample conditions during measurement (e.g.,   An ontology-based database (OBDB) annotates datasets with
+operando, post-mortem, etc.) to understand whether dynamic   semantic concepts that can be queried and explored with pow-
+cycling processes  are expected  to influence the spectrum.    erful computational tools.[90] Take as an example a tomography
+Besides requiring different data descriptors, researchers likely   image of a LiNiO2 composite electrode stored in a repository.
+use data formats that are incompatible with each other.          Using a conventional database, the image dataset would be
+  Ontologies may solve these issues. In essence, ontologists   tagged with identifiers such as “X-ray tomography,” “LiNiO2,”
+and infrastructure developers decide on using a common, neu-    while in an OBDB it would be associated with ontological classes
+tral language to locate and exchange data across the domain.    like “tomographic measurement”  or  “positive  electrode.” A
+Developers then build parsers and application interfaces com-   human user querying for “cathode particle volume expansion”
+plying with the agreed language. Last, users operate the devel-   would struggle finding the image from the conventional data-
+oped tools to store and query data. A domain-neutral language   base as the query does not contain any of the tags. In contrast,
+may serve to automate not only the translation of datasets into   an ODBD-aware search engine would identify the image as valid
+different formats, but also the generation of parsers and appli-   query result since  it would recognize that the “tomographic
+cation interfaces to support new data flows.[77] Such an infra-   measurement” class is associated to the determination of par-
+structure might, for instance, query a relevant microscope     ticle volumes, and the “positive electrode” concept is described as
+image and autonomously parse it from its proprietary binary   synonym of cathode. Synonyms, parenthood, and parthood are
+format into a 2D array of contrasts for numerical analysis, or   some of the relationships that make concept-based search pos-
+into a graph-modelling format for training graph neural net-    sible, and they are all formally encoded in the ontology.
+works, or print it as a raster graphics (e.g., jpeg) for visualizing     Machines also benefit from the ability of accessing highly
+in a document.                                              heterogeneous datasets using flexible queries. An OBDB could
+  Ontologies can also support the development of software   support workflows where a simulation accesses datasets during
+tools for the battery domain. An intelligent code design  is   runtime. For instance, a continuum simulation of a Li-ion cell
+imperative  for engineering  interoperable,  flexible  software.   could automatically request ab initio datasets from an OBDB to
+To this end, code written in a specific programming language   parametrize the transport equations (e.g., diffusion coefficients
+can be structured mirroring the coherent hierarchy of con-   from an ab initio molecular dynamics simulation), compute the
+cepts encoded in the ontology, resulting in a codebase that    results and compare to experimental voltage curves also stored
+naturally inherits a logical structure and renders maintain-    in the ODBD. Such workflow can be designed to autonomously
+able and understandable software. More importantly, the one-    explore large dataset spaces with minimal human intervention.
+to-one correspondence between code and ontological concepts    Likewise, software may also be indexed with ontological tags to
+enables translating the code into other languages via concept-    facilitate storage, query, access, and interoperability with third-
+object mappings.[87] For instance, an ontology-compliant mod-    party applications.
+elling software might be written in a high-level, user-friendly
+language as Python, and be translated to a lower-level but
+highly efficient language such as C to benefit from improve-    5.3. Common Access to Information
+ments in computational performance. When software is devel-
+oped within an interoperable framework, developers gain the   Ontologies may be applied to facilitate common access to het-
+freedom of coding in their preferred language while enjoying   erogeneous sources of information among multiple targets
+access to heterogeneous resources from peers.                (humans or machines).[77]
+  The Global Battery Alliance (GBA) has called for immediate     The expansion of Li-ion battery Gigafactories around the
+action to enable the exchange of battery data using a common   world and the billions of new cells entering the market are the
+battery passport.[3] The GBA envisions the battery passport as   source of some concern regarding both regulatory compliance
+a digital asset that conveys all the necessary environmental,   and recycling.[88] Furthermore, battery passports are intended to
+social, governance, and lifecycle requirements for the battery   be digital information assets accompanying a battery through
+to ensure compliance with laws and regulations. However, cre-     its entire lifetime. Both Gigafactories and battery passports
+ating a standardized digital framework for sharing information    require some universal way to describe the manufacturing
+about specific individual batteries has great potential beyond    information, materials, or performance history of a given bat-
+simply tracking sustainability targets and regulatory compli-    tery cell. Ontologies meet these needs by powering formal tools
+ance. Different approaches for a battery passport have been    to encode, consult, and exchange information.
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (18 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 21 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+  From the perspective of human communication, a battery    severely limited by the enormous cost of acquiring scientific
+ontology such as, BattINFO includes a canonical conceptual-    data, especially in battery research.
+ization of a battery as an electrochemical energy storage device      Text-mining is receiving growing interest as a means of com-
+that human actors can consult for definitions, relevant observa-    piling battery databases from natural language information
+bles (e.g., electrochemical properties), and relationships among   published in the scientific literature.[93–95] Tools such as, Chem-
+concepts within the domain. In this application, the knowledge    icalTagger[96] and ChemDataExtractor[97] use natural language
+encoded in the ontology can be represented as digital glossa-   processing to automatically extract information about chemical
+ries using, for instance, semantic wikis, where users browse    entities, properties, and relationships directly from research
+concepts, definitions, etc., within a Wikipedia-like interface.[91]    articles. In this context, a battery domain ontology may serve
+A unified description of a battery cell, accessible through user-    to define a common format supporting the ingestion and inter-
+friendly tools, encourages scientists to adopt a common and   change of heterogeneous datasets, compiled from mining the
+citable vocabulary for reporting research work and arguing sci-    battery research literature.
+entific findings, which altogether improve the transmission of       Alternatively, the demand for experimental data to train AI
+knowledge and the impact of their research work.                algorithms can be significantly reduced in multiple ways. For
+  Common access to data is equally crucial in research and    one, experimental data can be complemented with virtual data
+industrial applications. Data annotated with structured, well-   generated from simulation models, which are comparably more
+defined  ontological concepts help both humans and com-    scalable and easier to automate.[98] However, the availability
+puters to understand the provenance of data, its spatiotemporal    of simulation models varies widely across applications. While
+domain, and the observable being characterized by the data-   powerful ab initio methods are readily available to calculate
+generating process (e.g., an experiment, a simulation, etc.). In   macroscopic properties of metals, the modelling of polymeri-
+addition, as mentioned above, neutrally-authored and ontolog-    zation reactions is still very challenging. Even more difficult is
+ical indexed data ensures that multiple actors can access and    the simulation of complex systems such as a battery, in which
+reuse the same resources independently of how and why these    various chemical and physical effects couple over several scales.
+resources were generated. Ontologies also facilitate common   In these areas in particular, the inclusion of explicit knowledge
+access  to  code. Software tagged with  ontological concepts    is therefore additionally required to reduce data requirements.
+not only improves accessibility as discussed above, but also      This enables AI to include explicit relationships between
+enriches code documentation. In this way, developers and end-    data in addition to data (hybrid AI). Explicit relationships can
+users establish a common language to facilitate communica-    be, for example, unambiguous relationships such as chemical
+tion and development.                                            constituents or physical laws, but also weaker forms such as an
+  Ontologies may also be used to power digital research infra-   assumed but unquantifiable relationship between parameters.
+structures. In  particular, ontologies can leverage the devel-   However, this requires that the explicit knowledge is expressed
+opment  of multiple standardized  application programming    (formalized) in a machine-readable form. This is exactly what
+interfaces (APIs) to build a constellation of shared services.[77]    ontologies can do by transferring the almost unlimited com-
+Just as web microservices manage enormous fluxes of data in    plexity of human knowledge into a strict description language
+large websites,[92] research-oriented shared services may orches-   without loss of information. At the same time, they enforce a
+trate the interchange and analysis of scientific data. Consider as    standardization, which is necessary for the multidisciplinary
+an example a user searching for the Li+ coordination number    consolidation of explicit knowledge. The knowledge contained
+in a specific electrolyte. In a shared services infrastructure, the    in BattINFO and BVCO about the internal relationships in the
+user would submit a query to a client API that in turn coordi-    battery and the external relationships in its manufacturing can
+nates calls to multiple services: A search via a OBDB-powered    therefore help to significantly reduce the data requirements in
+engine, a service retrieving relevant resources (e.g., the Raman    future AI applications.
+spectra and DFT-calculated molecular structures of the electro-
+lyte), a verification of whether the data is raw or processed, a
+service requesting further data processing scripts to estimate   6. Challenges
+the coordination number (e.g., from the spectrum and the DFT-
+relaxed structures), and finally a service to retrieve the result as   The  creation  of  ontologies  for  linked  battery  data  in the
+a structured table. Each service is accessed through its associ-   Semantic Web is the subject of intense research and develop-
+ated API; hence, for such infrastructure to work, the API con-   ment around the world. Although this initiative is making fast
+stellation must be aware of the relations among the query, the   progress and building on the current momentum of data-driven
+data resources and the relevant software. Ontologies not only   approaches across technical disciplines, it does face some chal-
+provide an explicit encoding of these conceptual relations, but    lenges. These challenges deal primarily with the vast scope
+also may automate the challenging process of developing API    of knowledge and heterogeneous data required in the battery
+hives with the help of interface generators.[77]                   domain.  Specific challenges  include:  i) Creating and  inte-
+  From the perspective of machines as targets, ontologies may    grating well-developed domain ontologies, ii) engaging the bat-
+unlock access to large amounts of research data to train artifi-    tery community in ontology development and application, and
+cial intelligence (AI) algorithms. While recent milestones in the     iii) applying ontologies in existing digital tools for processing
+development AI have taken place in areas with high or unlim-    battery data.
+ited data availability, (e.g., speech processing, image processing,     BattINFO begins by creating a domain ontology of elec-
+and game AI), the pace in research-oriented AI applications is    trochemistry. The proposed electrochemistry ontology is the
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (19 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 22 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+most advanced currently available, but it is impossible to fully    electronic lab notebook interface and data repository with tools
+separate electrochemistry from other domains such as phys-    for  efficient searching and  retrieval  of  data. Furthermore,
+ical chemistry, thermodynamics, kinetics, and transport phe-   simple workflows can be defined with a web-based node editor
+nomena. In the absence of a well-developed and maintained   and be run locally. Although Kadi4mat was ostensibly developed
+domain ontology ecosystem, the task of ontologizing a single    for materials science, early use cases have focused on research
+domain can quickly creep beyond its intended scope. Although    data from the battery domain.[104] Kadi4mat is a recent devel-
+relevant domain ontologies exist and others are in develop-   opment, with the first beta release in 2020. In the long-term,
+ment, there are currently too few to fully cover the needs of     it aims to offer well-defined semantics by integrating domain
+diverse technical fields like battery research. This challenge can    ontologies based on the EMMO.
+be addressed through the establishment of clear standards for      In the battery community, there are similar initiatives to sup-
+domain ontology generation overseen by an active and engaged    port the easy management and exchange of battery data between
+coordinating body.                                                devices and groups. The Battery Archive is a web-based reposi-
+  The success of an ontology depends on developing an active    tory supported by the United States Department of Energy for
+base of contributors and users. It is essential that there exist    easy visualization, analysis, and comparison of battery data
+quick and easy pathways for users to access, understand, and    across institutions.[105–107] Battery data generated by different
+apply the ontology in their work. Researchers and engineers    entities can be submitted to the site, where it is converted into a
+worldwide must be able to share their research data and find-   standard format to allow for easy cross-comparison.[108]
+ings in semantically readable formats without being experts     The BEEP tool is an open-source python package to manage
+in data science themselves. The BIG-MAP project will provide   high-throughput battery cycling data.[109] BEEP is designed to
+training materials to introduce new users to the ontology and   automate the process of organizing, parsing, and structuring
+demonstrate the creation of BattINFO compliant metadata.    large battery datasets to support exchange between research
+One example could be the use of BattINFO IRIs as property   groups and machine-learning workflows. Similarly, researchers
+names in JSON-LD metadata. Encouraging the long-term adop-    at Oxford are developing a solution called Galvanalyser to sup-
+tion of the ontology in battery workflows requires a two-tiered    port standardization and exchange of data for different battery
+solution: i) Engaging the community in the development of the    testing equipment.[110] Galvanalyser is a database for collecting
+ontologies and ii) creating simple user-interfaces for generating   and collating different types of battery test data, with a focus on
+and sharing metadata.                                           data acquisition, parsing, and storage. The concept is to auto-
+  The task of bringing together a volunteer community to    matically collect raw data generated by battery test equipment,
+create and manage knowledge content is a challenge, but there   parse it into a common format, and store it in a single Post-
+exist guiding precedents to achieve  it. Wikis are hypertext   greSQL database. It is currently undergoing early trials and not
+publications that can be collaboratively created and edited by    yet available to the wider battery community.
+their users in a web browser. Semantic MediaWiki is a type of     Although each of these tools approaches the challenge of
+wiki enables users to annotate content with explicit, machine-    battery data management in a different way, they all serve the
+readable information.[99] Semantic MediaWikis offer a simple  common goals of reducing the burden for researchers to share
+Wikipedia-like  interface  for users  to browse  the  ontology,    their data and ensuring that the data adheres to common for-
+participate in discussions, and submit requests for modifica-   mats and metadata standards. Efforts are underway to align the
+tions.[100,101] A Semantic MediaWiki is currently in development    further development of battery data management tools into at
+for the battery domain.[102] Engaging the community through    least one open-source suite of interoperable software tools that
+benefits the ontology development by ensuring that it is suf-    align experimental protocols and data formats.[111,112]
+ficient to describe the relevant data. On the other hand, the
+wiki also provides users with a consolidated source of battery
+knowledge that can support their research or design activities.    7. Summary
+However, developing robust ontologies and engaging with the
+community is only half the battle. To be successful, the ontolo-   The future of the battery industry depends on data. Data drives
+gies must be actively used to share battery data.                   the discovery of new battery materials, it optimizes the links
+  The burden of time and effort needed to share data in a stand-   between manufacturing and performance,  it gives engineers
+ardized format and generate the appropriate metadata is one    critical insight into the health and lifetime of their products,
+of the main hurdles discouraging the uptake of data into the   and it allows recyclers to efficiently recover raw materials.
+semantic web. Easy-to-navigate graphical user  interfaces and     Around the world, battery research labs and Gigafactories
+semi-automated conversion tools are needed. The use of elec-    are generating an unprecedented wealth of battery data. How-
+tronic lab notebooks coupled to semantic data repositories can    ever, the battery community has so far only utilized a fraction of
+help address this challenge. There are a few notable initiatives to     its full potential. The problem is that data is often isolated and
+develop digital infrastructure for handling battery data, including    insufficiently annotated, so that it can only be used at its source
+(but not limited to) Kadi4mat, the Battery Archive, battery evalua-    for a limited purpose. To extract the full value of data, it must be
+tion and early prediction (BEEP), and Galvanalyser.                   interoperable. Data generated by different devices made by dif-
+  The Kadi4mat initiative has developed digital research data    ferent manufacturers should be able to be seamlessly exchanged
+infrastructure  for  materials  science  to  enable  structured   and understood by different computers on a network. Realizing
+data storage and exchange with documented and reproduc-    this goal requires the development of a common machine-read-
+ible data analysis and visualization.[103] Kadi4mat combines an    able language for annotating battery data.
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (20 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 23 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+  A common language  is needed to describe battery data,    Agreement No. 957213 and the project BIG-MAP with funding from the
+so that different groups or devices use the same unambig-    European Union’s Horizon 2020 research and innovation programme
+uous vocabulary when referring to a given concept. But this    under grant agreement No 957189.
+need extends beyond simply aligning terminology. In today’s
+research and industrial landscape, there is a growing need for
+computers to interact directly with data. While humans can   Conflict of Interest
+infer information and relationships about data from the con-                                                              The authors declare no conflict of interest.
+text, machines need explicit instructions to understand data
+and its meaning. Therefore, the common language we develop
+must not only be human-readable, but also provide machine-
+readable, semantically rich information about the data itself  Keywords
+and its relationships to other data.                                         batteries, battery passports, cheminformatics, interoperability, ontology,
+  Ontologies offer an excellent tool for creating a common    semantic web, standardization
+conceptualization  of the  battery domain and applying  it  to
+semantically annotate battery data. The EMMO is a multidisci-                                                 Received: August 31, 2021
+plinary effort to develop a standard representational framework                                                 Revised: October 29, 2021
+                                                                                                                       Published online:for applied sciences. It provides a top-level ontology based on
+physics, analytical philosophy and information and communica-
+tion technologies to provide a framework for knowledge capture
+that is consistent with scientific principles and methodologies.          [1] M. S. Whittingham, Nano Lett. 2020, 20, 8435.
+EMMO hosts an eco-system of domain ontologies to support        [2] A. A. Tidblad, K. Edström, G. Hernández, I. de Meatza, I. Landa-
+interoperability of data in the battery community. There are cur-        Medrano,   J.   J.  Biendicho,  L.  Trilla, M.  Buysse, M.  Ierides,
+                                                                                  B. P. Horno, Y. Kotak, H. G. Schweiger, D. Koch, B. S. Kotak, Ener-rently two main initiatives aiming to create fully open EMMO-
+                                                                                               gies 2021, 14, 4223.
+based battery domain ontologies: the BattINFO and the BVCO.                                                                                                      [3] World Economic Forum, Global Battery Alliance, A Vision for a
+  BattINFO is an ontology of battery cells, materials, and their                                                                                  Sustainable Battery Value Chain in 2030, World Economic Forum,
+interfaces developed by the BIG-MAP consortium. It is devel-         Geneva,  Switzerland   2019,  https://www3.weforum.org/docs/
+oped with the goal of creating a chemistry-neutral formalized         WEF_A_Vision_for_a_Sustainable_Battery_Value_Chain_in_2030_
+description of batteries to support data interoperability and arti-          Report.pdf (accessed: August 2021).
+ficial intelligence workflows. While BattINFO ontologizes the         [4] IPCC, Climate Change 2021: The Physical Science Basis. Contribution
+battery domain from the cell-level and down, the BVCO ontolo-            of Working Group I to the Sixth Assessment Report of the Intergov-
+gizes the battery value chain. Considering the process of battery          ernmental Panel on Climate Change, Cambridge University Press,
+manufacturing from raw materials mining all the way through         Cambridge, UK 2021.
+                                                                                                   [5] S. Babinec, E. J. Dufek, D. A. Howey, V. Viswanathan, M. Aykol,applications and recycling, the BVCO supports interoperability
+                                                                       D. A. C. Beck, B. Blaiszik, B. R. Chen, G. Crabtree, V. De Angelis,
+of data between different actors in the value chain.                                                                                                 P. Dechent, M. Dubarry, E. E. Eggleton, D. P. Finegan, I. Foster,
+  Using ontologies to create unified descriptions of battery                                                                                C. Gopal,  P. K. Herring,  V. W. Hu, N. H. Paulson,  Y. Preger,
+data has the potential to open the battery field to a new era of         D. U. Sauer, K. Smith, S. W. Snyder, S. Sripad,  T. R. Tanim,
+open research and development. A battery ontology can support           L.  Teo,  Principles  of  the  Battery  Data Genome,  (Preprint),
+visions for a digital battery passport to share manufacturing          arXiv:2109.07278, v3, submitted Sept. 2021.
+information and performance history about a battery across its        [6] V. Sulzer, P. Mohtat, A. Aitio, S. Lee, Y. T. Yeh, F. Steinbacher,
+lifetime. It can distil the deluge of data currently being gener-        M. U. Khan,   J. W.  Lee,   J.  B.  Siegel,  A. G.  Stefanopoulou,
+ated in laboratories, factories, and field applications around the         D. A. Howey, Joule 2021, 5, 1934.
+world to artificial intelligence workflows. It can support stand-         [7] Y. Zhang, Q. Tang, Y. Zhang, J. Wang, U. Stimming, A. A. Lee, Nat.
+                                                             Commun. 2020, 11, 1706.ardized reporting of research results to help address the repro-
+                                                                                                   [8] P. M.  Attia, A. Grover, N.  Jin, K. A. Severson,  T. M. Markov,
+ducibility crisis in scientific publishing. Ultimately, the battery                                                                                                       Y. H.  Liao, M. H. Chen,  B. Cheong, N.  Perkins,  Z.  Yang,
+ontologies reviewed in this work are a resource for the commu-                                                                                                 P. K. Herring, M. Aykol, S.  J. Harris, R. D. Braatz, S. Ermon,
+nity. They provide a well-developed source of battery knowledge        W. C. Chueh, Nature 2020, 578, 397.
+and give researchers and engineers the tools they need to get        [9] M. Aykol, P. Herring, A. Anapolsky, Nat. Rev. Mater. 2020, 5, 725.
+the greatest value from their data.                                                [10] G. dos Reis, C. Strange, M. Yadav, S.  Li, Energy AI 2021,  5,
+                                                                                100081.
+                                                                                                       [11] M. D. Wilkinso, M. Dumontier,  I.  J. Aalbersberg, G. Appleton,
+Supporting Information                                    M. Axton, A. Baak, N. Blomberg, J. W. Boiten, L. B. d. S. Santos,                                                                                                 P. E. Bourne,  J. Bouwman, A.  J. Brookes, T. Clark, M. Crosas,
+Supporting Information is available from the Wiley Online Library or                I.  Dillo, O. Dumon,  S. Edmunds,  C.  T.  Evelo,  R.  Finkers,
+from the author.                                                                 A. Gonzalez-Beltran, A. J. G. Gray, P. Groth, C. Goble, J. S. Grethe,
+                                                                                                                             J. Heringa, P. A. C. ’t Hoen, R. Hooft, T. Kuhn, R. Kok, J. Kok, et al.,
+                                                                                                 Sci. Data 2016, 3, 1.
+Acknowledgements                                                            [12] B.   Mons,   C.   Neylon,     J.   Velterop,   M.   Dumontier,                                                                                            L. O. B. D. S. Santos, M. D. Wilkinson, Inf. Serv. Use 2017, 37, 49.
+The authors acknowledge BATTERY 2030+ funded by the European       [13] Y.-K. Sun, ACS Energy Lett. 2021, 6, 2187.
+Union’s Horizon 2020 research and innovation programme under Grant       [14] A. K. Stephan, Joule 2021, 5, 1.
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (21 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 24 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+  [15] D. Stock, S. Dongmo, J. Janek, D. Schröder, ACS Energy Lett. 2019,      [45] C.  S.  Peirce, A. Marquand, C. Ladd-Franklin, O. H. Mitchell,
+       4, 1287.                                                                    B. I. Gilman, Studies in logic. By members of the Johns Hopkins uni-
+  [16]  J. Li, C. Arbizzani, S. Kjelstrup,  J. Xiao, Y. Y. Xia, Y. Yu, Y. Yang,             versity, Little, Brown, and Company, Boston 1883.
+         I.  Belharouak,  T.  Zawodzinski,  S.  T. Myung,  R.  Raccichini,      [46] IUCr,   https://www.iucr.org/resources/cif/ddl/ddlm   (accessed:
+      S. Passerini, J. Power Sources 2020, 452, 227824.                         August 2021).
+  [17] B. Wu, Y. Yang, D. Liu, C. Niu, M. Gross, L. Seymour, H. Lee,       [47] IUCr,  https://www.iucr.org/resources/cif/dictionaries  (accessed:
+       P. M. L. Le, T. D. Vo, Z. D. Deng, E. J. Dufek, M. S. Whittingham,         August 2021).
+         J. Liu, J. Xiao, J. Electrochem. Soc. 2020, 166, A4141.                        [48] M.  T. Horsch,  S. Chiacchiera, M. A. Seaton,  I.  T. Todorov,
+  [18] S. Chen, C. Niu, H. Lee, Q. Li, L. Yu, W. Xu, J. G. Zhang, E. J. Dufek,          K.  Šindelka, M.  Lísa,  B. Andreon,  E.  B.  Kaiser, G. Mogni,
+    M. S. Whittingham, S. Meng, J. Xiao, J. Liu, Joule 2019, 3, 1094.            G. Goldbeck, R. Kunze, G. Summer, A. Fiseni, H. Brüning,
+  [19] M. Dubarry, G. Baure, Electron 2020, 9, 152.                                      P. Schiffels, W. L. Cavalcanti, KI – Kunstl. Intelligenz 2020, 34,
+ [20] H. Li, Joule 2019, 3, 911.                                                    423.
+  [21] Z. Lin, T. Liu, X. Ai, C. Liang, Nat. Commun. 2018, 9, 8.                    [49] A. F. de Baas, What makes a material function? Let me compute the
+ [22] A. J. Bard, G. Inzelt, F. Scholz, in Electrochemical Dictionary, 2nd          ways: Modelling in H2020 LEIT-NMBP programme materials and
+       ed., Springer-Verlag, Berlin 2012.                                         nanotechnology projects, 6th ed., Publications Office of the Euro-
+ [23] B. Smith, B. Klagges, B. Henning, P. Grenon, T. Bittner, L. Jansen,        pean Union, Luxembourg 2017.
+       P. Heuer, U. Schwarz, I. Johansson, Applied Ontology An Introduc-      [50] European  Committee  for  Standardization,  (CEN), CWA  Vol.
+       tion, Ontos Verlag, Heusenstamm 2008.                                  17284:2018 Materials modelling – Terminology,  classification and
+  [24] M. Bennett, K. Baclawski, Appl. Ontol. 2017, 12, 189.                       metadata, CEN,  Brussels,  Belgium  2018,  https://emmc.info/
+ [25] M. Ashburner, C. A.  Ball,  J. A. Blake, D. Botstein, H. Butler,         wp-content/uploads/2018/05/CWA_17284.pdf  (accessed: August
+         J. M. Cherry, A. P. Davis, K. Dolinski, S. S. Dwight,  J. T. Eppig,          2021).
+    M. A. Harris, D. P. Hill, L. Issel-Tarver, A. Kasarskis, S. Lewis,       [51] OSMO: Ontology  for  Simulation,  Modelling, and  Optimization,
+         J.  C. Matese,  J.  E. Richardson, M. Ringwald, G. M. Rubin,         https://zenodo.org/record/5084394#.YS587fozaUk     (accessed:
+     G. Sherlock, Nat. Genet. 2000, 25, 25.                                 August 2021).
+ [26] The Gene Ontology Consortium, Nucleic Acids Res. 2019, 47, D330.      [52] N. Romanos, M. Kalogerini, E. P. Koumoulos, A. K. Morozinis,
+  [27] Gene Ontology  Resource,  http://geneontology.org/  (accessed:        M. Sebastiani, C. Charitidis, Mater. Today Commun. 2019, 20,
+     August 2021).                                                             100541.
+ [28] T. Berners-Lee, R. Cailliau, A. Luotonen, H. F. Nielsen, A. Secret,      [53] The Product Types  Ontology,  http://www.productontology.org/
+    Commun. ACM 1994, 37, 76.                                              (accessed: August 2021).
+ [29] T. Berners-Lee, J. Hendler, O. Lassila, Sci. Am. 2001, 284, 34.              [54] The SEAS  Battery Ontology,  https://ci.mines-stetienne.fr/seas/
+ [30] C. Bizer, T. Heath, T. Berners-Lee, in Semantic Services, Interopera-          BatteryOntology (accessed: August 2021).
+        bility and Web Applications: Emerging Concepts (Ed: A. Sheth), 2011,      [55] Ontology  for  Sensor  Network,  https://www.w3.org/2005/Incu-
+     Ch. 8.                                                                   bator/ssn/ssnx/energy/ssn-energy.html accessed: August 2021).
+  [31] D. Fensel, S. Staab, R. Studer,  F. van Harmelen,  J. Davies, in      [56]  J. M. Pingarrón, J. Labuda, J. Barek, C. M. A. Brett, M. F. Camões,
+     Towards the Semantic Web: Ontology–driven Knowledge Manage-        M. Fojta, D. B. Hibbert, Pure Appl. Chem. 2020, 92, 641.
+     ment (Eds: J. Davies, D. Fensel, F. van Harmelen), John Wiley &      [57] IUPAC, Compendium  of  Chemical  Terminology  2.3.3,  IUPAC,
+     Sons Ltd, Chichester, UK 2002, Ch. 14.                                  Research Triangle Park, NC, USA, 2021.
+ [32] D. L. McGuinness, F. van Harmelen, OWL Web Ontology Language      [58] Electrochemistry Dictionary and Encyclopedia, https://knowledge.
+      2004,  https://www.w3.org/TR/owl-features/  (accessed:  August          electrochem.org/ed/dict.htm (accessed: August 2021).
+      2021).                                                                         [59] International Electrotechnical Commission, International  electro-
+  [33] B. C. Grau,  I. Horrocks, B. Motik, B. Parsia, P. Patel-Schneider,           technical vocabulary – Part 114: Electrochemistry, International Elec-
+     U. Sattler, J. Web Semantics 2008, 6, 309.                                     trotechnical Commission, Geneva, Switzerland 2014.
+  [34] Protege, https://protege.stanford.edu/ (accessed: August 2021).        [60] International Electrotechnical Commission, IEC 60050 - International
+ [35] Protege  Wiki,  https://protegewiki.stanford.edu/wiki/Main_Page           Electrotechnical  Vocabulary  2021,  https://www.electropedia.org/
+      (accessed: August 2021).                                                  (accessed: August 2021).
+ [36]  J. B. Lamy, Artif. Intell. Med. 2017, 80, 11.                                       [61] G. Deepak, A. Ayush Kumar, A. Santhanavijayan, N. Prakash, in
+  [37] B. Glimm, I. Horrocks, B. Motik, G. Stoilos, Z. Wang, J. Autom.         2019 IEEE International WIE Conference on Electrical and Computer
+      Reasoning 2014, 53, 245.                                                    Engineering (WIECON-ECE), IEEE 2019.
+ [38] E. Sirin, B. Parsia, B. C. Grau, A. Kalyanpur, Y. Katz, J. Web Seman-      [62] International Electrotechnical Commission, IEC60086, 2021, Interna-
+        tics 2007, 5, 51.                                                                  tional Electrotechnical Commission, Geneva, Switzerland 2021.
+ [39] Python API for EMMO, https://github.com/emmo-repo/EMMO-      [63] IEEE, IEEE Standard Glossary  of Stationary Battery Terminology,
+     python (accessed: August 2021).                                          IEEE, New York 2016.
+  [40] D. Tsarkov, I. Horrocks, in Automated Reasoning (Eds: U. Furbach,      [64] N. von Drachenfels, F. Cerdas, C. Herrmann, Proc. CIRP 2020, 90,
+     N. Shankar), Springer, Berlin 2006.                                         683.
+  [41] T. Gruber,  in  Encyclopedia  of Database Systems  (Eds:  L.  Liu,      [65] Battery Interface Ontology (BattINFO), https://github.com/BIG-
+    M. T. Özsu), Springer New York, New York, 2016, p. 1.                 MAP/BattINFO (accessed: August 2021).
+  [42] C. Partridge, A. Mitchell, A. Cook, D. Leal,  J. Sullivan, M. West,      [66] BIG-MAP, https://www.big-map.eu/ (accessed: August 2021).
+    A survey of Top-Level Ontologies – to inform the ontological choices for      [67]  J. Newman, K. E. Thmoas-Alyea, Electrochemical Systems, John
+     a Foundation Data Model, CDBB, 2020, https://doi.org/10.17863/          Wiley & Sons, Hoboken, NJ 2004.
+     CAM.58311 (accessed: August 2021).                                      [68] A. J. Bard, L. R. Faulkner, Electrochemical Methods: Fundamentals
+  [43] European Materials Modelling Council, The EMMC Roadmap  for         and Applications, John Wiley & Sons, New York 2001.
+      Materials Modelling and  Digitalisation  of the Materials Sciences,      [69] D. Linden, T. Reddy, Handbook of Batteries, McGraw Hill, New York
+      Brussels,  Belgium, EMMC ASBL,   2020,  https://zenodo.org/         2002.
+     record/4272033#.YaP32_nMKUk (accessed: August 2021).                [70] M. R. Palacin, Accounts Mater. Res. 2021, 2, 319.
+  [44] A. C. Varzi, Appl. Ontol. 2005, 2, 141.
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (22 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 25 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+  [71] M. Marcinek, J. Syzdek, M. Marczewski, M. Piszcz, L. Niedzicki,       [91] F. Bry, S. Schaffert, D. Vrandečić, K. Weiand, in Reasoning Web.
+    M.  Kalita,  A.  Plewa-Marczewska,  A.  Bitner,   P.  Wieczorek,         Semantic Technologies for Advanced Query Answering: 8th Interna-
+       T. Trzeciak, M. Kasprzyk, P. Łężak, Z. Z. A. Zalewska, W. Wieczorek,           tional Summer School 2012, Vienna, Austria, September 3–8, 2012.
+      Solid State Ionics 2015, 276, 107.                                             Proceedings (Eds: T. Eiter, T. Krennwallner), Springer, Berlin 2012,
+ [72] E. R. Cohen, T. Cvitaš,  J. G. Frey, B. Holmström, K. Kuchitsu,          pp. 329–369.
+      R.  Marquardt,   I.  Mills,  F.  Pavese, M.  Quack,   J.  Stohner,      [92] D. Taibi, V. Lenarduzzi, C. Pahl, IEEE Cloud Comput. 2017, 4, 22.
+     H. L. Straus, A. J. Thor, Int. Union Pure Appl. Chem. 2007, 233,      [93] H.  El-Bousiyd,  T.  Lombardo,  E.  N.  Primo, M.  Duquesnoy,
+       11.                                                       M. Morcrette, P. Johansson, P. Simon, A. Grimaud, A. A. Franco,
+  [73] R. Guidelli, R. G. Compton,  J. M. Feliu, E. Gileadi,  J. Lipkowski,           Batteries Supercaps 2021, 4, 758.
+     W. Schmickler, S. Trasatti, Pure Appl. Chem. 2014, 86, 245.                 [94] S. Huang, J. M. Cole, Sci. Data 2020, 7, 260.
+  [74] Elementary Multiperspective Material Ontology (EMMO), https://      [95] A. Torayev, P. C. M. M. Magusin, C. P. Grey, C. Merlet, A. A. Franco,
+     github.com/emmo-repo/ (accessed: August 2021).                                      J. Phys. Mater. 2019, 2, 044004.
+  [75] BVCO,  https://gitlab.cc-asp.fraunhofer.de/ISC-Public/ISC-Digital/      [96] L. Hawizy, D. M. Jessop, N. Adams, P. Murray-Rust,  J. Cheminf.
+     ontology/bvco (accessed: August 2021).                                    2011, 3, 17.
+  [76] GPO,   https://gitlab.cc-asp.fraunhofer.de/ISC-Public/ISC-Digital/      [97] M. C. Swain, J. M. Cole, J. Chem. Inf. Model. 2016, 56, 1894.
+     ontology/gpo (accessed: August 2021).                                    [98] M. Dubarry, D. Beck, J. Power Sources 2020, 479, 228806.
+  [77] M. Uschold, R. Jasper, in Proceedings of the IJCAI-99 workshop on      [99] M. Krötzsch, D. Vrandečić, M. Völkel, in The Semantic Web –
+      Ontologies and Problem-Solving Methods (Eds: V. R. Benjamins,        ISWC, Springer, Berlin 2006 pp. 935–942.
+      B. Chandrasekaran, A. Gomez-Perez, N. Guarino, M. Uschold),     [100] D. Vrandecic, M. Krötzsch, in Proceedings of the First Workshop
+     Stockholm 1999.                                                  on Semantic Wikis – From Wiki To Semantics (Eds: M. Voelkel,
+  [78] A. A. Franco, A. Rucci, D. Brandell, C. Frayret, M. Gaberscek,           S. Schaffert) 2006, 206.
+       P. Jankowski, P. Johansson, Chem. Rev. 2018, 119, 4569.                   [101] C. Willmes, F. Viehberg, S. E. Lopez, G. Bareth, Data 2018, 3, 44.
+  [79] Z. M. Mir, J. Friis, T. F. Hagelien, I. H. Svenum, I. G. Ringdalen,     [102] Onto-Wiki, https://onto-wiki.eu/ (accessed: August 2021).
+     N. Konchakova, M. L. Zheludkevich, D. Höche, Modell. Simul.     [103] N. Brandt, L. Griem, C. Herrmann, E. Schoof, G. Tosato, Y. Zhao,
+      Mater. Sci. Eng. 2020, 28, 025003.                                                   P. Zschumme, M. Selzer, Data Sci. J. 2021, 20, 8.
+ [80] A. A. Wang, S. E. J. O’Kane, F. B. Planella, J. L. Houx, K. O’Regan,     [104]  J. Santoki,  S. Daubner, D. Schneider, M. Kamlah, B. Nestler,
+    M. Zyskin,  J. Edge, C. W. Monroe, S.  J. Cooper, D. A. Howey,          Modell. Simul. Mater. Sci. Eng. 2021, 29, 065010.
+      E. Kendrick, J. M. Foster, arXiv 2021, 2110.09879.                         [105] Battery   Archive,   https://www.batteryarchive.org/   (accessed:
+  [81] M. Meyer, Z. Yu, P. Gulati, A. Delforouzi, J. Roggenbuck, K. Wolf,         August 2021).
+     Ontologies for Digital Twins in Smart Manufacturing, Fraunhofer     [106] Y. Preger, H. M. Barkholtz, A. Fresquez, D. L. Campbell, B. W. Juba,
+     ACSI, Sankt Augustin, Germany 2020,  http://doi.org/10.13140/                J. Romàn-Kustas, S. R. Ferreira, B. Chalamala, J. Electrochem. Soc.
+      RG.2.2.11346.17607 (accessed: August 2021).                              2020, 167, 120532.
+ [82] Y. Cui, S. Kara, K. C. Chan, Rob. Comput. Integr. Manuf. 2020, 62,     [107] Battery-lfc/batteryarchive,    https://github.com/battery-lcf/batter-
+      101861.                                                                     yarchive (accessed: August 2021).
+ [83] E. Järvenpää, N. Siltala, O. Hylli, M. Lanz, J. Intell. Manuf. 2019,     [108] V. De Angelis,  Y. Preger, B. R. Chalamala, (Preprint) ecsarxiv,
+      30, 959.                                                                      https://ecsarxiv.org/h7c24/, v3, Submitted: March, 2021.
+  [84] S.  Singh,  E.  Shehab,  N.  Higgins,  K.  Fowler,  D.  Reynolds,     [109] P. Herring, C. B. Gopal, M. Aykol,  J. H. Montoya, A. Anapolsky,
+         J. A. Erkoyuncu, P. Gadd, Proc. Inst. Mech. Eng. Part B  J. Eng.            P. M. Attia, W. Gent,  J. S. Hummelshøj, L. Hung, H. K. Kwon,
+     Manuf. 2020.                                                                           P. Moore, D. Schweigert, K. A. Severson, S. Suram, Z. Yang,
+ [85] E. Negri, L. Fumagalli, C. Cimino, M. MacChi, Procedia Manuf.          R. D. Braatz, B. D. Storey, SoftwareX 2020, 11, 100506.
+      2019, 28, 201.                                                                    [110] A. Lewis-Douglas, L. Pitt, D. A. Howey, arXiv, 2010.14959, 2020.
+ [86]  J. Bao, D. Guo, J. Li, J. Zhang, Enterp. Inf. Syst. 2019, 13, 534.              [111] T. Vegge,  J. Tarascon, K. Edström, Adv. Energy Mater. 2021, 11,
+  [87] H.-J. Happel, S. Seedorf, Int. J. Prod. Perform. Manag. 2005, 54, 1.           2100362.
+ [88] Y. Bai, N. Muralidharan, Y. K. Sun, S. Passerini, M. S. Whittingham,      [112]  I. E. Castelli, D. J. Arismendi-Arrieta, A. Bhowmik, I. Cekic-Laskovic,
+         I. Belharouak, Mater. Today 2020, 41, 304.                                      S. Clark, R. Dominko, E. Flores,  J. Flowers, K. U. Frederiksen,
+ [89] W.  Li, N. Sengupta,  P. Dechent, D. Howey,  A. Annaswamy,                J. Friis, A. Grimaud, K. V. Hansen, L. J. Hardwick, K. Hermansson,
+     D. U. Sauer, J. Power Sources 2021, 506, 230024.                                 L.  Königer,  H.  Lauritzen,  F.  L.  Cras,  H.  Li,  S.  Lyonnard,
+ [90] H. Dehainsala, G. Pierra, L. Bellatreche, in Advances in Databases:        H. Lorrmann, N. Marzari, L. Niedzicki, G. Pizzi, F. Rahmanian,
+      Concepts, Systems and Applications (Eds: R. Kotagiri, P. R. Krishna,        H. Stein, M. Uhrin, W. Wenzel, M. Winter, C. Wölke, T. Vegge,
+    M. Mohania, E. Nantajeewarawat), Springer, Berlin 2007.                      Batteries Supercaps 2021.
+
+
+
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (23 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 26 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+                         Simon Clark studied Mechanical Engineering and Computational Electrochemistry. After working
+                             as a design simulation consultant in the aerospace industry, he completed his M.Sc. and Dr. rer.
+                                  nat. degrees at Ulm University in cooperation with the German Aerospace Center (DLR) and
+                           Helmholtz Institute Ulm (HIU). Since 2018, he has worked as a Research Scientist at SINTEF
+                                 Industry, based in Trondheim, Norway. Dr. Clark’s research focuses on the development of model-
+                           based design tools to improve the performance of electrochemical devices. He currently leads the
+                           development of the Battery Interface Ontology (BattINFO).
+
+
+
+
+
+                             Francesca L. Bleken earned her Ph.D. in Chemistry focused on experimental heterogeneous
+                                  catalysis from the University of Oslo in 2011. She is a research scientist at SINTEF, Oslo, since
+                             2013 applying both periodic and non-periodic QM/DFT-modelling to industrial problems with
+                              focus on chemical reactions and catalytic systems. Dr. Bleken has a strong interest in interoper-
+                                      ability and ontology work targeted towards joining theoretical and experimental disciplines within
+                               chemistry. She is actively involved in both developing and applying ontologies, and is one of the
+                              core developers of EMMOntoPy as a complementary python tool for this.
+
+
+
+
+
+                         Simon Peter Stier began his higher education in 2011 with the admission of two bachelor courses,
+                            Aerospace Computer Science and Technology of Functional Materials, at JMU Würzburg. After
+                              graduating in 2014, he continued the consecutive Master’s programs and received both the
+                             Master’s degree in Computer Science and in Functional Materials in 2016. From 2017-2020
+                          he did his PhD at Fraunhofer-ISC in the field of interdisciplinary research of sensor materials,
+                            manufacturing and corresponding software applications. He then took over as Head of Digital
+                             Transformation at Fraunhofer-ISC, where he has made the transition from paper-based to seman-
+                                       tically deeply interlinked research his mission.
+
+
+
+
+
+                               Eibar Flores received his BSc. in Physics from University of Panama (2013) and his M.Sc. in mate-
+                                      rials for energy storage and conversion from the European Erasmus Mundus M.E.S.C. master’s
+                          program (2015). He completed his Dr.Sc. degree from ETH Zurich (2019) working at the Paul
+                               Scherrer Institut in Switzerland. Since 2020, Dr. Flores has worked as a Postdoctoral Researcher
+                                  at the Technical University of Denmark, where he currently focuses on developing digital tools
+                                to accelerate battery research such as ontologies, software and data-driven methods to describe,
+                              analyse and model research data, respectively.
+
+
+
+
+
+Adv. Energy Mater. 2021, 2102702          2102702  (24 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 27 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+                            Casper Welzel Andersen obtained his PhD in Nanoscience in 2018 at Aarhus University, Aarhus,
+                          Denmark. He studied industrial zeolite-based deNOx catalysts in collaboration with Haldor
+                           Topsøe A/S using mainly powder X-ray diffraction. Since 2018, Dr. Andersen has moved into the
+                                      field of open-source professional scientific software development with a high degree of interoper-
+                                      ability across the materials science domain, utilizing and developing ontologies. He is currently
+                               leading efforts for a CIF (Crystallographic Information File/Framework) ontology alongside tools
+                                   for implementing and utilizing the Battery Interface Ontology (BattINFO) across interoperability
+                                 infrastructures and beyond.
+
+
+
+
+
+                         Marek Marcinek is a Tenured Professor at Warsaw University of Technology. Born on 22 October
+                              1973 in Bytom. Polish scientist specializing in energy storage systems (Li-ion, Na-ion ...) and
+                           entrepreneurship/management education. Marek Marcinek is an alumnus of the Faculty of
+                            Chemistry at Warsaw University of Technology, Warsaw School of Economics (Marketing and
+                         Management) and Law Department of Warsaw University/University of Poitiers (European Law).
+                     He worked in USA (Lawrence Berkeley National Laboratory, CUNY New York), Canada, France and
+                           Germany. Marcinek was involved in many worldwide scientific projects. He is a member of the
+                           European Research Institute Alistore.
+
+
+
+
+
+                         Anna Szczęsna-Chrzan MSc, PhD Candidate is a scientific assistant at the Warsaw University
+                                 of Technology. Her scientific field covers Li-ion and Na-ion batteries, especially cathodic active
+                                materials, electrodes fabrication, and cell balancing. She is also involved in Battery Interface
+                            Ontology and batteries production lines engineering. Szczęsna-Chrzan is a certified expert in the
+                                project management field. Despite the initial phase of a research career, Anna Szczęsna-Chrzan
+                                      is involved in many scientific projects, which led to the patent registrations and authorship of
+                                    scientific papers. She is a member of the BIG-MAP project, part of the Battery 2030+ European
+                                      Initiative.
+
+
+
+
+
+                           Miran Gaberšček is Head of Department for Materials Chemistry at the National Institute of
+                              Chemistry, Ljubljana, Slovenia. Since 2009 he has also been Director of Centre of Excellence for
+                       Low Carbon Technologies, Ljubljana, Slovenia. Since 2003 he has been affiliated to the University
+                                 of Ljubljana where he currently holds the position of Full Professor for Materials Science. The
+                             primary research field of M. Gaberšček has been novel electrochemical systems for energy storage
+                         and conversion (batteries and fuel cells). In particular, he has been focused on explanation of
+                           complex charge transport and reaction mechanisms in these devices.
+
+
+
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (25 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH
+
+=== PDF PAGE 28 ===
+www.advancedsciencenews.com                                                                                  www.advenergymat.de
+
+
+
+                        M. Rosa Palacín is a scientist at the Institute of Materials Science of Barcelona (ICMAB-CSIC).
+                         Her career has been fully focused on solid-state chemistry and electrochemistry applied to bat-
+                                   teries covering a wide diversity of technologies from commercial (e.g., Ni or Li-ion) or precom-
+                              mercial (Na-ion) concepts to new emerging chemistries (Mg, Ca). She has led diverse national
+                          and European projects, both public and private funding, and served as co-scientific director of
+                              the ALISTORE ERI between 2010 and 2017. She was elected to the Governing Board of Batteries
+                           Europe ETIP (Future and Emerging Technologies) in 2019.
+
+
+
+
+
+                             Martin Uhrin studied computational physics at Edinburgh University, where he gained his M.Phys.
+                          and went on to complete a PhD at the University College London on the topic of high-throughput
+                                structure prediction of materials. As a postdoctoral research at EPFL, Martin created the workflow
+                             engine that powers the AiiDA materials informatics platform and was responsible for machine
+                                learning research to accelerate materials discovery. After a period at DTU researching metal-air
+                                   batteries, Martin returned to EPFL to conduct independent research using invariant and equiva-
+                                  lent machine learning models to enable the inverse design of materials and molecules.
+
+
+
+
+
+                               Jesper Friis is a senior scientist at SINTEF in the group of Materials Physics with an associate
+                               position at Norwegian University of Science and Technology (NTNU). An important part of his
+                              research has been on modelling of metallic alloys and solar cell silicon from the electronic to
+                              microstructure scale. The need for robust coupling of software models at different scales made
+                        him a central participant in the work conducted by the European Materials Modelling Council
+                      (EMMC) on interoperability and the development of the Elemental Multiperspective Material
+                            Ontology (EMMO). He has long experienced with EU projects, both as coordinator and partici-
+                               pant, and has been an active contributor to EMMC since 2014 where he serves in the Board of
+                                Directors.
+
+
+
+
+
+Adv. Energy Mater. 2021, 2102702         2102702  (26 of 26)          © 2021 The Authors. Advanced Energy Materials published by Wiley-VCH GmbH

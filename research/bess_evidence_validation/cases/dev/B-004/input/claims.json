@@ -1,0 +1,60 @@
+[
+  {
+    "claimId": "dev-measured-with-datasheet",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "dev-no-evidence",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": []
+  },
+  {
+    "claimId": "dev-scope-mismatch",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-oxford-mat"
+    ]
+  },
+  {
+    "claimId": "dev-quality-unqualified",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "measured",
+    "claimUse": "quality-qualified",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-oxford-mat"
+    ]
+  }
+]

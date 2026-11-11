@@ -1,0 +1,369 @@
+{
+  "page_num": 6,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        37.58700180053711,
+        53.85289001464844,
+        288.67401123046875,
+        94.27715301513672
+      ],
+      "orig_text": "materials, methods and data. It is meant to be an essential resource\nfor representing knowledge in the battery domain in a standardized\nway, improving interoperability and advancing battery research and\ndevelopment.\n",
+      "vi_text": "materials, methods and data. It is meant to be an essential resource\nfor representing knowledge in the battery domain in a standardized\nway, improving interoperability and advancing battery research and\ndevelopment.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        37.58700180053711,
+        95.11589050292969,
+        288.6729431152344,
+        135.5402069091797
+      ],
+      "orig_text": "BDO is stored in the following GitHub repository: https://github.\ncom/emmo-repo/domain-battery and its modules are accessible via\nthe following URLs: https://w3id.org/emmo/domain/battery/battery,\nhttps://w3id.org/emmo/domain/battery/batteryquantities.\n",
+      "vi_text": "BDO is stored in the following GitHub repository: https://github.\ncom/emmo-repo/domain-battery and its modules are accessible via\nthe following URLs: https://w3id.org/emmo/domain/battery/battery,\nhttps://w3id.org/emmo/domain/battery/batteryquantities.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58700180053711,
+        146.40489196777344,
+        195.54698181152344,
+        156.36749267578125
+      ],
+      "orig_text": "4.4. Electrochemistry Domain Ontology (EDO)\n",
+      "vi_text": "4.4. Electrochemistry Domain Ontology (EDO)\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58697509765625,
+        166.8909149169922,
+        288.67742919921875,
+        238.7484130859375
+      ],
+      "orig_text": "The Electrochemistry Domain Ontology (EDO) is another domain\nontology under EMMO, covering basic terms and properties related to\nelectrochemical systems, materials, methods and data. Its main objec-\ntive is to facilitate the modeling of linked, FAIR data and to promote\nadvancements in electrochemical research and innovation. Similarly to\nwhat the BDO is for the battery domain, EDO acts as a foundational\nresource for modeling knowledge in the electrochemical domain.\n",
+      "vi_text": "The Electrochemistry Domain Ontology (EDO) is another domain\nontology under EMMO, covering basic terms and properties related to\nelectrochemical systems, materials, methods and data. Its main objec-\ntive is to facilitate the modeling of linked, FAIR data and to promote\nadvancements in electrochemical research and innovation. Similarly to\nwhat the BDO is for the battery domain, EDO acts as a foundational\nresource for modeling knowledge in the electrochemical domain.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        37.58699035644531,
+        239.1008758544922,
+        288.6758117675781,
+        289.8412170410156
+      ],
+      "orig_text": "EDO is stored in the following GitHub repository: https://github.\ncom/emmo-repo/domain-electrochemistry and its modules are acces-\nsible via the following URLs: https://w3id.org/emmo/domain/electroc\nhemistry/electrochemistry, https://w3id.org/emmo/domain/electroch\nemistry/electrochemicalquantities.\n",
+      "vi_text": "EDO is stored in the following GitHub repository: https://github.\ncom/emmo-repo/domain-electrochemistry and its modules are acces-\nsible via the following URLs: https://w3id.org/emmo/domain/electroc\nhemistry/electrochemistry, https://w3id.org/emmo/domain/electroch\nemistry/electrochemicalquantities.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        37.58700180053711,
+        300.4159240722656,
+        253.27528381347656,
+        310.3785095214844
+      ],
+      "orig_text": "5. BTO: ontological structure, formalisms, and elements\n",
+      "vi_text": "5. BTO: cấu trúc ontology, các hình thức luận và các phần tử",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        37.58699035644531,
+        320.90191650390625,
+        288.6727600097656,
+        361.8125
+      ],
+      "orig_text": "This section discusses the structure of the BTO ontology, focusing on\nits components, their hierarchical organization, and their interrelations.\nThe BTO ontology is built on RDF/RDFS and OWL standards (W3C,\n2014a,b, 2012). In this structure:\n",
+      "vi_text": "Phần này thảo luận về cấu trúc của BTO ontology, tập trung vào các thành phần, tổ chức phân cấp và mối quan hệ giữa chúng. BTO ontology được xây dựng dựa trên các tiêu chuẩn RDF/RDFS và OWL (W3C, 2014a,b, 2012). Trong cấu trúc này:",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        51.13800048828125,
+        369.83892822265625,
+        288.6738586425781,
+        422.5613098144531
+      ],
+      "orig_text": "• Every ontological entity is modeled as an owl:Class.\n• Every \ninter-entity \nrelationship \nis \nmodeled \nas \nan\nowl:ObjectProperty.\n• Relationships \nbetween \nan \nentity \nand \na \nvalue \nare\nowl:DataTypeProperty.\n",
+      "vi_text": "• Mọi thực thể ontology được mô hình hóa dưới dạng một owl:Class.\n• Mọi mối quan hệ liên thực thể được mô hình hóa dưới dạng một owl:ObjectProperty.\n• Mối quan hệ giữa một thực thể và một giá trị là owl:DataTypeProperty.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        49.542999267578125,
+        427.91693115234375,
+        268.9557189941406,
+        437.8795166015625
+      ],
+      "orig_text": "The upcoming subsection employs the following conventions:\n",
+      "vi_text": "Tiểu mục tiếp theo áp dụng các quy ước sau:",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        51.13800048828125,
+        446.37591552734375,
+        288.6759033203125,
+        549.5442504882812
+      ],
+      "orig_text": "• Entities of type owl:Class are highlighted in bold.\n• Every class’ description includes its potential subclasses, its Ob-\njectProperties and DataTypeProperties. ObjectProperties are pre-\nsented in bold and italic, followed by the class label from their\nrdfs:range\nin parentheses, whereas DataTypeProperties,\nwhere present, are in italic.\n• Entities without an explicit prefix are those properly defined in\nand belonging to BTO; when prefixes are present, entities clearly\nrefer to those defined in other ontologies (e.g. chameo:, emmo:,\netc.)\n",
+      "vi_text": "• Các thực thể thuộc kiểu owl:Class được in đậm.\n• Mô tả của mỗi lớp bao gồm các lớp con tiềm năng của nó, các ObjectProperty và DataTypeProperty của nó. Các ObjectProperty được trình bày bằng chữ in đậm và nghiêng, theo sau là nhãn lớp từ rdfs:range của chúng trong dấu ngoặc đơn, trong khi các DataTypeProperty, nếu có, được in nghiêng.\n• Các thực thể không có tiền tố tường minh là những thực thể được định nghĩa hợp thức trong và thuộc về BTO; khi có tiền tố, các thực thể rõ ràng tham chiếu đến các thực thể được định nghĩa trong các ontology khác (ví dụ: chameo:, emmo:, v.v.).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        49.542999267578125,
+        554.5278930664062,
+        237.8572998046875,
+        564.490478515625
+      ],
+      "orig_text": "In the text, the term ‘‘property’’ is used distinctively:\n",
+      "vi_text": "Trong văn bản, thuật ngữ 'thuộc tính' (property) được sử dụng theo cách phân biệt:",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        51.13800048828125,
+        572.9859008789062,
+        288.6748962402344,
+        604.0435180664062
+      ],
+      "orig_text": "• In the context of OWL elements (ObjectProperty, DataTypeProp-\nerty), it is in camel-case.\n• When referring to a RDF property in general, it is in normal font.\n",
+      "vi_text": "• Trong ngữ cảnh của các phần tử OWL (ObjectProperty, DataTypeProperty), nó được viết theo kiểu lạc đà (camel-case).\n• Khi đề cập đến một thuộc tính RDF nói chung, nó ở dạng phông chữ bình thường.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 13,
+      "bbox": [
+        51.13800048828125,
+        614.7119140625,
+        288.6724853515625,
+        676.2534790039062
+      ],
+      "orig_text": "• When ‘‘property’’ signifies a feature or characteristic within the\nontology, possibly qualifying as an entity or class (like a hard-\nware’s attribute), it is enclosed between quotes when not referring\nto a specific class name or label. If it pertains to a specific name\nor label of a class, the specific reference is employed instead for\nthe sake of clarity.\n",
+      "vi_text": "• Khi 'thuộc tính' biểu thị một đặc trưng hoặc đặc điểm bên trong ontology, có thể đủ điều kiện là một thực thể hoặc lớp (như một thuộc tính của phần cứng), nó được đặt trong dấu ngoặc kép khi không đề cập đến một tên lớp hoặc nhãn cụ thể. Nếu nó gắn liền với một tên hoặc nhãn cụ thể của một lớp, tham chiếu cụ thể sẽ được sử dụng thay thế vì mục đích rõ ràng.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 14,
+      "bbox": [
+        37.58700180053711,
+        691.2769165039062,
+        128.61903381347656,
+        701.239501953125
+      ],
+      "orig_text": "5.1. Classes and properties\n",
+      "vi_text": "5.1. Các lớp và thuộc tính",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 15,
+      "bbox": [
+        37.58697509765625,
+        711.763916015625,
+        288.67083740234375,
+        742.3574829101562
+      ],
+      "orig_text": "A detailed description of the ontology is provided as follows. For\na summary of BTO’s classes and properties, see Fig. 12, where the\ncorresponding taxonomical views are shown.\n",
+      "vi_text": "Mô tả chi tiết về ontology được cung cấp như sau. Để xem tóm tắt về các lớp và thuộc tính của BTO, xem Hình 12, nơi các góc nhìn phân loại tương ứng được hiển thị.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 16,
+      "bbox": [
+        306.60400390625,
+        53.85289001464844,
+        435.24029541015625,
+        63.81549072265625
+      ],
+      "orig_text": "5.1.1. BatteryCharacterizationMethod\n",
+      "vi_text": "5.1.1. BatteryCharacterizationMethod",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 17,
+      "bbox": [
+        306.60394287109375,
+        64.30290222167969,
+        557.6964721679688,
+        220.43048095703125
+      ],
+      "orig_text": "This is one of the most important concepts in BTO. It describes\nthe overall process of battery testing, represented as a characterization\nmethod, and as such it can be made up of different steps, or tasks\n(calibration, sample preparation, measurement process). It is defined as\na subclass of chameo:CharacterizationMethod. Instances of this class\ncan be connected with instances of BatteryMeasurementProcess, Bat-\nterySamplePreparation, and CalibrationForBatteryMeasurement,\nvia the emmo:hasTask property; the emmo:hasNext property is used\nto establish a temporal order between the tasks: the calibration and\nthe preparation of the sample, if any, must occur before the actual\nmeasurement. Fig. 1 shows the core classes and properties of the Bat-\ntery Testing Ontology for describing the overall battery testing process.\nFig. 2, 3 and 4 depict the tasks of calibration, sample preparation, and\nmeasurement process, respectively; their corresponding description is\nreported below.\n",
+      "vi_text": "Đây là một trong những khái niệm quan trọng nhất trong BTO. Nó mô tả quy trình tổng thể của thử nghiệm pin, được biểu diễn như một phương pháp đặc tính hóa, và do đó nó có thể bao gồm các bước hoặc tác vụ khác nhau (hiệu chuẩn, chuẩn bị mẫu, quy trình đo). Nó được định nghĩa là một lớp con của chameo:CharacterizationMethod. Các cá thể của lớp này có thể được kết nối với các cá thể của BatteryMeasurementProcess, BatterySamplePreparation và CalibrationForBatteryMeasurement, thông qua thuộc tính emmo:hasTask; thuộc tính emmo:hasNext được sử dụng để thiết lập thứ tự thời gian giữa các tác vụ: việc hiệu chuẩn và chuẩn bị mẫu, nếu có, phải diễn ra trước phép đo thực tế. Hình 1 thể hiện các lớp và thuộc tính cốt lõi của Battery Testing Ontology để mô tả quy trình thử nghiệm pin tổng thể. Hình 2, 3 và 4 lần lượt mô tả các tác vụ hiệu chuẩn, chuẩn bị mẫu và quy trình đo; mô tả tương ứng của chúng được báo cáo dưới đây.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 18,
+      "bbox": [
+        306.60400390625,
+        231.3079071044922,
+        458.45721435546875,
+        241.2705078125
+      ],
+      "orig_text": "5.1.2. CalibrationForBatteryCharacterization\n",
+      "vi_text": "5.1.2. CalibrationForBatteryCharacterization",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 19,
+      "bbox": [
+        306.60394287109375,
+        241.75889587402344,
+        557.693359375,
+        366.56549072265625
+      ],
+      "orig_text": "This class represents the calibration process for battery characteriza-\ntion hardware related to a voltage source, resulting in reference voltage\ndata as the output. Instances of this class, defined as a subclass of\nchameo:Ca-librationMeasurementProcess can thus be connected via\nemmo:hasTemporaryParticipant with instances of BatteryCharacter-\nizationHardware, subclass of chameo:CharacterisationInstrument,\nand of VoltageSource, subclass of chameo:ReferenceSample. The\noutput of this process are instances of VoltageData, connected via\nemmo:-hasOutput; VoltageData is a subclass of TraceData, the latter a\nsubclass \nof\nchameo:RawData, \nitself \na \nsubclass \nof\nchameo:CharacterisationData. Fig. 2 shows the classes and properties\ninvolved from BTO, CHAMEO and EMMO.\n",
+      "vi_text": "Lớp này đại diện cho quá trình hiệu chuẩn phần cứng đặc tính hóa pin liên quan đến nguồn điện áp, mang lại dữ liệu điện áp tham chiếu làm đầu ra. Các cá thể của lớp này, được định nghĩa là một lớp con của chameo:CalibrationMeasurementProcess, do đó có thể được kết nối thông qua emmo:hasTemporaryParticipant với các cá thể của BatteryCharacterizationHardware (lớp con của chameo:CharacterisationInstrument) và của VoltageSource (lớp con của chameo:ReferenceSample). Đầu ra của quá trình này là các cá thể của VoltageData, được kết nối qua emmo:hasOutput; VoltageData là một lớp con của TraceData, bản thân TraceData là một lớp con của chameo:RawData, và lớp này lại là lớp con của chameo:CharacterisationData. Hình 2 thể hiện các lớp và thuộc tính liên quan từ BTO, CHAMEO và EMMO.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 20,
+      "bbox": [
+        306.60400390625,
+        377.44293212890625,
+        417.690185546875,
+        387.405517578125
+      ],
+      "orig_text": "5.1.3. BatterySamplePreparation\n",
+      "vi_text": "5.1.3. BatterySamplePreparation",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 21,
+      "bbox": [
+        306.60394287109375,
+        387.8929138183594,
+        557.6936645507812,
+        627.5444946289062
+      ],
+      "orig_text": "This is the task of preparing a battery sample for testing, which as\nstated before is a step in the overall battery characterization method. In\nthis step, the unprepared or ‘‘raw’’ battery sample is the input, and the\nprepared battery sample is the output. The holding device temporarily\nparticipates in this process. The task also involves a battery holder (typ-\nically made up of a battery connector and a cable). The main concept is\ndefined as a subclass of chameo:SamplePreparation, whose instances\ncan be connected with instances of a BatteryHolder (or its subclass\nFixture, for instance), which is a subclass of chameo:Holder, via\nemmo:hasTemporaryParticipant; the components of a BatteryHolder\nare\nBatteryConnector\nand\nCable, \neach \na \nsubclass \nof\nemmo:Component. The sample to be tested is modeled as a Bat-\nterySample, subclass of chameo:Sample with two subclasses, Raw-\nBatterySample, subclass of chameo:RawSample and PreparedBat-\nterySample, subclass of chameo:PreparedSample, representing its\ntwo states as input and output of the process, respectively. Via\nemmo:hasInput\nand\nemmo:hasOutput\ninstances \nof\nBatterySamplePreparation are connected with the respective states\nof the battery sample, which need to occur in a temporal sequence that\nobviously has the prepared version of the sample as subsequent to its\nraw version: this is specified via the emmo:hasNext property between\ninstances of raw and prepared battery sample. Fig. 3 shows the classes\nand properties involved.\n",
+      "vi_text": "Đây là tác vụ chuẩn bị một mẫu pin để thử nghiệm, như đã nêu trước đây là một bước trong phương pháp đặc tính hóa pin tổng thể. Trong bước này, mẫu pin chưa chuẩn bị hoặc 'thô' (raw) là đầu vào, và mẫu pin đã chuẩn bị là đầu ra. Thiết bị giữ mẫu tham gia tạm thời vào quá trình này. Tác vụ này cũng liên quan đến một bộ giữ pin (thường được tạo thành từ đầu nối pin và cáp). Khái niệm chính được định nghĩa là một lớp con của chameo:SamplePreparation, các cá thể của nó có thể được kết nối với các cá thể của một BatteryHolder (hoặc ví dụ lớp con Fixture của nó), vốn là lớp con của chameo:Holder, thông qua emmo:hasTemporaryParticipant; các thành phần của một BatteryHolder là BatteryConnector và Cable, mỗi thành phần là một lớp con của emmo:Component. Mẫu được thử nghiệm được mô hình hóa dưới dạng một BatterySample, lớp con của chameo:Sample với hai lớp con là RawBatterySample (lớp con của chameo:RawSample) và PreparedBatterySample (lớp con của chameo:PreparedSample), đại diện cho hai trạng thái của nó lần lượt là đầu vào và đầu ra của quá trình. Thông qua emmo:hasInput và emmo:hasOutput, các cá thể của BatterySamplePreparation được kết nối với các trạng thái tương ứng của mẫu pin, các trạng thái này cần diễn ra theo một chuỗi thời gian mà phiên bản đã chuẩn bị của mẫu xuất hiện sau phiên bản thô của nó: điều này được chỉ định thông qua thuộc tính emmo:hasNext giữa các cá thể mẫu pin thô và đã chuẩn bị. Hình 3 thể hiện các lớp và thuộc tính liên quan.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 22,
+      "bbox": [
+        306.60400390625,
+        638.4219360351562,
+        423.4286193847656,
+        648.384521484375
+      ],
+      "orig_text": "5.1.4. BatteryMeasurementProcess\n",
+      "vi_text": "5.1.4. BatteryMeasurementProcess",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 23,
+      "bbox": [
+        306.6039123535156,
+        648.8718872070312,
+        557.6927490234375,
+        742.3575439453125
+      ],
+      "orig_text": "The measurement step in a battery characterization method. This\nstep involves several key components: a characterization hardware,\nan environment, a battery sample, some configuration parameters,\nthe accuracy level, the measurement location, and an operator. The\noutput of this step is the trace data of the measurement. It is defined\nas a subclass of\nchameo:CharacterizationMeasurementProcess\nand as an equivalent class of\nBatteryMeasurement\nfrom the\nBattery Domain Ontology. An instance of\nBatteryMeasure-\nmentProcess\ncan thus be connected with an instance of\n",
+      "vi_text": "Bước đo lường trong phương pháp đặc tính hóa pin. Bước này bao gồm một số thành phần chính: phần cứng đặc tính hóa, môi trường, mẫu pin, một số tham số cấu hình, mức độ chính xác, vị trí đo và người vận hành. Đầu ra của bước này là dữ liệu vết đo (trace data). Nó được định nghĩa là một lớp con của chameo:CharacterizationMeasurementProcess và là một lớp tương đương của BatteryMeasurement từ Battery Domain Ontology. Do đó, một cá thể của BatteryMeasurementProcess có thể được kết nối với một cá thể của",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 24,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 25,
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "orig_text": "6 \n",
+      "vi_text": "6 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

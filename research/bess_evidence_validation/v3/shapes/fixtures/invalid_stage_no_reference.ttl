@@ -1,0 +1,8 @@
+@prefix bev: <urn:bev:v3:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:bev:v3:stage:no-reference> a bev:StageLabel ;
+    bev:stage "EOL" ;
+    bev:sohValue "0.78"^^xsd:decimal ;
+    bev:atCycle 477 ;
+    bev:definitionId "DEC-V3-002" .

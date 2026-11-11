@@ -1,0 +1,1 @@
+Figure S1: Example query for Retrieval augmented generation on the questions of which papers cover the LG M50 cell.

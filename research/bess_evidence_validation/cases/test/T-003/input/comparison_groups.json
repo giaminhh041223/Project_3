@@ -1,0 +1,35 @@
+[
+  {
+    "groupId": "CG-temp",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "claimIds": [
+      "t3-a",
+      "t3-b"
+    ],
+    "policyId": "policy-temp-crate"
+  },
+  {
+    "groupId": "CG-missing",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "claimIds": [
+      "t3-c",
+      "t3-d"
+    ],
+    "policyId": "policy-temp-crate"
+  },
+  {
+    "groupId": "CG-method",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "claimIds": [
+      "t3-e",
+      "t3-f"
+    ],
+    "policyId": "policy-method"
+  }
+]

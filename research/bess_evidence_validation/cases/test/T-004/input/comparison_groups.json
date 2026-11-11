@@ -1,0 +1,24 @@
+[
+  {
+    "groupId": "CG-conflict",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "claimIds": [
+      "t4-a",
+      "t4-b"
+    ],
+    "policyId": "policy-energy"
+  },
+  {
+    "groupId": "CG-within",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "claimIds": [
+      "t4-c",
+      "t4-d"
+    ],
+    "policyId": "policy-energy"
+  }
+]

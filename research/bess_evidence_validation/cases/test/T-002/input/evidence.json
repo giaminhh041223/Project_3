@@ -1,0 +1,11 @@
+[
+  {
+    "evidenceId": "ev-generic-doc",
+    "type": "SourceDocument",
+    "publisher": "Synthetic fixture",
+    "document": "Generic source",
+    "revision": "1",
+    "sourceLocator": "synthetic:fixture",
+    "hash": "sha256:synthetic"
+  }
+]

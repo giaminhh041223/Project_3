@@ -1,0 +1,10 @@
+{
+  "caseId": "B-002",
+  "bundleId": "B-002",
+  "origin": "real",
+  "stratum": "valid",
+  "split": "dev",
+  "familyId": "oxford-v1",
+  "labeler": "author",
+  "independentReview": false
+}

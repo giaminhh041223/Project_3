@@ -1,0 +1,23 @@
+{
+  "mapping": "v3/tbox/mapping_v3.csv",
+  "localFields": "v3/tbox/local_fields_v3.csv",
+  "rows": 16,
+  "byStack": {
+    "BDO": 9,
+    "EDO": 7
+  },
+  "byRelation": {
+    "exact": 13,
+    "close": 3
+  },
+  "byBasis": {
+    "label+definition": 16,
+    "asserted-axiom": 16
+  },
+  "outOfScope": {
+    "knee": "no sourced class; declared as local field kneeObserved (D3-5)",
+    "rpt-as-class": "no sourced class; mapped close to BatteryCycling/BatteryTest + context",
+    "units": "QUDT units deferred to V2 measurement schema (not aging terms)"
+  },
+  "localFieldCount": 11
+}

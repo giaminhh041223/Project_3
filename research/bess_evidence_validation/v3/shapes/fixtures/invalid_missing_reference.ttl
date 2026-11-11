@@ -1,0 +1,24 @@
+@prefix bev: <urn:bev:v3:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:bev:v3:claim:bad-missing-ref> a bev:TrajectoryClaim ;
+    bev:claimId "bad-missing-ref" ;
+    bev:aboutCell <https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0> ;
+    bev:metric <https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5> ;
+    bev:claimClass "trajectory" ;
+    bev:sohDefinition "D2" ;
+    bev:evidenceTier "A" ;
+    bev:measurementRate "C/5" ;
+    bev:temperatureBasis "cell 30 C chamber" ;
+    bev:socBasis "protocol label" ;
+    bev:socWindowAchieved "0-100%" ;
+    bev:definitionId "DEC-V3-002" ;
+    bev:evidence <urn:bev:v3:evidence:bad-missing-ref> .
+
+<urn:bev:v3:evidence:bad-missing-ref> a bev:EvidenceRecord ;
+    bev:sourceId "ISU_ILCC" ;
+    bev:locator "RPT_json.zip!G10C1.json" ;
+    bev:sha256 "3d72b176789b07d9547ad6fda4c2531f276a6fd039a36ed407051c1cf9563072" ;
+    bev:evidenceTier "A" ;
+    bev:rate "C/5" ;
+    bev:temperature "30 C" .

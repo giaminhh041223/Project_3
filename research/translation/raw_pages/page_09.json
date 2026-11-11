@@ -1,0 +1,154 @@
+{
+  "page_num": 9,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        137.9340057373047,
+        420.6919250488281,
+        457.3436584472656,
+        430.6545104980469
+      ],
+      "text": "Fig. 5. The classes and properties used for representing the characterization environment for battery testing.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        443.3529052734375,
+        288.6745300292969,
+        536.0064697265625
+      ],
+      "text": "in a single LiB and to identify various defects in dry cell stacks under\nelectric voltage stress (Hoffmann et al., 2021). In order to carry out\nthe test, the partial discharge was measured with the Keysight B2985A\ncurrent meter which has an inner 1000 V source and a minimum\ncurrent specification of 0.01 fA. The dry battery cell stacks were built\nup with a 70 mm 𝑥50 mm separator that has a height/thickness of 23 μ\nm; the electrodes and the separator were without pouch foil housings.\nPartial discharge was measured under ambient conditions (15 degrees\nCelsius temperature and 65% humidity).\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        546.4669189453125,
+        106.27226257324219,
+        556.4295043945312
+      ],
+      "text": "6.2. Implementation\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        567.0149536132812,
+        288.6739807128906,
+        649.3314819335938
+      ],
+      "text": "The aforementioned application scenario has been modeled via\nthe BTO by instantiating the corresponding named individuals (the\ninstances shown in Fig. 13) within a StarDog 7+ triplestore. A number\nof queries have been executed in StarDog Studio against the triplestore,\nin order to showcase BTO’s capabilities in addressing the scenario’s\nneeds. Fig. 9, 10 and 11 show example queries where quantitative and\nqualitative properties of samples, testing environment and hardware\nare retrieved.\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        649.7048950195312,
+        288.6734619140625,
+        690.676513671875
+      ],
+      "text": "Fig. 9 shows a query for retrieving the properties of the battery char-\nacterization environment for a battery testing experiment, for example,\nthe ambient temperature that is relevant for the accurate calibration of\nvoltage and current.\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        691.0499267578125,
+        288.67388916015625,
+        742.3574829101562
+      ],
+      "text": "Fig. 10 shows a query for retrieving the properties of the battery\nsample (only one such individual is featured in the triplestore, as\nper the instance data available). For example, the thickness of the\nseparator (‘sample height’; here 23 μ m) is particularly relevant for\nselecting the proper voltages of the hardware tester for the high-voltage\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        443.3529052734375,
+        557.6895751953125,
+        473.9884948730469
+      ],
+      "text": "test, whereas the sample length and width are relevant for using the\nproper mechanical and electrical fixtures to connect the separator to\nthe hardware tester.\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        474.3619079589844,
+        557.695068359375,
+        525.6694946289062
+      ],
+      "text": "Fig. 11 shows a query for retrieving the properties of the charac-\nterization hardware used for testing the battery separator. Particularly\nrelevant are the current and voltage specifications of the tester; for\nexample, the maximum voltage of 1000 V is required to measure\ndifferent separators with different thicknesses.\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        536.1309204101562,
+        509.06610107421875,
+        546.093505859375
+      ],
+      "text": "6.3. Availability of the ontology and technical specifications\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        556.6788940429688,
+        557.6951904296875,
+        742.3574829101562
+      ],
+      "text": "BTO has been created by resorting to the formalisms of RDF (W3C,\n2014a), RDFS (W3C, 2014b) and OWL (W3C, 2012), and has been\nimplemented and experimented upon in a StarDog triplestore, ver-\nsion 7 (StarDog, 2019-2022). Java, version 1.8+, has been used to\ndevelop supporting software tools. The asserted version of the on-\ntology is openly available on GitHub at: https://github.com/emmo-\nrepo/battery-testing-ontology, and is also accessible via the following\nURL: http://w3id.org/emmo-bto/bto, which redirects to the TTL file of\nthe ontology (https://raw.githubusercontent.com/emmo-repo/battery-\ntesting-ontology/main/battery-testing-ontology.ttl). The ontology has\nbeen tested for pitfalls and issues via the OOPS tool (Poveda-Villalón\net al., 2014), and no pitfalls were detected; please note that the OOPS\ntool requires the direct URL of the TTL file to be input. Fig. 8 shows\nthe screenshots of the results from the OOPS! and the FOOPS! tools.\nThe dataset (Al-Zubaidi R-Smith et al., 2024) containing the metadata\nand data derived from the application scenario reported in Section 6\nand used for instantiating the ontology’s individuals can be found at\nthe following URL: https://doi.org/10.5281/zenodo.11384737.\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "text": "9 \n",
+      "block_no": 12,
+      "type": 0
+    }
+  ]
+}

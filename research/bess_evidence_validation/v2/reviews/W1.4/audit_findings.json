@@ -1,0 +1,1028 @@
+{
+  "counts": {
+    "rows": 50,
+    "by_derivation": {
+      "asserted": 36,
+      "alias_canonical": 9,
+      "bridge_candidate": 5
+    },
+    "mandatory_scope": {
+      "alias_rows": 9,
+      "bridge_rows": 5,
+      "upstream_category_flag_rows": 4,
+      "audited_rows": 50
+    },
+    "decisions": {
+      "accepted": 44,
+      "needs_review": 5,
+      "rejected": 1
+    },
+    "rows_with_mechanical_issues": 4,
+    "issue_counter": {
+      "source_label not in subset labels []": 4
+    },
+    "coverage_gaps": 9,
+    "coverage_buckets": {
+      "deprecated_excluded": 1,
+      "missing_row_unresolvable_target": 6,
+      "range_reference_unmapped": 2
+    },
+    "term_stats": {
+      "BTO": {
+        "in_scope_terms": 67,
+        "rows_source_direct": 23,
+        "reachable_via_in_scope_parent": 61,
+        "no_pinned_path": 6,
+        "legacy_namespace_terms_present": 7,
+        "legacy_terms_with_own_row": 4,
+        "no_pinned_path_examples": [
+          "BatteryTestingOntology",
+          "CalibrationForBatteryCharacterization",
+          "btoDatatypeProperty",
+          "btoObjectProperty",
+          "hasAccuracy",
+          "hasProductionDate"
+        ]
+      },
+      "BattINFO-BDO": {
+        "in_scope_terms": 26,
+        "rows_source_direct": 22,
+        "reachable_via_in_scope_parent": 22,
+        "no_pinned_path": 4,
+        "legacy_namespace_terms_present": 0,
+        "legacy_terms_with_own_row": 0,
+        "no_pinned_path_examples": [
+          "Battery",
+          "BatteryEnergy",
+          "BatteryInterface",
+          "BatteryQuantity"
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "mapping_id": "M-a4a82c9e65",
+      "source_label": "BatteryCharacterizationEnvironment",
+      "source_stack": "BTO",
+      "target_label": "CharacterisationEnvironment",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-6b7a26abf9",
+      "source_label": "BatteryCharacterizationEnvironmentMeasurementUnit",
+      "source_stack": "BTO",
+      "target_label": "MeasurementUnit",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#MeasurementUnit",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-00b9641f0f",
+      "source_label": "BatteryCharacterizationEnvironmentProperty",
+      "source_stack": "BTO",
+      "target_label": "Property",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#Property",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-5cbf2d6a61",
+      "source_label": "BatteryCharacterizationHardware",
+      "source_stack": "BTO",
+      "target_label": "CharacterisationMeasurementInstrument",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-3c446c159c",
+      "source_label": "BatteryCharacterizationHardwareSpecification",
+      "source_stack": "BTO",
+      "target_label": "CharacterisationHardwareSpecification",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-8f0e6f2e34",
+      "source_label": "BatteryCharacterizationMethod",
+      "source_stack": "BTO",
+      "target_label": "CharacterisationTechnique",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-96887a4f73",
+      "source_label": "BatteryComponent",
+      "source_stack": "BTO",
+      "target_label": "Component",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#Component",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-f87e21daf1",
+      "source_label": "BatteryHolder",
+      "source_stack": "BTO",
+      "target_label": "Holder",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-29605f558d",
+      "source_label": "BatteryHolderComponent",
+      "source_stack": "BTO",
+      "target_label": "Component",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#Component",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-04dadc3f0c",
+      "source_label": "BatteryManufacturer",
+      "source_stack": "BTO",
+      "target_label": "Manufacturer",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#Manufacturer",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-3fd8390bcf",
+      "source_label": "BatteryMeasurementParameter",
+      "source_stack": "BTO",
+      "target_label": "MeasurementParameter",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-0d03876a2d",
+      "source_label": "BatteryMeasurementProcess",
+      "source_stack": "BTO",
+      "target_label": "CharacterisationMeasurementProcess",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-bc03591b9b",
+      "source_label": "BatteryMeasurementProcessProperty",
+      "source_stack": "BTO",
+      "target_label": "Property",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#Property",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-cc310f3527",
+      "source_label": "BatterySample",
+      "source_stack": "BTO",
+      "target_label": "Sample",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-481dcb3fb7",
+      "source_label": "BatterySamplePreparation",
+      "source_stack": "BTO",
+      "target_label": "SamplePreparation",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-adea0188ba",
+      "source_label": "BatterySampleProperty",
+      "source_stack": "BTO",
+      "target_label": "Property",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#Property",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-23fcd39a55",
+      "source_label": "HardwareManufacturer",
+      "source_stack": "BTO",
+      "target_label": "Manufacturer",
+      "relation": "subClassOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#Manufacturer",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-f0c2e0244f",
+      "source_label": "PreparedBatterySample",
+      "source_stack": "BTO",
+      "target_label": "PreparedSample",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-c66a68e471",
+      "source_label": "TraceData",
+      "source_stack": "BTO",
+      "target_label": "RawData",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-e818b1cd43",
+      "source_label": "VoltageSource",
+      "source_stack": "BTO",
+      "target_label": "ReferenceSample",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "upstream_category_review",
+      "review_status_before": "needs_review",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "needs_review",
+      "decision_note": "BTO really asserts VoltageSource subClassOf CHAMEO ReferenceSample, but ReferenceSample is the ISO material-reference-sample class while the BTO comment describes a calibration instrument: category mismatch. Inherited-only until A1 decides (keep with do-not-infer restriction, or retarget to CharacterisationMeasurementInstrument). Not accepted, so v2 rules must not lean on it."
+    },
+    {
+      "mapping_id": "M-a29db5b0df",
+      "source_label": "hasBatteryCharacterizationHardwareSpecification",
+      "source_stack": "BTO",
+      "target_label": "hasHardwareSpecification",
+      "relation": "subPropertyOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-576c1c1124",
+      "source_label": "hasBatterySampleProperty",
+      "source_stack": "BTO",
+      "target_label": "hasProperty",
+      "relation": "subPropertyOf",
+      "derivation": "alias_canonical:https://w3id.org/emmo#hasProperty",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Alias chain verified in subset (source -> label-IRI, label-IRI owl:equivalent* -> canonical IRI). Validity depends on EMMO 1.0.2 keeping the label alias; file pinned by sha256."
+    },
+    {
+      "mapping_id": "M-b748179444",
+      "source_label": "Anode",
+      "source_stack": "BTO-legacy",
+      "target_label": "electrochemistry_b6319c74_d2ce_48c0_a75a_63156776b302",
+      "relation": "deferred",
+      "derivation": "bridge_candidate",
+      "semantic_flag": "unpinned_target",
+      "review_status_before": "deferred",
+      "edge_ok": true,
+      "issues": [
+        "source_label not in subset labels []"
+      ],
+      "notes": [],
+      "reviewer_decision": "needs_review",
+      "decision_note": "candidate IRI is defined in no local upstream file; pinned EDO 0.39.0 module is a 28-triple import stub. A3: pin full EDO terms or drop Anode from v2."
+    },
+    {
+      "mapping_id": "M-c43b507519",
+      "source_label": "Cathode",
+      "source_stack": "BTO-legacy",
+      "target_label": "electrochemistry_35c650ab_3b23_4938_b312_1b0dede2e6d5",
+      "relation": "deferred",
+      "derivation": "bridge_candidate",
+      "semantic_flag": "unpinned_target",
+      "review_status_before": "deferred",
+      "edge_ok": true,
+      "issues": [
+        "source_label not in subset labels []"
+      ],
+      "notes": [],
+      "reviewer_decision": "needs_review",
+      "decision_note": "candidate IRI is defined in no local upstream file; pinned EDO 0.39.0 module is a 28-triple import stub. A3: pin full EDO terms or drop Cathode from v2."
+    },
+    {
+      "mapping_id": "M-2a40d70da8",
+      "source_label": "Fixture",
+      "source_stack": "BTO-legacy",
+      "target_label": "OutputCable",
+      "relation": "deferred",
+      "derivation": "bridge_candidate",
+      "semantic_flag": "bridge_unverified",
+      "review_status_before": "needs_review",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "bridge target exists only as a local declaration in bto_c4bcc825.ttl, not in a pinned target-stack module",
+        "legacy-namespace target IRI (unpinned)",
+        "subset also carries rdfs:seeAlso toward this target"
+      ],
+      "reviewer_decision": "rejected",
+      "decision_note": "Evidence is rdfs:seeAlso only (owl:equivalentClass demoted by W1.1) and the target is an unpinned legacy EDO IRI, while BTO Fixture subClassOf BatteryHolder already gives a pinned path through M-f87e21daf1 (CHAMEO Holder). A2: remove the bridge row, keep seeAlso as an annotation only."
+    },
+    {
+      "mapping_id": "M-1a4f8bb94b",
+      "source_label": "FormFactor",
+      "source_stack": "BTO-legacy",
+      "target_label": "electrochemistry_1586ef26_6d30_49e3_ae32_b4c9fc181941",
+      "relation": "deferred",
+      "derivation": "bridge_candidate",
+      "semantic_flag": "unpinned_target",
+      "review_status_before": "deferred",
+      "edge_ok": true,
+      "issues": [
+        "source_label not in subset labels []"
+      ],
+      "notes": [],
+      "reviewer_decision": "needs_review",
+      "decision_note": "candidate IRI is defined in no local upstream file; pinned EDO 0.39.0 module is a 28-triple import stub; legacy FormFactor is also the rdfs:range of BTO hasCellForm. A3: pin EDO FormFactor or treat form factor as a BEV-authored attribute."
+    },
+    {
+      "mapping_id": "M-3a38f80779",
+      "source_label": "OutputCable",
+      "source_stack": "BTO-legacy",
+      "target_label": "electrochemistry_76df6e7b_fc3b_4a1f_98b1_0ca9c0539e4c",
+      "relation": "deferred",
+      "derivation": "bridge_candidate",
+      "semantic_flag": "unpinned_target",
+      "review_status_before": "deferred",
+      "edge_ok": true,
+      "issues": [
+        "source_label not in subset labels []"
+      ],
+      "notes": [],
+      "reviewer_decision": "needs_review",
+      "decision_note": "candidate IRI is defined in no local upstream file; pinned EDO 0.39.0 module is a 28-triple import stub; legacy subject carries only owl:Class + seeAlso in the subset. A3: pin EDO OutputCable or close the term out of v2 scope."
+    },
+    {
+      "mapping_id": "M-5804cf16a0",
+      "source_label": "BatteryCell",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Battery",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-81df71d19b",
+      "source_label": "BatteryCellHolder",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Device",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-6d4c41ae07",
+      "source_label": "BatteryCellSpecification",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatterySpecification",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-1eca53c5b6",
+      "source_label": "BatteryCycler",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "MeasuringInstrument",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-3ad74dbfaf",
+      "source_label": "BatteryCyclerSystem",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "MeasuringSystem",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-653200762c",
+      "source_label": "BatteryCycling",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatteryMeasurement",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-1905cb0d24",
+      "source_label": "BatteryMeasurement",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Measurement",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-c43c6fafef",
+      "source_label": "BatteryMeasurementResult",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "MeasurementResult",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-75e4697226",
+      "source_label": "BatteryModule",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Battery",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-2a14d01718",
+      "source_label": "BatteryModuleSpecification",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatterySpecification",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-d5ff6d49c9",
+      "source_label": "BatteryPack",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Battery",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-f7a7b4a639",
+      "source_label": "BatteryPackSpecification",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatterySpecification",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-f04110323a",
+      "source_label": "BatterySpecification",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Description",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-53217bf0e7",
+      "source_label": "BatterySystem",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "HolisticSystem",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-11f00c6d13",
+      "source_label": "BatterySystemSpecification",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatterySpecification",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-4401a1efbc",
+      "source_label": "BatteryTest",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Experiment",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-636569a11d",
+      "source_label": "BatteryTestResult",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Objective",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "upstream_category_review",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "BDO 0.21 asserts BatteryTestResult subClassOf EMMO Objective, and EMMO itself places MeasurementResult under Objective, so the edge is weak but true rather than a category error. Do not use it to infer result-ness: the informative v2 edge is M-c43c6fafef (BatteryMeasurementResult -> MeasurementResult)."
+    },
+    {
+      "mapping_id": "M-13e2a9bff7",
+      "source_label": "BatteryTimeSeriesDataSet",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "Dataset",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "upstream_category_review;multiple_superclass",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Dual superclass with M-ab9911026c is legal: the pinned EMMO 1.0.2 snapshot has neither a subclass nor a disjointness axiom between Dataset and DigitalData."
+    },
+    {
+      "mapping_id": "M-ab9911026c",
+      "source_label": "BatteryTimeSeriesDataSet",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "DigitalData",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "upstream_category_review;multiple_superclass",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": "Second asserted parent of BatteryTimeSeriesDataSet; no OWL conflict found in the pinned snapshot (see M-13e2a9bff7)."
+    },
+    {
+      "mapping_id": "M-c83a1f042b",
+      "source_label": "CylindricalBattery",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatteryCell",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-e76d7679f8",
+      "source_label": "NominalBatteryProperty",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "NominalProperty",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-365b88b971",
+      "source_label": "PouchCell",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatteryCell",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    },
+    {
+      "mapping_id": "M-83a7ccb20b",
+      "source_label": "PrismaticBattery",
+      "source_stack": "BattINFO-BDO",
+      "target_label": "BatteryCell",
+      "relation": "subClassOf",
+      "derivation": "asserted",
+      "semantic_flag": "",
+      "review_status_before": "accepted",
+      "edge_ok": true,
+      "issues": [],
+      "notes": [
+        "definition column holds the SOURCE comment, not the target definition"
+      ],
+      "reviewer_decision": "accepted",
+      "decision_note": ""
+    }
+  ],
+  "coverage_gaps": [
+    {
+      "bucket": "deprecated_excluded",
+      "stack": "BattINFO-BDO",
+      "source": "https://w3id.org/emmo/domain/battery#battery_87bb15ff_4fc2_4929_9938_0b31d9166001",
+      "source_label": "BatteryEnergy",
+      "predicate": "subClassOf",
+      "target": "https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2",
+      "target_label": "Energy",
+      "target_stack": "EMMO",
+      "defined_in_local_upstream": [
+        "emmo_1.0.2.ttl"
+      ]
+    },
+    {
+      "bucket": "missing_row_unresolvable_target",
+      "stack": "BTO",
+      "source": "http://w3id.org/emmo-bto/bto#BatteryMeasurementProcess",
+      "source_label": "BatteryMeasurementProcess",
+      "predicate": "subClassOf",
+      "target": "https://w3id.org/emmo/domain/battery/battery#BatteryMeasurement",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": [
+        "bto_c4bcc825.ttl"
+      ]
+    },
+    {
+      "bucket": "missing_row_unresolvable_target",
+      "stack": "BTO",
+      "source": "http://w3id.org/emmo-bto/bto#BatterySample",
+      "source_label": "BatterySample",
+      "predicate": "subClassOf",
+      "target": "https://w3id.org/emmo/domain/battery/battery#Battery",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": [
+        "bto_c4bcc825.ttl"
+      ]
+    },
+    {
+      "bucket": "missing_row_unresolvable_target",
+      "stack": "BattINFO-BDO",
+      "source": "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17",
+      "source_label": "Battery",
+      "predicate": "subClassOf",
+      "target": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_0acd0fc2_1048_4604_8e90_bf4e84bd87df",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": []
+    },
+    {
+      "bucket": "missing_row_unresolvable_target",
+      "stack": "BattINFO-BDO",
+      "source": "https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0",
+      "source_label": "BatteryCell",
+      "predicate": "subClassOf",
+      "target": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_0acd0fc2_1048_4604_8e90_bf4e84bd87df",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": []
+    },
+    {
+      "bucket": "missing_row_unresolvable_target",
+      "stack": "BattINFO-BDO",
+      "source": "https://w3id.org/emmo/domain/battery#battery_5129704d_3e08_4bee_b2d3_7b9e193cb481",
+      "source_label": "BatteryInterface",
+      "predicate": "subClassOf",
+      "target": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_50044b99_b858_433b_a32d_23d1e1cf88b2",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": []
+    },
+    {
+      "bucket": "missing_row_unresolvable_target",
+      "stack": "BattINFO-BDO",
+      "source": "https://w3id.org/emmo/domain/battery#battery_230809da_bc18_42ec_ac94_4ca6a86292d1",
+      "source_label": "BatteryQuantity",
+      "predicate": "subClassOf",
+      "target": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": [
+        "edo_0.31.1_electrochemistry-quantities.ttl"
+      ]
+    },
+    {
+      "bucket": "range_reference_unmapped",
+      "stack": "BTO",
+      "source": "http://w3id.org/emmo-bto/bto#hasCellForm",
+      "source_label": "hasCellForm",
+      "predicate": "range",
+      "target": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#FormFactor",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": [
+        "bto_c4bcc825.ttl"
+      ]
+    },
+    {
+      "bucket": "range_reference_unmapped",
+      "stack": "BTO",
+      "source": "http://w3id.org/emmo-bto/bto#hasProductionDate",
+      "source_label": "hasProductionDate",
+      "predicate": "range",
+      "target": "http://www.w3.org/2001/XMLSchema#string",
+      "target_label": "",
+      "target_stack": "undefined-in-local-pins",
+      "defined_in_local_upstream": []
+    }
+  ]
+}

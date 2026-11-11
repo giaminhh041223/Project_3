@@ -1,0 +1,10 @@
+[
+  {
+    "contextId": "ctx-bto-separator",
+    "subject": "asset:bto-separator-sample",
+    "method": "separator high-voltage test",
+    "temperatureC": 15,
+    "relativeHumidity": 65,
+    "policyId": "policy-general"
+  }
+]

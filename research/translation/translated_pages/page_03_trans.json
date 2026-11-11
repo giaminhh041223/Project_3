@@ -1,0 +1,285 @@
+{
+  "page_num": 3,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        37.58697509765625,
+        53.85289001464844,
+        288.66619873046875,
+        74.2554931640625
+      ],
+      "orig_text": "battery types, addressing the challenges posed by the heterogeneous\nnature of retired batteries (Yu et al., 2022).\n",
+      "vi_text": "loại pin xe điện khác nhau, góp phần vào tính bền vững và an toàn trong tái chế pin (Yu và cs., 2022).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        37.58702087402344,
+        74.73289489746094,
+        288.67327880859375,
+        126.45745849609375
+      ],
+      "orig_text": "He et al. (2023) demonstrate how ontology integration can bridge\nthe gap between building systems and energy storage systems. This\nintegration addresses the need for a cohesive framework that encom-\npasses both domains, facilitating data-driven applications such as peak\nload shaving.\n",
+      "vi_text": "Các nỗ lực gần đây trong việc phát triển ontology về pin cũng bao gồm việc tích hợp dữ liệu thu được từ các nghiên cứu khác nhau và các giao thức thử nghiệm. Ví dụ, Ismail và cs. (2024) giới thiệu Battalogy, một ontology tập trung vào việc quản lý dữ liệu pin bằng cách cung cấp một mô hình chung cho các thông số thử nghiệm và trạng thái pin.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58697509765625,
+        126.93492126464844,
+        288.678955078125,
+        240.8162078857422
+      ],
+      "orig_text": "Additionally, it is worth mentioning the so-called ‘‘Battalogy’’\nproject, recently introduced by Ismail et al. where an ontology-driven\nknowledge graph is proposed to manage and share critical battery\ndata. This initiative is particularly timely given the projected sig-\nnificant growth in battery market revenue, necessitating improved\ndata management strategies to optimize battery production and de-\nsign (Ismail et al., 2024). Finally, it is interesting to consider also\nthe work in Ayerbe et al. (2022), which presents a survey on digital\ntransformation in battery manufacturing, with Section 2.1.3 conducting\na review of the main contributions in the development of battery\nontologies.\n",
+      "vi_text": "Ontology quản lý năng lượng và tòa nhà cũng đã bắt đầu tích hợp các hệ thống lưu trữ pin. He và cs. (2023) thảo luận về việc tích hợp ontology cho các hệ thống tòa nhà và lưu trữ năng lượng, nhấn mạnh vai trò của dữ liệu ngữ nghĩa trong việc tối ưu hóa hiệu quả sử dụng năng lượng.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58697509765625,
+        241.77891540527344,
+        288.67529296875,
+        303.9435119628906
+      ],
+      "orig_text": "These studies collectively illustrate the broad and impactful appli-\ncations of ontologies in various facets of battery research and manage-\nment. They not only underscore the critical role of a structured, seman-\ntic framework in enhancing the interoperability and efficacy of battery\nsystems but also highlight the growing intersection of information\ntechnology and traditional battery science.\n",
+      "vi_text": "Trong khi các nghiên cứu hiện có đã tạo ra các ontology có giá trị cho các khía cạnh khác nhau của nghiên cứu pin, sản xuất và ứng dụng, vẫn còn một khoảng trống đáng kể trong việc mô hình hóa các quy trình thử nghiệm điện chi tiết, các thông số phần cứng thử nghiệm, và độ không đảm bảo đo lường tương ứng.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        37.58695983886719,
+        304.4219055175781,
+        288.67706298828125,
+        460.549560546875
+      ],
+      "orig_text": "The ontology proposed in this paper, BTO, is uniquely contributing\nto the testing of batteries across the full value chain, ranging from indi-\nvidual cell production (prismatic cells, pouch cells, cylindrical cells) to\nthe evaluation of the module’s and pack’s State of Health (SoH), while\nalso including quality control for second life use cases. In particular,\nthe advanced battery tests that are considered are those based on cur-\nrent and voltage time-series measurements, including electrochemical\nimpedance spectroscopy, self-discharge, and high-voltage tests. BTO\nis able to model test hardware requirements for the measurement of\na given battery cell properties, including electrical calibration of the\ntest system (test hardware and mechanical fixtures) and metrological\nuncertainty of the measurement process. Based on the metrological\ntraceability of the electrical tests, BTO is optimally suited to be in-\ntegrated into the larger battery ontology ecosystem providing a solid\nbasis for high-fidelity battery tests.\n",
+      "vi_text": "Ontology được đề xuất trong bài báo này, BTO, có đóng góp độc đáo cho việc thử nghiệm pin trên toàn bộ chuỗi giá trị, từ sản xuất tế bào đơn lẻ (tế bào lăng trụ, túi mềm, hình trụ) đến đánh giá Trạng thái sức khỏe (SoH) của mô-đun và pack, đồng thời bao gồm cả kiểm soát chất lượng cho các trường hợp sử dụng vòng đời thứ hai. Cụ thể, các phép thử pin tiên tiến được xem xét là những phép thử dựa trên các phép đo chuỗi thời gian dòng điện và điện áp, bao gồm phổ trở kháng điện hóa, tự xả và các phép thử điện áp cao. BTO có khả năng mô hình hóa các yêu cầu phần cứng thử nghiệm cho phép đo các thuộc tính tế bào pin nhất định, bao gồm hiệu chuẩn điện của hệ thống thử nghiệm (phần cứng thử nghiệm và đồ gá cơ khí) và độ không đảm bảo đo lường của quá trình đo. Dựa trên tính liên kết đo lường của các phép thử điện, BTO phù hợp tối ưu để được tích hợp vào hệ sinh thái ontology pin rộng lớn hơn, cung cấp nền tảng vững chắc cho các phép thử pin độ trung thực cao.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        37.58700180053711,
+        471.38592529296875,
+        288.67059326171875,
+        491.34368896484375
+      ],
+      "orig_text": "3. Competency questions as evidence for modeling choices and\nscope\n",
+      "vi_text": "3. Câu hỏi năng lực làm bằng chứng cho các lựa chọn mô hình hóa và phạm vi",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        37.58699035644531,
+        502.7069091796875,
+        288.6723937988281,
+        543.990478515625
+      ],
+      "orig_text": "BTO, as it stands, is intended to be an application ontology, that is,\nan ontology pertaining to a given domain (the Battery domain, in this\ncase), with the objective of tackling determined application scenarios\nfor battery testing.\n",
+      "vi_text": "BTO, trong trạng thái hiện tại, được dự định là một application ontology, nghĩa là một ontology thuộc về một miền nhất định (miền Pin, trong trường hợp này), với mục tiêu giải quyết các kịch bản ứng dụng cụ thể cho việc thử nghiệm pin.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        37.587005615234375,
+        544.4689331054688,
+        288.6753234863281,
+        585.7525024414062
+      ],
+      "orig_text": "The scope of the ontology and the underlying choices that have led\nto its modeling and development have been established within the con-\ntext of the NanoMECommons project (NanoMECommons, 2021-2025),\nwhere requirements have been analyzed.\n",
+      "vi_text": "Phạm vi của ontology và các lựa chọn nền tảng dẫn đến việc mô hình hóa và phát triển của nó đã được thiết lập trong bối cảnh của dự án NanoMECommons (NanoMECommons, 2021-2025), nơi các yêu cầu đã được phân tích.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        37.58699035644531,
+        586.2299194335938,
+        288.67388916015625,
+        668.7902221679688
+      ],
+      "orig_text": "In this regard, a standard methodology in ontology development for\ndiscussing and presenting requirements is the definition and use of com-\npetency questions (CQs), as originally discussed in Gruninger’s seminal\nwork (Grüninger and Fox, 1995). Nowadays, a significant number of\nworks discussing ontologies have followed this approach (Monfardini\net al., 2023), including recent entries in literature either outside or\ninside EMMO’s ecosystem (Nasrabadi et al., 2023; Del Nostro et al.,\n2022, 2023).\n",
+      "vi_text": "Về mặt này, một phương pháp chuẩn mực trong phát triển ontology để thảo luận và trình bày các yêu cầu là việc định nghĩa và sử dụng các câu hỏi năng lực (competency questions - CQs), như đã được thảo luận ban đầu trong công trình nền tảng của Gruninger (Grüninger và Fox, 1995). Ngày nay, một số lượng đáng kể các công trình thảo luận về ontology đã đi theo cách tiếp cận này (Monfardini và cs., 2023), bao gồm các tài liệu gần đây cả bên ngoài hoặc bên trong hệ sinh thái của EMMO (Nasrabadi và cs., 2023; Del Nostro và cs., 2022, 2023).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        37.58695983886719,
+        669.7529296875,
+        288.6744689941406,
+        742.3574829101562
+      ],
+      "orig_text": "A recent approach (Poveda-Villalón et al., 2022) argued that CQs\nshould also be complemented with other specifications of requirements\nin the form of natural language statements and tables, thus bringing\nabout a more comprehensive methodology for eliciting requirements\nin ontology development. This methodology, known as Linked Open\nTerms (LOT), outlined the activities required for the ontology devel-\nopment process and provided recommendations, suggestions, and tools\n",
+      "vi_text": "Một cách tiếp cận gần đây (Poveda-Villalón và cs., 2022) lập luận rằng các CQ cũng nên được bổ sung bởi các đặc tả yêu cầu khác dưới dạng các phát biểu ngôn ngữ tự nhiên và các bảng biểu, do đó mang lại một phương pháp toàn diện hơn để khơi gợi các yêu cầu trong phát triển ontology. Phương pháp này, được gọi là Linked Open Terms (LOT), đã phác thảo các hoạt động cần thiết cho quy trình phát triển ontology và cung cấp các khuyến nghị, đề xuất và công cụ",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        306.60400390625,
+        53.85289001464844,
+        557.69091796875,
+        105.40753173828125
+      ],
+      "orig_text": "to support these activities. LOT was developed based on insights from\nmultiple real-world projects that involved both domain experts and\nsoftware engineers. The results of these projects were consolidated into\nLOT, forming a framework that integrates both methodological and\ntechnological aspects (Poveda-Villalón et al., 2022).\n",
+      "vi_text": "để hỗ trợ các hoạt động này. LOT được phát triển dựa trên hiểu biết sâu sắc từ nhiều dự án thực tế liên quan đến cả các chuyên gia miền và các kỹ sư phần mềm. Kết quả của các dự án này đã được hợp nhất vào LOT, tạo thành một khung tích hợp cả các khía cạnh phương pháp luận và công nghệ (Poveda-Villalón và cs., 2022).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        306.60400390625,
+        105.84391784667969,
+        557.6879272460938,
+        125.71923065185547
+      ],
+      "orig_text": "As such, the development of BTO has complied with the following\npractices:\n",
+      "vi_text": "Vì vậy, quá trình phát triển BTO đã tuân thủ các thực hành sau đây:",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 13,
+      "bbox": [
+        320.1549987792969,
+        134.78892517089844,
+        557.6917724609375,
+        540.2626342773438
+      ],
+      "orig_text": "• Within the NanoMECommons project, use cases have been de-\nscribed and discussed in natural language, providing the basis for\nthe decision to create the BTO as discussed together among the\nacademic and the industrial partners of the project, each of which\nrepresented by at least one of the authors of the present work.\n• Metadata tables in the form of Matlab and JSON files describing\nsome application scenarios have been provided by one of the\nindustrial partners (Keysight Technologies GmbH) as a starting\npoint for the development of the ontology (the dataset (Al-Zubaidi\nR-Smith et al., 2024) containing them can be found at the fol-\nlowing URL: https://doi.org/10.5281/zenodo.11384737, as also\nmentioned further down in Section 6.3).\n• A set of CQs has been defined and answered; each question in-\ncludes a numerical ID, its text, how the ontology with its elements\naddresses it, and whether the question is in the ontological scope\nor not. Table 1 presents the complete list of the competency\nquestions. The set of CQs has been chosen based on the technical\nrequirements of electrical battery testing in industrial research\nlabs. CQ1 relates to the electrical parameters that are typically de-\nrived in a battery test and the corresponding electrical quantities\nin CQ2. The calibration (CQ3) is needed for accurate and reliable\nmeasurement results, that are also related to the measurement\nhardware (CQ4) and the measurement parameters (CQ5). The\ndefinition of the battery itself, the device under test (DUT), is\ntypically done in a higher domain ontology (CQ6). However,\nthe detailed mechanical fixturing of the battery that connects to\nthe measurement system (CQ7) and the actual thickness of the\nDUT (CQ8) are covered. While the overall environmental param-\neters are covered in CQ10, the specific impact of the pressure\non the measurement results (CQ9), for instance, is not covered,\nbecause advanced models would be required. Similarly, post-\nprocessing analytics and battery classification models (CQ11) are\nnot covered in BTO. Overall, the set of 11 CQs gives the basis\nfor proper battery testing, which in a subsequent step allows for\nadvanced evaluations, e.g. modeling and post-processing together\nwith aligned ontologies. Based on this approach, improved SoH\nmeasures and classifications for second-life use cases of batteries\ncan be obtained, for example in the field of electric mobility and\nenergy storage applications.\n",
+      "vi_text": "• Trong dự án NanoMECommons, các use case đã được mô tả và thảo luận bằng ngôn ngữ tự nhiên, tạo cơ sở cho quyết định xây dựng BTO như đã được thảo luận chung giữa các đối tác học thuật và công nghiệp của dự án, mỗi bên được đại diện bởi ít nhất một trong các tác giả của công trình này.\n• Các bảng metadata dưới dạng tệp Matlab và JSON mô tả một số kịch bản ứng dụng đã được cung cấp bởi một trong các đối tác công nghiệp (Keysight Technologies GmbH) như một điểm khởi đầu cho việc phát triển ontology (bộ dữ liệu (Al-Zubaidi R-Smith và cs., 2024) chứa chúng có thể được tìm thấy tại URL: https://doi.org/10.5281/zenodo.11384737, như cũng được đề cập dưới đây trong Mục 6.3).\n• Một tập hợp các CQ đã được định nghĩa và trả lời; mỗi câu hỏi bao gồm một ID bằng số, văn bản câu hỏi, cách thức ontology với các thành phần của nó giải quyết câu hỏi, và câu hỏi có nằm trong phạm vi ontology hay không. Bảng 1 trình bày danh sách đầy đủ các câu hỏi năng lực. Bộ CQ đã được lựa chọn dựa trên các yêu cầu kỹ thuật của thử nghiệm pin điện trong các phòng thí nghiệm nghiên cứu công nghiệp. CQ1 liên quan đến các thông số điện thường được rút ra trong thử nghiệm pin và các đại lượng điện tương ứng trong CQ2. Việc hiệu chuẩn (CQ3) là cần thiết cho các kết quả đo chính xác và đáng tin cậy, vốn cũng liên quan đến phần cứng đo lường (CQ4) và các tham số đo lường (CQ5). Định nghĩa về chính pin, thiết bị đang thử nghiệm (DUT), thường được thực hiện trong một domain ontology cấp cao hơn (CQ6). Tuy nhiên, đồ gá cơ khí chi tiết của pin kết nối với hệ thống đo (CQ7) và độ dày thực tế của DUT (CQ8) được bao phủ. Trong khi các thông số môi trường tổng thể được bao phủ trong CQ10, tác động cụ thể của áp suất lên kết quả đo (CQ9), chẳng hạn, không được bao phủ, vì điều đó đòi hỏi các mô hình nâng cao. Tương tự, phân tích hậu xử lý và các mô hình phân loại pin (CQ11) không được bao phủ trong BTO. Nhìn chung, tập hợp 11 CQ tạo cơ sở cho thử nghiệm pin thích hợp, cho phép các đánh giá nâng cao ở bước tiếp theo, ví dụ như mô hình hóa và hậu xử lý cùng với các ontology liên kết. Dựa trên cách tiếp cận này, các phép đo SoH được cải thiện và phân loại cho các use case vòng đời thứ hai của pin có thể đạt được, ví dụ trong lĩnh vực di chuyển điện và các ứng dụng lưu trữ năng lượng.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 14,
+      "bbox": [
+        306.60400390625,
+        555.6889038085938,
+        442.4091491699219,
+        565.6514892578125
+      ],
+      "orig_text": "4. Alignment with other ontologies\n",
+      "vi_text": "4. Liên kết với các ontology khác",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 15,
+      "bbox": [
+        306.60394287109375,
+        576.4229125976562,
+        557.6953735351562,
+        659.1724853515625
+      ],
+      "orig_text": "As briefly mentioned in the Introduction, BTO is an application on-\ntology placed within the ecosystem of the Elementary Multiperspective\nMaterial Ontology (EMMO) (EMMC-Consortium, 2014-2022), and as\nsuch provides an inherent alignment with the latter that is structural\nto the ontology itself. Furthermore, BTO makes extensive use of the\nCharacterization Methodology Ontology (CHAMEO) (Del Nostro et al.,\n2022; Del Nostro et al., 2022), a domain ontology under EMMO as well,\nmeant to describe the broader area of the characterization of materials.\n",
+      "vi_text": "Như đã đề cập ngắn gọn trong phần Giới thiệu, BTO là một application ontology nằm trong hệ sinh thái của Elementary Multiperspective Material Ontology (EMMO) (EMMC-Consortium, 2014-2022), và do đó cung cấp một sự liên kết cố hữu với EMMO mang tính cấu trúc đối với chính ontology này. Hơn nữa, BTO sử dụng rộng rãi Characterization Methodology Ontology (CHAMEO) (Del Nostro và cs., 2022; Del Nostro và cs., 2022), một domain ontology cũng thuộc EMMO, nhằm mô tả khu vực rộng lớn hơn về đặc tính hóa vật liệu.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 16,
+      "bbox": [
+        306.60394287109375,
+        659.60791015625,
+        557.6895751953125,
+        711.1635131835938
+      ],
+      "orig_text": "Therefore, several BTO’s classes and properties are related to\nEMMO’s and CHAMEO’s classes and properties, mostly via subsumption\nrelationships, and a number of owl:Restrictions are specified in\norder to connect instances of BTO’s classes via properties from either\nCHAMEO or EMMO.\n",
+      "vi_text": "Do đó, một số lớp và thuộc tính của BTO có liên quan đến các lớp và thuộc tính của EMMO và CHAMEO, chủ yếu thông qua các quan hệ bao hàm (subsumption), và một số owl:Restriction được chỉ định nhằm kết nối các cá thể của các lớp BTO thông qua các thuộc tính từ CHAMEO hoặc EMMO.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 17,
+      "bbox": [
+        306.6039733886719,
+        711.5989379882812,
+        557.6881713867188,
+        742.539306640625
+      ],
+      "orig_text": "BTO is also somewhat aligned with BDO via the definition of\nsubclass relationships between some of BTO’s and BDO’s classes (for\ninstance, the battery:Battery class, see Fig. 7). Similarly, BTO\n",
+      "vi_text": "BTO cũng có sự liên kết nhất định với BDO thông qua định nghĩa các quan hệ lớp con giữa một số lớp của BTO và BDO (ví dụ: lớp battery:Battery, xem Hình 7). Tương tự, BTO",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 18,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 19,
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "orig_text": "3 \n",
+      "vi_text": "3 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

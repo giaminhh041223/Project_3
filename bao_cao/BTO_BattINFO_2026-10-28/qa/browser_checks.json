@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "name": "index.html",
+      "images_loaded": true,
+      "missing_images": []
+    },
+    {
+      "name": "BAO_CAO_CHI_TIET.html",
+      "images_loaded": true,
+      "missing_images": []
+    },
+    {
+      "name": "GALLERY_HINH_GOC.html",
+      "images_loaded": true,
+      "missing_images": []
+    },
+    {
+      "name": "gallery_zoom_opens",
+      "pass": true
+    },
+    {
+      "name": "gallery_zoom_125_percent",
+      "pass": true
+    },
+    {
+      "name": "demo/index.html",
+      "images_loaded": true,
+      "missing_images": []
+    },
+    {
+      "name": "scope_raw_68_attempts_0_physical",
+      "pass": true
+    },
+    {
+      "name": "ontology_scope_rejected",
+      "pass": true
+    }
+  ],
+  "javascript_errors": [],
+  "http_requests": [],
+  "scope": "Local rendered-artifact checks; no deployment or physical-system acceptance."
+}

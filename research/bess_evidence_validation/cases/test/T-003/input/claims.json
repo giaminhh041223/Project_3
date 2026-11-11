@@ -1,0 +1,120 @@
+[
+  {
+    "claimId": "t3-a",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "c1",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t3-b",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "c2",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t3-c",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "c3",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t3-d",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "c4",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t3-e",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "c5",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t3-f",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "c6",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t3-missing-evidence",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "c7",
+    "sourceEvidence": []
+  },
+  {
+    "claimId": "t3-measured-doc",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "c8",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  }
+]

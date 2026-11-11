@@ -1,0 +1,13 @@
+﻿Term,Definition,Source
+Electrode,An electron conductor in an electrochemical cell connected to the external circuit.,IUPAC[56]
+,A conductive part in electric contact with a medium of lower conductivity and intended to perform one or more of the functions of emitting charge carriers to or receiving charge carriers from that medium or to establish an electric field in that medium.,IEC 60 050[60]
+,A material in which electrons are the mobile species and therefore can be used to sense the potential of electrons,Electrochemical systems[67]
+,"The site, area, or location at which electrochemical processes take place.",Handbook of Batteries[69]
+Electrolyte,Conducting medium in which the flow of electric current is accompanied by the movement of ions.,IUPAC[56]
+,Liquid or solid substance containing mobile ions that render it conductive.,IEC 60 050[60]
+,A material in which the mobile species are ions and free movement of electrons is blocked.,Electrochemical systems[67]
+,The medium which provides the ion transport mechanism between the positive and negative electrodes of a cell.,Handbook of Batteries[69]
+Electrochemical cell,A system that consists of at least two electron conductors (electrodes) in contact with ionic conductors (electrolytes).,IUPAC[56]
+,"A composite system in which the supplied electric energy mainly produces chemical reactions or, conversely, in which the energy released by chemical reactions is mainly delivered by the system as electric energy.",IEC 60 050[60]
+,"A system containing two electrodes that allow transport of electrons, separated by an electrolyte that allows movement of ions but blocks movement of electrons.",Electrochemical systems[67]
+,"The basic electrochemical unit providing a source of electrical energy by direct conversion of chemical energy. The cell consists of an assembly of electrodes, separators, electrolyte, container and terminals. (Definition of “Cells”)",Handbook of Batteries[69]

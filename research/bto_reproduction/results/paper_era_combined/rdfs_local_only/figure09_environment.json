@@ -1,0 +1,63 @@
+{
+  "columns": [
+    "ambientSpecs",
+    "value",
+    "unitName"
+  ],
+  "rows": [
+    {
+      "ambientSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#AmbientHumidity1",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "65",
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "language": null
+      },
+      "unitName": {
+        "value": "%",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "ambientSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#AmbientTemperature1",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "15",
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "language": null
+      },
+      "unitName": {
+        "value": "C",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "ambientSpecs": {
+        "value": "http://w3id.org/emmo-bto/bto#AmbientPressure1",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "102",
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "language": null
+      },
+      "unitName": {
+        "value": "kPa",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    }
+  ]
+}

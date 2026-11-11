@@ -1,0 +1,420 @@
+{
+  "checked_date": "2026-10-28",
+  "primary_paper_doi": "https://doi.org/10.1002/aenm.202102702",
+  "primary_pdf_sha256": "96a04a269bad619a039a23d76f2d775be88345cec7c7000db173cd3811ad3bdb",
+  "claim_count": 30,
+  "claims": [
+    {
+      "id": "C01",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        3,
+        4,
+        5
+      ],
+      "article_pages": [
+        1,
+        2,
+        3
+      ],
+      "claim_vi": "Bài là review về common battery language và interoperability; không có benchmark tối ưu EMS.",
+      "acceptance_boundary_vi": "Không suy ra tỷ lệ tiết kiệm chi phí/tuổi thọ."
+    },
+    {
+      "id": "C02",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        4
+      ],
+      "article_pages": [
+        2
+      ],
+      "claim_vi": "Cùng từ battery có thể chỉ cell hoặc pack; ngữ cảnh và scope cần rõ.",
+      "acceptance_boundary_vi": "Tên cột không xác lập cấp vật lý."
+    },
+    {
+      "id": "C03",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        4
+      ],
+      "article_pages": [
+        2
+      ],
+      "claim_vi": "FAIR là nguyên tắc hướng dẫn, không tự quy định một triển khai kỹ thuật đầy đủ.",
+      "acceptance_boundary_vi": "RDF không tự chứng nhận FAIR."
+    },
+    {
+      "id": "C04",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "article_pages": [
+        3,
+        4
+      ],
+      "claim_vi": "RDF và IRI giúp biểu diễn/định danh các quan hệ có hướng.",
+      "acceptance_boundary_vi": "Label hoặc URI không tự chứng minh equivalence."
+    },
+    {
+      "id": "C05",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "article_pages": [
+        4,
+        5
+      ],
+      "claim_vi": "Classes, individuals, relations, restrictions, annotations và axioms có vai trò khác nhau.",
+      "acceptance_boundary_vi": "Annotation không là logical axiom."
+    },
+    {
+      "id": "C06",
+      "evidence_type": "technical_analysis",
+      "pdf_pages": [
+        6
+      ],
+      "article_pages": [
+        4
+      ],
+      "claim_vi": "Ví dụ suy luận bộ phận cần kiểm tra property semantics và simple-property cardinality trong OWL 2 DL.",
+      "acceptance_boundary_vi": "Không phải kết quả reasoner trên BattINFO; căn cứ W3C Section 11."
+    },
+    {
+      "id": "C07",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "article_pages": [
+        5,
+        6
+      ],
+      "claim_vi": "Figure 2 phân tầng top/middle/domain/application ontology.",
+      "acceptance_boundary_vi": "Tổ chức module không phải một taxonomy class duy nhất."
+    },
+    {
+      "id": "C08",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "article_pages": [
+        6,
+        7
+      ],
+      "claim_vi": "EMMO có perspectives và nối vật thật, characterization và modelling.",
+      "acceptance_boundary_vi": "Quan hệ validation khái niệm không chứng minh model đã validated."
+    },
+    {
+      "id": "C09",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "article_pages": [
+        7,
+        8
+      ],
+      "claim_vi": "MODA/OSMO và CHADA cho thấy nhu cầu metadata workflow có nghĩa máy xử lý.",
+      "acceptance_boundary_vi": "Không bảo đảm version imports tương thích với BTO."
+    },
+    {
+      "id": "C10",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        11
+      ],
+      "article_pages": [
+        9
+      ],
+      "claim_vi": "BattINFO là chemistry-neutral ở cấp cell, thành phần, vật liệu và interfaces.",
+      "acceptance_boundary_vi": "Không lấy cấu trúc Li-ion làm bắt buộc cho mọi electrode."
+    },
+    {
+      "id": "C11",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        12
+      ],
+      "article_pages": [
+        10
+      ],
+      "claim_vi": "Figure 4 cho thấy preferred/alternative labels và nguồn định nghĩa Battery.",
+      "acceptance_boundary_vi": "Nhãn và link web không thay constraints/evidence."
+    },
+    {
+      "id": "C12",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "article_pages": [
+        10,
+        11
+      ],
+      "claim_vi": "Table 3 lựa chọn định nghĩa electrode dựa bản chất và interface.",
+      "acceptance_boundary_vi": "Không gom mọi nguồn thành equivalentClass."
+    },
+    {
+      "id": "C13",
+      "evidence_type": "paper_wording_error_checked",
+      "pdf_pages": [
+        13
+      ],
+      "article_pages": [
+        11
+      ],
+      "claim_vi": "Câu oxidation/cathode và reduction/anode bị đảo; IUPAC định nghĩa anode-oxidation, cathode-reduction.",
+      "acceptance_boundary_vi": "Lỗi câu chữ không chứng minh toàn ontology bất nhất."
+    },
+    {
+      "id": "C14",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        13
+      ],
+      "article_pages": [
+        11
+      ],
+      "claim_vi": "Positive electrode mang vai trò cathode khi discharge, anode khi charge.",
+      "acceptance_boundary_vi": "Không gắn role tĩnh cho mọi quá trình."
+    },
+    {
+      "id": "C15",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "article_pages": [
+        11,
+        12
+      ],
+      "claim_vi": "Electrolyte mô tả chức năng vận chuyển ion và cản electron, nhiều dạng vật liệu.",
+      "acceptance_boundary_vi": "Chưa có solver tính transport properties."
+    },
+    {
+      "id": "C16",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        14
+      ],
+      "article_pages": [
+        12
+      ],
+      "claim_vi": "Ion bridge phân biệt vùng nối ion với separator vật liệu.",
+      "acceptance_boundary_vi": "Cần giữ object scope khi mapping BTO separator test."
+    },
+    {
+      "id": "C17",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        15
+      ],
+      "article_pages": [
+        13
+      ],
+      "claim_vi": "BatteryCell và BatteryPack là subclass Battery; pack có cell.",
+      "acceptance_boundary_vi": "Không áp cell limit cho pack chỉ vì cùng chữ battery."
+    },
+    {
+      "id": "C18",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        15
+      ],
+      "article_pages": [
+        13
+      ],
+      "claim_vi": "Figure 7 tách measurement, result, system và instrument.",
+      "acceptance_boundary_vi": "Metadata thiếu source không tự là verified measurement."
+    },
+    {
+      "id": "C19",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        16
+      ],
+      "article_pages": [
+        14
+      ],
+      "claim_vi": "Table 4 liệt kê 11 đại lượng với quan hệ/definition/dimensions/source.",
+      "acceptance_boundary_vi": "Cùng dimension/unit không xác lập cùng quantity meaning."
+    },
+    {
+      "id": "C20",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "article_pages": [
+        14,
+        15
+      ],
+      "claim_vi": "Nernst và Butler-Volmer được liên kết bằng các đại lượng và surface overpotential.",
+      "acceptance_boundary_vi": "Dependency graph không tự là numerical solver."
+    },
+    {
+      "id": "C21",
+      "evidence_type": "technical_analysis",
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "article_pages": [
+        14,
+        15
+      ],
+      "claim_vi": "T nhiệt động trong phương trình là Kelvin; Q reaction quotient không là q mAh Oxford.",
+      "acceptance_boundary_vi": "Không map theo chữ cái."
+    },
+    {
+      "id": "C22",
+      "evidence_type": "historical_paper_claim",
+      "pdf_pages": [
+        17
+      ],
+      "article_pages": [
+        15
+      ],
+      "claim_vi": "Paper báo 271 terms, 205 trong electrochemistry, khoảng 30 generic vào tháng 8/2021.",
+      "acceptance_boundary_vi": "Không là số class hiện tại hoặc số đếm snapshot dự án."
+    },
+    {
+      "id": "C23",
+      "evidence_type": "historical_paper_plan",
+      "pdf_pages": [
+        11,
+        17
+      ],
+      "article_pages": [
+        9,
+        15
+      ],
+      "claim_vi": "Stable release tháng 2/2022 là kế hoạch thời điểm viết.",
+      "acceptance_boundary_vi": "Không xác nhận đã phát hành từ câu kế hoạch."
+    },
+    {
+      "id": "C24",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        17,
+        18,
+        19
+      ],
+      "article_pages": [
+        15,
+        16,
+        17
+      ],
+      "claim_vi": "BVCO biểu diễn chuỗi process và phân biệt fabricated parts/functional parts với BattINFO.",
+      "acceptance_boundary_vi": "Alignment có context/thời điểm, không equivalence toàn cục."
+    },
+    {
+      "id": "C25",
+      "evidence_type": "paper_potential_application",
+      "pdf_pages": [
+        19,
+        20,
+        21
+      ],
+      "article_pages": [
+        17,
+        18,
+        19
+      ],
+      "claim_vi": "Neutral authoring, concept search và common access là ba nhóm ứng dụng.",
+      "acceptance_boundary_vi": "Không chuyển triển vọng thành measured performance."
+    },
+    {
+      "id": "C26",
+      "evidence_type": "paper_potential_application",
+      "pdf_pages": [
+        19
+      ],
+      "article_pages": [
+        17
+      ],
+      "claim_vi": "Digital twin cần component properties, performance models và sensor state.",
+      "acceptance_boundary_vi": "3D scene một mình không là validated digital twin."
+    },
+    {
+      "id": "C27",
+      "evidence_type": "paper",
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "article_pages": [
+        19,
+        20
+      ],
+      "claim_vi": "Challenges gồm ecosystem, community adoption và tích hợp công cụ.",
+      "acceptance_boundary_vi": "Trạng thái tool năm 2021 không là hiện trạng 2026."
+    },
+    {
+      "id": "C28",
+      "evidence_type": "local_verified_source_reference",
+      "pdf_pages": [],
+      "article_pages": [],
+      "claim_vi": "Pilot có term sources pin battery0.9.0-beta, electrochemicalquantities0.12.1-beta và EMMO beta7.",
+      "acceptance_boundary_vi": "Chỉ definition lookup, không Clark historical exact reproduction hoặc import closure."
+    },
+    {
+      "id": "C29",
+      "evidence_type": "proposed_research",
+      "pdf_pages": [
+        14,
+        15,
+        19,
+        20,
+        21
+      ],
+      "article_pages": [
+        12,
+        13,
+        17,
+        18,
+        19
+      ],
+      "claim_vi": "Kiểm tương thích bằng chứng theo scope/context/provenance trước quyết định BESS.",
+      "acceptance_boundary_vi": "Đề xuất dự án, chưa là kết quả paper."
+    },
+    {
+      "id": "C30",
+      "evidence_type": "proposed_evaluation",
+      "pdf_pages": [],
+      "article_pages": [],
+      "claim_vi": "So rule raw, rule chuẩn hóa và ontology với cùng data/rules/optimizer.",
+      "acceptance_boundary_vi": "Ontology không được gán sẵn chiến thắng; cần oracle độc lập."
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "url": "https://www.w3.org/TR/owl2-syntax/#Global_Restrictions_on_Axioms_in_OWL_2_DL",
+      "used_for": "C06 simple property restriction",
+      "accessed": "2026-10-28"
+    },
+    {
+      "url": "https://goldbook.iupac.org/terms/view/A00370",
+      "used_for": "C13 anode",
+      "accessed": "2026-10-28"
+    },
+    {
+      "url": "https://goldbook.iupac.org/terms/view/C00905",
+      "used_for": "C13 cathode",
+      "accessed": "2026-10-28"
+    }
+  ],
+  "local_source_reference_for_C28": "D:\\Project_3\\research\\bto_reproduction\\pilot\\term_sources.json"
+}

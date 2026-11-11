@@ -1,0 +1,9 @@
+rule_id,name,stage,kind,checks,status_on_pass,status_on_fail,status_on_unknown,never,source
+R01,CLAIM-FIELDS,MVP,claim,"claimId, subject, quantityKind, quantityDefinition, rawValue, rawUnitText, assertionType, claimUse, contextId, sourceEvidence; duplicate ID; enum",consistent,inconsistent,insufficient,"does not create findings for missing optional unitIri","protocol/evidence_matrix.md"
+R02,UNIT-DEFINITION,MVP,claim,"quantityKind/unit dimension; quantityDefinition enum; assertion/definition conflict",consistent,inconsistent,insufficient,"does not convert Ah to kWh","protocol/evidence_matrix.md"
+R03,ENTITY-SCOPE,MVP,claim,"subject exists; asset level valid; partOf exists; no hierarchy cycle",consistent,inconsistent,insufficient,"does not infer cell to pack","plan/02_EVIDENCE_MODEL_ARCHITECTURE.md"
+R04,EVIDENCE-ADEQUACY,MVP,claim,"assertion type; claim use; evidence profile; evidence subject scope",consistent,insufficient,insufficient,"never inconsistent; missing is not conflict","plan/02_EVIDENCE_MODEL_ARCHITECTURE.md"
+R05,COMPARABILITY,MVP,comparability,"comparison group; subject/quantity/definition; required context axes; policy tolerance",consistent,not_comparable,insufficient,"does not create conflict finding","plan/02_EVIDENCE_MODEL_ARCHITECTURE.md"
+R06,CONFLICT,MVP,conflict,"only if R05 comparable; numeric value; unit conversion; relative tolerance",consistent,inconsistent,insufficient,"does not run when not comparable","plan/02_EVIDENCE_MODEL_ARCHITECTURE.md"
+R07,PROVENANCE,target,claim,"source/revision/locator; metadata conflict",consistent,inconsistent,insufficient,"not implemented in MVP","plan/02_EVIDENCE_MODEL_ARCHITECTURE.md"
+R08,CONTEXT,target,claim,"context completeness split from R05",consistent,inconsistent,insufficient,"not implemented in MVP","plan/02_EVIDENCE_MODEL_ARCHITECTURE.md"

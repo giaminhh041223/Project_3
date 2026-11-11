@@ -1,0 +1,1 @@
+Figure S2: Example query for Retrieval augmented generation on the questions of which cell have a capacity of 3 to 4 Ah.

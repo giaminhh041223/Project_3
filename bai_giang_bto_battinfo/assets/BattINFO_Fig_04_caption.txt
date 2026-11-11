@@ -1,0 +1,1 @@
+Figure 4. Example of annotations for an entity in BattINFO as visualized in Protégé.

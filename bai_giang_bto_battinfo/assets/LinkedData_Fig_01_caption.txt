@@ -1,0 +1,1 @@
+Figure 1: Data ontologies define consistent, standard frameworks for data, for example this entry for “RatedCapacity” in BattINFO. It also creates a node within the EMMO universe and in knowledge graphs. For example, machines know it is a physical quantity, with a given dimensionality, and accepts a certain set of units.

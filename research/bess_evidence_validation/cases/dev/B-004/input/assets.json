@@ -1,0 +1,26 @@
+[
+  {
+    "assetId": "asset:byd-hvs-5.1",
+    "level": "stack",
+    "partOf": null,
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "assetId": "asset:byd-hvs-module",
+    "level": "module",
+    "partOf": "asset:byd-hvs-5.1",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "assetId": "asset:oxford-cell-group",
+    "level": "cell",
+    "partOf": null,
+    "sourceEvidence": [
+      "ev-oxford-readme"
+    ]
+  }
+]

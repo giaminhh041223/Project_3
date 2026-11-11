@@ -1,0 +1,13 @@
+PREFIX app: <urn:project3:synthetic-dispatch:>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?rack ?id ?field ?assertion ?kind ?raw ?unit ?subject ?scope ?timestamp ?status ?source ?scale ?offset
+WHERE {
+  ?rack a app:SyntheticRack ; app:identifier ?id ; app:assertion ?assertion .
+  ?assertion app:field ?field ; app:quantityKind ?kind ; app:rawValue ?raw ;
+             app:rawUnit ?unit ; app:subject ?subject ; app:scope ?scope ;
+             app:timestamp ?timestamp ; app:status ?status .
+  OPTIONAL { ?assertion prov:wasDerivedFrom ?source . }
+  OPTIONAL { ?conversion a app:ConversionRule ; app:quantityKind ?kind ;
+                        app:unitCode ?unit ; app:scale ?scale ; app:offset ?offset . }
+}
+ORDER BY ?id ?field

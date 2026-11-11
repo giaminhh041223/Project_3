@@ -1,0 +1,10 @@
+{
+  "caseId": "T-003",
+  "bundleId": "T-003",
+  "origin": "synthetic",
+  "stratum": "comparability",
+  "split": "test",
+  "familyId": "byd-comparability-errors",
+  "labeler": "author",
+  "independentReview": false
+}

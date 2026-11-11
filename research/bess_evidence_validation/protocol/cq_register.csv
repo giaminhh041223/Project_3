@@ -1,0 +1,7 @@
+cq_id,question,output,primary_rules,status
+ECQ1,"Claim thuộc đối tượng/cấp nào và quan hệ part-of ra sao?","subject, asset level, part-of, source, unknown","R03","MVP"
+ECQ2,"Giá trị là published/measured/derived; từ nguồn/phương pháp/điều kiện nào?","assertion type, evidence ID, locator, method, context, evidence profile","R04","MVP"
+ECQ3,"Hai claim có đủ điều kiện so sánh trực tiếp không?","comparable/not_comparable/unknown, mismatch, policy","R05","MVP"
+ECQ4,"Claim thiếu field, sai kiểu, sai đơn vị/định nghĩa hoặc sai entity?","rule finding, focus, expected/actual","R01, R02, R03","MVP"
+ECQ5,"Claim có đủ evidence; nếu đủ và comparable, có conflict?","status, evidence, conflict","R04, R05, R06","MVP"
+ECQ6,"Cần bổ sung gì để kiểm tra tiếp?","missing fields/evidence, safe action","R04","Optional"

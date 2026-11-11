@@ -1,0 +1,147 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix bev: <urn:bev:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# W1.6 structural/evidence/context shapes for the v2 profile.
+# These shapes target the application-profile classes; W2/W3 may add subclasses.
+# SHACL-SPARQL is used only for the v2 scope guard (SoC/SoH).
+
+bev:V2ClaimShape a sh:NodeShape ;
+  sh:targetClass bev:TechnicalClaim ;
+  sh:property [
+    sh:path bev:subject ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path bev:quantityKind ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path bev:quantityDefinition ;
+    sh:minCount 1 ;
+    sh:in ("nominal" "rated" "usable" "limit" "test-reference") ;
+  ] ;
+  sh:property [
+    sh:path bev:rawValue ;
+    sh:minCount 1 ;
+  ] ;
+  sh:property [
+    sh:path bev:unitIri ;
+    sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path bev:rawUnitText ;
+    sh:minCount 1 ;
+    sh:datatype xsd:string ;
+  ] ;
+  sh:property [
+    sh:path bev:assertionType ;
+    sh:minCount 1 ;
+    sh:in ("published" "measured" "derived") ;
+  ] ;
+  sh:property [
+    sh:path bev:claimUse ;
+    sh:minCount 1 ;
+    sh:in ("descriptive" "comparison" "quality-qualified") ;
+  ] ;
+  sh:property [
+    sh:path bev:origin ;
+    sh:minCount 1 ;
+    sh:in ("real_measured_pair" "real_source_recorded" "real_published" "reconstructed" "synthetic") ;
+  ] ;
+  sh:property [
+    sh:path bev:context ;
+    sh:nodeKind sh:IRI ;
+    sh:minCount 1 ;
+  ] ;
+  sh:property [
+    sh:path bev:sourceEvidence ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+  ] .
+
+bev:V2AssetShape a sh:NodeShape ;
+  sh:targetClass bev:Asset ;
+  sh:property [
+    sh:path bev:entityLevel ;
+    sh:minCount 1 ;
+    sh:in ("cell" "module" "pack" "stack" "system" "sample") ;
+  ] ;
+  sh:property [
+    sh:path bev:partOf ;
+    sh:maxCount 1 ;
+    sh:nodeKind sh:IRI ;
+  ] .
+
+bev:V2EvidenceShape a sh:NodeShape ;
+  sh:targetClass bev:EvidenceItem ;
+  sh:property [
+    sh:path bev:evidenceType ;
+    sh:minCount 1 ;
+    sh:in ("SourceDocument" "MeasurementRecord" "QualifiedMeasurement" "DerivationRecord") ;
+  ] ;
+  sh:property [
+    sh:path bev:sourceLocator ;
+    sh:minCount 1 ;
+    sh:datatype xsd:string ;
+  ] ;
+  sh:property [
+    sh:path bev:hash ;
+    sh:maxCount 1 ;
+    sh:datatype xsd:string ;
+  ] .
+
+bev:V2ContextShape a sh:NodeShape ;
+  sh:targetClass bev:ComparisonContext ;
+  sh:property [
+    sh:path bev:policyId ;
+    sh:minCount 1 ;
+  ] ;
+  sh:property [
+    sh:path bev:temperatureC ;
+    sh:datatype xsd:decimal ;
+  ] ;
+  sh:property [
+    sh:path bev:cRate ;
+    sh:datatype xsd:decimal ;
+  ] ;
+  sh:property [
+    sh:path bev:socWindow ;
+    sh:datatype xsd:string ;
+  ] .
+
+bev:V2ComparisonGroupShape a sh:NodeShape ;
+  sh:targetClass bev:ComparisonGroup ;
+  sh:property [
+    sh:path bev:claim ;
+    sh:minCount 2 ;
+  ] ;
+  sh:property [
+    sh:path bev:policyId ;
+    sh:minCount 1 ;
+  ] .
+
+bev:V2ForbiddenQuantityShape a sh:NodeShape ;
+  sh:targetClass bev:TechnicalClaim ;
+  sh:sparql [
+    a sh:SPARQLConstraint ;
+    sh:message "SoC/SoH quantity is out of v2 scope; use a context axis, not an estimator." ;
+    sh:select """
+      SELECT $this WHERE {
+        { $this <urn:bev:quantityKind> ?q . }
+        UNION
+        { $this <urn:bev:quantityDefinition> ?q . }
+        FILTER(
+          CONTAINS(LCASE(STR(?q)), "stateofcharge") ||
+          CONTAINS(LCASE(STR(?q)), "stateofhealth") ||
+          CONTAINS(LCASE(STR(?q)), "soh") ||
+          CONTAINS(LCASE(STR(?q)), "soc") ||
+          CONTAINS(LCASE(STR(?q)), "soc_estimate") ||
+          CONTAINS(LCASE(STR(?q)), "rul")
+        )
+      }
+    """ ;
+  ] .

@@ -1,0 +1,319 @@
+{
+  "source": {
+    "path": "v2\\data\\severson\\raw\\2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+    "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+    "bytes": 2022599329
+  },
+  "selection": [
+    {
+      "cell": 0,
+      "cycles": {
+        "BOL": 5,
+        "MOL": 238,
+        "EOL": 475
+      }
+    },
+    {
+      "cell": 19,
+      "cycles": {
+        "BOL": 5,
+        "MOL": 196,
+        "EOL": 390
+      }
+    },
+    {
+      "cell": 16,
+      "cycles": {
+        "BOL": 5,
+        "MOL": 236,
+        "EOL": 470
+      }
+    },
+    {
+      "cell": 34,
+      "cycles": {
+        "BOL": 5,
+        "MOL": 593,
+        "EOL": 1184
+      }
+    }
+  ],
+  "units": {
+    "t": "min",
+    "I": "A",
+    "V": "V",
+    "T": "degC",
+    "Qc/Qd": "Ah"
+  },
+  "soc_assumption": "charge starts at 0% and discharge at 100% of that cycle's own capacity; reconstructed, not measured",
+  "traces": [
+    {
+      "cell": 0,
+      "stage": "BOL",
+      "cycle": 5,
+      "file": "out\\traces\\trace_cell0_cyc5.csv",
+      "rows": 1019,
+      "field_lengths": {
+        "I": 1019,
+        "V": 1019,
+        "T": 1019,
+        "t": 1019,
+        "Qc": 1019,
+        "Qd": 1019
+      },
+      "qc_end": 1.0953579,
+      "qd_end": 1.1039258,
+      "summary_qc": 1.0953579,
+      "summary_qd": 1.1039258,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 69.72520000000004
+    },
+    {
+      "cell": 0,
+      "stage": "MOL",
+      "cycle": 238,
+      "file": "out\\traces\\trace_cell0_cyc238.csv",
+      "rows": 993,
+      "field_lengths": {
+        "I": 993,
+        "V": 993,
+        "T": 993,
+        "t": 993,
+        "Qc": 993,
+        "Qd": 993
+      },
+      "qc_end": 1.0873073,
+      "qd_end": 1.106282,
+      "summary_qc": 1.0873073,
+      "summary_qd": 1.106282,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 67.95972499999917
+    },
+    {
+      "cell": 0,
+      "stage": "EOL",
+      "cycle": 475,
+      "file": "out\\traces\\trace_cell0_cyc475.csv",
+      "rows": 1368,
+      "field_lengths": {
+        "I": 1368,
+        "V": 1368,
+        "T": 1368,
+        "t": 1368,
+        "Qc": 1368,
+        "Qd": 1368
+      },
+      "qc_end": 0.91073221,
+      "qd_end": 0.88165778,
+      "summary_qc": 0.91073221,
+      "summary_qd": 0.88165778,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 68.53130833333513
+    },
+    {
+      "cell": 19,
+      "stage": "BOL",
+      "cycle": 5,
+      "file": "out\\traces\\trace_cell19_cyc5.csv",
+      "rows": 1003,
+      "field_lengths": {
+        "I": 1003,
+        "V": 1003,
+        "T": 1003,
+        "t": 1003,
+        "Qc": 1003,
+        "Qd": 1003
+      },
+      "qc_end": 1.0884775,
+      "qd_end": 1.0921835,
+      "summary_qc": 1.0884775,
+      "summary_qd": 1.0921835,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 68.35946000000015
+    },
+    {
+      "cell": 19,
+      "stage": "MOL",
+      "cycle": 196,
+      "file": "out\\traces\\trace_cell19_cyc196.csv",
+      "rows": 981,
+      "field_lengths": {
+        "I": 981,
+        "V": 981,
+        "T": 981,
+        "t": 981,
+        "Qc": 981,
+        "Qd": 981
+      },
+      "qc_end": 1.0775485,
+      "qd_end": 1.0917487,
+      "summary_qc": 1.0775485,
+      "summary_qd": 1.0917487,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 67.1170533333323
+    },
+    {
+      "cell": 19,
+      "stage": "EOL",
+      "cycle": 390,
+      "file": "out\\traces\\trace_cell19_cyc390.csv",
+      "rows": 1420,
+      "field_lengths": {
+        "I": 1420,
+        "V": 1420,
+        "T": 1420,
+        "t": 1420,
+        "Qc": 1420,
+        "Qd": 1420
+      },
+      "qc_end": 0.90361196,
+      "qd_end": 0.88764942,
+      "summary_qc": 0.90361196,
+      "summary_qd": 0.88764942,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 70.6140383333317
+    },
+    {
+      "cell": 16,
+      "stage": "BOL",
+      "cycle": 5,
+      "file": "out\\traces\\trace_cell16_cyc5.csv",
+      "rows": 1043,
+      "field_lengths": {
+        "I": 1043,
+        "V": 1043,
+        "T": 1043,
+        "t": 1043,
+        "Qc": 1043,
+        "Qd": 1043
+      },
+      "qc_end": 1.0927178,
+      "qd_end": 1.0974058,
+      "summary_qc": 1.0927178,
+      "summary_qd": 1.0974058,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 72.39883833333346
+    },
+    {
+      "cell": 16,
+      "stage": "MOL",
+      "cycle": 236,
+      "file": "out\\traces\\trace_cell16_cyc236.csv",
+      "rows": 1014,
+      "field_lengths": {
+        "I": 1014,
+        "V": 1014,
+        "T": 1014,
+        "t": 1014,
+        "Qc": 1014,
+        "Qd": 1014
+      },
+      "qc_end": 1.0728705,
+      "qd_end": 1.083246,
+      "summary_qc": 1.0728705,
+      "summary_qd": 1.083246,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 66.66815666666565
+    },
+    {
+      "cell": 16,
+      "stage": "EOL",
+      "cycle": 470,
+      "file": "out\\traces\\trace_cell16_cyc470.csv",
+      "rows": 1340,
+      "field_lengths": {
+        "I": 1340,
+        "V": 1340,
+        "T": 1340,
+        "t": 1340,
+        "Qc": 1340,
+        "Qd": 1340
+      },
+      "qc_end": 0.89755553,
+      "qd_end": 0.88457745,
+      "summary_qc": 0.89755553,
+      "summary_qd": 0.88457745,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 68.55552000000607
+    },
+    {
+      "cell": 34,
+      "stage": "BOL",
+      "cycle": 5,
+      "file": "out\\traces\\trace_cell34_cyc5.csv",
+      "rows": 742,
+      "field_lengths": {
+        "I": 742,
+        "V": 742,
+        "T": 742,
+        "t": 742,
+        "Qc": 742,
+        "Qd": 742
+      },
+      "qc_end": 1.0660414,
+      "qd_end": 1.0679946,
+      "summary_qc": 1.0660414,
+      "summary_qd": 1.0679946,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 44.630199999999846
+    },
+    {
+      "cell": 34,
+      "stage": "MOL",
+      "cycle": 593,
+      "file": "out\\traces\\trace_cell34_cyc593.csv",
+      "rows": 696,
+      "field_lengths": {
+        "I": 696,
+        "V": 696,
+        "T": 696,
+        "t": 696,
+        "Qc": 696,
+        "Qd": 696
+      },
+      "qc_end": 1.0392996,
+      "qd_end": 1.0414749,
+      "summary_qc": 1.0392996,
+      "summary_qd": 1.0414749,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 40.16600666666636
+    },
+    {
+      "cell": 34,
+      "stage": "EOL",
+      "cycle": 1184,
+      "file": "out\\traces\\trace_cell34_cyc1184.csv",
+      "rows": 1008,
+      "field_lengths": {
+        "I": 1008,
+        "V": 1008,
+        "T": 1008,
+        "t": 1008,
+        "Qc": 1008,
+        "Qd": 1008
+      },
+      "qc_end": 0.88378543,
+      "qd_end": 0.88097423,
+      "summary_qc": 0.88378543,
+      "summary_qd": 0.88097423,
+      "qc_check": true,
+      "qd_check": true,
+      "t_end_min": 32.49957666666402
+    }
+  ],
+  "cross_check": {
+    "traces": 12,
+    "failures": 0
+  }
+}

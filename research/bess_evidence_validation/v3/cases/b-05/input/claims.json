@@ -1,0 +1,45 @@
+[
+  {
+    "claimId": "b-05-c1",
+    "trajectoryId": "T3-isu-g5c1",
+    "kind": "fade",
+    "claimClass": "trajectory",
+    "window": {
+      "fromCycle": 1,
+      "toCycle": 14
+    },
+    "definitionId": "DEC-V3-002",
+    "claimedFadePct": 70.89
+  },
+  {
+    "claimId": "b-05-c2",
+    "trajectoryId": "T3-isu-g5c1",
+    "kind": "fade",
+    "claimClass": "trajectory",
+    "window": {
+      "fromCycle": 1,
+      "toCycle": 14
+    },
+    "definitionId": "DEC-V3-002",
+    "claimedFadePct": 75.89
+  },
+  {
+    "claimId": "b-05-c3",
+    "kind": "comparability",
+    "trajectoryA": "T3-isu-g5c1",
+    "trajectoryB": "T3-isu-g5c1",
+    "definitionId": "DEC-V3-002"
+  },
+  {
+    "claimId": "b-05-c4",
+    "trajectoryId": "T3-isu-g5c1",
+    "kind": "fade",
+    "claimClass": "trajectory",
+    "window": {
+      "fromCycle": 1,
+      "toCycle": 1013
+    },
+    "definitionId": "DEC-V3-002",
+    "claimedFadePct": 70.89
+  }
+]

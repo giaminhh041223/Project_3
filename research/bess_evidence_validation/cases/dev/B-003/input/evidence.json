@@ -1,0 +1,13 @@
+[
+  {
+    "evidenceId": "ev-bto-paper",
+    "type": "SourceDocument",
+    "publisher": "Computers in Industry / BTO",
+    "document": "Battery testing ontology: An EMMO-based semantic framework",
+    "revision": "2025; BTO commit c4bcc825",
+    "sourceLocator": "separator high-voltage use case; Figures 9-11",
+    "hash": "sha256:82c34c7d36167e8fb7c8eec670659d67dc6850ccedaef17c11284c9bc87cd4ea",
+    "appliesToSubject": "asset:bto-separator-sample",
+    "licenceNote": "CC BY 4.0"
+  }
+]

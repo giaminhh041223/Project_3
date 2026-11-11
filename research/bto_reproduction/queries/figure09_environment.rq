@@ -1,0 +1,14 @@
+# Transcribed from Fig. 9, p. 11, Del Nostro et al. (2025).
+# Prefixes supplied from the paper-era schema-and-individuals file.
+PREFIX bto: <http://w3id.org/emmo-bto/bto#>
+PREFIX chameo: <http://w3id.org/emmo-chameo/chameo#>
+PREFIX emmo: <https://w3id.org/emmo#>
+SELECT ?ambientSpecs ?value ?unitName
+WHERE {
+  ?ambient a bto:BatteryCharacterizationEnvironment .
+  ?ambient chameo:hasCharacterisationEnvironmentProperty ?ambientSpecs .
+  ?ambientSpecs emmo:hasReferenceUnit ?unit .
+  ?unit emmo:hasStringValue ?unitName .
+  ?ambientSpecs emmo:hasNumericalValue ?value .
+}
+ORDER BY ASC(?unitName)

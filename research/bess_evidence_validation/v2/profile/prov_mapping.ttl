@@ -1,0 +1,22 @@
+@prefix bev: <urn:bev:> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+# W3.5 provisional PROV-O alignment.
+# These are profile-level subclass/subproperty alignments, not a full PROV import.
+
+bev:TechnicalClaim rdfs:subClassOf prov:Entity .
+bev:EvidenceItem rdfs:subClassOf prov:Entity .
+bev:Assessment rdfs:subClassOf prov:Entity .
+bev:Measurement a owl:Class ;
+  rdfs:subClassOf prov:Entity .
+bev:Test a owl:Class ;
+  rdfs:subClassOf prov:Activity .
+
+bev:sourceEvidence rdfs:subPropertyOf prov:wasDerivedFrom .
+bev:derivedFrom rdfs:subPropertyOf prov:wasDerivedFrom .
+bev:sourceDocument rdfs:subPropertyOf prov:wasAttributedTo .
+bev:measurement rdfs:subPropertyOf prov:used .
+bev:rawDataRef rdfs:subPropertyOf prov:used .
+bev:algorithm rdfs:subPropertyOf prov:used .

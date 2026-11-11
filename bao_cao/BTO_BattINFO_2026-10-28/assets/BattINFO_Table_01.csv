@@ -1,0 +1,7 @@
+﻿Ontological element,Elucidation
+Individuals,"Distinct basic entities in an ontology. Examples are a specific person, a specific version of a model, a specific dataset, etc."
+Classes,"The collection of individuals that belong to the class. One can also think about individuals as instantiations of a class, for example, a specific person is an instantiation of the class Person, the specific model is an instance of the class Model, etc."
+Relations,"Specifications of how classes and individuals are related to each other. An important relation is the isA or isSubclassOf relation, which is used to provide a classification of classes into a hierarchy of subclasses (the taxonomy)."
+Restrictions,"A way to define a class by restricting which individuals that can belong to the class. They are often expressed as a relation combined with an existential, universal, or cardinality requirement."
+Annotations,"Additional content to the entities in the ontology, without being a part of the logical framework itself. They are very important for making the ontology human understandable."
+Axioms,Logical propositions that define the relations between the individuals and classes.

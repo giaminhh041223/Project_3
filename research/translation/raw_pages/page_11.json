@@ -1,0 +1,110 @@
+{
+  "page_num": 11,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        99.20899963378906,
+        231.58787536621094,
+        496.0707702636719,
+        241.55047607421875
+      ],
+      "text": "Fig. 8. Results from the OOPS! (https://oops.linkeddata.es/index.jsp) and FOOPS! https://foops.linkeddata.es/FAIR_validator.html tools.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        480.1449279785156,
+        557.688232421875,
+        507.2434997558594
+      ],
+      "text": "Fig. 9. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of battery characterization environment for a battery testing experiment.\nThe query has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’\nlevel for reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        519.9188842773438,
+        288.6786193847656,
+        571.8322143554688
+      ],
+      "text": "On the other hand, while tools and methods based on semantic\nweb technologies provide a promising approach to overcoming the\ndata management and digitalization issues, the field of materials sci-\nence and engineering has until recently been lacking suitable ontology\nframeworks.\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        573.2609252929688,
+        288.675537109375,
+        742.3574829101562
+      ],
+      "text": "Nasrabadi et al. (2023) and also Bayerlein et al. (2024) discuss\nthe diversity of the field and its wide range of disciplinary viewpoints\nas a significant challenge. While the MSE field has started adopting\nsystems of Top-Level Ontologies (TLOs) and Middle-Level Ontologies\n(MSOs) (De Baas et al., 2023), such as EMMO, to improve integration\nof the wide range of disciplines the issues of terminologies and the\nlack of widely agreed or even standardized vocabularies remain. The\nwork presented is very much in line with Mutz et al. (2023b), in that\nit places existing metadata into an ontology framework as a means to\nprovide better conceptualization and ‘meaning’ to terms beyond the use\nof certain ‘names’ or labels. Hence, in accordance with Nasrabadi et al.\n(2023), BTO is able to provide ‘‘testing results that are represented digi-\ntally and expressively’’, i.e. based on common ontologies and expressing\ncertain testing protocols and standards. BTO will hence contribute to\neasier access to relevant data by materials engineers, and thereby to\ndigital product design.\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        519.9188842773438,
+        557.6951293945312,
+        689.0164794921875
+      ],
+      "text": "In this regard, as explored in the present work, BTO makes a distinct\ncontribution to battery testing throughout the entire value chain. It\nspans from the production of individual cells, including prismatic,\npouch, and cylindrical types, to assessing the State of Health (SoH)\nof battery modules and packs, as well as incorporating quality control\nfor second-life applications. BTO focuses on advanced battery testing\nmethods that utilize current and voltage time-series data, such as\nelectrochemical impedance spectroscopy, self-discharge tests, and high-\nvoltage tests. It effectively models the requirements for test hardware\nnecessary to measure specific battery cell properties, addressing as-\npects like the electrical calibration of test systems (including hardware\nand mechanical fixtures) and the uncertainty in measurements due to\nmetrological factors. With its emphasis on metrological traceability for\nelectrical tests, BTO is well-suited for integration into the wider battery\nontology ecosystem, providing a reliable framework for conducting\nhigh-precision battery testing.\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        689.9589233398438,
+        557.688720703125,
+        742.3574829101562
+      ],
+      "text": "For the specific application of a high-voltage experiment, BTO has\nbeen used to retrieve the battery characterization environment, in\nparticular the temperature and humidity for testing the insulation of\nthe separator layer in a single LiB (Fig. 9). Also, the battery sample\nproperties were retrieved, in particular the sample dimensions that are\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "text": "11 \n",
+      "block_no": 8,
+      "type": 0
+    }
+  ]
+}

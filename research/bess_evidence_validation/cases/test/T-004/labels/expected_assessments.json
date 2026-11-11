@@ -1,0 +1,7 @@
+[
+  {"ruleId": "R06", "focus": {"leftClaim": "t4-a", "rightClaim": "t4-b"}, "status": "inconsistent"},
+  {"ruleId": "R04", "focus": {"claimId": "t4-quality"}, "status": "insufficient_evidence"},
+  {"ruleId": "R01", "focus": {"claimId": "t4-no-context"}, "status": "insufficient_evidence"},
+  {"ruleId": "R01", "focus": {"claimId": "t4-bad-value"}, "status": "inconsistent"},
+  {"ruleId": "R04", "focus": {"claimId": "t4-missing-evidence"}, "status": "insufficient_evidence"}
+]

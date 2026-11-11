@@ -1,0 +1,10 @@
+{
+  "freezeId": "FRZ-V3-002",
+  "created": "2026-11-01",
+  "policy": "POL-V3-001",
+  "adds": {
+    "eolClaims": 4,
+    "stagePairs": 6
+  },
+  "supersedes": "none (additive to FRZ-V3-001)"
+}

@@ -1,0 +1,252 @@
+@prefix app: <urn:project3:synthetic-dispatch:> .
+@prefix data: <urn:project3:synthetic-dispatch:data:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+app:Assertion a rdfs:Class .
+
+app:ConversionRule a rdfs:Class .
+
+app:SyntheticRack a rdfs:Class .
+
+<http://w3id.org/emmo-bto/bto#AmbientTemperature> skos:prefLabel "AmbientTemperature"@en .
+
+<https://w3id.org/emmo#EMMO_1604f495_328a_4f28_9962_f4cc210739dd> skos:prefLabel "ElectricCharge"@en .
+
+app:MetadataGraph a owl:Ontology ;
+    rdfs:comment "Synthetic application metadata. Exact ontology references, no full ontology imports." .
+
+data:conversion0 a app:ConversionRule ;
+    rdfs:comment "Project-authored arithmetic conversion; not inferred from OWL alone." ;
+    app:offset 0e+00 ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2> ;
+    app:scale 1e+00 ;
+    app:unitCode "kWh" .
+
+data:conversion1 a app:ConversionRule ;
+    rdfs:comment "Project-authored arithmetic conversion; not inferred from OWL alone." ;
+    app:offset 0e+00 ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2> ;
+    app:scale 1e-03 ;
+    app:unitCode "Wh" .
+
+data:conversion2 a app:ConversionRule ;
+    rdfs:comment "Project-authored arithmetic conversion; not inferred from OWL alone." ;
+    app:offset 0e+00 ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2> ;
+    app:scale 1e+00 ;
+    app:unitCode "kW" .
+
+data:conversion3 a app:ConversionRule ;
+    rdfs:comment "Project-authored arithmetic conversion; not inferred from OWL alone." ;
+    app:offset 0e+00 ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2> ;
+    app:scale 1e-03 ;
+    app:unitCode "W" .
+
+data:conversion4 a app:ConversionRule ;
+    rdfs:comment "Project-authored arithmetic conversion; not inferred from OWL alone." ;
+    app:offset 0e+00 ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> ;
+    app:scale 1e+00 ;
+    app:unitCode "degC" .
+
+data:conversion5 a app:ConversionRule ;
+    rdfs:comment "Project-authored arithmetic conversion; not inferred from OWL alone." ;
+    app:offset -1.777778e+01 ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> ;
+    app:scale 5.555556e-01 ;
+    app:unitCode "degF" .
+
+data:conversion6 a app:ConversionRule ;
+    rdfs:comment "Project-authored arithmetic conversion; not inferred from OWL alone." ;
+    app:offset -2.7315e+02 ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> ;
+    app:scale 1e+00 ;
+    app:unitCode "K" .
+
+data:rack1_energy a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "energy" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2> ;
+    app:rawUnit "kWh" ;
+    app:rawValue 2e+01 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack1 ;
+    app:timestamp 1793149200 .
+
+data:rack1_max_power a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "max_power" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2> ;
+    app:rawUnit "kW" ;
+    app:rawValue 8e+00 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack1 ;
+    app:timestamp 1793149200 .
+
+data:rack1_temperature a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "temperature" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> ;
+    app:rawUnit "degC" ;
+    app:rawValue 2.7e+01 ;
+    app:scope "module_surface" ;
+    app:status "declared" ;
+    app:subject data:rack1 ;
+    app:timestamp 1793149200 .
+
+data:rack2_energy a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "energy" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2> ;
+    app:rawUnit "kWh" ;
+    app:rawValue 2e+01 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack2 ;
+    app:timestamp 1793149200 .
+
+data:rack2_max_power a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "max_power" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2> ;
+    app:rawUnit "kW" ;
+    app:rawValue 8e+00 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack2 ;
+    app:timestamp 1793149200 .
+
+data:rack2_temperature a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "temperature" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> ;
+    app:rawUnit "degC" ;
+    app:rawValue 2.9e+01 ;
+    app:scope "module_surface" ;
+    app:status "declared" ;
+    app:subject data:rack2 ;
+    app:timestamp 1793149200 .
+
+data:rack3_energy a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "energy" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2> ;
+    app:rawUnit "kWh" ;
+    app:rawValue 2e+01 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack3 ;
+    app:timestamp 1793149200 .
+
+data:rack3_max_power a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "max_power" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2> ;
+    app:rawUnit "kW" ;
+    app:rawValue 8e+00 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack3 ;
+    app:timestamp 1793149200 .
+
+data:rack3_temperature a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "temperature" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> ;
+    app:rawUnit "degC" ;
+    app:rawValue 3.1e+01 ;
+    app:scope "module_surface" ;
+    app:status "declared" ;
+    app:subject data:rack3 ;
+    app:timestamp 1793149200 .
+
+data:rack4_energy a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "energy" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2> ;
+    app:rawUnit "kWh" ;
+    app:rawValue 2e+01 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack4 ;
+    app:timestamp 1793149200 .
+
+data:rack4_max_power a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "max_power" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2> ;
+    app:rawUnit "kW" ;
+    app:rawValue 8e+00 ;
+    app:scope "module" ;
+    app:status "declared" ;
+    app:subject data:rack4 ;
+    app:timestamp 1793149200 .
+
+data:rack4_temperature a app:Assertion ;
+    prov:wasDerivedFrom data:synthetic-manifest-v1 ;
+    app:field "temperature" ;
+    app:instrumentKind <http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> ;
+    app:quantityKind <https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> ;
+    app:rawUnit "degC" ;
+    app:rawValue 3.3e+01 ;
+    app:scope "module_surface" ;
+    app:status "declared" ;
+    app:subject data:rack4 ;
+    app:timestamp 1793149200 .
+
+data:rack1 a app:SyntheticRack ;
+    app:assertion data:rack1_energy,
+        data:rack1_max_power,
+        data:rack1_temperature ;
+    app:identifier "rack1" ;
+    app:termReference <https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec> .
+
+data:rack2 a app:SyntheticRack ;
+    app:assertion data:rack2_energy,
+        data:rack2_max_power,
+        data:rack2_temperature ;
+    app:identifier "rack2" ;
+    app:termReference <https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec> .
+
+data:rack3 a app:SyntheticRack ;
+    app:assertion data:rack3_energy,
+        data:rack3_max_power,
+        data:rack3_temperature ;
+    app:identifier "rack3" ;
+    app:termReference <https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec> .
+
+data:rack4 a app:SyntheticRack ;
+    app:assertion data:rack4_energy,
+        data:rack4_max_power,
+        data:rack4_temperature ;
+    app:identifier "rack4" ;
+    app:termReference <https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec> .
+
+<https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec> skos:prefLabel "BatteryModule"@en .
+
+<https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2> skos:prefLabel "Power"@en .
+
+<https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2> skos:prefLabel "Energy"@en .
+
+<https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f> skos:prefLabel "ThermodynamicTemperature"@en .
+
+<http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware> skos:prefLabel "BatteryCharacterizationHardware"@en .
+

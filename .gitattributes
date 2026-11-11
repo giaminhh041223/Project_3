@@ -1,0 +1,2 @@
+# Keep bytes exactly as on disk: the SHA-256 manifests (v2/MANIFEST_BASELINE.sha256 etc.) break under EOL conversion
+* -text

@@ -1,0 +1,10 @@
+{
+  "executed_utc": "2026-10-28T00:35:37.820750+00:00",
+  "python": "3.12.14",
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "success": true,
+  "scope": "Synthetic fixture validation and two hand-calculated optimizer checks; not physical BESS acceptance."
+}

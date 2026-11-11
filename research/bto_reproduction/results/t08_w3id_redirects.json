@@ -1,0 +1,159 @@
+{
+  "http://w3id.org/emmo-chameo/chameo": [
+    "https://w3id.org/emmo-chameo/chameo",
+    "https://raw.githubusercontent.com/emmo-repo/domain-characterisation-methodology/main/chameo.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta5/multiperspective/symbolic.ttl"
+  ],
+  "https://w3id.org/emmo/domain/battery/battery": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-battery/master/battery.ttl"
+  ],
+  "https://w3id.org/emmo/domain/battery/batteryquantities": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-battery/master/batteryquantities.ttl"
+  ],
+  "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/master/electrochemicalquantities.ttl"
+  ],
+  "https://w3id.org/emmo/domain/electrochemistry/electrochemistry": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/master/electrochemistry.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/computerscience": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/computerscience.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/isq.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/manufacturing": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/manufacturing.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/math": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/math.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/metrology": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/metrology.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/models": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/models.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/mereocausality": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/mereocausality/mereocausality.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/multiperspective/persholistic": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/persholistic.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/multiperspective/workflow": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/workflow.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/data": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/data.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/holistic": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/holistic.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/persistence": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/persistence.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/semiotics": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/semiotics.ttl"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/data": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/data"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/reductionistic"
+  ],
+  "https://w3id.org/emmo/domain/battery/0.9.0-beta/batteryquantities": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-battery/0.9.0-beta/batteryquantities.ttl"
+  ],
+  "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemistry": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.12.1-beta/electrochemistry.ttl"
+  ],
+  "https://w3id.org/emmo/domain/electrochemistry/0.12.1-beta/electrochemicalquantities": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-electrochemistry/0.12.1-beta/electrochemicalquantities.ttl"
+  ],
+  "https://w3id.org/emmo/domain/chameo/1.0.0-beta3/chameo": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-chameo/1.0.0-beta3/chameo.ttl"
+  ],
+  "https://w3id.org/emmo/domain/chemicalsubstance/0.4.0-beta/chemicalsubstance": [
+    "https://raw.githubusercontent.com/emmo-repo/domain-chemicalsubstance/0.4.0-beta/chemicalsubstance.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/multiperspective/symbolic": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/symbolic.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/materials": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/materials.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/disciplines/units/sidimensionalunits": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/disciplines/units/sidimensionalunits.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/multiperspective/properties": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/multiperspective/properties.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/reductionistic": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/reductionistic.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/perspective": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/perspective.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/physicalistic": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/physicalistic.ttl"
+  ],
+  "https://w3id.org/emmo/1.0.0-beta7/perspectives/standardmodel": [
+    "https://raw.githubusercontent.com/emmo-repo/EMMO/1.0.0-beta7/perspectives/standardmodel.ttl"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/perspective": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/perspective"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience": [
+    "https://emmo.info/emmo/1.0.0-beta5/disciplines/computerscience"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/disciplines/manufacturing": [
+    "https://emmo.info/emmo/1.0.0-beta5/disciplines/manufacturing"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/disciplines/materials": [
+    "https://emmo.info/emmo/1.0.0-beta5/disciplines/materials"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/disciplines/metrology": [
+    "https://emmo.info/emmo/1.0.0-beta5/disciplines/metrology"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/disciplines/models": [
+    "https://emmo.info/emmo/1.0.0-beta5/disciplines/models"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic": [
+    "https://emmo.info/emmo/1.0.0-beta5/multiperspective/persholistic"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/holistic": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/holistic"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/perceptual": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/perceptual"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/persistence": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/persistence"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/semiotics"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/mereocausality": [
+    "https://emmo.info/emmo/1.0.0-beta5/mereocausality"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic": [
+    "https://emmo.info/emmo/1.0.0-beta5/multiperspective/symbolic"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/physicalistic": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/physicalistic"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/disciplines/math": [
+    "https://emmo.info/emmo/1.0.0-beta5/disciplines/math"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/multiperspective/properties": [
+    "https://emmo.info/emmo/1.0.0-beta5/multiperspective/properties"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/multiperspective/workflow": [
+    "https://emmo.info/emmo/1.0.0-beta5/multiperspective/workflow"
+  ],
+  "http://emmo.info/emmo/1.0.0-beta5/perspectives/standardmodel": [
+    "https://emmo.info/emmo/1.0.0-beta5/perspectives/standardmodel"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "policyId": "POL-V3-001",
+  "version": "1.2.0",
+  "status": "approved",
+  "date": "2026-11-01",
+  "approvedBy": "owner (phiên 01/11/2026)",
+  "approvalDecision": "DEC-V3-008",
+  "amendments": ["DEC-V3-009", "bugfix: fade tolerance cap = 5x absTol"],
+  "note": "Tolerance khai báo trước khi chạy rule; đổi policy phải có DEC mới + chạy lại toàn bộ regression.",
+  "comparability": {
+    "rateRelativeTolerance": 0.1,
+    "temperatureToleranceC": 2.0,
+    "requireSameReferenceMethod": true,
+    "requireStageOverlap": true,
+    "tierMismatchComparable": true
+  },
+  "fade": {
+    "absoluteTolerancePctPoints": 1.0,
+    "relativeTolerance": 0.05
+  },
+  "conflict": {
+    "absoluteTolerancePctPoints": 1.0
+  }
+}

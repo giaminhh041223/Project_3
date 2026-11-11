@@ -1,0 +1,23 @@
+[
+  {
+    "contextId": "ctx-byd-energy",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-byd-energy"
+  },
+  {
+    "contextId": "ctx-byd-general",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "policyId": "policy-general"
+  },
+  {
+    "contextId": "ctx-byd-module",
+    "subject": "asset:byd-hvs-module",
+    "method": "datasheet",
+    "policyId": "policy-general"
+  }
+]

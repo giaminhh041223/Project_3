@@ -1,0 +1,145 @@
+{
+  "schema": "bev-v2-import-coverage/1",
+  "date": "2026-11-11",
+  "basis": "47 owl:imports duy nhất do 27 file pin khai báo; phân loại bằng ontology IRI + owl:versionIRI; reason/note viết tay; verify_imports.py đối chiếu lại từng mục trên toàn bộ file pin.",
+  "generatedBy": "v2/tbox/audit_imports.py",
+  "counts": {
+    "mapped": 21,
+    "alias_version": 5,
+    "alias_exact": 5,
+    "mapped_other_stack": 1,
+    "absent": 15
+  },
+  "uniqueDeclared": 47,
+  "absent": [
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/disciplines/computerscience",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/disciplines/isq",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/disciplines/manufacturing",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/disciplines/math",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/disciplines/metrology",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/disciplines/models",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/disciplines/units/siacceptedunits",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/mereocausality",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/perspectives/holistic",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/reference/data",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/reference/persholistic",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/1.0.2/reference/workflow",
+      "reason": "emmo_monolith",
+      "note": "Module con của EMMO 1.0.2; pin gộp, không pin riêng."
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/chemical-substance/0.15.0/dependencies",
+      "reason": "chemsub_deps_unpinned",
+      "note": "Chỉ pin chemical-substance root; module dependencies không có file trong bộ pin. Ghi cho V1."
+    }
+  ],
+  "aliasVersion": [
+    {
+      "iri": "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-manufacturing",
+      "pinnedFile": "bdo_0.21.0_modules/battery-manufacturing.ttl",
+      "note": "BTO stack khai báo BDO 0.18.6 module manufacturing; bộ pin chỉ có file 0.21.0. Subset BTO không dùng term module này; gap ghi cho V1."
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference",
+      "pinnedFile": "bdo_0.21.0_modules/battery-reference.ttl",
+      "note": "BTO stack khai báo BDO 0.18.6 reference; pin chỉ có 0.21.0. Không dùng trong subset BTO."
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/characterisation-methodology/1.0.2/chameo",
+      "pinnedFile": "chameo_1.0.0.ttl",
+      "note": "BTO import CHAMEO 1.0.2 nhưng pin là 1.0.0 (BTO map map IRI unversioned). Cần xác nhận 1.0.0 thay được 1.0.2 hoặc pin thêm trước G1."
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/dependencies",
+      "pinnedFile": "edo_0.39.0_electrochemistry-dependencies.ttl",
+      "note": "BTO legacy stack dùng EDO 0.31.1; không pin dependencies 0.31.1. W1.2 dùng EDO 0.39 cho BattINFO stack; gap ghi cho V1."
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-testing",
+      "pinnedFile": "edo_0.39.0_modules_electrochemistry-testing.ttl",
+      "note": "BTO legacy stack dùng EDO 0.31.1 module testing; pin là 0.39.0. Không dùng trong subset BTO."
+    }
+  ],
+  "aliasExact": [
+    {
+      "iri": "https://w3id.org/emmo/1.0.2",
+      "pinnedFile": "emmo_1.0.2.ttl"
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-testing",
+      "pinnedFile": "bdo_0.18.6_battery-testing.ttl"
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-quantities",
+      "pinnedFile": "edo_0.31.1_electrochemistry-quantities.ttl"
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/manufacturing/0.1.0-beta/modules/manufacturing-equipment",
+      "pinnedFile": "edo_0.39.0_modules_manufacturing-equipment.ttl"
+    },
+    {
+      "iri": "https://w3id.org/emmo/domain/manufacturing/0.1.0-beta/modules/manufacturing-processes",
+      "pinnedFile": "edo_0.39.0_modules_manufacturing-processes.ttl"
+    }
+  ],
+  "dangling": {
+    "total": 0,
+    "byKind": {},
+    "note": "27 IRI EMMO/EDO đã được copy từ file pin vào subset; xsd:string là built-in datatype và được ghi riêng trong subset_manifest.json. Không còn IRI restriction treo."
+  }
+}

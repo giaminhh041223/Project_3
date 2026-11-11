@@ -1,0 +1,49 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix constant: <http://qudt.org/vocab/constant/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qkdv: <http://qudt.org/vocab/dimensionvector/> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix si-quantity: <https://si-digital-framework.org/quantities/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix voag: <http://voag.linkedmodel.org/schema/voag#> .
+
+quantitykind:Temperature
+  a qudt:QuantityKind ;
+  dcterms:description """Temperature is a physical property of matter that quantitatively expresses the common notions of hot and
+    cold. Objects of low temperature are cold, while various degrees of higher temperatures are referred to as warm or hot. Heat
+    spontaneously flows from bodies of a higher temperature to bodies of lower temperature, at a rate that increases with the
+    temperature difference and the thermal conductivity.
+  """^^qudt:LatexString ;
+  qudt:applicableUnit unit:DEG_C ;
+  qudt:applicableUnit unit:DEG_C_GROWING_CEREAL ;
+  qudt:applicableUnit unit:DEG_F ;
+  qudt:applicableUnit unit:DEG_R ;
+  qudt:applicableUnit unit:DecaK ;
+  qudt:applicableUnit unit:K ;
+  qudt:applicableUnit unit:MegaK ;
+  qudt:applicableUnit unit:MilliDEG_C ;
+  qudt:applicableUnit unit:MilliK ;
+  qudt:applicableUnit unit:PlanckTemperature ;
+  qudt:dbpediaMatch "http://dbpedia.org/resource/Temperature"^^xsd:anyURI ;
+  qudt:eclassCode "0173-1#Z4-BAJ202#001" ;
+  qudt:hasDimensionVector qkdv:A0E0L0I0M0H1T0D0 ;
+  qudt:iec61360Code "0112/2///62720#UAD374" ;
+  qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/ListsOfUnitsAllVersions/0112-2---62720%23UAD374"^^xsd:anyURI ;
+  qudt:plainTextDescription """Temperature is a physical property of matter that quantitatively expresses the common notions of
+    hot and cold. Objects of low temperature are cold, while various degrees of higher temperatures are referred to as warm or
+    hot. Heat spontaneously flows from bodies of a higher temperature to bodies of lower temperature, at a rate that increases
+    with the temperature difference and the thermal conductivity.
+  """ ;
+  qudt:wikidataMatch <http://www.wikidata.org/entity/Q11466> ;
+  rdfs:comment "Applicable units are those of quantitykind:Temperature" ;
+  rdfs:isDefinedBy <http://qudt.org/3.5.3/vocab/quantitykind> ;
+  rdfs:label "Temperature"@en ;
+  rdfs:seeAlso quantitykind:ThermodynamicTemperature .

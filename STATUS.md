@@ -1,0 +1,77 @@
+# Hiện trạng Project 3 ngày 28 tháng 10 năm 2026
+
+## Đã thực hiện và có đầu ra
+
+- Scope và timeline hiện hành: `ke_hoach/SCOPE_VA_PLAN_PROJECT3_2026-10-07.md`.
+- Clone kho BTO ở `external/bto`, commit `c4bcc82580861e18d08a6e3bebe893caf4c8c314`. Không thay dữ liệu upstream.
+- Môi trường riêng `.venv-bto`, các gói khóa trong `research/bto_reproduction/requirements.lock.txt`. Cài lại từ lock và `pip check` đã thành công.
+- Parse 52/52 tệp TTL ở root và ontologies. Danh mục hash/imports: `research/bto_reproduction/results/source_inventory.json`.
+- Chạy 15 lần truy vấn (3 truy vấn × 5 cấu hình), lưu CSV/JSON và chế độ suy luận.
+- T01 đã xác nhận đầu vào của năm cấu hình ngày 07/10: 52 hash nguồn và các hash truy vấn khớp manifest; 15 cặp JSON/CSV khớp số dòng và cột trong bảng tổng hợp. Ghi chép: [baseline T01](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md). Chưa xác nhận tái lập đầy đủ bài báo.
+- T02 đã lập [bảng 11 CQ](research/bto_reproduction/cq_register.csv) ngày 07/10, giữ nguyên nhãn phạm vi của bài: 8 Yes, 3 No (CQ6/CQ9/CQ11). Ghi chú riêng phần bao phủ hạn chế của CQ1/CQ10 và dữ liệu cá thể còn thiếu; chưa coi đây là bộ CQ đã kiểm thử đạt. Xem [ghi chép T02](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md).
+- T03 đã lần theo use case separator và lập sơ đồ 11 cá thể/12 cạnh asserted có trong A/B, kèm bằng chứng Turtle và bảng 12 restriction ở schema. Phân biệt phần hiệu chuẩn, mẫu raw/prepared, tham số đo và metadata chưa có đầy đủ trong cá thể. Xem [ghi chép T03](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md); chưa chứng minh hồ sơ thử nghiệm đầy đủ.
+- T04 đã lập [paper_expected.json](research/bto_reproduction/paper_expected.json) ngày 07/10 từ ảnh gốc Hình 9–11, gồm 17 dòng/65 ô; giữ 6 ô trống, 1 tên bị cắt và 1 ô có codepoint đơn vị chưa rõ. Đã audit query/PREFIX và kiểm tra cú pháp; không thay baseline hoặc suy ra RDF term đầy đủ từ ảnh.
+- T05 đã lập ma trận phiên bản/imports ngày 08/10 trong [ghi chép T05](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md). Parse lại 52/52 TTL và đối chiếu hash/metadata với inventory: khớp. Phân biệt README, ontology/version IRI, versionInfo và năm cấu hình đã chạy; chưa nạp imports hoặc chạy lại query.
+- T06 đã lập [danh mục 3 nguồn](research/bto_reproduction/data_sources.csv) ngày 08/10: Oxford V1, metadata Battery Archive/SNL và BYD HVS BCU2.0 V1.0. Đã tải/đọc PDF BYD 2 trang, chọn cấu hình HVS 5.1 làm hồ sơ stack/pack tham chiếu và ghi hash. Xem [ghi chép T06](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md).
+- Báo cáo tuần [14/10](bao_cao/BTO/2026-10-14_bao_cao_tuan.md) (kỳ 07–13/10) đã lập; chưa có ghi nhận đã nộp.
+- T08 ngày 16/10: [import manifest](research/bto_reproduction/results/t08_import_manifest.json) cho B có 52 mục/47 tệp. Mỗi tệp ghi repo/commit/SHA-256; nhánh được khóa theo ngày thay đổi cuối của B (2024-06-05).
+  - Khớp: 48 mục đúng ontology IRI hoặc versionIRI.
+  - Chưa khớp: 3 mục có tệp nhưng khác IRI, 1 mục thiếu (chemicalsubstance 0.4.0-beta).
+  - Closure không định nghĩa 26 thuật ngữ CHAMEO namespace cũ mà B dùng.
+  - Script [import_closure.py](research/bto_reproduction/import_closure.py).
+- T09 ngày 16/10: [snapshot_scan.py](research/bto_reproduction/snapshot_scan.py) quét 9 commit × 2 bộ × 4 chế độ.
+  - Hình 11 7/6 là artefact luật gộp literal khác language tag của owlrl RDFS (đã chứng minh); RDFS strict và OWL RL đều 6/6.
+  - Hình 10 khớp 7/8. Không thấy fA trong 9 snapshot đã khảo sát; query rộng lấy HardwareType1 từ dữ liệu B, còn nguyên nhân ảnh tác giả không có dòng này chưa rõ.
+  - C+A 1 dòng do root đổi namespace CHAMEO ở commit `135c2bf`.
+- T10 ngày 16/10: không có Stardog SL. Chọn owlrl RDFS (baseline cũ), RDFS strict literals (chính) và OWL RL (kiểm tra chéo), gọi là đối chiếu chức năng. Chạy B + tập imports T08 (33.666 triple): Hình 10/11 không đổi ở asserted/RDFS/strict; Hình 9 thêm 1 dòng chỉ ở owlrl RDFS do `"C"@en` của EMMO. OWL RL trên tập imports (khoảng 44 phút) trả 3/11/6 dòng, khớp lần lượt 3/3, 7/8, 6/6 expected. Hai dòng Hình 10 thêm so với B do suy luận gộp Length1/Width1 dùng chung một cá thể đơn vị; cập nhật kiểm tra HermiT được tách theo cấu hình ở T13.
+- T11 ngày 16/10: ORA trả HTTP 200. Đã đọc Readme Oxford gốc (đối tượng, thiết bị, điều kiện, trường/đơn vị, ODbL/DbCL) và cập nhật DS01.
+  - `ExampleDC_C1.mat` và `Readme.txt` đã tải vào `external/data_src/oxford_v1/` (mỗi tệp một thư mục), có SHA-256.
+  - [inspect_mat.py](research/bto_reproduction/inspect_mat.py) đọc cấu trúc: `.ch`/`.dc` với `t, v, q, T, i` khớp Readme. Tích phân dòng khớp `q` dưới 0,15 %, xác nhận s/mA/mAh.
+  - Chốt hướng 2: cell Oxford + hồ sơ pack BYD riêng, không có phép đo pack/BESS.
+- Báo cáo tuần [20/10](bao_cao/BTO/2026-10-20_bao_cao_tuan.md) lập ngày 16/10, chưa nộp.
+- Ngày 17/10: [hướng dẫn HermiT](research/bto_reproduction/protege/HUONG_DAN_HERMIT.md) ghi B nguyên trạng + catalog có `isConsistent=true` nhưng 16 triple B không dịch thành axiom logic, còn thiếu chemicalsubstance. Cấu hình riêng thêm 15 khai báo kiểu có [raw log `isConsistent=false`, justification 9 axiom](research/bto_reproduction/results/protege_typed_hermit_explain.txt). Không gán kết quả typed cho B nguyên trạng; coherence chưa kiểm.
+- T13 ngày 24/10: đã chốt [báo cáo baseline](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md#t13--chốt-báo-cáo-baseline-bto-24102026), có ma trận B/tập imports × ba chế độ, bốn trạng thái bằng chứng, phạm vi CQ, cách chạy lại và hash artefact. Đã kiểm 224/240 record query trong JSON/CSV (240 chứa lại 224), 49 blob/bản sao imports và 110 tệp được giữ nguyên. Hoàn thành báo cáo baseline, chưa tái lập đầy đủ.
+
+- T14 ngày 24/10: đã lập [mapping thiết kế 8 nhóm trường Oxford](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md#t14--chọn-thuật-ngữ-cho-một-bản-ghi-oxford-24102026), có IRI/định nghĩa/version/hash nguồn. Chọn 6 nhóm cho pilot ở mức thiết kế; F03 (740 mAh) chưa đủ căn cứ gán RatedCapacity, F08 (T) giữ raw và chưa chốt lớp Celsius/vị trí cảm biến. Đơn vị tra đúng commit EMMO beta7, chưa nạp module vào baseline. Giữ nguyên 113 tệp nguồn/nghiên cứu; chưa tạo TTL pilot hoặc kiểm coherence mapping.
+
+- T15 ngày 28/10: [pilot RDF](research/bto_reproduction/pilot/README.md) riêng, 139 triple/1 record/6 dòng query khớp expected. Có 5 số đọc MAT cùng index và 1 phát biểu capacity riêng từ README, source hash/locator; kiểm 9 class IRI từ 5 source snapshots. Ba negative checks trên graph copy bị từ chối; đây chưa phải validator BESS hoặc benchmark. [Report](research/bto_reproduction/pilot/results/verification.json).
+- T16 ngày 28/10: replay mới B + RDFS strict bằng file local khớp 3/3, 7/8, 6/6 expected; output giữ riêng. Có [báo cáo giai đoạn](bao_cao/BTO/2026-10-28_bao_cao_tuan.md) và gói `bao_cao/BTO/Project3_BTO_pilot_2026-10-28.zip`, hướng dẫn/manifest kiểm hash; hoàn thành muộn một ngày so với 27/10. Chưa gửi/nộp báo cáo thay người dùng.
+
+## Nhánh BEV-BESS (bổ sung 01/11/2026 — không thay các mục BTO ở trên)
+
+Nhánh `research/bess_evidence_validation/` chạy song song, không sửa baseline `research/bto_reproduction/`.
+
+- **v1/MVP (28/10):** 6 rule, 8 bundle/48 claim/24 finding; 29/29 test; B3 micro-F1 1.0 **trên fixture**, không phải external validation.
+- **v2 (30/10–01/11):** G0 self-approved 31/10; W1.1/W1.3/W1.5–W1.7 Done — Proposed. W1.2 rev.5 (01/11) thay verifier hard-code bằng coverage dẫn xuất từ upstream: 47 import = 13 mapped + 1 other-stack + 11 alias_exact + 7 alias_version + 15 absent có lý do; 28 dangling ref phân loại; `verify_imports.py` có mutation test. 52 test v2 pass, 5 verifier Failures 0. **G1 đóng có điều kiện (G1c)** theo DEC-V3-003 vì không bố trí được IR người; IR ghi nợ (IR-D1/IR-D4), mọi kết luận gắn nhãn "no human IR". G0.5a people NO-GO, G0.5b NO-GO.
+- **v3 (31/10–01/11):** **DEC-V3-001/002 đã được owner ký 01/11/2026**; **V1–V4 đã xong ở mức kỹ thuật**: V1 subset/pin 15 term + mapping 16 dòng + SHACL 4 shape + 6 CQ; V2 trajectory hai nhánh per-cycle/checkpoint (DEC-V3-007), 10 fixture, 17 test; V3 rule engine 4 rule + trace, policy POL-V3-001 đã duyệt (DEC-V3-008) và siết fade 10%→5% (DEC-V3-009), **116 test OK**; V4 benchmark **12 bundle / 54 claim / 36 finding / 18 negative**, freeze FRZ-V3-001 (8 dev/4 test, 0 overlap), coverage **54/54** với **nhãn author-adjudicated, không IAA**. Dữ liệu Tier A: Oxford 8 cell + ISU-ILCC 251 cell (RPT C/5, C/2). `DEC-V3-005` đóng RQ3.2; spike 47 cell chỉ là bằng chứng khả thi, **không phải benchmark/validation**.
+- **Còn chờ người:** gửi email SNL (tuỳ chọn, ISU đã thay vai trò campaign 2); IR vẫn defer; baseline hash `v2/` đã có. `DEC‑V3‑005` (đóng RQ3.2) và `DEC‑V3‑006` (SoC audit) đã ký 01/11/2026.
+- **Giới hạn chung:** chưa có real-data validation, chưa có pair đo thật, chưa được gọi implemented/validated/approved ngoài phạm vi đã ghi.
+
+## Đang cần xử lý
+
+- Hình 10: fA và HardwareType1 không tái lập được từ artefact công khai. Giả thuyết về DB tác giả, ảnh cắt hoặc Stardog chưa kiểm chứng được. Không sửa đơn vị hay xóa dòng để ép 8 dòng.
+- Import closure chưa hoàn chỉnh:
+  - 3 mục khác IRI và 1 mục thiếu;
+  - redirect w3id lịch sử chưa kiểm chứng;
+  - closure chứa đồng thời EMMO beta5 và beta7 khác namespace.
+  
+  Xem [G1](research/bto_reproduction/GAPS.md).
+- Chưa chạy Stardog SL, OOPS/FOOPS lại hoặc kiểm coherence toàn bộ lớp; pySHACL đã cài nhưng chưa có shapes mở rộng. HermiT đã có kết quả giới hạn theo hai cấu hình, không đồng nghĩa kiểm đầy đủ mọi tiên đề của B.
+- B nguyên trạng/typed overlay được OWL API đọc khác nhau; kết quả nhất quán và bất nhất phải giữ theo cấu hình. Chưa có raw log nguyên trạng riêng trong results; raw log typed có 9 axiom, không sửa B. Xem [G5](research/bto_reproduction/GAPS.md) và kết luận T13.
+- Dữ liệu Oxford: chemistry, CV trong sạc lão hóa (tệp mẫu chỉ có CC), `T` là nhiệt độ cell hay buồng, và định dạng ngày bắt đầu vẫn chưa rõ. Tệp chính 253,8 MB chưa tải; cần hỏi trước nếu T15 dùng.
+  - Datasheet BYD là thông số công bố; không có phép đo pack/BESS.
+- T14: README chỉ nêu 740 mAh, chưa đủ điều kiện nhận là manufacturer-rated; `q` là điện lượng tích lũy của nhánh, không tự làm capacity/SoH. Chú giải Celsius của beta7 có điểm cần review. File prefix units khai báo version IRI khác đường dẫn tệp; dùng đúng IRI header, không sửa theo suy đoán.
+
+## Chưa triển khai
+
+- Ontology BESS tích hợp, validator hồ sơ (SHACL/context/evidence), benchmark/oracle và LLM. T15 mới kiểm một record metadata bằng query/negative checks; chưa triển khai instance model EMMO đầy đủ hoặc chứng nhận coherence mapping.
+- Dữ liệu thử nghiệm pack/BESS hoặc log vận hành thực tế: chưa có nguồn.
+- Xác nhận giảng viên duyệt CQ, quy tắc, mức tái lập hoặc đóng góp học thuật.
+
+## Tiến độ và ưu tiên tới 03 tháng 11
+
+Checklist giai đoạn đầu: **14/16 task hoàn thành theo phạm vi**, T07/T12 còn khâu nộp/xác nhận dù nội dung báo cáo đã có. 87,5% là tỷ lệ checkbox giai đoạn đầu, không phải tiến độ toàn Project 3. Kế hoạch cả kỳ còn 10 mốc sau 27/10 tới 31/12; mốc 27/10 còn thiếu module BESS tích hợp, sơ đồ hiện tại mới là thiết kế tham chiếu.
+
+1. Chốt 4–6 CQ mở rộng, output/status mong đợi và dữ liệu/rule cần cho từng CQ; nhờ giảng viên review trước khi tăng code/LLM.
+2. Thiết kế assertion/context/evidence và một hồ sơ BYD riêng, giữ cell Oxford không có serial và không nối thành phần vật lý không có nguồn.
+3. Chuẩn bị rubric/oracle và baseline JSON dùng cùng dữ liệu/rule, sau đó mới triển khai SHACL/validator. Bảo toàn gaps RatedCapacity/T, imports và sai khác BTO.

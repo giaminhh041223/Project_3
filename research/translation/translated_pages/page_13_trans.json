@@ -1,0 +1,61 @@
+{
+  "page_num": 13,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        424.41693115234375,
+        54.864105224609375,
+        442.073974609375,
+        736.490966796875
+      ],
+      "orig_text": "Fig. 12. Summary of BTO’s classes, object properties and datatype properties in a taxonomical display. All of the elements in bold are those defined in BTO; the elements in plain font are those from the aligned ontologies (EMMO,\nCHAMEO, etc.).\n",
+      "vi_text": "Hình 12. Tóm tắt các lớp, thuộc tính đối tượng (object properties) và thuộc tính dữ liệu (datatype properties) của BTO. Trong các góc nhìn thuộc tính đối tượng và dữ liệu, các mũi tên màu xanh lam và màu vàng lần lượt chỉ ra miền xác định (domain) và miền giá trị (range) của mỗi thuộc tính.",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "orig_text": "13 \n",
+      "vi_text": "13 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

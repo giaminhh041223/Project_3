@@ -1,0 +1,243 @@
+{
+  "page_num": 2,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        37.58695983886719,
+        53.85289001464844,
+        288.6737976074219,
+        158.87750244140625
+      ],
+      "orig_text": "test application, BTO allows to specify which hardware can be used\nfor a particular battery separator test. In addition, it allows to check\nwhether the user can measure with their test hardware and the given\nvoltage specifications a certain battery sample (e.g. separator layers\nwith different thicknesses), given the maximum voltage of the test\nand the required accuracy. As a specific example, BTO can help de-\nsign a high-voltage separator test experiment, combining the separator\nrequirements (e.g. thicker separators require a higher maximum test\nvoltage), the hardware requirements (e.g. via the voltage specifications\nof the tester), and the required accuracy from the measurement process.\n",
+      "vi_text": "ứng dụng thử nghiệm, BTO cho phép chỉ định phần cứng nào có thể được sử dụng cho một loại mẫu pin cụ thể, chẳng hạn như máy đo nguồn/đo điện trở cao chính xác có khả năng cung cấp điện áp thử nghiệm cần thiết và đo dòng rò cực nhỏ với độ phân giải femtoampere. Điều này được bổ sung bởi dữ liệu về mẫu tế bào pin, ví dụ như kích thước mẫu cũng như độ dày của lớp màng ngăn. Do đó, BTO biểu diễn cả dữ liệu chuỗi thời gian dòng điện và điện áp thu được từ thí nghiệm, lẫn các thông số phần cứng của thiết bị thử nghiệm.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        37.586944580078125,
+        159.68089294433594,
+        288.6780700683594,
+        369.84521484375
+      ],
+      "orig_text": "BTO lies at the application level of the ecosystem for materials\nscience and engineering (MSE) of the Elementary Multiperspective\nMaterial Ontology (EMMO). EMMO is a multidisciplinary ontology that\nencompasses fundamental concepts and relations, in order to model\nchemistry, materials, products, and related processes. BTO is closely\naligned with EMMO itself and with the Characterization Methodol-\nogy Ontology (CHAMEO) (Del Nostro et al., 2022; Del Nostro et al.,\n2022), the latter being a domain-level ontology, based on EMMO (De\nBaas et al., 2023), providing concepts for characterization methods\nand experiments. As an application ontology belonging to the domain\naddressed by CHAMEO (characterization of materials), BTO thus sig-\nnificantly draws from CHAMEO’s, and in turn, EMMO’s classes and\nproperties. This will be apparent when the ontology is described in\nSection 5. BTO is also connected and aligned with other relevant\ndomain-level ontologies from EMMO’s ecosystem, including the Battery\nDomain Ontology (BDO), and the Electrochemistry Domain Ontology\n(EDO). As it stands, BTO places itself as one of the many applica-\ntion ontologies within EMMO’s ecosystems, which include the MAEO\nontology (Del Nostro et al., 2023; Goldbeck and Toti, 2021), among\nothers.\n",
+      "vi_text": "BTO nằm ở cấp độ ứng dụng trong hệ sinh thái các ontology cho khoa học vật liệu, được xây dựng dựa trên Elementary Multiperspective Material Ontology (EMMO) (EMMC-Consortium, 2014-2022). Cụ thể, BTO mở rộng các khái niệm từ Characterization Methodology Ontology (CHAMEO) (Del Nostro và cs., 2022; Del Nostro và cs., 2022) và tương thích với Battery Domain Ontology (BDO) (Clark và cs., 2022a) cũng như Electrochemistry Domain Ontology (EDO). Với vị thế này, BTO tự định vị là một trong nhiều application ontology trong hệ sinh thái EMMO, bao gồm cả MAEO ontology (Del Nostro và cs., 2023; Goldbeck và Toti, 2021) cùng nhiều ontology khác.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58695983886719,
+        371.1339111328125,
+        288.6802673339844,
+        528.9714965820312
+      ],
+      "orig_text": "This work details the development of BTO, its structure and compo-\nnents, and its potential applications, underlining its significant contri-\nbutions to the battery testing area, and is made up of the following\nsections: Section 2 discusses related work. Section 3 provides the\nevidence for the ontology’s scope presenting a list of competency\nquestions. Section 4 lists the ontologies with which BTO is aligned,\namong which lies EMMO and related domain ontologies. Section 5\ndescribes the ontology thoroughly, with its classes and properties, and\nunderlines how BTO complies with the FAIR principles of ontologies,\nfour characteristics that an ontology must possess: Findable, Accessible,\nInteroperable and Reusable. Section 6 reports a battery testing applica-\ntion scenario and the corresponding implementation of the ontology,\nwith its instances defined and stored in a triplestore, against which a\nnumber of queries are performed and discussed. Finally, in Section 8\nconclusions are drawn.\n",
+      "vi_text": "Công trình này trình bày chi tiết về quá trình phát triển BTO, cấu trúc, các thành phần và các ứng dụng tiềm năng của nó, nhấn mạnh những đóng góp quan trọng cho lĩnh vực thử nghiệm pin, bao gồm các phần sau: Mục 2 thảo luận về các nghiên cứu liên quan. Mục 3 cung cấp minh chứng cho phạm vi của ontology thông qua danh sách các câu hỏi năng lực (competency questions). Mục 4 liệt kê các ontology mà BTO liên kết, trong đó có EMMO và các domain ontology liên quan. Mục 5 mô tả chi tiết ontology với các lớp và thuộc tính của nó, đồng thời nhấn mạnh sự tuân thủ của BTO với các nguyên tắc FAIR của ontology: Tìm kiếm được (Findable), Truy cập được (Accessible), Tương tác được (Interoperable) và Tái sử dụng được (Reusable). Mục 6 báo cáo một kịch bản ứng dụng thử nghiệm pin và việc triển khai tương ứng của ontology, với các cá thể được định nghĩa và lưu trữ trong triplestore, qua đó một số truy vấn được thực hiện và thảo luận. Cuối cùng, Mục 8 rút ra các kết luận.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58700180053711,
+        541.3549194335938,
+        99.90477752685547,
+        551.3175048828125
+      ],
+      "orig_text": "2. Related work\n",
+      "vi_text": "2. Nghiên cứu liên quan",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        37.58699035644531,
+        563.19189453125,
+        288.6766052246094,
+        699.9044799804688
+      ],
+      "orig_text": "The integration of ontological frameworks within battery research\nand management systems is increasingly recognized as pivotal for\nadvancing battery technologies and optimizing battery production pro-\ncesses. This recognition is highlighted across several studies, which\ncontribute diverse perspectives on the implementation and potential\nof battery ontologies. In the following paragraphs, the main related\nworks that specifically pertain to the development and application of\nontologies in battery testing and management systems are discussed. A\nmore thorough discussion of the contribution and effectiveness of the\npresent work within the context of materials science and engineering\ncan be found in Section 7. For additional details and a broader context\non battery ontologies, readers are referred to the comprehensive review\nin Clark et al. (2022b).\n",
+      "vi_text": "Việc tích hợp các khung ngữ nghĩa ontology vào nghiên cứu pin và các hệ thống quản lý ngày càng được công nhận là then chốt để thúc đẩy công nghệ pin và tối ưu hóa các quy trình sản xuất pin. Sự công nhận này được nhấn mạnh qua nhiều nghiên cứu, mang lại các góc nhìn đa dạng về việc triển khai và tiềm năng của ontology về pin. Trong các đoạn văn tiếp theo, các công trình liên quan chính gắn liền với sự phát triển và ứng dụng ontology trong thử nghiệm pin và hệ thống quản lý sẽ được thảo luận. Thảo luận kỹ lưỡng hơn về đóng góp và hiệu quả của nghiên cứu này trong bối cảnh khoa học và kỹ thuật vật liệu có thể tìm thấy ở Mục 7. Để biết thêm chi tiết và bối cảnh rộng hơn về ontology pin, bạn đọc có thể tham khảo bài tổng quan toàn diện của Clark và cs. (2022b).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        37.58697509765625,
+        700.7079467773438,
+        288.6786193847656,
+        742.3574829101562
+      ],
+      "orig_text": "The above mentioned review outlines the significant challenges\nand opportunities within the realm of battery research and ontology\ndevelopment. According to the findings of the review’s authors, the\nmodern landscape of battery development is marked by an intersection\n",
+      "vi_text": "Bài tổng quan nêu trên phác thảo những thách thức và cơ hội đáng kể trong lĩnh vực nghiên cứu pin và phát triển ontology. Theo phát hiện của các tác giả bài tổng quan, bức tranh hiện đại về phát triển pin được đánh dấu bởi sự giao thoa",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        306.60382080078125,
+        53.85289001464844,
+        557.6927490234375,
+        189.6304931640625
+      ],
+      "orig_text": "of traditional scientific domains with cutting-edge fields such as artifi-\ncial intelligence. However, a major impediment to this advancement is\nthe absence of standardized data and vocabulary, which are crucial for\ninteroperability and the effective integration of artificial intelligence\ntechnologies in battery development. The authors emphasize that a\nwell-structured and expansive battery ontology is not only fundamental\nfor supporting digital transformation and standardization initiatives,\nsuch as the battery passport (Clark et al., 2022b), but also vital for\naccelerating knowledge transfer in a format that is accessible to both\nhumans and machines. This review aptly summarizes the current state\nof ontology development, underlining the pressing need for compre-\nhensive ontological frameworks in the battery sector and highlighting\nongoing efforts to address these needs.\n",
+      "vi_text": "giữa các lĩnh vực khoa học truyền thống với các lĩnh vực tiên tiến như trí tuệ nhân tạo. Tuy nhiên, rào cản lớn đối với sự tiến bộ này là việc thiếu dữ liệu và từ vựng chuẩn hóa, vốn đóng vai trò cốt tử cho khả năng tương tác và tích hợp hiệu quả các công nghệ trí tuệ nhân tạo trong phát triển pin. Các tác giả nhấn mạnh rằng một ontology pin toàn diện và có cấu trúc tốt không chỉ là nền tảng để hỗ trợ chuyển đổi số và các sáng kiến chuẩn hóa, chẳng hạn như hộ chiếu pin (battery passport) (Clark và cs., 2022b), mà còn có ý nghĩa sống còn để đẩy nhanh việc truyền giao tri thức dưới định dạng mà cả con người và máy móc đều có thể tiếp cận được. Bài tổng quan này tóm lược xác đáng hiện trạng phát triển ontology, nhấn mạnh nhu cầu cấp thiết về các khung ngữ nghĩa toàn diện trong ngành pin và nêu bật những nỗ lực hiện nay nhằm giải quyết các nhu cầu đó.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        306.60400390625,
+        190.1998748779297,
+        557.6942138671875,
+        242.10150146484375
+      ],
+      "orig_text": "Wessel et al. introduce an ontology-based traceability system for\ndata acquisition across the battery cell manufacturing process. By\nestablishing interoperable data acquisition, their methodology aids in\nreducing costs and environmental impacts by improving transparency\nand efficiency in manufacturing (Wessel et al., 2021).\n",
+      "vi_text": "Wessel và cs. giới thiệu một hệ thống truy xuất nguồn gốc dựa trên ontology để thu thập dữ liệu trong toàn bộ quy trình sản xuất tế bào pin. Bằng cách thiết lập cơ chế thu thập dữ liệu tương tác được, phương pháp của họ hỗ trợ giảm chi phí và tác động môi trường thông qua việc cải thiện tính minh bạch và hiệu quả trong sản xuất (Wessel và cs., 2021).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        306.60382080078125,
+        242.67088317871094,
+        557.6948852539062,
+        399.4184875488281
+      ],
+      "orig_text": "Clark et al. (2022a) introduce the Battery Interface Ontology (Bat-\ntINFO), which is meant to address the fragmented battery data land-\nscape by enabling interoperability and semantic knowledge represen-\ntation. This open-source ontology, developed under the EU H2020\nproject BIG-MAP, has the purpose of enabling standardized data ex-\nchange among more than thirty European research institutes and com-\npanies. By providing a common vocabulary and the ability to construct\nqueryable data graphs, BattINFO should enhance collaborative research\nand accelerate battery development. BattINFO integrates a range of\nrelevant domain ontologies and terminologies, including the Battery\nDomain Ontology, featuring a taxonomical description of different\ntypes of batteries and related domain concepts based on IEC Termi-\nnology,1 the Electrochemistry and the Chemical Substances Domain\nOntologies.2 It supports the creation of linked data and compliance with\nFAIR data guidelines.3\n",
+      "vi_text": "Clark và cs. (2022a) giới thiệu Battery Interface Ontology (BattINFO), nhằm giải quyết sự phân mảnh của bức tranh dữ liệu pin bằng cách kích hoạt khả năng tương tác và biểu diễn tri thức ngữ nghĩa. Ontology mã nguồn mở này, được phát triển trong khuôn khổ dự án EU H2020 BIG-MAP, có mục đích cho phép trao đổi dữ liệu chuẩn hóa giữa hơn 30 viện nghiên cứu và doanh nghiệp châu Âu. Bằng cách cung cấp một bộ từ vựng chung và khả năng xây dựng các đồ thị dữ liệu có thể truy vấn được, BattINFO giúp tăng cường nghiên cứu cộng tác và đẩy nhanh sự phát triển của pin. BattINFO tích hợp một loạt các domain ontology và thuật ngữ liên quan, bao gồm Battery Domain Ontology với mô tả phân loại các kiểu pin khác nhau và các khái niệm miền dựa trên Thuật ngữ IEC,1 Electrochemistry và Chemical Substances Domain Ontologies.2 Nó hỗ trợ tạo lập dữ liệu liên kết và tuân thủ các hướng dẫn dữ liệu FAIR.3",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        306.6038818359375,
+        399.9879150390625,
+        557.6951293945312,
+        514.7965087890625
+      ],
+      "orig_text": "In a similar vein, Wessel et al. (2023) discuss a traceability system\ntailored for lithium-ion battery (LiB) cell production. This system is part\nof a quality management strategy designed to optimize the interdepen-\ndencies of manufacturing processes and improve inline quality controls.\nBy enabling detailed tracking and analysis at the electrode-sheet level,\nthe system improves quality and efficiency, helping to reduce costs\nand environmental impact in LiB manufacturing. In a recent work\nby Moradpour et al. (2023b), an interoperable hierarchical data format\nfor battery testing is introduced, which enhances scalability and access.\nThe data format encompasses raw electrical data, calibration data,\nmetadata, and processed data, ensuring reproducibility.\n",
+      "vi_text": "Theo hướng tương tự, Wessel và cs. (2023) thảo luận về một hệ thống truy vết được thiết kế riêng cho sản xuất tế bào pin lithium-ion (LiB). Hệ thống này là một phần của chiến lược quản lý chất lượng nhằm tối ưu hóa sự phụ thuộc lẫn nhau của các quy trình sản xuất và cải thiện kiểm soát chất lượng trên dây chuyền. Bằng cách cho phép theo dõi và phân tích chi tiết ở cấp độ tấm điện cực, hệ thống cải thiện chất lượng và hiệu quả, giúp giảm chi phí và tác động môi trường trong sản xuất LiB. Trong một nghiên cứu gần đây của Moradpour và cs. (2023b), một định dạng dữ liệu phân cấp có khả năng tương tác cho thử nghiệm pin đã được giới thiệu, giúp nâng cao khả năng mở rộng quy mô và truy cập. Định dạng dữ liệu này bao gồm dữ liệu điện thô, dữ liệu hiệu chuẩn, siêu dữ liệu và dữ liệu đã xử lý, đảm bảo khả năng tái lập.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        306.6039733886719,
+        515.3659057617188,
+        557.6934814453125,
+        577.75146484375
+      ],
+      "orig_text": "Building on the theme of unification, Mutz et al. present an on-\ntology tailored for lithium-ion battery production, emphasizing the\nsystematic linkage of material attributes and production stages. This\nontology not only fosters the structured storage and retrieval of data\nbut also enhances predictive analytics capabilities within the battery\nmanufacturing workflow (Mutz et al., 2023a).\n",
+      "vi_text": "Phát triển dựa trên chủ đề thống nhất hóa, Mutz và cs. trình bày một ontology dành riêng cho sản xuất pin lithium-ion, nhấn mạnh sự liên kết có hệ thống giữa các thuộc tính vật liệu và các giai đoạn sản xuất. Ontology này không chỉ thúc đẩy việc lưu trữ và truy xuất dữ liệu có cấu trúc mà còn nâng cao năng lực phân tích dự đoán trong quy trình sản xuất pin (Mutz và cs., 2023a).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        306.60400390625,
+        578.3218994140625,
+        557.6919555664062,
+        651.1915283203125
+      ],
+      "orig_text": "In the context of battery management systems, Hamouni et al. detail\nan ontology-based model for estimating the State of Charge (SoC) in\nlithium-ion battery packs used in electric vehicles. This model leverages\nvarious computational methods and real-world data simulations to\nenhance SoC estimation accuracy, illustrating the practical applications\nof ontologies in enhancing battery management practices (Hamouni\net al., 2023).\n",
+      "vi_text": "Trong bối cảnh hệ thống quản lý pin, Hamouni và cs. trình bày chi tiết một mô hình dựa trên ontology để ước tính Trạng thái nạp (SoC) trong các bộ pin lithium-ion sử dụng cho xe điện. Mô hình này tận dụng nhiều phương pháp tính toán và mô phỏng dữ liệu thực tế để nâng cao độ chính xác ước tính SoC, minh họa các ứng dụng thực tiễn của ontology trong việc nâng cao hoạt động quản lý pin (Hamouni và cs., 2023).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 13,
+      "bbox": [
+        306.60400390625,
+        651.7619018554688,
+        557.6887817382812,
+        693.1785278320312
+      ],
+      "orig_text": "Yu et al. explore the application of ontologies in automating dis-\nassembly tasks for end-of-life automotive traction batteries. By inte-\ngrating ontology with artificial intelligence technologies, the study pro-\nposes efficient methodologies for planning the disassembly of diverse\n",
+      "vi_text": "Yu và cs. khám phá ứng dụng của ontology trong việc tự động hóa các tác vụ tháo dỡ pin kéo xe điện hết vòng đời sử dụng. Bằng cách tích hợp ontology với các công nghệ trí tuệ nhân tạo, nghiên cứu đề xuất các phương pháp hiệu quả để lập kế hoạch tháo dỡ cho nhiều loại",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 14,
+      "bbox": [
+        314.260986328125,
+        713.0059814453125,
+        488.394287109375,
+        741.6780395507812
+      ],
+      "orig_text": "1 https://electropedia.org/\n2 https://github.com/BIG-MAP/BattINFO\n3 https://big-map.github.io/BattINFO/getstarted.html\n",
+      "vi_text": "1 https://electropedia.org/\n2 https://github.com/BIG-MAP/BattINFO\n3 https://big-map.github.io/BattINFO/getstarted.html\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 15,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 16,
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "orig_text": "2 \n",
+      "vi_text": "2 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

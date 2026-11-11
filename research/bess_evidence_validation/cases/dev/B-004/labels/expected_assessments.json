@@ -1,0 +1,6 @@
+[
+  {"ruleId": "R04", "focus": {"claimId": "dev-measured-with-datasheet"}, "status": "insufficient_evidence"},
+  {"ruleId": "R04", "focus": {"claimId": "dev-no-evidence"}, "status": "insufficient_evidence"},
+  {"ruleId": "R04", "focus": {"claimId": "dev-scope-mismatch"}, "status": "insufficient_evidence"},
+  {"ruleId": "R04", "focus": {"claimId": "dev-quality-unqualified"}, "status": "insufficient_evidence"}
+]

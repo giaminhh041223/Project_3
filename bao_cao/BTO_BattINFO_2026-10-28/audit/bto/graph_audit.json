@@ -1,0 +1,172 @@
+{
+  "checked_utc": "2026-10-28T00:30:20.881318+00:00",
+  "source": "D:\\Project_3\\external\\bto\\battery-testing-ontology-schema-and-individuals.ttl",
+  "sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+  "triples": 752,
+  "namespace_count_policy": "Only explicit rdf:type declarations in B; no import closure and no inference.",
+  "bto_classes": [
+    "http://w3id.org/emmo-bto/bto#Accuracy",
+    "http://w3id.org/emmo-bto/bto#AlligatorClamps",
+    "http://w3id.org/emmo-bto/bto#AmbientHumidity",
+    "http://w3id.org/emmo-bto/bto#AmbientHumidityUnit",
+    "http://w3id.org/emmo-bto/bto#AmbientLight",
+    "http://w3id.org/emmo-bto/bto#AmbientLightUnit",
+    "http://w3id.org/emmo-bto/bto#AmbientPressure",
+    "http://w3id.org/emmo-bto/bto#AmbientPressureUnit",
+    "http://w3id.org/emmo-bto/bto#AmbientTemperature",
+    "http://w3id.org/emmo-bto/bto#AmbientTemperatureUnit",
+    "http://w3id.org/emmo-bto/bto#BatteryCharacterizationEnvironment",
+    "http://w3id.org/emmo-bto/bto#BatteryCharacterizationEnvironmentMeasurementUnit",
+    "http://w3id.org/emmo-bto/bto#BatteryCharacterizationEnvironmentProperty",
+    "http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware",
+    "http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardwareSpecification",
+    "http://w3id.org/emmo-bto/bto#BatteryCharacterizationMethod",
+    "http://w3id.org/emmo-bto/bto#BatteryChemistryType",
+    "http://w3id.org/emmo-bto/bto#BatteryComponent",
+    "http://w3id.org/emmo-bto/bto#BatteryConnector",
+    "http://w3id.org/emmo-bto/bto#BatteryElectrolyteType",
+    "http://w3id.org/emmo-bto/bto#BatteryHolder",
+    "http://w3id.org/emmo-bto/bto#BatteryHolderComponent",
+    "http://w3id.org/emmo-bto/bto#BatteryManufacturer",
+    "http://w3id.org/emmo-bto/bto#BatteryMeasurementParameter",
+    "http://w3id.org/emmo-bto/bto#BatteryMeasurementProcess",
+    "http://w3id.org/emmo-bto/bto#BatteryMeasurementProcessProperty",
+    "http://w3id.org/emmo-bto/bto#BatteryPartNumber",
+    "http://w3id.org/emmo-bto/bto#BatteryProductionDate",
+    "http://w3id.org/emmo-bto/bto#BatterySample",
+    "http://w3id.org/emmo-bto/bto#BatterySamplePreparation",
+    "http://w3id.org/emmo-bto/bto#BatterySampleProperty",
+    "http://w3id.org/emmo-bto/bto#BatteryTestingOntology",
+    "http://w3id.org/emmo-bto/bto#Cable",
+    "http://w3id.org/emmo-bto/bto#CalibrationForBatteryCharacterization",
+    "http://w3id.org/emmo-bto/bto#CurrentData",
+    "http://w3id.org/emmo-bto/bto#CurrentSpecification",
+    "http://w3id.org/emmo-bto/bto#EndTime",
+    "http://w3id.org/emmo-bto/bto#Fixture",
+    "http://w3id.org/emmo-bto/bto#HardwareManufacturer",
+    "http://w3id.org/emmo-bto/bto#HardwareModel",
+    "http://w3id.org/emmo-bto/bto#HardwareType",
+    "http://w3id.org/emmo-bto/bto#HipotCable",
+    "http://w3id.org/emmo-bto/bto#MaxVoltage",
+    "http://w3id.org/emmo-bto/bto#PreparedatterySample",
+    "http://w3id.org/emmo-bto/bto#RawBatterySample",
+    "http://w3id.org/emmo-bto/bto#SamplingTime",
+    "http://w3id.org/emmo-bto/bto#TimeData",
+    "http://w3id.org/emmo-bto/bto#TraceData",
+    "http://w3id.org/emmo-bto/bto#VoltageData",
+    "http://w3id.org/emmo-bto/bto#VoltageSource",
+    "http://w3id.org/emmo-bto/bto#VoltageSpecification"
+  ],
+  "bto_object_properties": [
+    "http://w3id.org/emmo-bto/bto#btoObjectProperty",
+    "http://w3id.org/emmo-bto/bto#hasBatteryCharacterizationHardwareSpecification",
+    "http://w3id.org/emmo-bto/bto#hasBatteryManufacturer",
+    "http://w3id.org/emmo-bto/bto#hasBatterySampleProperty",
+    "http://w3id.org/emmo-bto/bto#hasCellForm",
+    "http://w3id.org/emmo-bto/bto#hasChemistryType",
+    "http://w3id.org/emmo-bto/bto#hasCurrentSpecification",
+    "http://w3id.org/emmo-bto/bto#hasElectrolyteType",
+    "http://w3id.org/emmo-bto/bto#hasHardwareManufacturer",
+    "http://w3id.org/emmo-bto/bto#hasHardwareModel",
+    "http://w3id.org/emmo-bto/bto#hasHardwareType",
+    "http://w3id.org/emmo-bto/bto#hasPartNumber",
+    "http://w3id.org/emmo-bto/bto#hasVoltageSpecification"
+  ],
+  "bto_datatype_properties": [
+    "http://w3id.org/emmo-bto/bto#btoDatatypeProperty",
+    "http://w3id.org/emmo-bto/bto#hasProductionDate"
+  ],
+  "all_restriction_nodes": 32,
+  "named_individuals": 36,
+  "measurement_restrictions": [
+    {
+      "onProperty": "https://w3id.org/emmo#hasTemporaryParticipant",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "https://w3id.org/emmo#hasOutput",
+      "qualifiedCardinality": null,
+      "onClass": null,
+      "someValuesFrom": "http://w3id.org/emmo-bto/bto#VoltageData"
+    },
+    {
+      "onProperty": "https://w3id.org/emmo#hasOutput",
+      "qualifiedCardinality": null,
+      "onClass": null,
+      "someValuesFrom": "http://w3id.org/emmo-bto/bto#CurrentData"
+    },
+    {
+      "onProperty": "https://w3id.org/emmo#hasOutput",
+      "qualifiedCardinality": null,
+      "onClass": null,
+      "someValuesFrom": "http://w3id.org/emmo-bto/bto#TimeData"
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasMeasurementSample",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-bto/bto#BatterySample",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasCharacterisationEnvironment",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-bto/bto#BatteryCharacterizationEnvironment",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasMeasurementParameter",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-bto/bto#MaxVoltage",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasMeasurementParameter",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-bto/bto#SamplingTime",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasMeasurementParameter",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-bto/bto#EndTime",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasAccuracy",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-chameo/chameo#Accuracy",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasLab",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-chameo/chameo#Lab",
+      "someValuesFrom": null
+    },
+    {
+      "onProperty": "http://w3id.org/emmo-chameo/chameo#hasOperator",
+      "qualifiedCardinality": "1",
+      "onClass": "http://w3id.org/emmo-chameo/chameo#Operator",
+      "someValuesFrom": null
+    }
+  ],
+  "measurement_equivalent_class_triples": [],
+  "measurement_named_superclasses": [
+    "http://w3id.org/emmo-bto/bto#BatteryTestingOntology",
+    "http://w3id.org/emmo-chameo/chameo#CharacterisationMeasurementProcess",
+    "https://w3id.org/emmo/domain/battery/battery#BatteryMeasurement"
+  ],
+  "named_calibration_instances": [],
+  "named_max_voltage_instances": [],
+  "named_end_time_instances": [],
+  "trace_dataset_assertions": {
+    "CurrentData1": [
+      "http://www.computationalbiology.it/datasets/"
+    ],
+    "VoltageData1": [],
+    "TimeData1": []
+  },
+  "acceptance": "Structural inspection of public artifact only; no consistency, full reproduction or physical acceptance."
+}

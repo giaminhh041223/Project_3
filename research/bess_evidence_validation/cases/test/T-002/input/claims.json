@@ -1,0 +1,92 @@
+[
+  {
+    "claimId": "t2-bad-module",
+    "subject": "asset:bad-module",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 2.56,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-gen",
+    "sourceEvidence": [
+      "ev-generic-doc"
+    ]
+  },
+  {
+    "claimId": "t2-missing-subject",
+    "subject": "asset:missing",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-gen",
+    "sourceEvidence": [
+      "ev-generic-doc"
+    ]
+  },
+  {
+    "claimId": "t2-bad-pack",
+    "subject": "asset:bad-pack",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-gen",
+    "sourceEvidence": [
+      "ev-generic-doc"
+    ]
+  },
+  {
+    "claimId": "t2-bad-level",
+    "subject": "asset:bad-level",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-gen",
+    "sourceEvidence": [
+      "ev-generic-doc"
+    ]
+  },
+  {
+    "claimId": "t2-cycle",
+    "subject": "asset:cycle-a",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-gen",
+    "sourceEvidence": [
+      "ev-generic-doc"
+    ]
+  },
+  {
+    "claimId": "t2-valid-module",
+    "subject": "asset:good-module",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 2.56,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-gen",
+    "sourceEvidence": [
+      "ev-generic-doc"
+    ]
+  }
+]

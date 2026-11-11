@@ -1,0 +1,92 @@
+[
+  {
+    "claimId": "byd-stack-usable-energy",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "measured",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-stack-nominal-voltage",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Voltage",
+    "quantityDefinition": "nominal",
+    "rawValue": 204.8,
+    "rawUnitText": "V",
+    "unitIri": "unit:V",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-general",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-stack-max-current",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:ElectricCurrent",
+    "quantityDefinition": "limit",
+    "rawValue": 25,
+    "rawUnitText": "A",
+    "unitIri": "unit:A",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-general",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-stack-mass",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Mass",
+    "quantityDefinition": "nominal",
+    "rawValue": 91,
+    "rawUnitText": "kg",
+    "unitIri": "unit:KiloGM",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-general",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-module-usable-energy",
+    "subject": "asset:byd-hvs-module",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 2.6368,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-module",
+    "sourceEvidence": [
+      "ev-byd-module-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-module-nominal-voltage",
+    "subject": "asset:byd-hvs-module",
+    "quantityKind": "quantitykind:Voltage",
+    "quantityDefinition": "nominal",
+    "rawValue": 102.4,
+    "rawUnitText": "V",
+    "unitIri": "unit:V",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-module",
+    "sourceEvidence": [
+      "ev-byd-module-datasheet"
+    ]
+  }
+]

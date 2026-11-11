@@ -1,0 +1,235 @@
+{
+  "schema": "bev-v3-onto-pins/1",
+  "created": "2026-11-01",
+  "sources": [
+    {
+      "file": "emmo_1.0.2.ttl",
+      "role": "EMMO core (shared classes/properties)",
+      "sha256": "35e09d7cacf82ccd51b3c3bd254f52b28a31deef3fc3af3f2f664de33e4710d4",
+      "triples": 39273,
+      "classes": 2454,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "edo_0.39.0_reference_electrochemistry-reference.ttl",
+      "role": "EDO 0.39 reference module (real terms)",
+      "sha256": "e6f3b777dd715e72884b31af64c263a0bcbe436b11cf167f9e46c9e5bd0d29b2",
+      "triples": 4534,
+      "classes": 476,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "edo_0.39.0_reference_electrochemistry-quantities.ttl",
+      "role": "EDO 0.39 reference quantities",
+      "sha256": "535fbe1f7337690cdc29b805a0dfcd198dd93a3d026cd23d3c247d1503a5a088",
+      "triples": 3894,
+      "classes": 427,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "edo_0.39.0_electrochemistry.ttl",
+      "role": "EDO 0.39 root/import stub (28 triples, 0 class)",
+      "sha256": "3d78f0ad598fbaa6217a55a1d2592c02f0dcdf61070b508c83be81b51a27a9f3",
+      "triples": 28,
+      "classes": 0,
+      "definesDomainTerms": false,
+      "isImportStub": true
+    },
+    {
+      "file": "bdo_0.21.0_modules/battery-testing.ttl",
+      "role": "BDO 0.21 testing module",
+      "sha256": "5737ec7e001f66dc08418facb47a6ac06718e5f32a95ddd1695f2c92c8276636",
+      "triples": 117,
+      "classes": 22,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "bdo_0.21.0_modules/battery-reference.ttl",
+      "role": "BDO 0.21 reference module",
+      "sha256": "4616b1ce13d24c55d7261bef1d6fa23550a6863f95a91afcf141ce2e843b19ee",
+      "triples": 2208,
+      "classes": 235,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "bdo_0.21.0_battery-quantities.ttl",
+      "role": "BDO 0.21 quantities",
+      "sha256": "918d8d75d735cb076e4bb7ecd778d102d0f8ffbc81c02a86d772661a147c6283",
+      "triples": 85,
+      "classes": 9,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "chameo_1.0.0.ttl",
+      "role": "CHAMEO 1.0.0 characterisation methodology",
+      "sha256": "16df89bfa2b31f5c43d59f1ee9b8046b450a91886ae24fc523c7aedd7fee2c53",
+      "triples": 2033,
+      "classes": 203,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "bto_c4bcc825.ttl",
+      "role": "BTO c4bcc825",
+      "sha256": "1dfa0b755246fb980209698ca5edf15616ab9555d0c9bafa37ffab38212da897",
+      "triples": 654,
+      "classes": 66,
+      "definesDomainTerms": true,
+      "isImportStub": false
+    },
+    {
+      "file": "qudt_3.5.3/unit_A-HR.ttl",
+      "role": "QUDT ampere-hour unit instance",
+      "sha256": "4dee455e35af637c2ef5ae595b38ce8dc3e94a864de0baf8fa7ac9ea8950b353",
+      "triples": 33,
+      "classes": 0,
+      "definesDomainTerms": false,
+      "isImportStub": false
+    },
+    {
+      "file": "qudt_3.5.3/unit_OHM.ttl",
+      "role": "QUDT ohm unit instance",
+      "sha256": "5edb5df4ad307d7c885b85c27cd455bb31e8358400a3d6cfdf01d1ea69e23111",
+      "triples": 62,
+      "classes": 0,
+      "definesDomainTerms": false,
+      "isImportStub": false
+    }
+  ],
+  "terms": [
+    {
+      "term": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_0f007072_a8dd_4798_b865_1bf9363be627",
+      "prefLabel": "Electrode",
+      "sourceFile": "edo_0.39.0_reference_electrochemistry-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "electronically conductive part in electric contact with a medium of lower electronic conductivity and intended to perform one or more of the functions of emitting charge carriers to or receiving charge carriers from that"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_0a0de817_addc_46a5_8ba2_255d48cdf366",
+      "prefLabel": "ElectrochemicalDegradationPhenomenon",
+      "sourceFile": "edo_0.39.0_reference_electrochemistry-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "A phenomenon that causes an electrochemical device to deviate from its ideal behaviour."
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_e3d3d21c_cb9a_498c_bdb0_63c964f0d3c6",
+      "prefLabel": "CapacityFade",
+      "sourceFile": "edo_0.39.0_reference_electrochemistry-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "a degradation phenomena in electrochemical devices in which the practicaclly achieveable capacity of the cell is less than the measured capacity at the beginning of life."
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5",
+      "prefLabel": "Capacity",
+      "sourceFile": "edo_0.39.0_reference_electrochemistry-quantities.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "the SI unit for electric charge is the coulomb (1 C = 1 A·s) but in practice, capacity is usually expressed in ampere hours (A·h)"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_9bf40017_3f58_4030_ada7_cb37a3dfda2d",
+      "prefLabel": "InternalResistance",
+      "sourceFile": "edo_0.39.0_reference_electrochemistry-quantities.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "According to to Thévenin's theorem can any linear electric curcuit be replaced with a voltage source in series with an impedance. This impedance is for historical reasons termed \"internal resistance\"."
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_5b59a86e_99b4_493e_ae12_33ae8b5ec7c0",
+      "prefLabel": "CapacityFadeRate",
+      "sourceFile": "edo_0.39.0_reference_electrochemistry-quantities.ttl",
+      "definitionRequired": false,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "the rate at which the deliverable capacity of a cell decreases as a consequence of capacity fade, expressed per cycle or per unit of time"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_7b3eb826_b968_493a_8396_cc3a5f09ecb3",
+      "prefLabel": "DCInternalResistance",
+      "sourceFile": "edo_0.39.0_reference_electrochemistry-quantities.ttl",
+      "definitionRequired": false,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "Internal resistance of an electrochemical cell determined from the voltage response to a direct-current pulse, calculated as ΔV/ΔI at a specified elapsed time after pulse onset."
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_1d33b96d_f362_41e5_b670_d33cd6a7ab28",
+      "prefLabel": "BatteryCycling",
+      "sourceFile": "bdo_0.21.0_modules/battery-testing.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "the process of electrochemically charging and discharging a battery"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_dca7729a_421a_4921_90cf_9692bb9eb081",
+      "prefLabel": "BatteryTest",
+      "sourceFile": "bdo_0.21.0_modules/battery-testing.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "a test performed on a battery"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_6c481323_498b_42c6_915a_53490f409430",
+      "prefLabel": "BatteryMeasurement",
+      "sourceFile": "bdo_0.21.0_modules/battery-testing.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "a measurement performed on a battery"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_14ea92c1_2682_4c52_83a5_632adcfdb1ce",
+      "prefLabel": "BatteryMeasurementResult",
+      "sourceFile": "bdo_0.21.0_modules/battery-testing.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "the result of a battery measurement"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17",
+      "prefLabel": "Battery",
+      "sourceFile": "bdo_0.21.0_modules/battery-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "one or more cells fitted with devices necessary for use, for example case, terminals, marking and protective devices"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0",
+      "prefLabel": "BatteryCell",
+      "sourceFile": "bdo_0.21.0_modules/battery-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "basic functional unit, consisting of an assembly of electrodes, electrolyte, container, terminals and usually separators, that is a source of electric energy obtained by direct conversion of chemical energy."
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec",
+      "prefLabel": "BatteryModule",
+      "sourceFile": "bdo_0.21.0_modules/battery-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "a modular assembly of multiple battery cells in a case, designed to be integrated into a larger battery pack"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_be3b35a7_75a3_4be0_9265_beb178ea7b00",
+      "prefLabel": "BatteryPack",
+      "sourceFile": "bdo_0.21.0_modules/battery-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "a battery containing multiple cells and a casing"
+    },
+    {
+      "term": "https://w3id.org/emmo/domain/battery#battery_88b7849f_4c33_4206_a674_2489bf08d8b8",
+      "prefLabel": "BatterySystem",
+      "sourceFile": "bdo_0.21.0_modules/battery-reference.ttl",
+      "definitionRequired": true,
+      "definitionStatus": "defined",
+      "definitionExcerpt": "A complete energy storage assembly comprising one or more battery packs together with integrated power electronics, thermal management, and control systems, functioning as a single deployable unit."
+    }
+  ]
+}

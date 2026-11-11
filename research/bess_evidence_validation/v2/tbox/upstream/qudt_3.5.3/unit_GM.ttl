@@ -1,0 +1,65 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prefix: <http://qudt.org/vocab/prefix/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qkdv: <http://qudt.org/vocab/dimensionvector/> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix si-unit: <https://si-digital-framework.org/SI/units/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sou: <http://qudt.org/vocab/sou/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix voag: <http://voag.linkedmodel.org/schema/voag#> .
+
+unit:GM
+  a qudt:Unit ;
+  dcterms:description """A unit of mass in the metric system. The name comes from the Greek gramma, a small weight identified in
+    later Roman and Byzantine times with the Latin scripulum or scruple (the English scruple is equal to about 1.3 grams). The
+    gram was originally defined to be the mass of one cubic centimeter of pure water, but to provide precise standards it was
+    necessary to construct physical objects of specified mass. One gram is now defined to be 1/1000 of the mass of the standard
+    kilogram, a platinum-iridium bar carefully guarded by the International Bureau of Weights and Measures in Paris for more than
+    a century. (The kilogram, rather than the gram, is considered the base unit of mass in the SI.) The gram is a small mass,
+    equal to about 15.432 grains or 0.035 273 966 ounce.
+  """^^rdf:HTML ;
+  qudt:applicableSystem sou:CGS ;
+  qudt:applicableSystem sou:CGS-EMU ;
+  qudt:applicableSystem sou:CGS-GAUSS ;
+  qudt:applicableSystem sou:SI ;
+  qudt:conversionMultiplier 0.001 ;
+  qudt:conversionMultiplierSN 1.0E-3 ;
+  qudt:dbpediaMatch "http://dbpedia.org/resource/Gram"^^xsd:anyURI ;
+  qudt:hasDimensionVector qkdv:A0E0L0I0M1H0T0D0 ;
+  qudt:hasQuantityKind quantitykind:Mass ;
+  qudt:hasQuantityKind quantitykind:MassEquivalent ;
+  qudt:iec61360Code "0112/2///62720#UAA465" ;
+  qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA465"^^xsd:anyURI ;
+  qudt:informativeReference "https://en.wikipedia.org/wiki/Gram?oldid=493995797"^^xsd:anyURI ;
+  qudt:omUnit <http://www.ontology-of-units-of-measure.org/resource/om-2/gram> ;
+  qudt:scalingOf unit:KiloGM ;
+  qudt:symbol "g" ;
+  qudt:ucumCode "g"^^qudt:UCUMcs ;
+  qudt:udunitsCode "g" ;
+  qudt:uneceCommonCode "GRM" ;
+  qudt:unitForQuantityKind quantitykind:Mass ;
+  qudt:unitForQuantityKind quantitykind:MassEquivalent ;
+  qudt:wikidataMatch <http://www.wikidata.org/entity/Q41803> ;
+  rdfs:isDefinedBy <http://qudt.org/3.5.3/vocab/unit> ;
+  rdfs:label "Gram"@cs ;
+  rdfs:label "Gram"@en ;
+  rdfs:label "Gram"@ms ;
+  rdfs:label "Gram"@pl ;
+  rdfs:label "Gram"@ro ;
+  rdfs:label "Gram"@sl ;
+  rdfs:label "Gram"@tr ;
+  rdfs:label "Grama"@pt ;
+  rdfs:label "Gramm"@de ;
+  rdfs:label "Gramm"@hu ;
+  rdfs:label "Gramma"@la ;
+  rdfs:label "Gramme"@fr ;
+  rdfs:label "Grammo"@it ;
+  rdfs:label "Gramo"@es ;
+  rdfs:label "Gram" .

@@ -1,0 +1,81 @@
+{
+  "checked_date": "2026-10-28",
+  "source_pdf": "D:\\Project_3\\bai_giang_bto_battinfo\\sources\\BattINFO_Clark_2022.pdf",
+  "source_sha256": "96a04a269bad619a039a23d76f2d775be88345cec7c7000db173cd3811ad3bdb",
+  "source_doi": "https://doi.org/10.1002/aenm.202102702",
+  "renderer": "PyMuPDF 1.27.2.3",
+  "coordinate_system": "PDF points with top-left origin, page unrotated; 72 points/inch",
+  "image_role": "Supplementary unaltered source equation crops; excluded from 10 figure / 4 table counts",
+  "equation_count": 3,
+  "equations": [
+    {
+      "equation_number": 1,
+      "name": "Nernst",
+      "pdf_page": 16,
+      "rectangle_pdf_points": [
+        298,
+        525,
+        549,
+        560
+      ],
+      "filename": "Clark_Equation_01_Nernst.png",
+      "article_page": 14,
+      "dpi": 360,
+      "dimensions_px": [
+        1255,
+        175
+      ],
+      "sha256": "b57925a88b86771c82d4edfee89fad632d3a5dff26855b73a609e62aa5dd3bc3",
+      "relative_asset_path": "equations/Clark_Equation_01_Nernst.png",
+      "source_region_text": "E\nE\nRT\nnF\nQ\n( )\n=\n−\nln\neq\n\u001f\n\t\n(1)\n",
+      "method": "Exact source PDF clipped render, no redraw, no typesetting, no pixel changes",
+      "qa_visual": "Inspected rendered equation against page source; complete left-hand side, fractions, superscripts/subscripts, grouping and equation number retained"
+    },
+    {
+      "equation_number": 2,
+      "name": "Butler-Volmer",
+      "pdf_page": 16,
+      "rectangle_pdf_points": [
+        298,
+        682,
+        549,
+        721
+      ],
+      "filename": "Clark_Equation_02_Butler_Volmer.png",
+      "article_page": 14,
+      "dpi": 360,
+      "dimensions_px": [
+        1255,
+        195
+      ],
+      "sha256": "baa5f59aee48e2871afb263e96002d3a0480e2c15df39da1ed37ae84ef939033",
+      "relative_asset_path": "equations/Clark_Equation_02_Butler_Volmer.png",
+      "source_region_text": "i\ni\nnF\nRT\nnF\nRT\nα\nη\nα\nη\n(\n)\n=\n\n\n\n−\n−\n−\n\n\n\n\n\n\n\n\nexp\nexp\n1\n0\nsurf\nsurf\n\t\n(2)\n",
+      "method": "Exact source PDF clipped render, no redraw, no typesetting, no pixel changes",
+      "qa_visual": "Inspected rendered equation against page source; complete left-hand side, fractions, superscripts/subscripts, grouping and equation number retained"
+    },
+    {
+      "equation_number": 3,
+      "name": "Surface overpotential",
+      "pdf_page": 17,
+      "rectangle_pdf_points": [
+        46,
+        393,
+        297,
+        417
+      ],
+      "filename": "Clark_Equation_03_Surface_Overpotential.png",
+      "article_page": 15,
+      "dpi": 360,
+      "dimensions_px": [
+        1255,
+        120
+      ],
+      "sha256": "177cd392571489c94d08b1bc0301eeb15c1fb8d1187793d478bfc1db79e0518e",
+      "relative_asset_path": "equations/Clark_Equation_03_Surface_Overpotential.png",
+      "source_region_text": "E\nE\nE\nη\n=\n−\n−\nsurf\nelde\nelyte\neq\n\t\n(3)\n",
+      "method": "Exact source PDF clipped render, no redraw, no typesetting, no pixel changes",
+      "qa_visual": "Inspected rendered equation against page source; complete left-hand side, fractions, superscripts/subscripts, grouping and equation number retained"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "cells": 47,
+  "labeled": 43,
+  "checked": 43,
+  "unlabeled": [
+    22,
+    23,
+    35,
+    36
+  ],
+  "within_0p65_points": 26,
+  "within_1_point": 28,
+  "within_2_points": 43,
+  "median_abs_delta_points": 0.64,
+  "max_abs_delta_points": 1.99,
+  "qc_qd_failures": [],
+  "source": {
+    "path": "v2\\data\\severson\\raw\\2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+    "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+    "bytes": 2022599329
+  },
+  "soc_definition": "reconstructed Qc/Qc_end; 0% assumed at charge start; NOT measured SoC",
+  "caveat": "4 VarCharge-* cells have no % in policy label and are traced but not label-checked"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "contextId": "ctx-oxford-example",
+    "subject": "asset:oxford-cell-group",
+    "method": "ExampleDC 2C constant-current charge",
+    "temperatureC": 40,
+    "cRate": 2.0,
+    "socWindow": "charge branch",
+    "policyId": "policy-general"
+  },
+  {
+    "contextId": "ctx-oxford-study",
+    "subject": "asset:oxford-cell-group",
+    "method": "study",
+    "temperatureC": 40,
+    "policyId": "policy-general"
+  }
+]

@@ -1,0 +1,15 @@
+# Transcribed from Fig. 11, p. 12, Del Nostro et al. (2025).
+PREFIX bto: <http://w3id.org/emmo-bto/bto#>
+PREFIX chameo: <http://w3id.org/emmo-chameo/chameo#>
+PREFIX emmo: <https://w3id.org/emmo#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+SELECT ?hs ?hardwareSpecs ?p ?value
+WHERE {
+  ?hardware a bto:BatteryCharacterizationHardware .
+  ?hardware ?hs ?hardwareSpecs .
+  FILTER (?hs = chameo:hasHardwareSpecification || ?hs = chameo:hasDateOfCalibration) .
+  OPTIONAL {
+    ?hardwareSpecs ?p ?value .
+    FILTER (?p = emmo:hasStringValue || ?p = emmo:hasNumericalValue || ?p = foaf:name) .
+  }
+}

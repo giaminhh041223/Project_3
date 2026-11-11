@@ -1,0 +1,57 @@
+{
+  "source": "BatteryArchive SNL study (Preger et al. 2020 candidate); LFP 18650 1.1 Ah",
+  "landing": "https://www.batteryarchive.org/snl_study.html",
+  "query": "https://database.batteryarchive.org/api/queries/26/results (Energy and Capacity Decay)",
+  "retrieved": "2026-10-31",
+  "licence": "not stated on study page; original DOI/licence pending",
+  "cells": [
+    {
+      "cell_id": "SNL_18650_LFP_25C_0-100_0.5/1C_a",
+      "temperature_c": 25,
+      "soc_min": 0,
+      "soc_max": 100,
+      "crate_c": 0.5,
+      "crate_d": 1.0,
+      "first_cap_ah": 1.032696228153336,
+      "first_energy_wh": 3.322046064475225,
+      "first_v": 3.2168666582773295,
+      "eol80_cycle": 2344,
+      "max_cycle": 3544,
+      "rows": 14140
+    },
+    {
+      "cell_id": "SNL_18650_LFP_25C_0-100_0.5/2C_a",
+      "temperature_c": 25,
+      "soc_min": 0,
+      "soc_max": 100,
+      "crate_c": 0.5,
+      "crate_d": 2.0,
+      "first_cap_ah": 1.036584397689998,
+      "first_energy_wh": 3.338108065014721,
+      "first_v": 3.220295493983519,
+      "eol80_cycle": 2197,
+      "max_cycle": 3543,
+      "rows": 14140
+    },
+    {
+      "cell_id": "SNL_18650_LFP_15C_0-100_0.5/1C_a",
+      "temperature_c": 15,
+      "soc_min": 0,
+      "soc_max": 100,
+      "crate_c": 0.5,
+      "crate_d": 1.0,
+      "first_cap_ah": 1.030089053430812,
+      "first_energy_wh": 3.274065538960692,
+      "first_v": 3.1784296008739217,
+      "eol80_cycle": 2186,
+      "max_cycle": 4550,
+      "rows": 18162
+    }
+  ],
+  "derivation": "first_cap_ah=ah_d at cycle 1; first_v=e_d/ah_d at cycle 1; eol80=first cycle with ah_d<0.88 Ah; derived from public BatteryArchive query, not raw file",
+  "limitations": [
+    "query result is derived summary, not raw file",
+    "licence not verified",
+    "only 3 SNL cells audited for overlap"
+  ]
+}

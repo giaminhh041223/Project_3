@@ -1,0 +1,10 @@
+{
+  "caseId": "T-001",
+  "bundleId": "T-001",
+  "origin": "synthetic",
+  "stratum": "unit",
+  "split": "test",
+  "familyId": "byd-unit-errors",
+  "labeler": "author",
+  "independentReview": false
+}

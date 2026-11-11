@@ -1,0 +1,50 @@
+{
+  "audit_date_local": "2026-10-28",
+  "timezone": "Asia/Saigon",
+  "paper": {
+    "title": "Battery testing ontology: An EMMO-based semantic framework for representing knowledge in battery testing and battery quality control",
+    "doi": "10.1016/j.compind.2024.104203",
+    "issue_year": 2025,
+    "source_pdf": "D:/Project_3/bai_giang_bto_battinfo/sources/BTO_DelNostro_2025.pdf",
+    "sha256": "82c34c7d36167e8fb7c8eec670659d67dc6850ccedaef17c11284c9bc87cd4ea",
+    "pages_read": 16,
+    "page_denominator": 16,
+    "figures_visually_checked": 13,
+    "figure_denominator": 13,
+    "tables_visually_checked": 1,
+    "table_denominator": 1
+  },
+  "category_definitions": {
+    "paper": "The paper states, depicts or reports this; independent reproduction is not implied.",
+    "reproduced": "A current local inspection, source/render check or replay established this within its stated configuration.",
+    "proposed": "A new application or evaluation design, not a measured result of either source paper."
+  },
+  "claims": [
+    {"id":"BTO-P01","category":"paper","claim_vi":"BTO là application ontology cho battery testing/quality control, kế thừa EMMO/CHAMEO và liên hệ BDO/EDO.","pdf_pages":[1,2,3,4,5,6],"locators":["Sections 1, 3, 4"],"boundary":"Không là thuật toán tối ưu điều độ BESS."},
+    {"id":"BTO-P02","category":"paper","claim_vi":"Table 1 có 11 CQ; 8 Yes, 3 No: CQ6, CQ9, CQ11.","pdf_pages":[3,4],"locators":["Section 3","Table 1"],"boundary":"Nhãn phạm vi, không phải 8/8 test passed."},
+    {"id":"BTO-P03","category":"paper","claim_vi":"CQ1/CQ10 được đánh dấu trong phạm vi nhưng chưa bao phủ mọi đại lượng được liệt kê trong câu hỏi.","pdf_pages":[4],"locators":["Table 1 CQ1, CQ10"],"boundary":"Power/impedance/capacitance và air/noise chưa được bao phủ như lời bình của bảng."},
+    {"id":"BTO-P04","category":"paper","claim_vi":"Process model gồm calibration, sample preparation và measurement; measurement có các liên kết context/output.","pdf_pages":[5,6,7,8],"locators":["Figures 1-4","Sections 5.1.1-5.1.4"],"boundary":"Schema không chứng minh actual execution hay completeness của asserted individuals."},
+    {"id":"BTO-P05","category":"paper","claim_vi":"Section 5.1.4 và Figure 4 diễn tả BatteryMeasurementProcess equivalent class với BatteryMeasurement từ BDO.","pdf_pages":[6,7],"locators":["Section 5.1.4","Figure 4"],"boundary":"Không khẳng định file B hiện tại có cùng axiom; xem BTO-R07."},
+    {"id":"BTO-P06","category":"paper","claim_vi":"Use case dùng tester B2985A nguồn 1000 V, minimum-current specification 0.01 fA, separator 70 x 50 mm dày 23 µm, ambient 15 °C/65%.","pdf_pages":[8,9],"locators":["Section 6.1"],"boundary":"Là mô tả use case paper, không phải limits vận hành BESS hoặc thông số safety đã xác nhận."},
+    {"id":"BTO-P07","category":"paper","claim_vi":"Tác giả dùng Stardog 7+ reasoning SL cho các truy vấn Hình 9-11.","pdf_pages":[9,11,12],"locators":["Sections 6.2-6.3","Figures 9-11 captions"],"boundary":"Không đồng nghĩa RDFLib/RDFS là tái lập cùng engine/config."},
+    {"id":"BTO-P08","category":"paper","claim_vi":"Hình 9 có ba dòng kết quả môi trường; Hình 10 có tám dòng; Hình 11 có sáu dòng.","pdf_pages":[11,12],"locators":["Figures 9-11"],"boundary":"Các ảnh chứa string hiển thị, không đủ để phục hồi mọi RDF term/datatype/lang tag."},
+    {"id":"BTO-P09","category":"paper","claim_vi":"Bài báo cáo OOPS không phát hiện pitfall và FOOPS đạt 100%.","pdf_pages":[8,9,11],"locators":["Section 5.2","Section 6.3","Figure 8"],"boundary":"Kết quả công cụ do bài báo cáo tại thời điểm tác giả; chưa rerun online và không phải physical/control acceptance."},
+    {"id":"BTO-P10","category":"paper","claim_vi":"Caption Figure 13 dùng cụm sample discharge test scenario trong khi Section 6 triển khai high-voltage separator test.","pdf_pages":[8,9,14],"locators":["Section 6.1","Figure 13 caption"],"boundary":"Giữ khác biệt nhãn nguồn, không suy rằng bài đã demo cycling dispatch."},
+    {"id":"BTO-P11","category":"paper","claim_vi":"Bài không công bố ablation rule-based/no-ontology hay số phần trăm giảm cost/peak/energy từ BTO.","pdf_pages":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],"locators":["Full paper review"],"boundary":"Claim tiềm năng efficiency trong discussion không được chuyển thành đo lường optimization."},
+    {"id":"BTO-R01","category":"reproduced","claim_vi":"PDF gốc và bản sao khớp hash; 16/16 trang đọc, 14/14 crops khớp hash và pixel với render trực tiếp mới.","evidence_files":["source_audit.json","source_pages_contact.png","inspect_bto_sources.py"],"boundary":"Source/visual QA không chứng minh khoa học tái lập hoặc comprehension bằng máy."},
+    {"id":"BTO-R02","category":"reproduced","claim_vi":"Replay mới B+RDFS strict cho Fig9 output3/matched3/expected3, Fig10 output9/matched7/expected8, Fig11 output6/matched6/expected6.","evidence_files":["baseline_replay_20261028/verification.json","baseline_replay_20261028/query_rows.json"],"configuration":{"dataset":"combined B","inference":"rdfs_strict_literals","imports_loaded":false,"triples_before":752,"triples_after":1573},"boundary":"Displayed-string comparison; không exact RDF-term, không full Stardog SL reproduction."},
+    {"id":"BTO-R03","category":"reproduced","claim_vi":"Sai khác Fig10 là expected dòng CurrentSpecification có fA thiếu, output dòng đó unit trống và có HardwareType1 thêm.","evidence_files":["baseline_replay_20261028/verification.json"],"boundary":"1 missing expected và 2 extra output theo policy so sánh; không tự sửa TTL hoặc xóa dòng."},
+    {"id":"BTO-R04","category":"reproduced","claim_vi":"Fig10 query local chép từ ảnh không giới hạn subject là BatterySample, nên có thể trả thuộc tính hardware.","evidence_files":["D:/Project_3/research/bto_reproduction/queries/figure10_sample.rq"],"boundary":"Đây là inspection query, không tự kết luận ontology modeling sai."},
+    {"id":"BTO-R05","category":"reproduced","claim_vi":"Fig11_image local thêm DISTINCT/ORDER BY gần ảnh hơn nhưng bỏ biến projection trùng; cho sáu dòng và khớp sáu expected trong run hiện tại.","evidence_files":["D:/Project_3/research/bto_reproduction/queries/variants/figure11_hardware_image_distinct_order.rq","baseline_replay_20261028/verification.json"],"boundary":"Không gọi byte-identical query."},
+    {"id":"BTO-R06","category":"reproduced","claim_vi":"Kiểm pins local có 49 import paths, 47 contents distinct, một import chemicalsubstance chưa giải quyết và ba declared-IRI mismatches.","evidence_files":["baseline_replay_20261028/verification.json","D:/Project_3/research/bto_reproduction/results/t08_import_manifest.json"],"boundary":"Các files không được load vào B run mới; chưa là author-identical closure."},
+    {"id":"BTO-R07","category":"reproduced","claim_vi":"B công khai chỉ có rdfs:subClassOf BatteryMeasurement cho BatteryMeasurementProcess; không có equivalentClass giữa cặp như paper.","evidence_files":["graph_audit.json","D:/Project_3/external/bto/battery-testing-ontology-schema-and-individuals.ttl"],"boundary":"Artifact/schema discrepancy theo B pin hiện tại, không tự sửa upstream."},
+    {"id":"BTO-R08","category":"reproduced","claim_vi":"B không có named instances của calibration, MaxVoltage hoặc EndTime; chỉ CurrentData1 có hasDataset asserted trong ba trace cá thể.","evidence_files":["graph_audit.json"],"boundary":"Thiếu assertion không chứng minh thực tế không có calibration hoặc data; phân biệt Figure13 với artifact."},
+    {"id":"BTO-R09","category":"reproduced","claim_vi":"B có 752 triples, 51 BTO owl:Class, 13 BTO ObjectProperty, 2 BTO DatatypeProperty, 32 restriction nodes và 36 named individuals theo explicit type.","evidence_files":["graph_audit.json","inspect_bto_graph.py"],"boundary":"Count trong một file không imports/inference, không ontology quality metric."},
+    {"id":"BTO-R10","category":"reproduced","claim_vi":"Typed HermiT raw log cũ ghi inconsistent với justification9; bản nguyên trạng được hướng dẫn ghi consistent nhưng 16 triples không mapped.","evidence_files":["D:/Project_3/research/bto_reproduction/results/protege_typed_hermit_explain.txt","D:/Project_3/research/bto_reproduction/protege/HUONG_DAN_HERMIT.md"],"boundary":"Chỉ đọc evidence cũ hôm nay; chưa reasoner rerun. Không gán typed result cho original B."},
+    {"id":"BTO-R11","category":"reproduced","claim_vi":"T15 verification hiện có ghi 139 triples, một record, sáu query rows, năm MAT readings, một README statement và ba negative checks.","evidence_files":["D:/Project_3/research/bto_reproduction/pilot/results/verification.json"],"boundary":"Đọc saved result hiện có; không phải pilot rerun của agent BTO hay benchmark/validator BESS."},
+    {"id":"BTO-N01","category":"proposed","claim_vi":"Kết hợp BTO test context với BattINFO quantity/battery vocabulary và lớp evidence/assertion/time validity ứng dụng.","basis_paper_pages":[3,4,6,7,8],"boundary":"Phần ứng dụng mới phải khai báo riêng, không giả thuật ngữ đã có trong paper."},
+    {"id":"BTO-N02","category":"proposed","claim_vi":"So sánh raw rules, normalized rules và RDF/SPARQL adapter dưới cùng optimizer, data, objective và oracle.","boundary":"Không giả định ontology luôn thắng; normalized baseline có thể bằng ontology."},
+    {"id":"BTO-N03","category":"proposed","claim_vi":"Đánh giá semantic errors, false accept/reject, missing evidence, provenance completeness và integration effort trước khi kết luận cost/safety benefit.","boundary":"Các kết quả vận hành chỉ có nghĩa trong mô hình và assumptions đã công bố."},
+    {"id":"BTO-N04","category":"proposed","claim_vi":"Demo3D mô tả vị trí entity và diễn tiến kịch bản synthetic để giải thích, không tự là validated digital twin.","boundary":"Không có physical acceptance từ visual QA hoặc synthetic fixture."}
+  ]
+}

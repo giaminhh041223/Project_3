@@ -1,0 +1,1 @@
+Figure 2: Minimal example of a standardised test procedure written in the battery cycler language (BCL) with a constant current charge at 1C until the upper cut-off voltage of 4.2 V is reached.

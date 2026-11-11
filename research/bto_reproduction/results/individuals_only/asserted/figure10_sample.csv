@@ -1,0 +1,4 @@
+﻿sampleProperty,p,value,unitName
+http://w3id.org/emmo-bto/bto#BatterySampleHeight1,https://w3id.org/emmo#hasNumericalValue,23,μm
+http://w3id.org/emmo-bto/bto#BatterySampleLength1,https://w3id.org/emmo#hasNumericalValue,50,mm
+http://w3id.org/emmo-bto/bto#BatterySampleWidth1,https://w3id.org/emmo#hasNumericalValue,70,mm

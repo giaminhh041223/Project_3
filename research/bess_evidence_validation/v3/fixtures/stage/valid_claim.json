@@ -1,0 +1,15 @@
+{
+  "claimId": "C3-severson-c48-mol",
+  "claimIdV2": "v2-claim-example",
+  "trajectoryId": "T3-severson-c48",
+  "stageAtCycle": {
+    "cycle": 400,
+    "stage": "BOL",
+    "soh": 0.942314
+  },
+  "window": {
+    "fromCycle": 1,
+    "toCycle": 476
+  },
+  "definitionId": "DEC-V3-002"
+}

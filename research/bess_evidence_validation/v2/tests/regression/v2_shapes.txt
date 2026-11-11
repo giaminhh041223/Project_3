@@ -1,0 +1,3 @@
+pyshacl: valid=True invalid_conforms=False
+node shapes: 6
+Failures: 0

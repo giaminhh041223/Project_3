@@ -1,0 +1,4 @@
+﻿bridge_id,source_iri,target_iri,target_stack,target_file,target_version,relation,status,evidence
+B-001,https://w3id.org/emmo/domain/battery/battery#Battery,https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17,BDO,v2/tbox/upstream/bdo_0.21.0_modules/battery-reference.ttl,0.21.0,exact_local_id,needs_review,bridge_candidates.csv: defined candidate
+B-002,https://w3id.org/emmo/domain/battery/battery#BatteryMeasurement,https://w3id.org/emmo/domain/battery#battery_6c481323_498b_42c6_915a_53490f409430,BDO,v2/tbox/upstream/bdo_0.21.0_modules/battery-testing.ttl,0.21.0,exact_local_id,needs_review,bridge_candidates.csv: defined candidate
+B-003,https://w3id.org/emmo/domain/battery/battery#BatteryTimeSeriesDataSet,https://w3id.org/emmo/domain/battery#battery_d9b99b14_44e8_473b_af8f_2a160429df69,BDO,v2/tbox/upstream/bdo_0.21.0_modules/battery-testing.ttl,0.21.0,exact_local_id,needs_review,bridge_candidates.csv: defined candidate

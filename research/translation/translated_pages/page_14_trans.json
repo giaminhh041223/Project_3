@@ -1,0 +1,61 @@
+{
+  "page_num": 14,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        449.15692138671875,
+        236.19723510742188,
+        459.1195068359375,
+        555.157958984375
+      ],
+      "orig_text": "Fig. 13. Instantiation of a number of ontological classes and properties for a sample discharge test scenario.\n",
+      "vi_text": "Hình 13. Khởi tạo cá thể (instantiation) của một số lớp và thuộc tính ontology cho kịch bản thử nghiệm điện áp cao. Các hộp màu xám đại diện cho các cá thể từ BTO. Các hình elip màu xanh lam đại diện cho các cá thể từ EMMO, CHAMEO, BDO và EDO. Các mũi tên màu đen nét liền thể hiện các thuộc tính đối tượng (object properties), và các mũi tên màu xanh lá thể hiện các thuộc tính dữ liệu (datatype properties).",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "orig_text": "14 \n",
+      "vi_text": "14 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+PREFIX bev: <urn:bev:v3:>
+SELECT ?traj ?ref WHERE { ?traj bev:referenceCycle ?ref } LIMIT 10

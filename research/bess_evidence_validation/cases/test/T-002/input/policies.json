@@ -1,0 +1,8 @@
+[
+  {
+    "policyId": "policy-general",
+    "requiredAxes": [],
+    "tolerances": {},
+    "valueToleranceRelative": 0.02
+  }
+]

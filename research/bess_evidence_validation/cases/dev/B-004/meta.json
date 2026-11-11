@@ -1,0 +1,10 @@
+{
+  "caseId": "B-004",
+  "bundleId": "B-004",
+  "origin": "reconstructed",
+  "stratum": "evidence",
+  "split": "dev",
+  "familyId": "byd-evidence-errors",
+  "labeler": "author",
+  "independentReview": false
+}

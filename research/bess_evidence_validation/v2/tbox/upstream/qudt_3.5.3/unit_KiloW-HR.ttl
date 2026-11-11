@@ -1,0 +1,56 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prefix: <http://qudt.org/vocab/prefix/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qkdv: <http://qudt.org/vocab/dimensionvector/> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix si-unit: <https://si-digital-framework.org/SI/units/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sou: <http://qudt.org/vocab/sou/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix voag: <http://voag.linkedmodel.org/schema/voag#> .
+
+unit:KiloW-HR
+  a qudt:Unit ;
+  dcterms:description """The kilowatt hour, or kilowatt-hour, (symbol $kW \\cdot h$, $kW h$ or $kWh$) is a unit of energy equal to
+    1000 watt hours or 3.6 megajoules. For constant power, energy in watt hours is the product of power in watts and time in
+    hours. The kilowatt hour is most commonly known as a billing unit for energy delivered to consumers by electric utilities.
+  """^^qudt:LatexString ;
+  qudt:applicableSystem sou:CGS ;
+  qudt:applicableSystem sou:CGS-EMU ;
+  qudt:applicableSystem sou:CGS-GAUSS ;
+  qudt:applicableSystem sou:SI ;
+  qudt:conversionMultiplier 3600000.0 ;
+  qudt:conversionMultiplierSN 3.6E6 ;
+  qudt:dbpediaMatch "http://dbpedia.org/resource/Kilowatt_hour"^^xsd:anyURI ;
+  qudt:expression "$kW-h$"^^qudt:LatexString ;
+  qudt:hasDimensionVector qkdv:A0E0L2I0M1H0T-2D0 ;
+  qudt:hasFactorUnit [
+    a qudt:FactorUnit ;
+    qudt:exponent 1 ;
+    qudt:hasUnit unit:HR ;
+  ] ;
+  qudt:hasFactorUnit [
+    a qudt:FactorUnit ;
+    qudt:exponent 1 ;
+    qudt:hasUnit unit:KiloW ;
+  ] ;
+  qudt:hasQuantityKind quantitykind:ElectricEnergy ;
+  qudt:hasQuantityKind quantitykind:Energy ;
+  qudt:iec61360Code "0112/2///62720#UAA584" ;
+  qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA584"^^xsd:anyURI ;
+  qudt:informativeReference "https://en.wikipedia.org/wiki/Kilowatt_hour?oldid=494927235"^^xsd:anyURI ;
+  qudt:symbol "kW·h" ;
+  qudt:ucumCode "kW.h"^^qudt:UCUMcs ;
+  qudt:uneceCommonCode "KWH" ;
+  qudt:unitForQuantityKind quantitykind:ElectricEnergy ;
+  qudt:unitForQuantityKind quantitykind:Energy ;
+  qudt:wikidataMatch <http://www.wikidata.org/entity/Q182098> ;
+  rdfs:isDefinedBy <http://qudt.org/3.5.3/vocab/unit> ;
+  rdfs:label "Kilowatt Hour"@en ;
+  rdfs:label "Kilowatt Hour" .

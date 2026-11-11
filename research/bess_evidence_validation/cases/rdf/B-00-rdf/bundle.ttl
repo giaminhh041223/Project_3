@@ -1,0 +1,48 @@
+@prefix bev: <urn:bev:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:bev:asset:byd-hvs-5.1> a bev:Asset ;
+  bev:entityLevel "stack" ;
+  rdfs:label "BYD HVS 5.1" .
+
+<urn:bev:evidence:byd-datasheet> a bev:EvidenceItem ;
+  bev:evidenceType "SourceDocument" ;
+  bev:publisher "BYD" ;
+  bev:document "Battery-Box Premium HVS BCU2.0 Datasheet" ;
+  bev:revision "V1.0" ;
+  bev:sourceLocator "p.2, technical parameters" ;
+  bev:appliesToSubject "asset:byd-hvs-5.1" .
+
+<urn:bev:context:ctx-byd-general> a bev:ComparisonContext ;
+  bev:subject "asset:byd-hvs-5.1" ;
+  bev:method "datasheet" ;
+  bev:policyId "policy-general" .
+
+<urn:bev:policy:policy-general> a bev:ComparisonPolicy ;
+  bev:valueToleranceRelative 0.02 .
+
+<urn:bev:claim:rdf-byd-energy> a bev:TechnicalClaim ;
+  bev:subject <urn:bev:asset:byd-hvs-5.1> ;
+  bev:quantityKind <https://qudt.org/vocab/quantitykind/Energy> ;
+  bev:quantityDefinition "usable" ;
+  bev:rawValue 5.12 ;
+  bev:rawUnitText "kWh" ;
+  bev:unitIri <https://qudt.org/vocab/unit/KiloW-HR> ;
+  bev:assertionType "published" ;
+  bev:claimUse "descriptive" ;
+  bev:context <urn:bev:context:ctx-byd-general> ;
+  bev:sourceEvidence <urn:bev:evidence:byd-datasheet> .
+
+<urn:bev:claim:rdf-byd-voltage> a bev:TechnicalClaim ;
+  bev:subject <urn:bev:asset:byd-hvs-5.1> ;
+  bev:quantityKind <https://qudt.org/vocab/quantitykind/Voltage> ;
+  bev:quantityDefinition "nominal" ;
+  bev:rawValue 204.8 ;
+  bev:rawUnitText "V" ;
+  bev:unitIri <https://qudt.org/vocab/unit/V> ;
+  bev:assertionType "published" ;
+  bev:claimUse "descriptive" ;
+  bev:context <urn:bev:context:ctx-byd-general> ;
+  bev:sourceEvidence <urn:bev:evidence:byd-datasheet> .

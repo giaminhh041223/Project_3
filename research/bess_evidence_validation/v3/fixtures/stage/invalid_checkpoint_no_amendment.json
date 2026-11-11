@@ -1,0 +1,497 @@
+{
+  "trajectoryId": "T3-oxford-c1-noamend",
+  "cellId": "urn:bev:v3:cell:oxford-c1",
+  "subjectLevel": "cell",
+  "sourceId": "OXFORD_V1",
+  "metric": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5",
+  "claimClass": "trajectory",
+  "trajectoryKind": "checkpoint",
+  "evidenceTier": "A",
+  "measurementRate": "1C",
+  "temperatureBasis": "cell 40 C chamber",
+  "socBasis": "protocol label = % of fixed BOL capacity; reconstructed SoC = % of cycle capacity",
+  "socWindowAchieved": "0-100% SoC (1C CC to 2.7 V)",
+  "sohDefinition": "D2",
+  "referenceCycle": {
+    "method": "first-checkpoint",
+    "indexes": [
+      1
+    ],
+    "value": 0.739111
+  },
+  "points": [
+    {
+      "checkpointIndex": 1,
+      "cycle": 0,
+      "capacityAh": 0.739111,
+      "soh": 1.0
+    },
+    {
+      "checkpointIndex": 2,
+      "cycle": 100,
+      "capacityAh": 0.730193,
+      "soh": 0.987934
+    },
+    {
+      "checkpointIndex": 3,
+      "cycle": 200,
+      "capacityAh": 0.725747,
+      "soh": 0.981919
+    },
+    {
+      "checkpointIndex": 4,
+      "cycle": 300,
+      "capacityAh": 0.722843,
+      "soh": 0.97799
+    },
+    {
+      "checkpointIndex": 5,
+      "cycle": 400,
+      "capacityAh": 0.718367,
+      "soh": 0.971934
+    },
+    {
+      "checkpointIndex": 6,
+      "cycle": 500,
+      "capacityAh": 0.714979,
+      "soh": 0.96735
+    },
+    {
+      "checkpointIndex": 7,
+      "cycle": 600,
+      "capacityAh": 0.71162,
+      "soh": 0.962805
+    },
+    {
+      "checkpointIndex": 8,
+      "cycle": 700,
+      "capacityAh": 0.709532,
+      "soh": 0.95998
+    },
+    {
+      "checkpointIndex": 9,
+      "cycle": 800,
+      "capacityAh": 0.705848,
+      "soh": 0.954996
+    },
+    {
+      "checkpointIndex": 10,
+      "cycle": 900,
+      "capacityAh": 0.702545,
+      "soh": 0.950527
+    },
+    {
+      "checkpointIndex": 11,
+      "cycle": 1000,
+      "capacityAh": 0.699416,
+      "soh": 0.946294
+    },
+    {
+      "checkpointIndex": 12,
+      "cycle": 1100,
+      "capacityAh": 0.696284,
+      "soh": 0.942056
+    },
+    {
+      "checkpointIndex": 13,
+      "cycle": 1200,
+      "capacityAh": 0.693267,
+      "soh": 0.937974
+    },
+    {
+      "checkpointIndex": 14,
+      "cycle": 1300,
+      "capacityAh": 0.690369,
+      "soh": 0.934053
+    },
+    {
+      "checkpointIndex": 15,
+      "cycle": 1400,
+      "capacityAh": 0.687619,
+      "soh": 0.930333
+    },
+    {
+      "checkpointIndex": 16,
+      "cycle": 1600,
+      "capacityAh": 0.681826,
+      "soh": 0.922495
+    },
+    {
+      "checkpointIndex": 17,
+      "cycle": 1800,
+      "capacityAh": 0.675887,
+      "soh": 0.914459
+    },
+    {
+      "checkpointIndex": 18,
+      "cycle": 1900,
+      "capacityAh": 0.672743,
+      "soh": 0.910206
+    },
+    {
+      "checkpointIndex": 19,
+      "cycle": 2000,
+      "capacityAh": 0.669732,
+      "soh": 0.906132
+    },
+    {
+      "checkpointIndex": 20,
+      "cycle": 2100,
+      "capacityAh": 0.667418,
+      "soh": 0.903001
+    },
+    {
+      "checkpointIndex": 21,
+      "cycle": 2200,
+      "capacityAh": 0.663953,
+      "soh": 0.898313
+    },
+    {
+      "checkpointIndex": 22,
+      "cycle": 2300,
+      "capacityAh": 0.66144,
+      "soh": 0.894913
+    },
+    {
+      "checkpointIndex": 23,
+      "cycle": 2400,
+      "capacityAh": 0.658232,
+      "soh": 0.890573
+    },
+    {
+      "checkpointIndex": 24,
+      "cycle": 2500,
+      "capacityAh": 0.656302,
+      "soh": 0.887961
+    },
+    {
+      "checkpointIndex": 25,
+      "cycle": 2600,
+      "capacityAh": 0.652781,
+      "soh": 0.883198
+    },
+    {
+      "checkpointIndex": 26,
+      "cycle": 2700,
+      "capacityAh": 0.651274,
+      "soh": 0.881159
+    },
+    {
+      "checkpointIndex": 27,
+      "cycle": 2800,
+      "capacityAh": 0.64885,
+      "soh": 0.877879
+    },
+    {
+      "checkpointIndex": 28,
+      "cycle": 2900,
+      "capacityAh": 0.645022,
+      "soh": 0.8727
+    },
+    {
+      "checkpointIndex": 29,
+      "cycle": 3000,
+      "capacityAh": 0.644169,
+      "soh": 0.871546
+    },
+    {
+      "checkpointIndex": 30,
+      "cycle": 3100,
+      "capacityAh": 0.642089,
+      "soh": 0.868731
+    },
+    {
+      "checkpointIndex": 31,
+      "cycle": 3200,
+      "capacityAh": 0.638773,
+      "soh": 0.864245
+    },
+    {
+      "checkpointIndex": 32,
+      "cycle": 3300,
+      "capacityAh": 0.637819,
+      "soh": 0.862954
+    },
+    {
+      "checkpointIndex": 33,
+      "cycle": 3500,
+      "capacityAh": 0.632203,
+      "soh": 0.855356
+    },
+    {
+      "checkpointIndex": 34,
+      "cycle": 3600,
+      "capacityAh": 0.631744,
+      "soh": 0.854735
+    },
+    {
+      "checkpointIndex": 35,
+      "cycle": 3700,
+      "capacityAh": 0.62952,
+      "soh": 0.851726
+    },
+    {
+      "checkpointIndex": 36,
+      "cycle": 3800,
+      "capacityAh": 0.625491,
+      "soh": 0.846275
+    },
+    {
+      "checkpointIndex": 37,
+      "cycle": 3900,
+      "capacityAh": 0.625258,
+      "soh": 0.84596
+    },
+    {
+      "checkpointIndex": 38,
+      "cycle": 4000,
+      "capacityAh": 0.623553,
+      "soh": 0.843653
+    },
+    {
+      "checkpointIndex": 39,
+      "cycle": 4100,
+      "capacityAh": 0.620477,
+      "soh": 0.839491
+    },
+    {
+      "checkpointIndex": 40,
+      "cycle": 4200,
+      "capacityAh": 0.619519,
+      "soh": 0.838195
+    },
+    {
+      "checkpointIndex": 41,
+      "cycle": 4300,
+      "capacityAh": 0.617608,
+      "soh": 0.835609
+    },
+    {
+      "checkpointIndex": 42,
+      "cycle": 4400,
+      "capacityAh": 0.615726,
+      "soh": 0.833063
+    },
+    {
+      "checkpointIndex": 43,
+      "cycle": 4500,
+      "capacityAh": 0.612744,
+      "soh": 0.829028
+    },
+    {
+      "checkpointIndex": 44,
+      "cycle": 4600,
+      "capacityAh": 0.61235,
+      "soh": 0.828495
+    },
+    {
+      "checkpointIndex": 45,
+      "cycle": 4800,
+      "capacityAh": 0.608877,
+      "soh": 0.823796
+    },
+    {
+      "checkpointIndex": 46,
+      "cycle": 5000,
+      "capacityAh": 0.604287,
+      "soh": 0.817586
+    },
+    {
+      "checkpointIndex": 47,
+      "cycle": 5100,
+      "capacityAh": 0.603207,
+      "soh": 0.816125
+    },
+    {
+      "checkpointIndex": 48,
+      "cycle": 5200,
+      "capacityAh": 0.599824,
+      "soh": 0.811548
+    },
+    {
+      "checkpointIndex": 49,
+      "cycle": 5300,
+      "capacityAh": 0.599862,
+      "soh": 0.811599
+    },
+    {
+      "checkpointIndex": 50,
+      "cycle": 5400,
+      "capacityAh": 0.598159,
+      "soh": 0.809295
+    },
+    {
+      "checkpointIndex": 51,
+      "cycle": 5500,
+      "capacityAh": 0.59428,
+      "soh": 0.804047
+    },
+    {
+      "checkpointIndex": 52,
+      "cycle": 5600,
+      "capacityAh": 0.594468,
+      "soh": 0.804301
+    },
+    {
+      "checkpointIndex": 53,
+      "cycle": 5700,
+      "capacityAh": 0.592857,
+      "soh": 0.802122
+    },
+    {
+      "checkpointIndex": 54,
+      "cycle": 5800,
+      "capacityAh": 0.590425,
+      "soh": 0.798831
+    },
+    {
+      "checkpointIndex": 55,
+      "cycle": 5900,
+      "capacityAh": 0.589447,
+      "soh": 0.797508
+    },
+    {
+      "checkpointIndex": 56,
+      "cycle": 6000,
+      "capacityAh": 0.588117,
+      "soh": 0.795709
+    },
+    {
+      "checkpointIndex": 57,
+      "cycle": 6100,
+      "capacityAh": 0.58556,
+      "soh": 0.792249
+    },
+    {
+      "checkpointIndex": 58,
+      "cycle": 6200,
+      "capacityAh": 0.585746,
+      "soh": 0.792501
+    },
+    {
+      "checkpointIndex": 59,
+      "cycle": 6300,
+      "capacityAh": 0.584152,
+      "soh": 0.790344
+    },
+    {
+      "checkpointIndex": 60,
+      "cycle": 6400,
+      "capacityAh": 0.581276,
+      "soh": 0.786453
+    },
+    {
+      "checkpointIndex": 61,
+      "cycle": 6500,
+      "capacityAh": 0.581655,
+      "soh": 0.786966
+    },
+    {
+      "checkpointIndex": 62,
+      "cycle": 6600,
+      "capacityAh": 0.580033,
+      "soh": 0.784771
+    },
+    {
+      "checkpointIndex": 63,
+      "cycle": 6700,
+      "capacityAh": 0.577634,
+      "soh": 0.781525
+    },
+    {
+      "checkpointIndex": 64,
+      "cycle": 6800,
+      "capacityAh": 0.577589,
+      "soh": 0.781464
+    },
+    {
+      "checkpointIndex": 65,
+      "cycle": 6900,
+      "capacityAh": 0.576417,
+      "soh": 0.779879
+    },
+    {
+      "checkpointIndex": 66,
+      "cycle": 7000,
+      "capacityAh": 0.573098,
+      "soh": 0.775388
+    },
+    {
+      "checkpointIndex": 67,
+      "cycle": 7100,
+      "capacityAh": 0.573098,
+      "soh": 0.775388
+    },
+    {
+      "checkpointIndex": 68,
+      "cycle": 7200,
+      "capacityAh": 0.574971,
+      "soh": 0.777922
+    },
+    {
+      "checkpointIndex": 69,
+      "cycle": 7300,
+      "capacityAh": 0.572038,
+      "soh": 0.773954
+    },
+    {
+      "checkpointIndex": 70,
+      "cycle": 7400,
+      "capacityAh": 0.570437,
+      "soh": 0.771788
+    },
+    {
+      "checkpointIndex": 71,
+      "cycle": 7500,
+      "capacityAh": 0.568268,
+      "soh": 0.768853
+    },
+    {
+      "checkpointIndex": 72,
+      "cycle": 7600,
+      "capacityAh": 0.567793,
+      "soh": 0.768211
+    },
+    {
+      "checkpointIndex": 73,
+      "cycle": 7700,
+      "capacityAh": 0.566753,
+      "soh": 0.766804
+    },
+    {
+      "checkpointIndex": 74,
+      "cycle": 7800,
+      "capacityAh": 0.564227,
+      "soh": 0.763386
+    },
+    {
+      "checkpointIndex": 75,
+      "cycle": 7900,
+      "capacityAh": 0.564318,
+      "soh": 0.763509
+    },
+    {
+      "checkpointIndex": 76,
+      "cycle": 8000,
+      "capacityAh": 0.563046,
+      "soh": 0.761788
+    },
+    {
+      "checkpointIndex": 77,
+      "cycle": 8100,
+      "capacityAh": 0.560014,
+      "soh": 0.757686
+    },
+    {
+      "checkpointIndex": 78,
+      "cycle": 8200,
+      "capacityAh": 0.56065,
+      "soh": 0.758546
+    }
+  ],
+  "evidence": {
+    "locator": "external/data_src/oxford_v1/full/Oxford_Battery_Degradation_Dataset_1.mat",
+    "sha256": "a8f0b928f4ea77d7ba98b97194b78cc77336f2338fee8b57573d043f0cf26781"
+  },
+  "definitionId": "DEC-V3-002"
+}

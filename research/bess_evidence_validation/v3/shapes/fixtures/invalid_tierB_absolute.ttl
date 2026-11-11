@@ -1,0 +1,24 @@
+@prefix bev: <urn:bev:v3:> .
+
+<urn:bev:v3:claim:bad-tierb-absolute> a bev:TrajectoryClaim ;
+    bev:claimId "bad-tierb-absolute" ;
+    bev:aboutCell <https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0> ;
+    bev:metric <https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5> ;
+    bev:claimClass "absoluteCapacity" ;
+    bev:referenceCycle 3 ;
+    bev:sohDefinition "D2" ;
+    bev:evidenceTier "B" ;
+    bev:measurementRate "4C" ;
+    bev:temperatureBasis "cell 30 C" ;
+    bev:socBasis "protocol label" ;
+    bev:socWindowAchieved "0-100%" ;
+    bev:definitionId "DEC-V3-002" ;
+    bev:evidence <urn:bev:v3:evidence:bad-tierb-absolute> .
+
+<urn:bev:v3:evidence:bad-tierb-absolute> a bev:EvidenceRecord ;
+    bev:sourceId "SEVERSON_2019" ;
+    bev:locator "2018-02-20_batchdata_updated_struct_errorcorrect.mat" ;
+    bev:sha256 "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845" ;
+    bev:evidenceTier "B" ;
+    bev:rate "4C" ;
+    bev:temperature "29-35 C" .

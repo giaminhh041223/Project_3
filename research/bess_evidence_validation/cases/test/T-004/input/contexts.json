@@ -1,0 +1,29 @@
+[
+  {
+    "contextId": "c-same-1",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-energy"
+  },
+  {
+    "contextId": "c-same-2",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-energy"
+  },
+  {
+    "contextId": "c-quality",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "test",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-energy"
+  }
+]

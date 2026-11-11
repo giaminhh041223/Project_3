@@ -1,0 +1,1274 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.76,
+    "text": " Cảm ơn các bạn đã cho đến đây một số thường dụng, hệ hợp mô hình ngôn lớn và đồ  thị trí thức.",
+    "avg_logprob": -0.6373993759232808
+  },
+  {
+    "start": 9.76,
+    "end": 10.76,
+    "text": " Đã vô hả?",
+    "avg_logprob": -0.6373993759232808
+  },
+  {
+    "start": 10.76,
+    "end": 15.36,
+    "text": " Cái này, trong lấy thì em thấy quan tâm đến bài báo gì không?",
+    "avg_logprob": -0.6373993759232808
+  },
+  {
+    "start": 15.36,
+    "end": 21.36,
+    "text": " Giận tại thì em đang có tiếp xúc với bài báo này một chút.",
+    "avg_logprob": -0.6373993759232808
+  },
+  {
+    "start": 21.36,
+    "end": 27.96,
+    "text": " Giận tại thì em đang研究 research assistant của viện CMIT bên Linumi.",
+    "avg_logprob": -0.6373993759232808
+  },
+  {
+    "start": 27.96,
+    "end": 32.4,
+    "text": " Vì thần tại các khách em được giao là em xây một đồ minan tog di cho một cái thần",
+    "avg_logprob": -0.8567318358978668
+  },
+  {
+    "start": 32.4,
+    "end": 36.44,
+    "text": " thì em đang như em có vượt chức với thầy e-mail thần trước này",
+    "avg_logprob": -0.8567318358978668
+  },
+  {
+    "start": 36.44,
+    "end": 40.12,
+    "text": " thì em có hỏi qua thầy là các nịp cập",
+    "avg_logprob": -0.8567318358978668
+  },
+  {
+    "start": 40.12,
+    "end": 44.66,
+    "text": " và thầy của bảo em là tìm nhỏ qua chuyến trước về nôn xcraft",
+    "avg_logprob": -0.8567318358978668
+  },
+  {
+    "start": 44.66,
+    "end": 50.56,
+    "text": " thì dựa qua các vấn đề về nôn xcraft và con soji mà anh đang theo dụng",
+    "avg_logprob": -0.8567318358978668
+  },
+  {
+    "start": 50.56,
+    "end": 54.4,
+    "text": " thì em có đang có một cái đề xuất trước",
+    "avg_logprob": -0.8567318358978668
+  },
+  {
+    "start": 54.4,
+    "end": 56.74,
+    "text": " Thật ra thì thật ra trước đây",
+    "avg_logprob": -0.8567318358978668
+  },
+  {
+    "start": 57.96,
+    "end": 63.32,
+    "text": " Cái khái niệm Nordic Graph, nó khái niệm mang kính đầu tiên là nó là công nghệ,",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 63.32,
+    "end": 65.32,
+    "text": " chứ còn nó xứt đề, nó chỉ có autodrugy thôi.",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 65.32,
+    "end": 67.56,
+    "text": " Khoảng 2016 thì các bạn nói,",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 67.56,
+    "end": 70.12,
+    "text": " nó là một monodrug, một monodrug của Google.",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 70.12,
+    "end": 72.12,
+    "text": " Họ lấy cái khái niệm của autodrug ra,",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 72.12,
+    "end": 75.88,
+    "text": " nhỏ chuyển với bạn công nghệ, công nghệ hoá, phải những chế trò.",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 75.88,
+    "end": 77.88,
+    "text": " Thì bây giờ mình chuyển sang một monodrug,",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 77.88,
+    "end": 79.88,
+    "text": " nhưng nó không phải 2 cái là 1,",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 79.88,
+    "end": 81.88,
+    "text": " nhưng mà nó gần giống nhau cái monodrug,",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 81.88,
+    "end": 85.88,
+    "text": " nó giống như một cái dạng thức phổ biến đấy em.",
+    "avg_logprob": -0.609490090117012
+  },
+  {
+    "start": 85.88,
+    "end": 93.28,
+    "text": " Em diễn đạt ôn tư lô ri, ôn tư lô ri thì nó tiên để cái phương pháp loạn, để diễn đạt trí thức",
+    "avg_logprob": -0.6064829376643289
+  },
+  {
+    "start": 93.28,
+    "end": 97.0,
+    "text": " Trong đến thái PinoD là em giá phát triển ôn tư lô ri à?",
+    "avg_logprob": -0.6064829376643289
+  },
+  {
+    "start": 97.0,
+    "end": 99.0,
+    "text": " Dạ, em giá phát triển Domain Oncology à",
+    "avg_logprob": -0.6064829376643289
+  },
+  {
+    "start": 99.0,
+    "end": 101.8,
+    "text": " Domain Oncology nhé, về đón ông anh về thư gì?",
+    "avg_logprob": -0.6064829376643289
+  },
+  {
+    "start": 101.8,
+    "end": 106.96,
+    "text": " Về đứng vực là PAPV, BES và EDC",
+    "avg_logprob": -0.6064829376643289
+  },
+  {
+    "start": 106.96,
+    "end": 111.8,
+    "text": " Nó là một hệ thống chợp xót năng lượng của một trạng sạch năng lượng để phân phối",
+    "avg_logprob": -0.6064829376643289
+  },
+  {
+    "start": 111.8,
+    "end": 116.0,
+    "text": " và chụp xác các công suất về xe điện này.",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 116.0,
+    "end": 117.0,
+    "text": " Được rồi.",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 117.0,
+    "end": 118.0,
+    "text": " Đấy, thấy cũng hiểu.",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 118.0,
+    "end": 119.0,
+    "text": " Ông hay đấy.",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 119.0,
+    "end": 122.0,
+    "text": " Nhưng mà nếu mà xe dưới ontology thì nó lại không cần...",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 122.0,
+    "end": 126.0,
+    "text": " nếu mà để phát triển ontology thì nó đã lý thức về ontology engineering,",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 126.0,
+    "end": 129.0,
+    "text": " tức là nó có các quy trình để mình làm những chiếc kế",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 129.0,
+    "end": 131.0,
+    "text": " để nó giúp những chiếc kiếm phần bềm cho nó đúng.",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 131.0,
+    "end": 134.0,
+    "text": " Có chiếc đạm đúng, thì chả tần AI thì đâu mà...",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 134.0,
+    "end": 137.0,
+    "text": " nếu mà làm chuẩn nhận tất cả các người,",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 137.0,
+    "end": 139.0,
+    "text": " mình phải hiểu dõi các khái điện,",
+    "avg_logprob": -0.5471836447074849
+  },
+  {
+    "start": 139.0,
+    "end": 145.74,
+    "text": " Nó giống như em thiết kế như lợp thục tính của OMP, kiểu như vậy.",
+    "avg_logprob": -0.508579885209357
+  },
+  {
+    "start": 145.74,
+    "end": 153.8,
+    "text": " Nhưng mà nó là diễn đảo chi thức, thì còn cái công nghệ mà nó ứng dụng hơn là sau khi em có cái ấy, rồi em khai thạp vào thế nào.",
+    "avg_logprob": -0.508579885209357
+  },
+  {
+    "start": 153.8,
+    "end": 158.6,
+    "text": " Để nó thành cái ứng dụng, nó có tính chất, sự lý thông tin, nó thông minh, nó có tính suy lợp đối dịch.",
+    "avg_logprob": -0.508579885209357
+  },
+  {
+    "start": 158.6,
+    "end": 160.4,
+    "text": " Thì đấy, nó kiểu kiếc cảnh.",
+    "avg_logprob": -0.508579885209357
+  },
+  {
+    "start": 160.4,
+    "end": 166.08,
+    "text": " Thầy thầy trong cái đề đài mà thầy thưa ra thì thường là sau này khi em có",
+    "avg_logprob": -0.6150490454429589
+  },
+  {
+    "start": 166.08,
+    "end": 170.32,
+    "text": " em sẽ dựng tập kế có cái ôn tôn rìa non-lip của các đấy thì em sẽ",
+    "avg_logprob": -0.6150490454429589
+  },
+  {
+    "start": 170.32,
+    "end": 173.84,
+    "text": " dựng tập kế thẩm thẩm thẩm và bằng những thế bài đoán cũng thể thì nó",
+    "avg_logprob": -0.6150490454429589
+  },
+  {
+    "start": 173.84,
+    "end": 176.64,
+    "text": " sẽ làm cốt hơn sau khi thẩm thẩm thẩm thẩm cứ sử lịa",
+    "avg_logprob": -0.6150490454429589
+  },
+  {
+    "start": 176.64,
+    "end": 179.04,
+    "text": " Mấy con ạ, bây giờ một trạng hạc nó sẽ suy luận, nó trả lời câu hỏi",
+    "avg_logprob": -0.6150490454429589
+  },
+  {
+    "start": 179.04,
+    "end": 184.4,
+    "text": " nó sẽ không chỉ là câu hỏi nó hỏi cái nhiều A sẽ có cái đảo án là B thì nó trả lời mà",
+    "avg_logprob": -0.6150490454429589
+  },
+  {
+    "start": 184.4,
+    "end": 187.52,
+    "text": " câu hỏi hỏi một nhiều A nó tìm ra được là",
+    "avg_logprob": -0.6150490454429589
+  },
+  {
+    "start": 187.52,
+    "end": 192.28,
+    "text": " là A nhưng mà A, QWC sẽ trả lời ra làm BC của đời",
+    "avg_logprob": -0.7214493192475417
+  },
+  {
+    "start": 192.28,
+    "end": 195.8,
+    "text": " thì nó phơi phải hiểu câu hỏi mà nó phải vừa hiểu vào cái tạo an",
+    "avg_logprob": -0.7214493192475417
+  },
+  {
+    "start": 195.8,
+    "end": 201.2,
+    "text": " Được rồi, thực tế thì cái tôm nay Nautology nó là bây của em là một đợt",
+    "avg_logprob": -0.7214493192475417
+  },
+  {
+    "start": 201.2,
+    "end": 204.24,
+    "text": " với là bọn em sẽ xây thựt cho thịt của DigitalTweet",
+    "avg_logprob": -0.7214493192475417
+  },
+  {
+    "start": 204.24,
+    "end": 206.4,
+    "text": " và hướng em phát triển đến cóc hình trị Twitter",
+    "avg_logprob": -0.7214493192475417
+  },
+  {
+    "start": 206.4,
+    "end": 211.72,
+    "text": " thì như em đang xây thựt, em sẽ xây thựt một cái SOE Semantic Overload",
+    "avg_logprob": -0.7214493192475417
+  },
+  {
+    "start": 211.72,
+    "end": 220.16,
+    "text": " nếu như là cơ chế phố bắt, khi mà các trạng có tính hợp và không nhận tính hợp,",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 220.16,
+    "end": 222.48,
+    "text": " thì cơ chế phố bắt, reasoning của nó về sau là gì?",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 222.48,
+    "end": 224.68,
+    "text": " Vì kể đến hạ thì hạ cứ kiểu tiếp theo một cái hạng và...",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 224.68,
+    "end": 225.96,
+    "text": " Đây ý thấy...",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 225.96,
+    "end": 230.84,
+    "text": " Đấy, thịt phán 2 đấy, tại vì thịt phần gian quan trọng nhất là nó phải bộng cái bài toàn ứng dụng,",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 230.84,
+    "end": 234.44,
+    "text": " bài toàn thực tế, chỉ còn thầy sẽ không biết cái bài toàn.",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 234.44,
+    "end": 236.44,
+    "text": " Đấy, nhưng mình thay xin thường cho em,",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 236.44,
+    "end": 239.8,
+    "text": " và người tấn truyện tư vận là điểm thíu theo phương pháp qua học như nào.",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 239.8,
+    "end": 241.64,
+    "text": " Đấy, thì bây giờ...",
+    "avg_logprob": -0.7594784328313632
+  },
+  {
+    "start": 241.64,
+    "end": 247.64,
+    "text": " Nếu như vậy thì em phải mô dùm hóa, bị nhịa bài toàn của em thật rõ ràng,",
+    "avg_logprob": -0.5691261220919458
+  },
+  {
+    "start": 247.64,
+    "end": 251.64,
+    "text": " thì thấy hiểu xem là cái gì, thì sau đây sẽ chuyển khai.",
+    "avg_logprob": -0.5691261220919458
+  },
+  {
+    "start": 253.64,
+    "end": 257.64,
+    "text": " Và nếu như vậy thì hướng đấy khá là 2 để làm phát triển lệnh quán trống nghiệp.",
+    "avg_logprob": -0.5691261220919458
+  },
+  {
+    "start": 257.64,
+    "end": 260.64,
+    "text": " Thì mình làm một cái dài hơi, hát kỳ.",
+    "avg_logprob": -0.5691261220919458
+  },
+  {
+    "start": 261.64,
+    "end": 265.64,
+    "text": " Thế thì bây giờ sẽ bị luôn cái pro-stop của cái pro-sets 1 này là",
+    "avg_logprob": -0.5691261220919458
+  },
+  {
+    "start": 265.64,
+    "end": 268.64,
+    "text": " như nào đi, cái mà hiện tại thì em đang làm thường tập,",
+    "avg_logprob": -0.5691261220919458
+  },
+  {
+    "start": 268.64,
+    "end": 272.28,
+    "text": " Thì tại cái quái em đã có gì rồi đã phát triển",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 272.28,
+    "end": 273.76,
+    "text": " cái Otonoji đấy em đã xây dựng",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 273.76,
+    "end": 275.04,
+    "text": " chưa hay em đã bắt đầu xây dựng",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 275.04,
+    "end": 276.16,
+    "text": " Em có dữ liệu chưa?",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 276.16,
+    "end": 278.0,
+    "text": " Em xây dựng baseline Otonoji",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 278.0,
+    "end": 279.4,
+    "text": " Thế là baseline thì",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 279.4,
+    "end": 280.56,
+    "text": " bây giờ em đang",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 280.56,
+    "end": 283.36,
+    "text": " người xây dựng Otonoji đấy để chỉnh ra là các thông số nào cần",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 283.36,
+    "end": 284.44,
+    "text": " các thông số hợp chú",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 284.44,
+    "end": 285.88,
+    "text": " và em xây dựng nó các luật",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 285.88,
+    "end": 288.24,
+    "text": " để có thể spa peo được",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 288.24,
+    "end": 290.08,
+    "text": " là xe Otonoji để có original",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 290.08,
+    "end": 290.88,
+    "text": " chính xác ấy không?",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 290.88,
+    "end": 291.88,
+    "text": " Và cuối cùng",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 291.88,
+    "end": 294.0,
+    "text": " Nhưng mà baseline có nghĩa là em đang",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 294.0,
+    "end": 296.72,
+    "text": " ý ra là em đang phùm thấm các cái Otonoji thương hợp",
+    "avg_logprob": -0.5491091949183766
+  },
+  {
+    "start": 296.72,
+    "end": 300.72,
+    "text": " Đúng rồi, đúng rồi. Chỉ em xem là kế thường các mỏ như thế nào",
+    "avg_logprob": -0.6599972920285331
+  },
+  {
+    "start": 300.72,
+    "end": 304.72,
+    "text": " và đồng thời là xây phạm tạ do tận thư YG, gào mới không",
+    "avg_logprob": -0.6599972920285331
+  },
+  {
+    "start": 304.72,
+    "end": 308.72,
+    "text": " để có thể giúp vào đúng nụ tích bài tỏa, là do nhật đang mất vào.",
+    "avg_logprob": -0.6599972920285331
+  },
+  {
+    "start": 308.72,
+    "end": 312.72,
+    "text": " Thế thì bây giờ, theo thầy như thế này, các bài góng, các bài góng,",
+    "avg_logprob": -0.6599972920285331
+  },
+  {
+    "start": 312.72,
+    "end": 316.72,
+    "text": " các bài góng yên cứu để tốn thời gian cho đồ thì cứu y tạm là 1 là",
+    "avg_logprob": -0.6599972920285331
+  },
+  {
+    "start": 316.72,
+    "end": 320.72,
+    "text": " tạm này, còn không phải thì ít nhất nếu mà trong phạm y tố XA này",
+    "avg_logprob": -0.6599972920285331
+  },
+  {
+    "start": 320.72,
+    "end": 324.72,
+    "text": " thì em sẽ phải là 1 là",
+    "avg_logprob": -0.6599972920285331
+  },
+  {
+    "start": 324.72,
+    "end": 327.96,
+    "text": " xây dựng ôn tôn rư theo cái lo mein đấy",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 327.96,
+    "end": 329.84,
+    "text": " nhưng mà xây dựng không phải may like mà",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 329.84,
+    "end": 332.12,
+    "text": " xây dựng theo cái lìm thức của em",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 332.12,
+    "end": 333.96,
+    "text": " sau khi mà nhìn thấy ôn tôn rư theo",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 333.96,
+    "end": 338.8,
+    "text": " mình bảo vả xây dựng ôn tôn rư cho lĩnh vượng AVCV",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 338.8,
+    "end": 339.28,
+    "text": " cái gì đấy?",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 339.28,
+    "end": 341.0,
+    "text": " cái đi gõ và đủ",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 341.0,
+    "end": 344.04,
+    "text": " thướng tới đạt cái trẻ chất lượng",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 344.04,
+    "end": 345.56,
+    "text": " mà theo yêu cầu",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 345.56,
+    "end": 347.68,
+    "text": " à, chị nói không phải xây dựng",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 347.68,
+    "end": 350.84,
+    "text": " thì không phải xây dựng đấy",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 350.84,
+    "end": 352.56,
+    "text": " xây dựng phải vào luôn, có luôn",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 352.56,
+    "end": 354.44,
+    "text": " cái này thì đi ở đâu xây dựng nó phải bỏ phương phạm",
+    "avg_logprob": -0.7478895215912068
+  },
+  {
+    "start": 354.44,
+    "end": 357.46,
+    "text": " thì nó sẽ có những phần 1 em nghiên cứu của otologia có",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 357.46,
+    "end": 359.46,
+    "text": " em đi và đi một đầm step ở ciát",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 359.46,
+    "end": 364.06,
+    "text": " nhưng cứu otologia có cho bay ai em sợ sảnh cách chỉ số để đánh trám otologia tốt nè thơ",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 364.06,
+    "end": 367.06,
+    "text": " thứ 2",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 367.06,
+    "end": 372.23,
+    "text": " có cái khẩn chân không?",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 372.23,
+    "end": 373.23,
+    "text": " thế thì anh có cái gì?",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 373.23,
+    "end": 376.55,
+    "text": " thế vậy thì xuống anh với 3 bạn",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 376.55,
+    "end": 377.55,
+    "text": " thường làm thiệt vô con bạn",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 377.55,
+    "end": 380.55,
+    "text": " nữa thì với bạn ra mươi nhé",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 380.55,
+    "end": 382.55,
+    "text": " có như là em có 1 cái LHV",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 382.55,
+    "end": 386.55,
+    "text": " để mà chuyên môn thì thầy có thể hỗ trợ được với cả vai hoán",
+    "avg_logprob": -0.8927324049400561
+  },
+  {
+    "start": 386.55,
+    "end": 389.99,
+    "text": " Vì vậy em có thể biết là phải bản đổi chỗ em",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 389.99,
+    "end": 391.99,
+    "text": " Thì thật tật với ký tế rồi",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 391.99,
+    "end": 396.67,
+    "text": " Thì thầy ra mà kiếp cái nhai là sau đấy phải cũng phải học về cơ sở ý thiết",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 396.67,
+    "end": 398.67,
+    "text": " Vì vậy con xích ta là nghiêm cứu các phương pháp",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 398.67,
+    "end": 401.67,
+    "text": " Sây-Potology, phải mình làm vừa án",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 401.67,
+    "end": 403.67,
+    "text": " Làm vừa án, cũng mời vẽ mà tự lấy thôi",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 403.67,
+    "end": 405.67,
+    "text": " Thì cũng chọn, tìm một hai phương pháp",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 405.67,
+    "end": 409.17,
+    "text": " Mới nhấp thì mình xem, mình sẽ theo đo, follow kiếp đi chỉ đợi",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 409.17,
+    "end": 411.17,
+    "text": " Nó đi thế nào",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 411.17,
+    "end": 414.85,
+    "text": " Và có thể thật trí nếu mà muốn làm theo kiểu vừa làm, vừa ý chí",
+    "avg_logprob": -0.839682139379462
+  },
+  {
+    "start": 414.85,
+    "end": 418.41,
+    "text": " Vì phương pháp thì phương pháp thủ cơm được con người con thường nước",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 418.41,
+    "end": 420.61,
+    "text": " ADCV thuật tử liệu trở nên vật",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 420.61,
+    "end": 423.73,
+    "text": " Nhưng nó có thể dùng cái phương pháp bây giờ, phương pháp like",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 423.73,
+    "end": 426.45,
+    "text": " Nhưng là phương pháp có phẫu trợ của AI",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 426.45,
+    "end": 430.21,
+    "text": " Phẫu trợ các công phục tự động thì nó sẽ thu thập các thuật nữ trước",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 430.21,
+    "end": 433.01,
+    "text": " Mình làm trước cho con khô cho mình và em làm bản tin cho",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 433.01,
+    "end": 435.69,
+    "text": " Để có thể nghiên cứu về phương pháp hỗ trợ",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 435.69,
+    "end": 437.97,
+    "text": " Đấy thì nó cũng là trong project 3",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 437.97,
+    "end": 441.45,
+    "text": " Nhưng mà không chỉ kết quả là do protogi không có gì",
+    "avg_logprob": -0.6765631174637099
+  },
+  {
+    "start": 441.45,
+    "end": 450.45,
+    "text": " Mà kết quả sau đấy ít nhất phải có prototype, prototype, huy nhọa được cái dữ liệu của otologi có thể khai thác được",
+    "avg_logprob": -0.5604822684978616
+  },
+  {
+    "start": 450.45,
+    "end": 457.45,
+    "text": " Mà các cái truy vấn, sparker, tất cả các yêu cầu làm thì sẽ thực hiện bằng trên hệ thống",
+    "avg_logprob": -0.5604822684978616
+  },
+  {
+    "start": 457.45,
+    "end": 461.45,
+    "text": " Bọn em phó một cái là con thang bình sinh fashion",
+    "avg_logprob": -0.5604822684978616
+  },
+  {
+    "start": 461.45,
+    "end": 465.45,
+    "text": " Con bình sinh fashion, đấy nó là trong nguyên lý cái otologi nó một phần trong đây",
+    "avg_logprob": -0.5604822684978616
+  },
+  {
+    "start": 465.45,
+    "end": 468.45,
+    "text": " Trong phương phát đây nó có một vướng để dùng bình sinh fashion",
+    "avg_logprob": -0.5604822684978616
+  },
+  {
+    "start": 468.45,
+    "end": 475.45,
+    "text": " Thế là các bạn tốt vào sản chí này xưa hề làm cách đi 10 năm rồi,",
+    "avg_logprob": -0.7350800779765237
+  },
+  {
+    "start": 475.45,
+    "end": 479.45,
+    "text": " rồi làm ôn tô duy xong, sẽ làm cái web-mail và công phục hoảng ít nhất để dùng một tui.",
+    "avg_logprob": -0.7350800779765237
+  },
+  {
+    "start": 479.45,
+    "end": 483.45,
+    "text": " Bằng một công tui thì có sản ôn tô duy xong để em đử tất truy vấn,",
+    "avg_logprob": -0.7350800779765237
+  },
+  {
+    "start": 483.45,
+    "end": 488.45,
+    "text": " vì khi ôn tô duy đưa lên, nó có thể một cuộc diễn đạt chi thức và khai thác chi thức.",
+    "avg_logprob": -0.7350800779765237
+  },
+  {
+    "start": 488.45,
+    "end": 492.45,
+    "text": " Thì mình phải nạ các sự liệu nào mà mình hỏi thế này mà phải chạy được.",
+    "avg_logprob": -0.7350800779765237
+  },
+  {
+    "start": 492.45,
+    "end": 494.45,
+    "text": " Đúng, thì ôn tô duy của em mới tròi.",
+    "avg_logprob": -0.7350800779765237
+  },
+  {
+    "start": 494.45,
+    "end": 497.81,
+    "text": " Thì kết quả em làm thế giới bây giờ là chỉnh nó dễ",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 497.81,
+    "end": 499.41,
+    "text": " Em làm một cái giam diện",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 499.41,
+    "end": 500.89,
+    "text": " Quẹt thì đấy",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 500.89,
+    "end": 503.13,
+    "text": " Sáu người em thử hiển cái chuyên vấn trên đời",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 503.13,
+    "end": 506.61,
+    "text": " Thậm chí bây giờ cái hướng nhiên cứu của khá nhiều thầy",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 506.61,
+    "end": 508.53,
+    "text": " Rất nhiều bạn thậm chí cũng không...",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 508.53,
+    "end": 510.69,
+    "text": " Đầu tiên mình làm project 1 để nó trởn",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 510.69,
+    "end": 512.45,
+    "text": " Thì em cứ gõ một bên là Sparkboard",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 512.45,
+    "end": 513.97,
+    "text": " Còn thức ra bây giờ nhiên cứu còn có thể nói",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 513.97,
+    "end": 516.45,
+    "text": " Không có những dự nhiên chẳng nó sẽ dính sang Sparkboard",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 516.45,
+    "end": 517.65,
+    "text": " Rồi nó hỏi luôn",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 517.65,
+    "end": 519.89,
+    "text": " Rồi giống như em hỏi trên chatbop bây giờ",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 519.89,
+    "end": 520.69,
+    "text": " Đãi",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 520.69,
+    "end": 523.13,
+    "text": " Đãi cái kích nhất là project 3 là như thế",
+    "avg_logprob": -0.6094731849516738
+  },
+  {
+    "start": 523.13,
+    "end": 525.13,
+    "text": " còn đuổi trung hiền thì nó phải cao hơn",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 525.13,
+    "end": 527.13,
+    "text": " thì em cũng suy nghĩ cái xa hơn",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 527.13,
+    "end": 529.13,
+    "text": " để thở em thì phải hiểu và em sẽ nói",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 529.13,
+    "end": 531.13,
+    "text": " phải pháy thạm cái thống như tự động",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 531.13,
+    "end": 535.13,
+    "text": " biểu thiền hết cái vấn đề về trạng sản",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 535.13,
+    "end": 537.13,
+    "text": " và tự động bảo trí, tự động",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 539.13,
+    "end": 542.13,
+    "text": " xem xem cái chế độ tân nối, ăn lượng, mạc biện",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 542.13,
+    "end": 544.13,
+    "text": " thế nào đấy, có sự xuyên loại",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 544.13,
+    "end": 546.13,
+    "text": " thì phải đi nghĩ bài kóng ra thấy chưa, thì chung được bây giờ",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 546.13,
+    "end": 547.13,
+    "text": " Vậy mà ạ",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 547.13,
+    "end": 549.13,
+    "text": " Thế ra là em có một cái đề sức không thế nào",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 549.13,
+    "end": 551.13,
+    "text": " thì bởi vì em dù ra ngoài trí này",
+    "avg_logprob": -0.6654190222422282
+  },
+  {
+    "start": 551.13,
+    "end": 557.63,
+    "text": " Vì ra anh nghĩ này thì em có muốn thực sự thì thầy có một cái bài toán hay là có một cái vấn đề tài không khác.",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 559.13,
+    "end": 561.13,
+    "text": " Đề tài khác thì để...",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 563.13,
+    "end": 564.13,
+    "text": " Thì em cũng muốn thực sự...",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 564.13,
+    "end": 567.13,
+    "text": " Thôi nhưng thấy cái đề tài của em cũng có 2 là có thể làm...",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 567.13,
+    "end": 571.13,
+    "text": " Nếu mà bài toán mà ứng dụng này có thể làm cái bài toán hay thể là nghiêm cứu lợp.",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 571.13,
+    "end": 573.13,
+    "text": " Tức là nó ứng dụng bây giờ cần...",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 573.13,
+    "end": 576.13,
+    "text": " Còn ứng dụng của No Interact thì nó cần cái lo ngay cũng thể.",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 576.13,
+    "end": 579.13,
+    "text": " Và những bài toán cũng thể mà đợi những cái hiền khác cũng có.",
+    "avg_logprob": -0.4961984201093738
+  },
+  {
+    "start": 579.13,
+    "end": 582.65,
+    "text": " Còn cái bài đoán mà em đang tham chí, thì nó là bài đoàn chung,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 582.65,
+    "end": 585.37,
+    "text": " tức là xây dựng những hệ thống",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 585.37,
+    "end": 588.89,
+    "text": " của trợ cho những mô hình là lời mở,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 588.89,
+    "end": 590.89,
+    "text": " trong một lĩnh vực.",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 590.89,
+    "end": 593.85,
+    "text": " Nên có thể ám lực cho bài đoán mà em đi dụ hỏi,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 593.85,
+    "end": 597.93,
+    "text": " hoặc làm những gì về trong lĩnh vực này nạn thiết,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 597.93,
+    "end": 600.09,
+    "text": " những thứ của em, nhưng mà nếu bình thường là lời mở,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 600.09,
+    "end": 602.09,
+    "text": " thì nó sẽ lấy chiếm mạng và trả lời,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 602.09,
+    "end": 603.13,
+    "text": " nhưng mà nó sẽ không chuẩn,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 603.13,
+    "end": 606.65,
+    "text": " thì mình phải đưa vào cái bầu kĩ trí thức của mình,",
+    "avg_logprob": -0.5728161474491688
+  },
+  {
+    "start": 606.65,
+    "end": 611.41,
+    "text": " đã dự liệu được verify với tỷ và có suy luận để cho mấy sử tìm trong đấy.",
+    "avg_logprob": -0.7226026821359296
+  },
+  {
+    "start": 611.41,
+    "end": 615.53,
+    "text": " Thì đấy là hướng của người ta em em em chị, knowledge of the lab, bây giờ là mở, nó là vài phán y bệnh.",
+    "avg_logprob": -0.7226026821359296
+  },
+  {
+    "start": 615.53,
+    "end": 621.81,
+    "text": " Đứng là mô hình là lờ là mở, cậu knowledge of the lab để cho những phán về khai khắc sản lời của thương tin.",
+    "avg_logprob": -0.7226026821359296
+  },
+  {
+    "start": 621.81,
+    "end": 625.77,
+    "text": " Có thể có giải đạn, thế là nó giải đạn, nó suy luận, là vì thế này thì thế này.",
+    "avg_logprob": -0.7226026821359296
+  },
+  {
+    "start": 625.77,
+    "end": 629.13,
+    "text": " Nên cao sản lời của cô hoảng y thế, nhưng mà nó không chỉ là sắc soạn lờ là mở,",
+    "avg_logprob": -0.7226026821359296
+  },
+  {
+    "start": 629.13,
+    "end": 631.73,
+    "text": " nó là sắc soạn thôi.",
+    "avg_logprob": -0.7226026821359296
+  },
+  {
+    "start": 631.73,
+    "end": 634.73,
+    "text": " Nhưng mà cái bệnh đóng quen thì thấy có thể làm thiệt thống agent,",
+    "avg_logprob": -0.7226026821359296
+  },
+  {
+    "start": 634.73,
+    "end": 637.21,
+    "text": " Cái khe tác là mở",
+    "avg_logprob": -1.8801732659339905
+  },
+  {
+    "start": 637.21,
+    "end": 639.73,
+    "text": " Để nân cao vệ hoảng cái gì đấy",
+    "avg_logprob": -1.8801732659339905
+  },
+  {
+    "start": 640.71,
+    "end": 643.65,
+    "text": " Đối với cái mô tình tư khỏi nát, nó phổ biển",
+    "avg_logprob": -1.8801732659339905
+  },
+  {
+    "start": 644.19,
+    "end": 646.91,
+    "text": " Thôi chốt nhá, bản xác",
+    "avg_logprob": -1.8801732659339905
+  },
+  {
+    "start": 657.33,
+    "end": 659.27,
+    "text": " Mời đọc tên",
+    "avg_logprob": -1.8801732659339905
+  },
+  {
+    "start": 659.27,
+    "end": 663.78,
+    "text": " Cái khe tác n 1918",
+    "avg_logprob": -1.8801732659339905
+  },
+  {
+    "start": 663.78,
+    "end": 674.2,
+    "text": " Chân tấn không dấu, không dấu",
+    "avg_logprob": -0.7769087050110102
+  },
+  {
+    "start": 674.2,
+    "end": 678.2,
+    "text": " Tại tim hả? không nói, không chân của tấn",
+    "avg_logprob": -0.7769087050110102
+  },
+  {
+    "start": 678.2,
+    "end": 682.2,
+    "text": " Tấn chân hay chân tấn?",
+    "avg_logprob": -0.7769087050110102
+  },
+  {
+    "start": 682.2,
+    "end": 686.2,
+    "text": " Chân tấn không dấu",
+    "avg_logprob": -0.7769087050110102
+  },
+  {
+    "start": 686.2,
+    "end": 693.88,
+    "text": " Để em ăn lại thì thấy không thấy ác sát đôi",
+    "avg_logprob": -0.7769087050110102
+  },
+  {
+    "start": 693.88,
+    "end": 723.06,
+    "text": " Em chưa thấy thấy thấy bạn, đế và chân nhỏ nhưng còn phần nữa là đợt trước",
+    "avg_logprob": -0.7769087050110102
+  },
+  {
+    "start": 723.06,
+    "end": 765.37,
+    "text": " Hôm nay, các bạn ra ngoài ngồi ở đây, sẽ gọi thêm vào, còn theo dõi chưa về bộ nhé, sẽ gửi trong 1 cơm dẫn cách trực làm việc quản lý công dịch 3, xong nó đợi 2 ra phút, sẽ gọi vào, nói nhanh chút xa.",
+    "avg_logprob": -0.7052980640599894
+  }
+]

@@ -1,0 +1,61 @@
+# SHACL shapes v3 (V1.4) — stage / evidence / trajectory
+# Nguồn ràng buộc: D3-1…D3-8 (DEC-V3-002), D3-7 Tier A/B, RK-V3-02 (stage leakage),
+# DEC-V3-005 (RQ3.2 đóng: cấm claim ước lượng SoC/SoH).
+
+@prefix bev: <urn:bev:v3:> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bev:TrajectoryClaimShape a sh:NodeShape ;
+    sh:targetClass bev:TrajectoryClaim ;
+    sh:property [ sh:path bev:claimId ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path bev:claimClass ; sh:minCount 1 ; sh:in ( "trajectory" "absoluteCapacity" "resistance" ) ] ;
+    sh:sparql [ a sh:SPARQLConstraint ;
+        sh:message "claim evidenceTier must equal its EvidenceRecord evidenceTier" ;
+        sh:select """SELECT $this ?t ?et WHERE { $this <urn:bev:v3:evidenceTier> ?t . $this <urn:bev:v3:evidence>/<urn:bev:v3:evidenceTier> ?et . FILTER(?t != ?et) }""" ] ;
+    sh:property [ sh:path bev:sohValue ; sh:maxCount 0 ] ;
+    sh:property [ sh:path bev:mechanism ; sh:maxCount 0 ] ;
+    sh:property [ sh:path bev:aboutCell ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path bev:metric ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path bev:referenceCycle ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path bev:sohDefinition ; sh:minCount 1 ; sh:in ( "D1" "D2" ) ] ;
+    sh:property [ sh:path bev:evidenceTier ; sh:minCount 1 ; sh:in ( "A" "B" ) ] ;
+    sh:property [ sh:path bev:measurementRate ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path bev:temperatureBasis ; sh:minCount 1 ] ;
+    sh:property [ sh:path bev:socBasis ; sh:minCount 1 ] ;
+    sh:property [ sh:path bev:socWindowAchieved ; sh:minCount 1 ] ;
+    sh:property [ sh:path bev:definitionId ; sh:minCount 1 ; sh:hasValue "DEC-V3-002" ] ;
+    sh:property [ sh:path bev:evidence ; sh:minCount 1 ; sh:class bev:EvidenceRecord ] ;
+    # Tier B không được dùng cho claim tuyệt đối (D3-7): hoặc Tier A, hoặc claimClass=trajectory
+    sh:or (
+        [ sh:property [ sh:path bev:evidenceTier ; sh:hasValue "A" ] ]
+        [ sh:property [ sh:path bev:claimClass ; sh:hasValue "trajectory" ] ]
+    ) .
+
+bev:EvidenceRecordShape a sh:NodeShape ;
+    sh:targetClass bev:EvidenceRecord ;
+    sh:property [ sh:path bev:sourceId ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path bev:locator ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path bev:sha256 ; sh:minCount 1 ; sh:pattern "^[0-9a-f]{64}$" ] ;
+    sh:property [ sh:path bev:evidenceTier ; sh:minCount 1 ; sh:in ( "A" "B" ) ] ;
+    sh:property [ sh:path bev:rate ; sh:minCount 1 ] ;
+    sh:property [ sh:path bev:temperature ; sh:minCount 1 ] ;
+    sh:property [ sh:path bev:sohValue ; sh:maxCount 0 ] .
+
+bev:StageLabelShape a sh:NodeShape ;
+    sh:targetClass bev:StageLabel ;
+    sh:property [ sh:path bev:stage ; sh:minCount 1 ; sh:in ( "BOL" "MOL" "EOL" ) ] ;
+    sh:property [ sh:path bev:sohValue ; sh:minCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive 0 ; sh:maxInclusive 1.2 ] ;
+    sh:property [ sh:path bev:atCycle ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+    sh:property [ sh:path bev:definitionId ; sh:minCount 1 ; sh:hasValue "DEC-V3-002" ] ;
+    sh:property [ sh:path bev:referenceCycle ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+    sh:property [ sh:path bev:sohDefinition ; sh:minCount 1 ; sh:in ( "D1" "D2" ) ] ;
+    # cấm lấy nhãn stage từ cycle_life (RK-V3-02)
+    sh:property [ sh:path bev:derivedFromCycleLife ; sh:maxCount 0 ] ;
+    sh:property [ sh:path bev:mechanism ; sh:maxCount 0 ] .
+
+# RQ3.2 đóng: bất kỳ instance EstimatedStateClaim đều vi phạm (sh:not của chính lớp)
+bev:ForbiddenStateShape a sh:NodeShape ;
+    sh:targetClass bev:EstimatedStateClaim ;
+    sh:not [ sh:class bev:EstimatedStateClaim ] .

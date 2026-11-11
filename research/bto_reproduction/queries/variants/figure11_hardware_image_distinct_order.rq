@@ -1,0 +1,17 @@
+# T09 variant of figure11_hardware.rq closer to the Fig. 11 image: adds DISTINCT and ORDER BY ASC(?hardwareSpecs).
+# The image projects ?hardwareSpecs twice; the duplicate is dropped here. Baseline file left unchanged.
+PREFIX bto: <http://w3id.org/emmo-bto/bto#>
+PREFIX chameo: <http://w3id.org/emmo-chameo/chameo#>
+PREFIX emmo: <https://w3id.org/emmo#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+SELECT DISTINCT ?hs ?hardwareSpecs ?p ?value
+WHERE {
+  ?hardware a bto:BatteryCharacterizationHardware .
+  ?hardware ?hs ?hardwareSpecs .
+  FILTER (?hs = chameo:hasHardwareSpecification || ?hs = chameo:hasDateOfCalibration) .
+  OPTIONAL {
+    ?hardwareSpecs ?p ?value .
+    FILTER (?p = emmo:hasStringValue || ?p = emmo:hasNumericalValue || ?p = foaf:name) .
+  }
+}
+ORDER BY ASC(?hardwareSpecs)

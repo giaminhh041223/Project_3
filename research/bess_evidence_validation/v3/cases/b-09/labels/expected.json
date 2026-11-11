@@ -1,0 +1,18 @@
+[
+  {
+    "claimId": "b-09-c1",
+    "status": "consistent"
+  },
+  {
+    "claimId": "b-09-c2",
+    "status": "inconsistent"
+  },
+  {
+    "claimId": "b-09-c3",
+    "status": "insufficient_evidence"
+  },
+  {
+    "claimId": "b-09-c4",
+    "status": "insufficient_evidence"
+  }
+]

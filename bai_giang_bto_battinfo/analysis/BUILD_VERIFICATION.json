@@ -1,0 +1,18 @@
+{
+  "main_pdf_pages": 78,
+  "atlas_pdf_pages": 37,
+  "assets": 37,
+  "markdown_whitespace_words": 32920,
+  "markdown_characters": 178388,
+  "missing_assets": [],
+  "scope_limit": "Clark Supporting Information Tables S1-S5 not acquired; main texts complete.",
+  "replacement_glyphs_in_pdf_text": 0,
+  "required_content_in_pdf": {
+    "Battery": true,
+    "314": true,
+    "RatedCapacity": true,
+    "BTO": true,
+    "BattINFO": true,
+    "3. Phân tích": true
+  }
+}

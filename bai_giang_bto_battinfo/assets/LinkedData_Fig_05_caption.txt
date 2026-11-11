@@ -1,0 +1,1 @@
+Figure 5: Battery-related example of a simple query being translated into SPARQL by the large language model and the answer being translated back into readable prose. Language models enable non-expert users to query complex structured databases and receive answers in human-readable form.

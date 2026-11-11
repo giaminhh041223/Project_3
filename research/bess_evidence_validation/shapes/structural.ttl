@@ -1,0 +1,38 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix bev: <urn:bev:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bev:TechnicalClaimShape a sh:NodeShape ;
+  sh:targetClass bev:TechnicalClaim ;
+  sh:property [
+    sh:path bev:subject ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+  ] ;
+  sh:property [
+    sh:path bev:quantityDefinition ;
+    sh:minCount 1 ;
+    sh:datatype xsd:string ;
+    sh:in ("nominal" "rated" "usable" "limit" "test-reference") ;
+  ] ;
+  sh:property [
+    sh:path bev:assertionType ;
+    sh:minCount 1 ;
+    sh:in ("published" "measured" "derived") ;
+  ] ;
+  sh:property [
+    sh:path bev:claimUse ;
+    sh:minCount 1 ;
+    sh:in ("descriptive" "comparison" "quality-qualified") ;
+  ] ;
+  sh:property [
+    sh:path bev:sourceEvidence ;
+    sh:minCount 1 ;
+  ] .
+
+bev:EvidenceShape a sh:NodeShape ;
+  sh:targetClass bev:EvidenceItem ;
+  sh:property [
+    sh:path bev:evidenceType ;
+    sh:minCount 1 ;
+  ] .

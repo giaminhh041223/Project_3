@@ -1,0 +1,1674 @@
+[
+  {
+    "path": "battery-testing-ontology-individuals.ttl",
+    "sha256": "ea354593be9f8595756f828af8874e5308db5ceb786c716f82b870c7804e4f4f",
+    "bytes": 6739,
+    "parse": "ok",
+    "triples": 138,
+    "ontology_ids": [],
+    "imports": [],
+    "import_candidates": []
+  },
+  {
+    "path": "battery-testing-ontology-schema-and-individuals.ttl",
+    "sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+    "bytes": 46469,
+    "parse": "ok",
+    "triples": 752,
+    "ontology_ids": [
+      "http://w3id.org/emmo-bto/1.0.0-beta1/bto",
+      "http://w3id.org/emmo-bto/bto"
+    ],
+    "imports": [
+      "http://w3id.org/emmo-chameo/chameo",
+      "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic",
+      "https://w3id.org/emmo/domain/battery/battery",
+      "https://w3id.org/emmo/domain/battery/batteryquantities",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry"
+    ],
+    "import_candidates": [
+      {
+        "iri": "http://w3id.org/emmo-chameo/chameo",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/battery",
+        "exact_local_candidates": [
+          "ontologies/battery.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/batteryquantities",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+        "exact_local_candidates": [],
+        "status": "missing"
+      }
+    ]
+  },
+  {
+    "path": "battery-testing-ontology.ttl",
+    "sha256": "3c99b498f0084832bebd3ed5c40547575d596dd25b1a76d4f4893f81d7664839",
+    "bytes": 41801,
+    "parse": "ok",
+    "triples": 654,
+    "ontology_ids": [
+      "http://w3id.org/emmo-bto/1.0.2/bto",
+      "http://w3id.org/emmo-bto/bto"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/reference/symbolic",
+      "https://w3id.org/emmo/domain/battery/battery",
+      "https://w3id.org/emmo/domain/battery/reference/battery-quantities",
+      "https://w3id.org/emmo/domain/characterisation-methodology/chameo",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+      "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/symbolic",
+        "exact_local_candidates": [
+          "ontologies/symbolic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/battery",
+        "exact_local_candidates": [
+          "ontologies/battery.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/reference/battery-quantities",
+        "exact_local_candidates": [
+          "ontologies/battery-quantities.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/characterisation-methodology/chameo",
+        "exact_local_candidates": [
+          "ontologies/chameo.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-quantities.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "bto_renamed.ttl",
+    "sha256": "e7be5867daa4884b62ac68b476dfa057ba99787a1ffa908b3277fb00a30b306b",
+    "bytes": 45941,
+    "parse": "ok",
+    "triples": 674,
+    "ontology_ids": [
+      "http://w3id.org/emmo-bto/1.0.0-beta1/bto",
+      "http://w3id.org/emmo-bto/bto"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic",
+      "https://w3id.org/emmo/domain/battery/battery",
+      "https://w3id.org/emmo/domain/battery/batteryquantities",
+      "https://w3id.org/emmo/domain/characterisation-methodology/chameo",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.0-beta5/multiperspective/symbolic",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/battery",
+        "exact_local_candidates": [
+          "ontologies/battery.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/batteryquantities",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/characterisation-methodology/chameo",
+        "exact_local_candidates": [
+          "ontologies/chameo.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemicalquantities",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+        "exact_local_candidates": [],
+        "status": "missing"
+      }
+    ]
+  },
+  {
+    "path": "emmo-chameo-battery-chemicalsubstance-electrochemistry-bto.ttl",
+    "sha256": "875f9497d209474d05e7a9f2bb56b513d573bf7771e22063ce88e14a7452da76",
+    "bytes": 2800,
+    "parse": "ok",
+    "triples": 32,
+    "ontology_ids": [
+      "https://w3id.org/emmo/application/batcat/1.0.0/ecb",
+      "https://w3id.org/emmo/application/batcat/ecb"
+    ],
+    "imports": [
+      "https://w3id.org/emmo-bto/bto",
+      "https://w3id.org/emmo/domain/chemical-substance"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo-bto/bto",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/chemical-substance",
+        "exact_local_candidates": [
+          "ontologies/chemical-substance.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/1.0.2.ttl",
+    "sha256": "35e09d7cacf82ccd51b3c3bd254f52b28a31deef3fc3af3f2f664de33e4710d4",
+    "bytes": 4032751,
+    "parse": "ok",
+    "triples": 39273,
+    "ontology_ids": [
+      "https://w3id.org/emmo",
+      "https://w3id.org/emmo/1.0.2"
+    ],
+    "imports": [],
+    "import_candidates": []
+  },
+  {
+    "path": "ontologies/agency.ttl",
+    "sha256": "6da38179a7eeb4ec56b94bdfb75239b2a34638d48d8c1cb397164b5a309e8134",
+    "bytes": 25142,
+    "parse": "ok",
+    "triples": 184,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/reference/agency",
+      "https://w3id.org/emmo/reference/agency"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+      "https://w3id.org/emmo/1.0.2/reference/persholistic"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+        "exact_local_candidates": [
+          "ontologies/semiotics.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/persholistic",
+        "exact_local_candidates": [
+          "ontologies/persholistic.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/battery-dependencies.ttl",
+    "sha256": "a87264c754231aae7d92e66314835e73dbf555f91c065f8c4b72e1003df9882e",
+    "bytes": 1138,
+    "parse": "ok",
+    "triples": 5,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/dependencies",
+      "https://w3id.org/emmo/domain/battery/dependencies"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-manufacturing",
+      "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-testing",
+      "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-manufacturing",
+        "exact_local_candidates": [
+          "ontologies/battery-manufacturing.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-testing",
+        "exact_local_candidates": [
+          "ontologies/battery-testing.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference",
+        "exact_local_candidates": [
+          "ontologies/battery-reference.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/battery-manufacturing.ttl",
+    "sha256": "f5841f4bd0b01905b876bea8346417141fea44ac82565ff52c63eeb4c89c0f79",
+    "bytes": 1863,
+    "parse": "ok",
+    "triples": 5,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-manufacturing",
+      "https://w3id.org/emmo/domain/battery/modules/battery-manufacturing"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference",
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-manufacturing"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference",
+        "exact_local_candidates": [
+          "ontologies/battery-reference.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-manufacturing",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-manufacturing.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/battery-quantities.ttl",
+    "sha256": "6baa2ea9a09c27b5d379cca9f03ce9b94a00c5d8cc434ead968935ccf051b315",
+    "bytes": 11846,
+    "parse": "ok",
+    "triples": 85,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-quantities",
+      "https://w3id.org/emmo/domain/battery/reference/battery-quantities"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-quantities"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-quantities",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-quantities.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/battery-reference.ttl",
+    "sha256": "4719ba2306fad313bc6666a08d53c34a9c27866a04114d7cd08aad8f1a31a5bb",
+    "bytes": 257949,
+    "parse": "ok",
+    "triples": 2152,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference",
+      "https://w3id.org/emmo/domain/battery/reference/battery-reference"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-quantities",
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-quantities",
+        "exact_local_candidates": [
+          "ontologies/battery-quantities.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-reference.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/battery-testing.ttl",
+    "sha256": "f4114b9b6a9da2b16bbb3599a9e1f6cd5beeafec039eefaa56d8bf7a016a999e",
+    "bytes": 15852,
+    "parse": "ok",
+    "triples": 117,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/modules/battery-testing",
+      "https://w3id.org/emmo/domain/battery/modules/battery-testing"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference",
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-testing"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/0.18.6/reference/battery-reference",
+        "exact_local_candidates": [
+          "ontologies/battery-reference.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-testing",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-testing.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/battery.ttl",
+    "sha256": "ce71207b105953bb58e5f23638ab3da396ffec31f95693de089c6ff7b1607371",
+    "bytes": 4168,
+    "parse": "ok",
+    "triples": 25,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/battery",
+      "https://w3id.org/emmo/domain/battery/battery"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/battery/0.18.6/dependencies"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/0.18.6/dependencies",
+        "exact_local_candidates": [
+          "ontologies/battery-dependencies.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/bto.ttl",
+    "sha256": "44560021130850f79855dd3a222ad81bdd876ef99a9aeeb487dabca726a0fa8d",
+    "bytes": 62167,
+    "parse": "ok",
+    "triples": 664,
+    "ontology_ids": [
+      "http://w3id.org/emmo-bto/1.0.2/bto",
+      "http://w3id.org/emmo-bto/bto"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/reference/symbolic",
+      "https://w3id.org/emmo/domain/battery/battery",
+      "https://w3id.org/emmo/domain/battery/reference/battery-quantities",
+      "https://w3id.org/emmo/domain/characterisation-methodology/chameo",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+      "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/symbolic",
+        "exact_local_candidates": [
+          "ontologies/symbolic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/battery",
+        "exact_local_candidates": [
+          "ontologies/battery.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/battery/reference/battery-quantities",
+        "exact_local_candidates": [
+          "ontologies/battery-quantities.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/characterisation-methodology/chameo",
+        "exact_local_candidates": [
+          "ontologies/chameo.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-quantities.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/chameo.ttl",
+    "sha256": "16df89bfa2b31f5c43d59f1ee9b8046b450a91886ae24fc523c7aedd7fee2c53",
+    "bytes": 324925,
+    "parse": "ok",
+    "triples": 2033,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/characterisation-methodology/1.0.0/chameo",
+      "https://w3id.org/emmo/domain/characterisation-methodology/chameo"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/disciplines/computerscience",
+      "https://w3id.org/emmo/1.0.2/disciplines/isq",
+      "https://w3id.org/emmo/1.0.2/disciplines/manufacturing",
+      "https://w3id.org/emmo/1.0.2/disciplines/math",
+      "https://w3id.org/emmo/1.0.2/disciplines/metrology",
+      "https://w3id.org/emmo/1.0.2/disciplines/models",
+      "https://w3id.org/emmo/1.0.2/mereocausality",
+      "https://w3id.org/emmo/1.0.2/perspectives/holistic",
+      "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+      "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+      "https://w3id.org/emmo/1.0.2/reference/data",
+      "https://w3id.org/emmo/1.0.2/reference/persholistic",
+      "https://w3id.org/emmo/1.0.2/reference/workflow"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/computerscience",
+        "exact_local_candidates": [
+          "ontologies/computerscience.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/isq",
+        "exact_local_candidates": [
+          "ontologies/isq.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/manufacturing",
+        "exact_local_candidates": [
+          "ontologies/manufacturing.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/math",
+        "exact_local_candidates": [
+          "ontologies/math.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/metrology",
+        "exact_local_candidates": [
+          "ontologies/metrology.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/models",
+        "exact_local_candidates": [
+          "ontologies/models.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/mereocausality",
+        "exact_local_candidates": [
+          "ontologies/mereocausality.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/holistic",
+        "exact_local_candidates": [
+          "ontologies/holistic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+        "exact_local_candidates": [
+          "ontologies/persistence.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+        "exact_local_candidates": [
+          "ontologies/semiotics.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/data",
+        "exact_local_candidates": [
+          "ontologies/data.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/persholistic",
+        "exact_local_candidates": [
+          "ontologies/persholistic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/workflow",
+        "exact_local_candidates": [
+          "ontologies/workflow.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/chemical-substance-dependencies.ttl",
+    "sha256": "632fb1b586afc8e6ec4c39af3fcdbba2134ebbd41de576fe8f332e073c90d73f",
+    "bytes": 878,
+    "parse": "ok",
+    "triples": 3,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/chemical-substance/0.12.3/dependencies",
+      "https://w3id.org/emmo/domain/chemical-substance/dependencies"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2",
+        "exact_local_candidates": [
+          "ontologies/1.0.2.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/chemical-substance.ttl",
+    "sha256": "4b2ae5900c2586f78644d659f648af73c849370367cbc12ee6e63554067fe579",
+    "bytes": 846127,
+    "parse": "ok",
+    "triples": 6495,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/chemical-substance",
+      "https://w3id.org/emmo/domain/chemical-substance/0.12.3/chemical-substance"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/chemical-substance/0.12.3/dependencies"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/chemical-substance/0.12.3/dependencies",
+        "exact_local_candidates": [
+          "ontologies/chemical-substance-dependencies.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/computerscience.ttl",
+    "sha256": "7119359a4d2361965fb539485a0927ae3bbe935d2c53afac152f4dc7da1187a2",
+    "bytes": 48450,
+    "parse": "ok",
+    "triples": 411,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/computerscience",
+      "https://w3id.org/emmo/disciplines/computerscience"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+      "https://w3id.org/emmo/1.0.2/reference/symbolic",
+      "https://w3id.org/emmo/1.0.2/reference/workflow"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+        "exact_local_candidates": [
+          "ontologies/semiotics.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/symbolic",
+        "exact_local_candidates": [
+          "ontologies/symbolic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/workflow",
+        "exact_local_candidates": [
+          "ontologies/workflow.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/contrast.ttl",
+    "sha256": "3522128fc5a383aba557cd728e76e5d53072a63e82c232e05b42a95e2b90ba30",
+    "bytes": 10040,
+    "parse": "ok",
+    "triples": 61,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/perspectives/contrast",
+      "https://w3id.org/emmo/perspectives/contrast"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/perspective"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/perspective",
+        "exact_local_candidates": [
+          "ontologies/perspective.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/contributors.ttl",
+    "sha256": "2a22d1ed1643aec426211191f2efa94bb2342dbaa0fbfc7bd5b3662c084a5b83",
+    "bytes": 2284,
+    "parse": "ok",
+    "triples": 14,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/manufacturing/0.1.1/contributors",
+      "https://w3id.org/emmo/domain/manufacturing/contributors"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/manufacturing/0.1.1/dependencies"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/manufacturing/0.1.1/dependencies",
+        "exact_local_candidates": [
+          "ontologies/dependencies.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/data.ttl",
+    "sha256": "df59531f872dcc955c73ffca09081cc77d50744b7f0b87288e9efeec2244ac86",
+    "bytes": 10759,
+    "parse": "ok",
+    "triples": 79,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/reference/data",
+      "https://w3id.org/emmo/reference/data"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/contrast"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/contrast",
+        "exact_local_candidates": [
+          "ontologies/contrast.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/dependencies.ttl",
+    "sha256": "ecd6b085ae0d9b3ae17489baeeff2ca18d175ce79dcc288437fe7b9b62ba20b7",
+    "bytes": 632625,
+    "parse": "ok",
+    "triples": 5327,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/manufacturing/0.1.1/dependencies",
+      "https://w3id.org/emmo/domain/manufacturing/dependencies"
+    ],
+    "imports": [],
+    "import_candidates": []
+  },
+  {
+    "path": "ontologies/ecb-inferred.ttl",
+    "sha256": "9de67ecee03efcdf3eebf391d5ed9ab3c5e595bcf117858995e261ea0fd6a647",
+    "bytes": 5716679,
+    "parse": "ok",
+    "triples": 60965,
+    "ontology_ids": [
+      "https://w3id.org/emmo/application/batcat/ecb"
+    ],
+    "imports": [],
+    "import_candidates": []
+  },
+  {
+    "path": "ontologies/electrochemistry-dependencies.ttl",
+    "sha256": "61aa5c98666d7e44e6b23d774b50301b3aee1dbe47741c40771674fc2c9134de",
+    "bytes": 1264,
+    "parse": "ok",
+    "triples": 5,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/dependencies",
+      "https://w3id.org/emmo/domain/electrochemistry/dependencies"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-manufacturing",
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-testing",
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-manufacturing",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-manufacturing.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-testing",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-testing.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-reference.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/electrochemistry-manufacturing.ttl",
+    "sha256": "804353dafceca863d145f0be3e27e20d0a5940b0ce66899e87ec5abce914aa08",
+    "bytes": 19252,
+    "parse": "ok",
+    "triples": 116,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-manufacturing",
+      "https://w3id.org/emmo/domain/electrochemistry/modules/electrochemistry-manufacturing"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference",
+      "https://w3id.org/emmo/domain/manufacturing/0.1.0-beta/modules/manufacturing-equipment",
+      "https://w3id.org/emmo/domain/manufacturing/0.1.0-beta/modules/manufacturing-processes"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-reference.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/manufacturing/0.1.0-beta/modules/manufacturing-equipment",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/manufacturing/0.1.0-beta/modules/manufacturing-processes",
+        "exact_local_candidates": [],
+        "status": "missing"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/electrochemistry-quantities.ttl",
+    "sha256": "f4c0218762b918bf7a4f7d2895af705fc230beb09b0b01b02e0f5769619de185",
+    "bytes": 389250,
+    "parse": "ok",
+    "triples": 2717,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-quantities",
+      "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/disciplines/isq"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/isq",
+        "exact_local_candidates": [
+          "ontologies/isq.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/electrochemistry-reference.ttl",
+    "sha256": "477f2769ce85fcf588329d1809860c74101cab7d83ae5cde8472aa0f2681eaec",
+    "bytes": 576141,
+    "parse": "ok",
+    "triples": 4237,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference",
+      "https://w3id.org/emmo/domain/reference/electrochemistry-reference"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2",
+      "https://w3id.org/emmo/domain/characterisation-methodology/1.0.0/chameo",
+      "https://w3id.org/emmo/domain/chemical-substance/0.12.3/chemical-substance",
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-quantities"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2",
+        "exact_local_candidates": [
+          "ontologies/1.0.2.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/characterisation-methodology/1.0.0/chameo",
+        "exact_local_candidates": [
+          "ontologies/chameo.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/chemical-substance/0.12.3/chemical-substance",
+        "exact_local_candidates": [
+          "ontologies/chemical-substance.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-quantities",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-quantities.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/electrochemistry-testing.ttl",
+    "sha256": "91b35406f09e3768693136a70d039c78ae5234f3c2b5d624ad5381c8c6a76c22",
+    "bytes": 133953,
+    "parse": "ok",
+    "triples": 992,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/modules/electrochemistry-testing",
+      "https://w3id.org/emmo/domain/electrochemistry/modules/electrochemistry-testing"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/reference/electrochemistry-reference",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-reference.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/electrochemistry.ttl",
+    "sha256": "38bddb0c1cb70942e11b0d24f2cd2762288f85cba96b36e0299e0a423ff8124b",
+    "bytes": 3948,
+    "parse": "ok",
+    "triples": 28,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/electrochemistry",
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/electrochemistry"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/electrochemistry/0.31.1/dependencies"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/electrochemistry/0.31.1/dependencies",
+        "exact_local_candidates": [
+          "ontologies/electrochemistry-dependencies.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/emmo-chameo-battery-chemicalsubstance-electrochemistry-bto.ttl",
+    "sha256": "57af69cce6559dc66c0e4d1ce5789455417a211cb530ba0263e255faa8486bf7",
+    "bytes": 4325,
+    "parse": "ok",
+    "triples": 32,
+    "ontology_ids": [
+      "https://w3id.org/emmo/application/batcat/1.0.0/ecb",
+      "https://w3id.org/emmo/application/batcat/ecb"
+    ],
+    "imports": [
+      "https://w3id.org/emmo-bto/bto",
+      "https://w3id.org/emmo/domain/chemical-substance"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo-bto/bto",
+        "exact_local_candidates": [],
+        "status": "missing"
+      },
+      {
+        "iri": "https://w3id.org/emmo/domain/chemical-substance",
+        "exact_local_candidates": [
+          "ontologies/chemical-substance.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/holistic.ttl",
+    "sha256": "45875703cc30c657de537ffbbfd47df908856094d342a1c98441e144e1cab8b6",
+    "bytes": 18078,
+    "parse": "ok",
+    "triples": 117,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/perspectives/holistic",
+      "https://w3id.org/emmo/perspectives/holistic"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/perspective"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/perspective",
+        "exact_local_candidates": [
+          "ontologies/perspective.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/isq.ttl",
+    "sha256": "16e3ba5ba765a57d5ba10902b5446c7f95d9009d5ca66df60afd4b562494b6c4",
+    "bytes": 671725,
+    "parse": "ok",
+    "triples": 5517,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/isq",
+      "https://w3id.org/emmo/disciplines/isq"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/disciplines/materials",
+      "https://w3id.org/emmo/1.0.2/disciplines/units/sidimensionalunits",
+      "https://w3id.org/emmo/1.0.2/reference/symbolic"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/materials",
+        "exact_local_candidates": [
+          "ontologies/materials.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/units/sidimensionalunits",
+        "exact_local_candidates": [
+          "ontologies/sidimensionalunits.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/symbolic",
+        "exact_local_candidates": [
+          "ontologies/symbolic.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/manufacturing-equipment.ttl",
+    "sha256": "e8598398468f37ed8976d62a60edfb3e8d1f40c75600b5388c29d408b58082b3",
+    "bytes": 19990,
+    "parse": "ok",
+    "triples": 130,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/manufacturing/0.1.1/modules/manufacturing-equipment",
+      "https://w3id.org/emmo/domain/manufacturing/modules/manufacturing-equipment"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/manufacturing/0.1.1/contributors"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/manufacturing/0.1.1/contributors",
+        "exact_local_candidates": [
+          "ontologies/contributors.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/manufacturing-processes.ttl",
+    "sha256": "23deb8262a3386e9c8e868e2c0e9a3a566c129b025675504939ac5cc386a2223",
+    "bytes": 10521,
+    "parse": "ok",
+    "triples": 67,
+    "ontology_ids": [
+      "https://w3id.org/emmo/domain/manufacturing/0.1.1/modules/manufacturing-processes",
+      "https://w3id.org/emmo/domain/manufacturing/modules/manufacturing-processes"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/domain/manufacturing/0.1.1/contributors"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/domain/manufacturing/0.1.1/contributors",
+        "exact_local_candidates": [
+          "ontologies/contributors.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/manufacturing.ttl",
+    "sha256": "1f92a673659fa32f247788b420dbf77fd0e2f012b2e62dee8c8cf2c0070ad6b7",
+    "bytes": 124285,
+    "parse": "ok",
+    "triples": 1159,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/manufacturing",
+      "https://w3id.org/emmo/disciplines/manufacturing"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/disciplines/materials",
+      "https://w3id.org/emmo/1.0.2/reference/agency"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/materials",
+        "exact_local_candidates": [
+          "ontologies/materials.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/agency",
+        "exact_local_candidates": [
+          "ontologies/agency.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/materials.ttl",
+    "sha256": "458e928b7d38891e593a2e5a242a98300130576138891588bd8138cf089b6e30",
+    "bytes": 53745,
+    "parse": "ok",
+    "triples": 443,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/materials",
+      "https://w3id.org/emmo/disciplines/materials"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/reference/physicalistic"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/physicalistic",
+        "exact_local_candidates": [
+          "ontologies/physicalistic.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/math.ttl",
+    "sha256": "d8a88dbf25a86b32bca09eda938a4b2fe501958ed6456cdb53d4ddeb32c68a9f",
+    "bytes": 37281,
+    "parse": "ok",
+    "triples": 318,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/math",
+      "https://w3id.org/emmo/disciplines/math"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/reductionistic",
+      "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+      "https://w3id.org/emmo/1.0.2/reference/data",
+      "https://w3id.org/emmo/1.0.2/reference/symbolic"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/reductionistic",
+        "exact_local_candidates": [
+          "ontologies/reductionistic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+        "exact_local_candidates": [
+          "ontologies/semiotics.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/data",
+        "exact_local_candidates": [
+          "ontologies/data.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/symbolic",
+        "exact_local_candidates": [
+          "ontologies/symbolic.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/mereocausality.ttl",
+    "sha256": "e9c65a028e17977952173f22555b787e5778cabc03cd4f22d00181d9e618ca78",
+    "bytes": 123498,
+    "parse": "ok",
+    "triples": 1041,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/mereocausality",
+      "https://w3id.org/emmo/mereocausality"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/contributors"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/contributors",
+        "exact_local_candidates": [],
+        "status": "missing"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/metrology.ttl",
+    "sha256": "2b5e90925d7bdc047907f92c5429563b41c8e2cb8570c03e616dc43c2069deda",
+    "bytes": 85869,
+    "parse": "ok",
+    "triples": 635,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/metrology",
+      "https://w3id.org/emmo/disciplines/metrology"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/disciplines/math",
+      "https://w3id.org/emmo/1.0.2/disciplines/properties",
+      "https://w3id.org/emmo/1.0.2/reference/persholistic",
+      "https://w3id.org/emmo/1.0.2/reference/symbolic",
+      "https://w3id.org/emmo/1.0.2/reference/workflow"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/math",
+        "exact_local_candidates": [
+          "ontologies/math.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/properties",
+        "exact_local_candidates": [
+          "ontologies/properties.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/persholistic",
+        "exact_local_candidates": [
+          "ontologies/persholistic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/symbolic",
+        "exact_local_candidates": [
+          "ontologies/symbolic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/workflow",
+        "exact_local_candidates": [
+          "ontologies/workflow.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/models.ttl",
+    "sha256": "e5b90974b83da46144315a44236e5078065369cd9ffbe554c3c0f635653777bc",
+    "bytes": 34229,
+    "parse": "ok",
+    "triples": 277,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/models",
+      "https://w3id.org/emmo/disciplines/models"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/disciplines/computerscience",
+      "https://w3id.org/emmo/1.0.2/disciplines/math",
+      "https://w3id.org/emmo/1.0.2/disciplines/metrology",
+      "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+      "https://w3id.org/emmo/1.0.2/reference/data",
+      "https://w3id.org/emmo/1.0.2/reference/workflow"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/computerscience",
+        "exact_local_candidates": [
+          "ontologies/computerscience.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/math",
+        "exact_local_candidates": [
+          "ontologies/math.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/metrology",
+        "exact_local_candidates": [
+          "ontologies/metrology.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+        "exact_local_candidates": [
+          "ontologies/persistence.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/data",
+        "exact_local_candidates": [
+          "ontologies/data.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/workflow",
+        "exact_local_candidates": [
+          "ontologies/workflow.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/persholistic.ttl",
+    "sha256": "dea8b72b80981a93eb68c0a675065e45210abb258fa6bbe2acd0db31e9057424",
+    "bytes": 11027,
+    "parse": "ok",
+    "triples": 86,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/reference/persholistic",
+      "https://w3id.org/emmo/reference/persholistic"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/contrast",
+      "https://w3id.org/emmo/1.0.2/perspectives/holistic",
+      "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+      "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+      "https://w3id.org/emmo/1.0.2/perspectives/structural"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/contrast",
+        "exact_local_candidates": [
+          "ontologies/contrast.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/holistic",
+        "exact_local_candidates": [
+          "ontologies/holistic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+        "exact_local_candidates": [
+          "ontologies/persistence.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+        "exact_local_candidates": [
+          "ontologies/semiotics.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/structural",
+        "exact_local_candidates": [
+          "ontologies/structural.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/persistence.ttl",
+    "sha256": "559bc4e9bf185c65f08eef6b4f05febf7e948dc2862e20963aa88d29ca744428",
+    "bytes": 62163,
+    "parse": "ok",
+    "triples": 511,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/perspectives/persistence",
+      "https://w3id.org/emmo/perspectives/persistence"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/perspective"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/perspective",
+        "exact_local_candidates": [
+          "ontologies/perspective.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/perspective.ttl",
+    "sha256": "31c88d961ecc34c554d87081131513681a5e5678698aace21d74dec97796d9cc",
+    "bytes": 4022,
+    "parse": "ok",
+    "triples": 25,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/perspectives/perspective",
+      "https://w3id.org/emmo/perspectives/perspective"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/mereocausality"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/mereocausality",
+        "exact_local_candidates": [
+          "ontologies/mereocausality.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/physicalistic.ttl",
+    "sha256": "7422544094d62f356bfe2fb981913d85c582eedd22919d82f12d75bdf3c69530",
+    "bytes": 44389,
+    "parse": "ok",
+    "triples": 332,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/reference/physicalistic",
+      "https://w3id.org/emmo/reference/physicalistic"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/reference/standardmodel"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/standardmodel",
+        "exact_local_candidates": [
+          "ontologies/standardmodel.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/properties.ttl",
+    "sha256": "c1bfcf6ae25bae8ffafb580f38014bdbef7f208e56dd254910b67bc23ad336e1",
+    "bytes": 5466,
+    "parse": "ok",
+    "triples": 39,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/properties",
+      "https://w3id.org/emmo/disciplines/properties"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/semiotics"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+        "exact_local_candidates": [
+          "ontologies/semiotics.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/reductionistic.ttl",
+    "sha256": "ce0a80f5d928631a8570c4a1ab8114a37eb72b220f9a3e8758923ad01c9462b3",
+    "bytes": 32735,
+    "parse": "ok",
+    "triples": 242,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/perspectives/reductionistic",
+      "https://w3id.org/emmo/perspectives/reductionistic"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/perspective"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/perspective",
+        "exact_local_candidates": [
+          "ontologies/perspective.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/semiotics.ttl",
+    "sha256": "f5a2271c68430bf4d3f21f64f9c969b50a476be7aa913ff8f07840f54d159a68",
+    "bytes": 102567,
+    "parse": "ok",
+    "triples": 812,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/perspectives/semiotics",
+      "https://w3id.org/emmo/perspectives/semiotics"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/perspective"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/perspective",
+        "exact_local_candidates": [
+          "ontologies/perspective.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/sidimensionalunits.ttl",
+    "sha256": "ec6638833442c304f66181882cbbd3ebb48c31bf7e11a99f4181d2f52513a074",
+    "bytes": 179424,
+    "parse": "ok",
+    "triples": 1651,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/disciplines/units/sidimensionalunits",
+      "https://w3id.org/emmo/disciplines/units/sidimensionalunits"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/disciplines/metrology"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/disciplines/metrology",
+        "exact_local_candidates": [
+          "ontologies/metrology.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/standardmodel.ttl",
+    "sha256": "ad1a3b8e50521d58e548dd5ce506c58833f566fa370d98cf4891fcacf588a7c5",
+    "bytes": 15770,
+    "parse": "ok",
+    "triples": 111,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/reference/standardmodel",
+      "https://w3id.org/emmo/reference/standardmodel"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/mereocausality"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/mereocausality",
+        "exact_local_candidates": [
+          "ontologies/mereocausality.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/structural.ttl",
+    "sha256": "81572e2b0e55de81a93cc93a44098d912cd9cc8c0329de7675030da285fbc735",
+    "bytes": 13850,
+    "parse": "ok",
+    "triples": 97,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/perspectives/structural",
+      "https://w3id.org/emmo/perspectives/structural"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/perspective"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/perspective",
+        "exact_local_candidates": [
+          "ontologies/perspective.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/symbolic.ttl",
+    "sha256": "73254aad3b4f551c7baa40daa55f8cf34fe018d911b532ac553513f19ffdf7fb",
+    "bytes": 43867,
+    "parse": "ok",
+    "triples": 384,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/reference/symbolic",
+      "https://w3id.org/emmo/reference/symbolic"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/reference/data"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/data",
+        "exact_local_candidates": [
+          "ontologies/data.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  {
+    "path": "ontologies/workflow.ttl",
+    "sha256": "ad2e044af23cb859fd085313da1aac06c41e18200a767efe7aa0856fc0ef6ae3",
+    "bytes": 22198,
+    "parse": "ok",
+    "triples": 171,
+    "ontology_ids": [
+      "https://w3id.org/emmo/1.0.2/reference/workflow",
+      "https://w3id.org/emmo/reference/workflow"
+    ],
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/perspectives/reductionistic",
+      "https://w3id.org/emmo/1.0.2/reference/agency"
+    ],
+    "import_candidates": [
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/perspectives/reductionistic",
+        "exact_local_candidates": [
+          "ontologies/reductionistic.ttl"
+        ],
+        "status": "unique"
+      },
+      {
+        "iri": "https://w3id.org/emmo/1.0.2/reference/agency",
+        "exact_local_candidates": [
+          "ontologies/agency.ttl"
+        ],
+        "status": "unique"
+      }
+    ]
+  }
+]

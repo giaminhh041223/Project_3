@@ -1,0 +1,1 @@
+Fig. 12. Summary of BTO’s classes, object properties and datatype properties in a taxonomical display. All of the elements in bold are those defined in BTO; the elements in plain font are those from the aligned ontologies (EMMO, CHAMEO, etc.).

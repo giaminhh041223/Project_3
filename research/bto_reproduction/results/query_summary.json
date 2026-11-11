@@ -1,0 +1,152 @@
+[
+  {
+    "dataset": "individuals_only",
+    "inference": "asserted",
+    "triples": 138,
+    "query": "figure09_environment",
+    "rows": 3,
+    "screenshot_expected_rows": 3,
+    "row_count_matches": true,
+    "query_sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480"
+  },
+  {
+    "dataset": "individuals_only",
+    "inference": "asserted",
+    "triples": 138,
+    "query": "figure10_sample",
+    "rows": 3,
+    "screenshot_expected_rows": 8,
+    "row_count_matches": false,
+    "query_sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e"
+  },
+  {
+    "dataset": "individuals_only",
+    "inference": "asserted",
+    "triples": 138,
+    "query": "figure11_hardware",
+    "rows": 1,
+    "screenshot_expected_rows": 6,
+    "row_count_matches": false,
+    "query_sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5"
+  },
+  {
+    "dataset": "paper_era_combined",
+    "inference": "asserted",
+    "triples": 752,
+    "query": "figure09_environment",
+    "rows": 3,
+    "screenshot_expected_rows": 3,
+    "row_count_matches": true,
+    "query_sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480"
+  },
+  {
+    "dataset": "paper_era_combined",
+    "inference": "asserted",
+    "triples": 752,
+    "query": "figure10_sample",
+    "rows": 3,
+    "screenshot_expected_rows": 8,
+    "row_count_matches": false,
+    "query_sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e"
+  },
+  {
+    "dataset": "paper_era_combined",
+    "inference": "asserted",
+    "triples": 752,
+    "query": "figure11_hardware",
+    "rows": 1,
+    "screenshot_expected_rows": 6,
+    "row_count_matches": false,
+    "query_sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5"
+  },
+  {
+    "dataset": "paper_era_combined",
+    "inference": "rdfs_local_only",
+    "triples": 1579,
+    "query": "figure09_environment",
+    "rows": 3,
+    "screenshot_expected_rows": 3,
+    "row_count_matches": true,
+    "query_sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480"
+  },
+  {
+    "dataset": "paper_era_combined",
+    "inference": "rdfs_local_only",
+    "triples": 1579,
+    "query": "figure10_sample",
+    "rows": 9,
+    "screenshot_expected_rows": 8,
+    "row_count_matches": false,
+    "query_sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e"
+  },
+  {
+    "dataset": "paper_era_combined",
+    "inference": "rdfs_local_only",
+    "triples": 1579,
+    "query": "figure11_hardware",
+    "rows": 7,
+    "screenshot_expected_rows": 6,
+    "row_count_matches": false,
+    "query_sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5"
+  },
+  {
+    "dataset": "current_root_plus_individuals",
+    "inference": "asserted",
+    "triples": 792,
+    "query": "figure09_environment",
+    "rows": 3,
+    "screenshot_expected_rows": 3,
+    "row_count_matches": true,
+    "query_sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480"
+  },
+  {
+    "dataset": "current_root_plus_individuals",
+    "inference": "asserted",
+    "triples": 792,
+    "query": "figure10_sample",
+    "rows": 3,
+    "screenshot_expected_rows": 8,
+    "row_count_matches": false,
+    "query_sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e"
+  },
+  {
+    "dataset": "current_root_plus_individuals",
+    "inference": "asserted",
+    "triples": 792,
+    "query": "figure11_hardware",
+    "rows": 1,
+    "screenshot_expected_rows": 6,
+    "row_count_matches": false,
+    "query_sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5"
+  },
+  {
+    "dataset": "current_root_plus_individuals",
+    "inference": "rdfs_local_only",
+    "triples": 1622,
+    "query": "figure09_environment",
+    "rows": 3,
+    "screenshot_expected_rows": 3,
+    "row_count_matches": true,
+    "query_sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480"
+  },
+  {
+    "dataset": "current_root_plus_individuals",
+    "inference": "rdfs_local_only",
+    "triples": 1622,
+    "query": "figure10_sample",
+    "rows": 9,
+    "screenshot_expected_rows": 8,
+    "row_count_matches": false,
+    "query_sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e"
+  },
+  {
+    "dataset": "current_root_plus_individuals",
+    "inference": "rdfs_local_only",
+    "triples": 1622,
+    "query": "figure11_hardware",
+    "rows": 1,
+    "screenshot_expected_rows": 6,
+    "row_count_matches": false,
+    "query_sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5"
+  }
+]

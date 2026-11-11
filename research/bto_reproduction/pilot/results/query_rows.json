@@ -1,0 +1,68 @@
+[
+  {
+    "field": "T",
+    "rawValue": "40.663",
+    "rawUnit": "degC",
+    "origin": "source_recorded",
+    "status": "temperature_interpretation_unresolved",
+    "kind": null,
+    "unitClass": null,
+    "source": "MAT",
+    "sourceLocator": "ExampleDC_C1.ch.T[839]"
+  },
+  {
+    "field": "i",
+    "rawValue": "1482.74",
+    "rawUnit": "mA",
+    "origin": "source_recorded",
+    "status": "quantity_kind_selected",
+    "kind": "https://w3id.org/emmo#EMMO_c995ae70_3b84_4ebb_bcfc_69e6a281bb88",
+    "unitClass": "https://w3id.org/emmo#MilliAmpere",
+    "source": "MAT",
+    "sourceLocator": "ExampleDC_C1.ch.i[839]"
+  },
+  {
+    "field": "q",
+    "rawValue": "345.193",
+    "rawUnit": "mAh",
+    "origin": "source_recorded",
+    "status": "accumulated_branch_charge",
+    "kind": "https://w3id.org/emmo#EMMO_1604f495_328a_4f28_9962_f4cc210739dd",
+    "unitClass": "https://w3id.org/emmo#MilliAmpereHour",
+    "source": "MAT",
+    "sourceLocator": "ExampleDC_C1.ch.q[839]"
+  },
+  {
+    "field": "study_capacity",
+    "rawValue": "740",
+    "rawUnit": "mAh",
+    "origin": "study_reported",
+    "status": "rated_capacity_not_established",
+    "kind": null,
+    "unitClass": "https://w3id.org/emmo#MilliAmpereHour",
+    "source": "README",
+    "sourceLocator": "Test subjects: 8 x Kokam CO LTD, SLPB533459H4, 740mAh"
+  },
+  {
+    "field": "t",
+    "rawValue": "189322",
+    "rawUnit": "s",
+    "origin": "source_recorded",
+    "status": "time_origin_unknown",
+    "kind": "https://w3id.org/emmo#EMMO_d4f7d378_5e3b_468a_baa1_a7e98358cda7",
+    "unitClass": "https://w3id.org/emmo#Second",
+    "source": "MAT",
+    "sourceLocator": "ExampleDC_C1.ch.t[839]"
+  },
+  {
+    "field": "v",
+    "rawValue": "4.19986",
+    "rawUnit": "V",
+    "origin": "source_recorded",
+    "status": "quantity_kind_selected",
+    "kind": "https://w3id.org/emmo#EMMO_17b031fb_4695_49b6_bb69_189ec63df3ee",
+    "unitClass": "https://w3id.org/emmo#Volt",
+    "source": "MAT",
+    "sourceLocator": "ExampleDC_C1.ch.v[839]"
+  }
+]

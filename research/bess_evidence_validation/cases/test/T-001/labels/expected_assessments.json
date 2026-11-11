@@ -1,0 +1,7 @@
+[
+  {"ruleId": "R02", "focus": {"claimId": "t1-energy-wrong-unit"}, "status": "inconsistent"},
+  {"ruleId": "R01", "focus": {"claimId": "t1-definition-invalid"}, "status": "inconsistent"},
+  {"ruleId": "R02", "focus": {"claimId": "t1-definition-invalid"}, "status": "inconsistent"},
+  {"ruleId": "R01", "focus": {"claimId": "t1-missing-quantity"}, "status": "insufficient_evidence"},
+  {"ruleId": "R02", "focus": {"claimId": "t1-missing-quantity"}, "status": "insufficient_evidence"}
+]

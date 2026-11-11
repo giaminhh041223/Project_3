@@ -1,0 +1,10 @@
+﻿sampleProperty,p,value,unitName
+http://w3id.org/emmo-bto/bto#BatteryPartNumber1,https://w3id.org/emmo#hasStringValue,FS 3011-23,
+http://w3id.org/emmo-bto/bto#BatterySampleHeight1,https://w3id.org/emmo#hasNumericalValue,23,μm
+http://w3id.org/emmo-bto/bto#BatterySampleLength1,https://w3id.org/emmo#hasNumericalValue,50,mm
+http://w3id.org/emmo-bto/bto#BatterySampleWidth1,https://w3id.org/emmo#hasNumericalValue,70,mm
+http://w3id.org/emmo-bto/bto#CurrentSpecification1,https://w3id.org/emmo#hasNumericalValue,0.01,
+http://w3id.org/emmo-bto/bto#FormFactor1,https://w3id.org/emmo#hasStringValue,electrodes and separators without pouch foil housings,
+http://w3id.org/emmo-bto/bto#HardwareModel1,https://w3id.org/emmo#hasStringValue,B2985A,
+http://w3id.org/emmo-bto/bto#HardwareType1,https://w3id.org/emmo#hasStringValue,Femto/Picoammeter and Electrometer/High Resistance Meter,
+http://w3id.org/emmo-bto/bto#VoltageSpecification1,https://w3id.org/emmo#hasNumericalValue,1000,

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bev:v3:trajectory.v1",
+  "title": "v3 trajectory record (per-cycle or checkpoint, cell level)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "trajectoryId", "cellId", "subjectLevel", "sourceId", "metric", "claimClass",
+    "trajectoryKind", "evidenceTier", "measurementRate", "temperatureBasis", "socBasis",
+    "socWindowAchieved", "sohDefinition", "referenceCycle", "points", "definitionId"
+  ],
+  "properties": {
+    "trajectoryId": { "type": "string", "pattern": "^T3-[a-z0-9-]+$" },
+    "cellId": { "type": "string", "pattern": "^(https://|urn:bev:)" },
+    "subjectLevel": { "const": "cell" },
+    "sourceId": { "type": "string", "minLength": 1 },
+    "metric": {
+      "enum": [
+        "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5",
+        "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_9bf40017_3f58_4030_ada7_cb37a3dfda2d",
+        "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_7b3eb826_b968_493a_8396_cc3a5f09ecb3"
+      ]
+    },
+    "claimClass": { "const": "trajectory" },
+    "trajectoryKind": { "enum": ["per-cycle", "checkpoint"] },
+    "evidenceTier": { "enum": ["A", "B"] },
+    "measurementRate": { "type": "string", "minLength": 1 },
+    "protocol": { "type": "string", "minLength": 1 },
+    "temperatureBasis": { "type": "string", "minLength": 1 },
+    "socBasis": { "type": "string", "minLength": 1 },
+    "socWindowAchieved": { "type": "string", "minLength": 1 },
+    "sohDefinition": { "enum": ["D1", "D2"] },
+    "referenceCycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "indexes", "value"],
+      "properties": {
+        "method": { "enum": ["mean-3-cycles", "first-checkpoint"] },
+        "indexes": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "type": "integer", "minimum": 0 } },
+        "value": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "points": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["cycle", "capacityAh", "soh"],
+            "properties": {
+              "cycle": { "type": "integer", "minimum": 1 },
+              "capacityAh": { "type": "number", "exclusiveMinimum": 0 },
+              "soh": { "type": "number", "exclusiveMinimum": 0, "maximum": 1.5 }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["checkpointIndex", "capacityAh", "soh"],
+            "properties": {
+              "checkpointIndex": { "type": "integer", "minimum": 1 },
+              "cycle": { "type": "integer", "minimum": 0 },
+              "capacityAh": { "type": "number", "exclusiveMinimum": 0 },
+              "soh": { "type": "number", "exclusiveMinimum": 0, "maximum": 1.5 }
+            }
+          }
+        ]
+      }
+    },
+    "knee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["observed", "method", "params"],
+      "properties": {
+        "observed": { "type": "boolean" },
+        "method": { "type": "string", "minLength": 1 },
+        "params": { "type": "object" },
+        "mechanism": { "type": "null" }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["locator", "sha256"],
+      "properties": {
+        "locator": { "type": "string", "minLength": 1 },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "amendmentId": { "const": "DEC-V3-007" },
+    "definitionId": { "const": "DEC-V3-002" }
+  }
+}

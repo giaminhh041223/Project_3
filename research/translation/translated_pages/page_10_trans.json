@@ -1,0 +1,187 @@
+{
+  "page_num": 10,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        142.48199462890625,
+        371.96490478515625,
+        452.7956848144531,
+        381.927490234375
+      ],
+      "orig_text": "Fig. 6. The classes and properties used for representing the characterization hardware for battery testing.\n",
+      "vi_text": "Hình 6. Các lớp và thuộc tính được sử dụng để biểu diễn phần cứng đặc tính hóa cho thử nghiệm pin.",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        228.28399658203125,
+        644.6688842773438,
+        366.9923400878906,
+        654.6314697265625
+      ],
+      "orig_text": "Fig. 7. The representation of a battery sample.\n",
+      "vi_text": "Hình 7. Biểu diễn của một mẫu pin.",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58700180053711,
+        667.3298950195312,
+        89.08082580566406,
+        677.29248046875
+      ],
+      "orig_text": "7. Discussion\n",
+      "vi_text": "7. Thảo luận",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58700180053711,
+        697.8229370117188,
+        288.674560546875,
+        742.3574829101562
+      ],
+      "orig_text": "The present work stands in the general context of digitalization\napproaches that support the realization of the FAIR data principles in\nthe materials science and engineering domain (MSE) (see for exam-\nple Bayerlein et al. (2022)).\n",
+      "vi_text": "Nghiên cứu này nằm trong bối cảnh chung của các cách tiếp cận số hóa hỗ trợ việc hiện thực hóa các nguyên tắc dữ liệu FAIR trong lĩnh vực khoa học và kỹ thuật vật liệu (MSE) (xem ví dụ Bayerlein và cs. (2022)).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        318.5589904785156,
+        667.3298950195312,
+        557.6934814453125,
+        677.29248046875
+      ],
+      "orig_text": "As discussed by Nasrabadi et al. (2023), a large amount of data\n",
+      "vi_text": "Như đã được thảo luận bởi Nasrabadi và cs. (2023), một lượng lớn dữ liệu",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        306.60400390625,
+        680.3428955078125,
+        557.6893920898438,
+        690.3054809570312
+      ],
+      "orig_text": "generated for example in materials testing labs does not meet the FAIR\n",
+      "vi_text": "được tạo ra ví dụ như trong các phòng thí nghiệm thử nghiệm vật liệu không đáp ứng các nguyên tắc FAIR,",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        306.60400390625,
+        693.3558959960938,
+        557.6885375976562,
+        703.3184814453125
+      ],
+      "orig_text": "principles, and thus the opportunities of data-driven product develop-\n",
+      "vi_text": "và do đó các cơ hội phát triển sản phẩm dựa trên dữ liệu không thể được phát huy đầy đủ.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        306.60400390625,
+        706.368896484375,
+        557.6902465820312,
+        716.3314819335938
+      ],
+      "orig_text": "ment cannot be fulfilled. Likewise, Pelkie and Pozzo (2023) argue that\n",
+      "vi_text": "Tương tự, Pelkie và Pozzo (2023) lập luận rằng",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        306.60400390625,
+        719.3818969726562,
+        557.6869506835938,
+        729.344482421875
+      ],
+      "orig_text": "‘‘if our data management practices do not keep pace with progress in\n",
+      "vi_text": "‘‘nếu các thực hành quản lý dữ liệu của chúng ta không theo kịp tiến bộ trong tự động hóa,",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        306.60400390625,
+        732.3948974609375,
+        552.5733642578125,
+        742.3574829101562
+      ],
+      "orig_text": "automation, this revolution threatens to drown us in unusable data’’.\n",
+      "vi_text": "cuộc cách mạng này đe dọa sẽ nhấn chìm chúng ta trong dữ liệu không thể sử dụng được’’.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "orig_text": "10 \n",
+      "vi_text": "10 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

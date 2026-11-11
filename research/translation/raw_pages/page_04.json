@@ -1,0 +1,517 @@
+{
+  "page_num": 4,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        52.49089050292969,
+        103.3731460571289,
+        71.021484375
+      ],
+      "text": "Table 1\nCompetency questions.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        71.82090759277344,
+        106.1208267211914,
+        81.78350830078125
+      ],
+      "text": "Competency questions\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        83.70390319824219,
+        553.155029296875,
+        93.66650390625
+      ],
+      "text": "ID\nQuestion\nAddressed by/comments\nIn scope\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        95.58592224121094,
+        274.8164978027344,
+        114.11651611328125
+      ],
+      "text": "CQ1\nWhat is being measured in the battery test (current, voltage,\ntemperature, power, time, impedance, capacitance, pressure)?\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.3019104003906,
+        95.58592224121094,
+        486.6310119628906,
+        156.95550537109375
+      ],
+      "text": "This can be verified by the presence of instances of\nCurrentData, VoltageData and TimeData, which refer to the\nrespective quantities to be measured, whose actual values\ncan be found in the associated dataset(s). Pressure is a\nproperty of the battery testing environment (see CQ9 and\nCQ10). Power, impedance and capacitance are not\nconsidered in BTO at the moment.\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        98.29888916015625,
+        538.766357421875,
+        104.67498779296875
+      ],
+      "text": "Yes\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        158.8759002685547,
+        268.0647277832031,
+        177.406494140625
+      ],
+      "text": "CQ2\nWhich measurement quantity is selected in the battery test\n(e.g. current, voltage)?\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.3018798828125,
+        158.8759002685547,
+        491.2337341308594,
+        185.9744873046875
+      ],
+      "text": "Instances of the subclasses of TraceData, namely CurrentData\nand VoltageData, with their references, as a property, to the\nactual experiment’s datasets.\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        161.5888671875,
+        538.766357421875,
+        167.9649658203125
+      ],
+      "text": "Yes\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        187.89390563964844,
+        273.7835388183594,
+        206.42449951171875
+      ],
+      "text": "CQ3\nIs the electrical measurement instrument calibrated, e.g. for\nthe high-voltage separator test, impedance, or self-discharge?\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.30194091796875,
+        187.89390563964844,
+        485.12841796875,
+        223.56048583984375
+      ],
+      "text": "Instances of CalibrationForBatteryCharacterization, whose\npresence and corresponding connected instances and\nproperties define the calibration process; this is agnostic to\nthe specific battery test performed.\n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        190.60687255859375,
+        538.766357421875,
+        196.98297119140625
+      ],
+      "text": "Yes\n",
+      "block_no": 12,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        225.4799041748047,
+        269.2621765136719,
+        244.010498046875
+      ],
+      "text": "CQ4\nWhat are the hardware instrument’s characteristics (current\nand voltage specifications)?\n",
+      "block_no": 13,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.3019714355469,
+        225.4799041748047,
+        491.6304016113281,
+        243.136962890625
+      ],
+      "text": "Instances of the CurrentSpecification and VoltageSpecification\nclasses.\n",
+      "block_no": 14,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        228.19287109375,
+        538.766357421875,
+        234.5689697265625
+      ],
+      "text": "Yes\n",
+      "block_no": 15,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        245.92991638183594,
+        260.6650390625,
+        273.02850341796875
+      ],
+      "text": "CQ5\nWhat are the measurement parameters (max of applied\nvoltage, time of applied voltage, sampling time) and the\nmeasurement accuracy?\n",
+      "block_no": 16,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.3019714355469,
+        245.92991638183594,
+        483.2998046875,
+        273.02850341796875
+      ],
+      "text": "Subclasses and instances of BatteryMeasurementParameter,\nnamely MaxVoltage, EndTime and Sampling-Time, and\ninstance of the Accuracy class.\n",
+      "block_no": 17,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        248.64288330078125,
+        538.766357421875,
+        255.01898193359375
+      ],
+      "text": "Yes\n",
+      "block_no": 18,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        274.94891357421875,
+        267.8188171386719,
+        293.4784851074219
+      ],
+      "text": "CQ6\nIs the sample a cell, module, or pack. For the high-voltage\ntest, is it a single-layer or multiple-layered separator cell?\n",
+      "block_no": 19,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.30194091796875,
+        274.94891357421875,
+        491.3703918457031,
+        302.0464782714844
+      ],
+      "text": "This information is related to the nature of the battery itself,\nwhich in principle should be addressed by a higher-level\n(domain) ontology, e.g. the Battery Domain Ontology.\n",
+      "block_no": 20,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        277.661865234375,
+        537.1787719726562,
+        284.0379638671875
+      ],
+      "text": "No\n",
+      "block_no": 21,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        303.9669189453125,
+        274.8200378417969,
+        322.49749755859375
+      ],
+      "text": "CQ7\nHow was the battery (sample, e.g. the separator layer) placed\nand the mechanical fixtures connected?\n",
+      "block_no": 22,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.3019714355469,
+        303.9669189453125,
+        479.18804931640625,
+        347.3269348144531
+      ],
+      "text": "These details are modeled via instances of the\nBatterySamplePreparation class and its connected classes,\nspecifically BatteryHolder and BatteryHolderComponent,\nalong with their subclasses (Fixture, BatteryConnector,\nCable).\n",
+      "block_no": 23,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        306.67987060546875,
+        538.766357421875,
+        313.05596923828125
+      ],
+      "text": "Yes\n",
+      "block_no": 24,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        350.12091064453125,
+        472.1290283203125,
+        377.2184753417969
+      ],
+      "text": "CQ8\nWhat is the thickness of the sample (separator)?\nThis can be measured via EMMO’s Height property\nassociated with an individual of BatterySample via the\nhasProperty statement.\n",
+      "block_no": 25,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        352.8338623046875,
+        538.766357421875,
+        359.2099609375
+      ],
+      "text": "Yes\n",
+      "block_no": 26,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        379.138916015625,
+        261.9046630859375,
+        397.66949462890625
+      ],
+      "text": "CQ9\nDoes the applied pressure on the fixture of the separator\nlayer affect the results?\n",
+      "block_no": 27,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.3019104003906,
+        379.138916015625,
+        491.63055419921875,
+        423.3724670410156
+      ],
+      "text": "The pressure considered is the one from the ambient, i.e. a\nproperty of the BatteryCharacterizationEnvironment.\nHowever, evaluating its impact on the measurement results is\noutside the scope of the ontology and would require complex\nmathematical processes upon the actual measurement data.\n",
+      "block_no": 28,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        381.85186767578125,
+        537.1787719726562,
+        388.22796630859375
+      ],
+      "text": "No\n",
+      "block_no": 29,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        425.29290771484375,
+        257.56781005859375,
+        443.823486328125
+      ],
+      "text": "CQ10\nWhat is the characterization environment (temperature,\nhumidity, light, pressure, air, noise)?\n",
+      "block_no": 30,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.30194091796875,
+        425.29290771484375,
+        488.9607849121094,
+        478.0944519042969
+      ],
+      "text": "Temperature, humidity, light and pressure are captured via\ninstances of the subclasses of\nBatteryCharacterizationEnvironmentProperty, namely\nAmbientTemperature, AmbientHumidity, AmbientLight and\nAmbientPressure; air and noise are not captured or modeled\nin BTO.\n",
+      "block_no": 31,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        428.005859375,
+        538.766357421875,
+        434.3819580078125
+      ],
+      "text": "Yes\n",
+      "block_no": 32,
+      "type": 0
+    },
+    {
+      "bbox": [
+        42.119998931884766,
+        480.0149230957031,
+        264.2662048339844,
+        498.5455017089844
+      ],
+      "text": "CQ11\nWhat is the sample classification after the post-processing\n(good, medium, bad)?\n",
+      "block_no": 33,
+      "type": 0
+    },
+    {
+      "bbox": [
+        312.3019714355469,
+        480.0149230957031,
+        490.3246765136719,
+        506.23895263671875
+      ],
+      "text": "Post-processing can be modeled via concepts from CHAMEO;\nno classification of the sample is considered in BTO at the\nmoment.\n",
+      "block_no": 34,
+      "type": 0
+    },
+    {
+      "bbox": [
+        529.1129760742188,
+        482.7278747558594,
+        537.1787719726562,
+        489.1039733886719
+      ],
+      "text": "No\n",
+      "block_no": 35,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58699035644531,
+        522.679931640625,
+        288.6741638183594,
+        595.6622924804688
+      ],
+      "text": "also aligns with EDO, via the definition of subclass relationships be-\ntween some EDO’s and BTO’s classes. Besides, individuals in BTO\ncan be connected with BDO’s and EDO’s classes (see for instance\nFig. 13, where the individuals for the application scenario described\nin Section 6 are depicted; in particular, there is an instance of bat-\ntery:BatteryTimeSeriesDataSet\nand \nan \ninstance \nof\nelchem:FormFactor).\n",
+      "block_no": 36,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.587005615234375,
+        596.0149536132812,
+        288.6727294921875,
+        647.8695068359375
+      ],
+      "text": "Further information about EMMO, CHAMEO, BDO and EDO is\nreported in the following subsections, whereas a more detailed descrip-\ntion of what elements from those ontologies are connected and aligned\nwith BTO can be found in Section 5, where BTO’s classes and properties\nare listed and discussed.\n",
+      "block_no": 37,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        658.9989013671875,
+        245.10350036621094,
+        668.9614868164062
+      ],
+      "text": "4.1. Elementary Multiperspective Material Ontology (EMMO)\n",
+      "block_no": 38,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58697509765625,
+        680.0309448242188,
+        288.67340087890625,
+        742.3574829101562
+      ],
+      "text": "EMMO (EMMC-Consortium, 2014-2022) is a foundational, top-level\nontology, designed to fulfill the need for a knowledge framework\nthat may reflect the core principles and general perspective that are\nfundamental to the applied sciences. As such, its applications are in\nparticular in scientific research and development in areas such as chem-\nistry, materials sciences and engineering. In essence, EMMO builds\n",
+      "block_no": 39,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60394287109375,
+        522.679931640625,
+        557.692626953125,
+        586.3165283203125
+      ],
+      "text": "on parthood and causation as foundational principles, on which a\nfour-dimensional (space–time) ontology is built. In addition, a science-\ncentric foundation for all items establishes clear criteria for identity,\nwhich are enriched by a range of ‘‘perspectives’’ — these are compat-\nible conceptual frameworks that enhance the ontology’s capability to\nexpress complex phenomena.\n",
+      "block_no": 40,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        587.6369018554688,
+        557.6879272460938,
+        618.5831909179688
+      ],
+      "text": "EMMO is stored in the GitHub repository: https://github.com/\nemmo-repo/EMMO, and is accessible and resolvable via the following\nURL: https://w3id.org/emmo/.\n",
+      "block_no": 41,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        633.8639526367188,
+        499.73468017578125,
+        643.8265380859375
+      ],
+      "text": "4.2. Characterization Methodology Ontology (CHAMEO)\n",
+      "block_no": 42,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        657.2518920898438,
+        557.6947631835938,
+        742.3574829101562
+      ],
+      "text": "The Characterization Methodology Ontology (CHAMEO) (Del Nos-\ntro et al., 2022; Del Nostro et al., 2022), a domain-level ontology\nbased on EMMO, is designed to unify the varying terminologies and\napproaches to data management for the characterization of materials.\nThis initiative springs from the CEN Workshop Agreement n. 17815,\nwith CHAMEO building its foundation on a set of standardized ter-\nminologies and the CHADA (Characterization Data) documentation\nstrategy. Its main aim is to provide a cohesive framework that brings\n",
+      "block_no": 43,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 44,
+      "type": 0
+    },
+    {
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "text": "4 \n",
+      "block_no": 45,
+      "type": 0
+    }
+  ]
+}

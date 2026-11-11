@@ -1,0 +1,92 @@
+[
+  {
+    "claimId": "t1-energy-wrong-unit",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "A",
+    "unitIri": "unit:A",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t1-definition-invalid",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "measured",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t1-missing-quantity",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": null,
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t1-valid-energy",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t1-valid-voltage",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Voltage",
+    "quantityDefinition": "nominal",
+    "rawValue": 204.8,
+    "rawUnitText": "V",
+    "unitIri": "unit:V",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-general",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "t1-valid-mass",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Mass",
+    "quantityDefinition": "nominal",
+    "rawValue": 91,
+    "rawUnitText": "kg",
+    "unitIri": "unit:KiloGM",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-general",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  }
+]

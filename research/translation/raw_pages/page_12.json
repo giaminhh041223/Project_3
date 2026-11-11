@@ -1,0 +1,165 @@
+{
+  "page_num": 12,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        360.18292236328125,
+        557.690185546875,
+        387.281494140625
+      ],
+      "text": "Fig. 10. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of battery samples for a battery testing experiment. The query has been\ncarried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’ level for reasoning.\nThe query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        623.8179321289062,
+        557.6878662109375,
+        650.91650390625
+      ],
+      "text": "Fig. 11. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of the characterization hardware for a battery testing experiment. The\nquery has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’ level\nfor reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        663.5919189453125,
+        288.6763000488281,
+        673.5545043945312
+      ],
+      "text": "relevant to identify defects in the dry cell stacks under electric voltage\n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        677.3529052734375,
+        288.66973876953125,
+        687.3154907226562
+      ],
+      "text": "stress (Fig. 10). The hardware specifications, for example the tester\n",
+      "block_no": 4,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        691.1129150390625,
+        288.66998291015625,
+        701.0755004882812
+      ],
+      "text": "model number and corresponding voltage specifications are relevant in\n",
+      "block_no": 5,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        704.8739013671875,
+        288.6717834472656,
+        714.8364868164062
+      ],
+      "text": "order to carry out the test, in particularly the maximum voltage range\n",
+      "block_no": 6,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        718.6349487304688,
+        288.67022705078125,
+        728.5975341796875
+      ],
+      "text": "and minimum current specification (Fig. 11). This set of information\n",
+      "block_no": 7,
+      "type": 0
+    },
+    {
+      "bbox": [
+        37.58700180053711,
+        732.3948974609375,
+        288.6729736328125,
+        742.3574829101562
+      ],
+      "text": "supports industrial research labs in planning and executing electrical\n",
+      "block_no": 8,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        663.5919189453125,
+        557.6881103515625,
+        684.2564697265625
+      ],
+      "text": "battery tests, thereby increasing the efficiency of the tests and reducing\npotential experimental failures and down-time of lab equipment.\n",
+      "block_no": 9,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        698.597900390625,
+        359.93792724609375,
+        708.5604858398438
+      ],
+      "text": "8. Conclusion\n",
+      "block_no": 10,
+      "type": 0
+    },
+    {
+      "bbox": [
+        306.60400390625,
+        721.6929321289062,
+        557.6922607421875,
+        742.3574829101562
+      ],
+      "text": "This work has detailed the Battery Testing Ontology (BTO), whose\nintroduction offers a promising solution by providing a standardized,\n",
+      "block_no": 11,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 12,
+      "type": 0
+    },
+    {
+      "bbox": [
+        294.41998291015625,
+        754.4534301757812,
+        303.467529296875,
+        764.8829345703125
+      ],
+      "text": "12 \n",
+      "block_no": 13,
+      "type": 0
+    }
+  ]
+}

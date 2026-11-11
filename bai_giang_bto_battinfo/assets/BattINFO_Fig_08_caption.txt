@@ -1,0 +1,1 @@
+Figure 8. Simplified overview of quantities coupling the electrochemical relations in the Butler–Volmer equation and the Nernst equation.

@@ -1,0 +1,52 @@
+# # Profile v3 (local application vocabulary)
+# **Không phải ontology miền.** Đây là vocabulary hồ sơ `urn:bev:v3:` dùng cho claim/evidence/
+# stage của v3, tương tự cách v1 dùng `urn:bev:`. Thuật ngữ miền vẫn phải lấy từ pin (xem
+# `v3/tbox/mapping_v3.csv`). File này chỉ khai báo lớp/thuộc tính hồ sơ để SHACL V1.4 kiểm.
+
+@prefix bev: <urn:bev:v3:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bev:TrajectoryClaim a owl:Class ;
+    rdfs:label "Trajectory claim (v3 profile)"@en ;
+    rdfs:comment "Claim về diễn biến dung lượng/điện trở theo chu kỳ; không phải claim một điểm."@vi .
+
+bev:EvidenceRecord a owl:Class ;
+    rdfs:label "Evidence record (v3 profile)"@en ;
+    rdfs:comment "Một đoạn evidence có locator/hash; Tier A = reference measurement, Tier B = in-protocol capacity check."@vi .
+
+bev:StageLabel a owl:Class ;
+    rdfs:label "Stage label (v3 profile)"@en ;
+    rdfs:comment "Nhãn BOL/MOL/EOL suy từ SoH đã freeze + reference cycle; cấm lấy từ cycle_life."@vi .
+
+bev:EstimatedStateClaim a owl:Class ;
+    rdfs:label "Estimated SoC/SoH claim (forbidden in v3)"@en ;
+    rdfs:comment "RQ3.2 đã đóng (DEC-V3-005): mọi claim ước lượng SoC/SoH không được tồn tại trong v3."@vi .
+
+bev:claimId a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:aboutCell a owl:ObjectProperty ; rdfs:comment "Trỏ tới một cá thể BatteryCell (BDO)."@vi .
+bev:metric a owl:ObjectProperty ; rdfs:comment "Capacity / InternalResistance / DCInternalResistance (EDO)."@vi .
+bev:claimClass a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:comment "trajectory | absoluteCapacity | resistanceFeature."@vi .
+bev:referenceCycle a owl:DatatypeProperty ; rdfs:range xsd:integer .
+bev:sohDefinition a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:evidenceTier a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:measurementRate a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:temperatureBasis a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:socBasis a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:socWindowAchieved a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:definitionId a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:evidence a owl:ObjectProperty ; rdfs:range bev:EvidenceRecord .
+bev:sourceId a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:locator a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:sha256 a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:rate a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:temperature a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:stage a owl:DatatypeProperty ; rdfs:range xsd:string .
+bev:sohValue a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+bev:atCycle a owl:DatatypeProperty ; rdfs:range xsd:integer .
+bev:derivedFromCycleLife a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:comment "Bị cấm: stage không được lấy từ cycle_life (D3-4, RK-V3-02)."@vi .
+
+bev:mechanism a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Bị cấm trên claim/stage: không gán cơ chế LLI/LAM/SEI (D3-5)."@vi .

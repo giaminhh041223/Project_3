@@ -1,0 +1,24 @@
+[
+  {
+    "evidenceId": "ev-byd-datasheet",
+    "type": "SourceDocument",
+    "publisher": "BYD",
+    "document": "Battery-Box Premium HVS BCU2.0 Datasheet",
+    "revision": "V1.0",
+    "sourceLocator": "p.2, table: technical parameters",
+    "hash": "sha256:c3de612d4595cab0c43170e315f88dc43589670e08ce84b9337999ba4d16735d",
+    "appliesToSubject": "asset:byd-hvs-5.1",
+    "licenceNote": "public access; no PDF redistribution assumed"
+  },
+  {
+    "evidenceId": "ev-byd-module-datasheet",
+    "type": "SourceDocument",
+    "publisher": "BYD",
+    "document": "Battery-Box Premium HVS BCU2.0 Datasheet",
+    "revision": "V1.0",
+    "sourceLocator": "p.2, module HVS parameters",
+    "hash": "sha256:c3de612d4595cab0c43170e315f88dc43589670e08ce84b9337999ba4d16735d",
+    "appliesToSubject": "asset:byd-hvs-module",
+    "licenceNote": "public access; no PDF redistribution assumed"
+  }
+]

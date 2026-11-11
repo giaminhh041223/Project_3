@@ -1,0 +1,10 @@
+{
+  "caseId": "B-003",
+  "bundleId": "B-003",
+  "origin": "reconstructed",
+  "stratum": "valid",
+  "split": "dev",
+  "familyId": "bto-separator",
+  "labeler": "author",
+  "independentReview": false
+}

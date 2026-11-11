@@ -1,0 +1,298 @@
+{
+  "baseline": "D:\\Project_3\\external\\bto\\battery-testing-ontology-schema-and-individuals.ttl",
+  "baseline_sha256": "95c0c038cf7d35aa58036d4b402ca20bdaea9d0b5ee599f81a3c5fc1340ff681",
+  "mode": "rdfs_strict_literals",
+  "imports_loaded": false,
+  "triples_before": 752,
+  "triples_after": 1573,
+  "inference_seconds": 0.3140131999971345,
+  "rdflib": "7.6.0",
+  "owlrl": "7.6.2",
+  "viewer_sha256": "00c32e5978b63d5b14429211e84ceb955c3b1fc654728469a3f88cd3a830f1ad",
+  "run_number": 2,
+  "figure": "10",
+  "executed_at": "2026-10-28T10:25:23+07:00",
+  "query_file": "research\\bto_reproduction\\queries\\figure10_sample.rq",
+  "query_sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e",
+  "query": "# Transcribed from Fig. 10, p. 12. Deliberately keep the broad original query.\n# There is NO BatterySample type filter; it can also return hardware properties.\nPREFIX bto: <http://w3id.org/emmo-bto/bto#>\nPREFIX emmo: <https://w3id.org/emmo#>\nSELECT DISTINCT ?sampleProperty ?p ?value ?unitName\nWHERE {\n  ?sample ?sp ?sampleProperty .\n  FILTER (?sp = emmo:hasProperty || ?sp = bto:btoObjectProperty) .\n  ?sampleProperty ?p ?value .\n  FILTER (?p = emmo:hasStringValue || ?p = emmo:hasNumericalValue) .\n  OPTIONAL {\n    ?sampleProperty ?u ?unit .\n    ?unit a emmo:LengthUnit .\n    ?unit emmo:hasStringValue ?unitName .\n  }\n}\nORDER BY ASC(?sampleProperty)\n",
+  "query_seconds": 2.351011999999173,
+  "columns": [
+    "sampleProperty",
+    "p",
+    "value",
+    "unitName"
+  ],
+  "rows": [
+    {
+      "sampleProperty": "bto:BatteryPartNumber1",
+      "p": "emmo:hasStringValue",
+      "value": "\"FS 3011-23\"",
+      "unitName": ""
+    },
+    {
+      "sampleProperty": "bto:BatterySampleHeight1",
+      "p": "emmo:hasNumericalValue",
+      "value": "\"23\"",
+      "unitName": "\"μm\""
+    },
+    {
+      "sampleProperty": "bto:BatterySampleLength1",
+      "p": "emmo:hasNumericalValue",
+      "value": "\"50\"",
+      "unitName": "\"mm\""
+    },
+    {
+      "sampleProperty": "bto:BatterySampleWidth1",
+      "p": "emmo:hasNumericalValue",
+      "value": "\"70\"",
+      "unitName": "\"mm\""
+    },
+    {
+      "sampleProperty": "bto:CurrentSpecification1",
+      "p": "emmo:hasNumericalValue",
+      "value": "\"0.01\"",
+      "unitName": ""
+    },
+    {
+      "sampleProperty": "bto:FormFactor1",
+      "p": "emmo:hasStringValue",
+      "value": "\"electrodes and separators without pouch foil housings\"",
+      "unitName": ""
+    },
+    {
+      "sampleProperty": "bto:HardwareModel1",
+      "p": "emmo:hasStringValue",
+      "value": "\"B2985A\"",
+      "unitName": ""
+    },
+    {
+      "sampleProperty": "bto:HardwareType1",
+      "p": "emmo:hasStringValue",
+      "value": "\"Femto/Picoammeter and Electrometer/High Resistance Meter\"",
+      "unitName": ""
+    },
+    {
+      "sampleProperty": "bto:VoltageSpecification1",
+      "p": "emmo:hasNumericalValue",
+      "value": "\"1000\"",
+      "unitName": ""
+    }
+  ],
+  "raw_terms": [
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#BatteryPartNumber1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "FS 3011-23",
+        "datatype": null,
+        "lang": null
+      },
+      null
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleHeight1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "23",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "μm",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleLength1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "50",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "mm",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleWidth1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "70",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "mm",
+        "datatype": null,
+        "lang": null
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#CurrentSpecification1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "0.01",
+        "datatype": null,
+        "lang": null
+      },
+      null
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#FormFactor1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "electrodes and separators without pouch foil housings",
+        "datatype": null,
+        "lang": null
+      },
+      null
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#HardwareModel1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "B2985A",
+        "datatype": null,
+        "lang": null
+      },
+      null
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#HardwareType1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasStringValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "Femto/Picoammeter and Electrometer/High Resistance Meter",
+        "datatype": null,
+        "lang": null
+      },
+      null
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://w3id.org/emmo-bto/bto#VoltageSpecification1",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "uri",
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "datatype": null,
+        "lang": null
+      },
+      {
+        "type": "literal",
+        "value": "1000",
+        "datatype": null,
+        "lang": null
+      },
+      null
+    ]
+  ],
+  "row_count": 9,
+  "matched": 7,
+  "expected_count": 8,
+  "missing": [
+    "bto:CurrentSpecification1 | emmo:hasNumericalValue | \"0.01\" | \"fA\""
+  ],
+  "extra": [
+    "bto:CurrentSpecification1 | emmo:hasNumericalValue | \"0.01\" | ",
+    "bto:HardwareType1 | emmo:hasStringValue | \"Femto/Picoammeter and Electrometer/High Resistance Meter\" | "
+  ],
+  "comparison": "Displayed-string policy of T09; not exact RDF-term equality or Stardog SL reproduction."
+}

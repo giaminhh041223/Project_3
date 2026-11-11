@@ -1,0 +1,2 @@
+PREFIX bev: <urn:bev:v3:>
+SELECT ?claim WHERE { ?claim bev:mechanism ?m } LIMIT 10

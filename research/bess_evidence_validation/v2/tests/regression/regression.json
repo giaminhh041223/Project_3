@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-31",
+  "command": "python -m unittest discover -s tests -p \"test_*.py\" -v",
+  "cwd": "D:/Project_3/research/bess_evidence_validation",
+  "python": "3.13.0",
+  "rdflib": "7.6.0",
+  "pyshacl": "0.40.1",
+  "tests": 29,
+  "result": "OK",
+  "skipped": 0,
+  "log": "v2/tests/regression/v1_unittest.txt",
+  "v2_shapes_log": "v2/tests/regression/v2_shapes.txt",
+  "scope": "v1 engine/model/units; v2 shapes parse + SHACL runtime valid/invalid fixture",
+  "limitation": "no v2 ABox/engine benchmark in W1.7; W5/W6"
+}

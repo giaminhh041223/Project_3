@@ -1,0 +1,77 @@
+[
+  {
+    "claimId": "ox-study-capacity",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 740,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-oxford-study",
+    "sourceEvidence": [
+      "ev-oxford-readme"
+    ]
+  },
+  {
+    "claimId": "ox-branch-charge",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 345.193,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-oxford-example",
+    "sourceEvidence": [
+      "ev-oxford-mat"
+    ]
+  },
+  {
+    "claimId": "ox-voltage",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:Voltage",
+    "quantityDefinition": "test-reference",
+    "rawValue": 4.19986,
+    "rawUnitText": "V",
+    "unitIri": "unit:V",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-oxford-example",
+    "sourceEvidence": [
+      "ev-oxford-mat"
+    ]
+  },
+  {
+    "claimId": "ox-current",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCurrent",
+    "quantityDefinition": "test-reference",
+    "rawValue": 1482.74,
+    "rawUnitText": "mA",
+    "unitIri": "unit:MilliA",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-oxford-example",
+    "sourceEvidence": [
+      "ev-oxford-mat"
+    ]
+  },
+  {
+    "claimId": "ox-temperature",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:Temperature",
+    "quantityDefinition": "test-reference",
+    "rawValue": 40.663,
+    "rawUnitText": "°C",
+    "unitIri": "unit:DEG_C",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-oxford-example",
+    "sourceEvidence": [
+      "ev-oxford-mat"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+# Branch manifest — BEV-BESS
+
+```yaml
+branch: BEV-BESS
+path: research/bess_evidence_validation
+baseRepo: D:/Project_3
+gitRepository: false
+created: 2026-10-28
+baseline:
+  path: research/bto_reproduction
+  policy: read-only
+  modified: false
+  note: "BTO baseline, pilot and reports outside this branch were not modified."
+dependencies:
+  python: "3.12.14"
+  rdflib: "7.6.0"
+  pyshacl: "0.40.1"
+  pyyaml: false
+  jsonschema: false
+  pytest: false
+  testFramework: unittest
+scope:
+  object: structured battery claim bundle
+  not: source PDF dossier, BESS measurement, certification
+  mvpRules: 6
+  bundles: 8
+  claims: 48
+  findings: 24
+  testFindings: 20
+```
+
+## Immutable boundaries
+
+- Do not edit `research/bto_reproduction/`.
+- Do not edit upstream `external/`.
+- Do not include PDF/MAT/Parquet/credentials in package.
+- Do not modify labels to match validator output.

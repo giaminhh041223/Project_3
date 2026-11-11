@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-28",
+  "presentation": {
+    "artifactRef": "artifact_VzjKs8gGjUakTm0qgmLHmzQFf8NjSaEc",
+    "slides": 19,
+    "seconds": 1200,
+    "visual_review": "All 19 rendered slides inspected, including final demo screenshot and native results table. No claim of PowerPoint runtime inspection."
+  },
+  "pdfs": {
+    "ATLAS_HINH_GOC_HAI_BAI.pdf": {
+      "pages": 28,
+      "text_characters": 6667,
+      "sha256": "c412eb0aead55b1ff0e708c6d5776011000b38d9eecd802691333a7c5cacfd78"
+    },
+    "BAO_CAO_PHAN_TICH_TOAN_VAN.pdf": {
+      "pages": 32,
+      "text_characters": 79071,
+      "sha256": "972b12080790a3641f11356e6581bfc3a2f9a51c4c0c9f00319b79bf933398db"
+    },
+    "LOI_THUYET_TRINH_20_PHUT.pdf": {
+      "pages": 5,
+      "text_characters": 13084,
+      "sha256": "4049dc3ed40a825db2d2ace7991c82ceb3ebe66707c421c02e3aa95aac1c7f5e"
+    }
+  },
+  "source_assets": {
+    "numbered_figures": 23,
+    "numbered_tables": 5,
+    "original_equation_crops": 3,
+    "fresh_pixel_comparison_numbered_assets": "28/28"
+  },
+  "paper_coverage": {
+    "BTO_pdf_pages": 16,
+    "Clark_pdf_pages": 28,
+    "Clark_main_article_pages": 26,
+    "Clark_separate_SI": "not acquired"
+  },
+  "experiment": {
+    "scenarios": 4,
+    "modes": 3,
+    "steps_per_run": 96,
+    "model_tests": 10,
+    "ui_checks": 21,
+    "strong_baseline_equal_ontology": true
+  },
+  "limits": [
+    "BTO functional replay, not full Stardog SL reproduction.",
+    "Current ontology references are version-pinned subsets, not full Clark historical implementation.",
+    "3D operational outputs are synthetic and do not establish physical BESS safety or a universal optimization advantage."
+  ]
+}

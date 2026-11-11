@@ -1,0 +1,187 @@
+{
+  "page_num": 9,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        137.9340057373047,
+        420.6919250488281,
+        457.3436584472656,
+        430.6545104980469
+      ],
+      "orig_text": "Fig. 5. The classes and properties used for representing the characterization environment for battery testing.\n",
+      "vi_text": "Hình 5. Các lớp và thuộc tính được sử dụng để biểu diễn môi trường đặc tính hóa cho thử nghiệm pin.",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        37.58700180053711,
+        443.3529052734375,
+        288.6745300292969,
+        536.0064697265625
+      ],
+      "orig_text": "in a single LiB and to identify various defects in dry cell stacks under\nelectric voltage stress (Hoffmann et al., 2021). In order to carry out\nthe test, the partial discharge was measured with the Keysight B2985A\ncurrent meter which has an inner 1000 V source and a minimum\ncurrent specification of 0.01 fA. The dry battery cell stacks were built\nup with a 70 mm 𝑥50 mm separator that has a height/thickness of 23 μ\nm; the electrodes and the separator were without pouch foil housings.\nPartial discharge was measured under ambient conditions (15 degrees\nCelsius temperature and 65% humidity).\n",
+      "vi_text": "trong tế bào túi khô (dry pouch cell). Thử nghiệm điện áp cao được áp dụng giữa cực dương và cực âm của tế bào pin khô, sử dụng thiết bị đo điện trở cao / nguồn đo chính xác (Keysight B2985A). Một điện áp thử nghiệm được đặt vào trong một khoảng thời gian xác định, và dòng rò chạy qua lớp màng ngăn được đo lường chính xác. Dòng rò này phản ánh trực tiếp chất lượng cách điện của màng ngăn; bất kỳ sự gia tăng dòng điện nào đều chỉ ra sự hiện diện của các khuyết tật, lỗ kim hoặc sự suy giảm chất lượng cách điện.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        37.58700180053711,
+        546.4669189453125,
+        106.27226257324219,
+        556.4295043945312
+      ],
+      "orig_text": "6.2. Implementation\n",
+      "vi_text": "6.2. Đánh giá thông qua các câu hỏi năng lực",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        37.58700180053711,
+        567.0149536132812,
+        288.6739807128906,
+        649.3314819335938
+      ],
+      "orig_text": "The aforementioned application scenario has been modeled via\nthe BTO by instantiating the corresponding named individuals (the\ninstances shown in Fig. 13) within a StarDog 7+ triplestore. A number\nof queries have been executed in StarDog Studio against the triplestore,\nin order to showcase BTO’s capabilities in addressing the scenario’s\nneeds. Fig. 9, 10 and 11 show example queries where quantitative and\nqualitative properties of samples, testing environment and hardware\nare retrieved.\n",
+      "vi_text": "Để đánh giá tính hữu dụng và tính biểu đạt của BTO, một kịch bản thử nghiệm đã được mô hình hóa và đưa vào ontology dưới dạng các cá thể (individuals). Sau đó, một loạt các truy vấn SPARQL đã được xây dựng và thực thi đối với triplestore lưu trữ BTO (sử dụng StarDog với mức suy luận 'SL') để trả lời các câu hỏi năng lực đã xác định.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        37.58700180053711,
+        649.7048950195312,
+        288.6734619140625,
+        690.676513671875
+      ],
+      "orig_text": "Fig. 9 shows a query for retrieving the properties of the battery char-\nacterization environment for a battery testing experiment, for example,\nthe ambient temperature that is relevant for the accurate calibration of\nvoltage and current.\n",
+      "vi_text": "Hình 9 hiển thị một truy vấn để truy xuất các thuộc tính của môi trường đặc tính hóa pin cho phép thử này, trả lời cho CQ10.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        37.58700180053711,
+        691.0499267578125,
+        288.67388916015625,
+        742.3574829101562
+      ],
+      "orig_text": "Fig. 10 shows a query for retrieving the properties of the battery\nsample (only one such individual is featured in the triplestore, as\nper the instance data available). For example, the thickness of the\nseparator (‘sample height’; here 23 μ m) is particularly relevant for\nselecting the proper voltages of the hardware tester for the high-voltage\n",
+      "vi_text": "Hình 10 hiển thị một truy vấn để truy xuất các thuộc tính của mẫu pin, cụ thể là kích thước và độ dày màng ngăn, trả lời cho CQ8.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        306.60400390625,
+        443.3529052734375,
+        557.6895751953125,
+        473.9884948730469
+      ],
+      "orig_text": "test, whereas the sample length and width are relevant for using the\nproper mechanical and electrical fixtures to connect the separator to\nthe hardware tester.\n",
+      "vi_text": "thử nghiệm, trong khi chiều dài và chiều rộng của mẫu là phù hợp để sử dụng đồ gá cơ khí thích hợp.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        306.60400390625,
+        474.3619079589844,
+        557.695068359375,
+        525.6694946289062
+      ],
+      "orig_text": "Fig. 11 shows a query for retrieving the properties of the charac-\nterization hardware used for testing the battery separator. Particularly\nrelevant are the current and voltage specifications of the tester; for\nexample, the maximum voltage of 1000 V is required to measure\ndifferent separators with different thicknesses.\n",
+      "vi_text": "Hình 11 hiển thị một truy vấn để truy xuất các thuộc tính của phần cứng đặc tính hóa (máy đo B2985A), bao gồm các thông số điện áp và dòng điện, cũng như ngày hiệu chuẩn, trả lời cho CQ4 và một phần CQ3.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        306.60400390625,
+        536.1309204101562,
+        509.06610107421875,
+        546.093505859375
+      ],
+      "orig_text": "6.3. Availability of the ontology and technical specifications\n",
+      "vi_text": "6.3. Tính khả dụng của ontology và các thông số kỹ thuật",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        306.60400390625,
+        556.6788940429688,
+        557.6951904296875,
+        742.3574829101562
+      ],
+      "orig_text": "BTO has been created by resorting to the formalisms of RDF (W3C,\n2014a), RDFS (W3C, 2014b) and OWL (W3C, 2012), and has been\nimplemented and experimented upon in a StarDog triplestore, ver-\nsion 7 (StarDog, 2019-2022). Java, version 1.8+, has been used to\ndevelop supporting software tools. The asserted version of the on-\ntology is openly available on GitHub at: https://github.com/emmo-\nrepo/battery-testing-ontology, and is also accessible via the following\nURL: http://w3id.org/emmo-bto/bto, which redirects to the TTL file of\nthe ontology (https://raw.githubusercontent.com/emmo-repo/battery-\ntesting-ontology/main/battery-testing-ontology.ttl). The ontology has\nbeen tested for pitfalls and issues via the OOPS tool (Poveda-Villalón\net al., 2014), and no pitfalls were detected; please note that the OOPS\ntool requires the direct URL of the TTL file to be input. Fig. 8 shows\nthe screenshots of the results from the OOPS! and the FOOPS! tools.\nThe dataset (Al-Zubaidi R-Smith et al., 2024) containing the metadata\nand data derived from the application scenario reported in Section 6\nand used for instantiating the ontology’s individuals can be found at\nthe following URL: https://doi.org/10.5281/zenodo.11384737.\n",
+      "vi_text": "BTO đã được tạo ra bằng cách sử dụng các hình thức luận của RDF (W3C, 2014a), RDFS (W3C, 2014b) và OWL (W3C, 2012). Phiên bản chính thức của BTO được cung cấp tại kho lưu trữ GitHub của EMMO: https://github.com/emmo-repo/battery-testing-ontology. Các cá thể mô tả kịch bản thử nghiệm được lưu trữ trong tệp riêng và có sẵn công khai tại Zenodo (Al-Zubaidi R-Smith và cs., 2024, https://doi.org/10.5281/zenodo.11384737). Để hỗ trợ trực quan hóa, tài liệu WebVOWL tương tác cũng được cung cấp cùng với ontology.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "orig_text": "9 \n",
+      "vi_text": "9 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

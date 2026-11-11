@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bev:v2:freeze-manifest",
+  "title": "BEV-BESS v2 freeze manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "freezeId", "revision", "freezeType", "createdAt", "schemaVersion",
+    "bundleCount", "claimCount", "findingCount", "negativeClaimCount",
+    "realMeasuredPairs", "realMeasuredFindings", "realMeasuredConsistentPairs",
+    "realMeasuredBundles", "campaignCount", "syntheticBundles",
+    "nonSyntheticBundles", "realReconstructedClaims", "sourceCampaigns",
+    "split", "saltCommitment", "saltCommitmentRecordedAt", "saltRevealed",
+    "payloadHash", "codeHash", "lockfileHash", "environment",
+    "opportunitiesHash", "pins", "pinsHash", "files", "attestation"
+  ],
+  "properties": {
+    "freezeId": {"type": "string", "pattern": "^v2-[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "revision": {"type": "integer", "minimum": 1},
+    "freezeType": {"enum": ["target", "internal"]},
+    "createdAt": {"type": "string", "format": "date-time"},
+    "schemaVersion": {"const": "bev-freeze-1.0"},
+    "bundleCount": {"type": "integer", "minimum": 1},
+    "claimCount": {"type": "integer", "minimum": 1},
+    "findingCount": {"type": "integer", "minimum": 0},
+    "negativeClaimCount": {"type": "integer", "minimum": 0},
+    "realMeasuredPairs": {"type": "integer", "minimum": 0},
+    "realMeasuredFindings": {"type": "integer", "minimum": 0},
+    "realMeasuredConsistentPairs": {"type": "integer", "minimum": 0},
+    "realMeasuredBundles": {"type": "integer", "minimum": 0},
+    "campaignCount": {"type": "integer", "minimum": 0},
+    "syntheticBundles": {"type": "integer", "minimum": 0},
+    "nonSyntheticBundles": {"type": "integer", "minimum": 0},
+    "realReconstructedClaims": {"type": "integer", "minimum": 0},
+    "sourceCampaigns": {
+      "type": "array",
+      "minItems": 0,
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "split": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dev", "test"],
+      "properties": {
+        "dev": {"type": "integer", "minimum": 0},
+        "test": {"type": "integer", "minimum": 0}
+      }
+    },
+    "saltCommitment": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "saltCommitmentRecordedAt": {"type": "string", "format": "date-time"},
+    "saltRevealed": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "payloadHash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "codeHash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "lockfileHash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["os", "python", "containerDigest"],
+      "properties": {
+        "os": {"type": "string", "minLength": 1},
+        "python": {"type": "string", "minLength": 1},
+        "containerDigest": {"type": ["string", "null"]}
+      }
+    },
+    "opportunitiesHash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "pins": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "version", "sha256"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "version": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "pinsHash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["author", "reviewer", "testOutcomeViewedBeforeFreeze", "statement", "timestamp", "signature"],
+      "properties": {
+        "author": {"type": "string", "minLength": 1},
+        "reviewer": {"type": ["string", "null"]},
+        "testOutcomeViewedBeforeFreeze": {"const": false},
+        "statement": {"type": "string", "minLength": 1},
+        "timestamp": {"type": "string", "format": "date-time"},
+        "signature": {"type": ["string", "null"]}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"freezeType": {"const": "target"}}, "required": ["freezeType"]},
+      "then": {
+        "properties": {
+          "bundleCount": {"const": 20},
+          "claimCount": {"const": 80},
+          "findingCount": {"const": 60},
+          "negativeClaimCount": {"const": 30},
+          "realMeasuredPairs": {"minimum": 15},
+          "realMeasuredFindings": {"minimum": 10},
+          "realMeasuredConsistentPairs": {"minimum": 5},
+          "realMeasuredBundles": {"minimum": 4},
+          "campaignCount": {"minimum": 2},
+          "syntheticBundles": {"maximum": 10},
+          "nonSyntheticBundles": {"minimum": 10},
+          "realReconstructedClaims": {"minimum": 20},
+          "sourceCampaigns": {"minItems": 2},
+          "split": {
+            "properties": {
+              "dev": {"const": 8},
+              "test": {"const": 12}
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "bundleCount": {"const": 16},
+          "claimCount": {"const": 64},
+          "findingCount": {"const": 48},
+          "negativeClaimCount": {"const": 24},
+          "realMeasuredPairs": {"const": 0},
+          "realMeasuredFindings": {"const": 0},
+          "realMeasuredConsistentPairs": {"const": 0},
+          "realMeasuredBundles": {"const": 0},
+          "campaignCount": {"const": 0},
+          "syntheticBundles": {"const": 8},
+          "nonSyntheticBundles": {"const": 8},
+          "realReconstructedClaims": {"minimum": 0},
+          "sourceCampaigns": {"maxItems": 0},
+          "split": {
+            "properties": {
+              "dev": {"const": 8},
+              "test": {"const": 8}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

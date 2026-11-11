@@ -1,0 +1,22 @@
+{
+  "pdfs": {
+    "ATLAS_HINH_GOC_HAI_BAI.pdf": {
+      "pages": 28,
+      "text_characters": 6667,
+      "sha256": "c412eb0aead55b1ff0e708c6d5776011000b38d9eecd802691333a7c5cacfd78"
+    },
+    "BAO_CAO_PHAN_TICH_TOAN_VAN.pdf": {
+      "pages": 32,
+      "text_characters": 79071,
+      "sha256": "972b12080790a3641f11356e6581bfc3a2f9a51c4c0c9f00319b79bf933398db"
+    },
+    "LOI_THUYET_TRINH_20_PHUT.pdf": {
+      "pages": 5,
+      "text_characters": 13084,
+      "sha256": "4049dc3ed40a825db2d2ace7991c82ceb3ebe66707c421c02e3aa95aac1c7f5e"
+    }
+  },
+  "source_assets": 28,
+  "slides": 19,
+  "talk_seconds": 1200
+}

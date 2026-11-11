@@ -1,0 +1,186 @@
+[
+  {
+    "figure": "9",
+    "columns": [
+      "ambientSpecs",
+      "value",
+      "unitName"
+    ],
+    "rows": [
+      {
+        "ambientSpecs": "bto:AmbientHumidity1",
+        "value": "65",
+        "unitName": "\"%\""
+      },
+      {
+        "ambientSpecs": "bto:AmbientTemperature1",
+        "value": "15",
+        "unitName": "\"C\""
+      },
+      {
+        "ambientSpecs": "bto:AmbientPressure1",
+        "value": "102",
+        "unitName": "\"kPa\""
+      }
+    ]
+  },
+  {
+    "figure": "10",
+    "columns": [
+      "sampleProperty",
+      "p",
+      "value",
+      "unitName"
+    ],
+    "rows": [
+      {
+        "sampleProperty": "bto:BatteryPartNumber1",
+        "p": "emmo:hasStringValue",
+        "value": "\"FS 3011-23\"",
+        "unitName": ""
+      },
+      {
+        "sampleProperty": "bto:BatterySampleHeight1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"23\"",
+        "unitName": "\"μm\""
+      },
+      {
+        "sampleProperty": "bto:BatterySampleLength1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"50\"",
+        "unitName": "\"mm\""
+      },
+      {
+        "sampleProperty": "bto:BatterySampleWidth1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"70\"",
+        "unitName": "\"mm\""
+      },
+      {
+        "sampleProperty": "bto:CurrentSpecification1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"0.01\"",
+        "unitName": ""
+      },
+      {
+        "sampleProperty": "bto:FormFactor1",
+        "p": "emmo:hasStringValue",
+        "value": "\"electrodes and separators without pouch foil housings\"",
+        "unitName": ""
+      },
+      {
+        "sampleProperty": "bto:HardwareModel1",
+        "p": "emmo:hasStringValue",
+        "value": "\"B2985A\"",
+        "unitName": ""
+      },
+      {
+        "sampleProperty": "bto:HardwareType1",
+        "p": "emmo:hasStringValue",
+        "value": "\"Femto/Picoammeter and Electrometer/High Resistance Meter\"",
+        "unitName": ""
+      },
+      {
+        "sampleProperty": "bto:VoltageSpecification1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"1000\"",
+        "unitName": ""
+      }
+    ]
+  },
+  {
+    "figure": "11",
+    "columns": [
+      "hs",
+      "hardwareSpecs",
+      "p",
+      "value"
+    ],
+    "rows": [
+      {
+        "hs": "chameo:hasDateOfCalibration",
+        "hardwareSpecs": "2020-01-25T00:00:00",
+        "p": "",
+        "value": ""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:HardwareModel1",
+        "p": "emmo:hasStringValue",
+        "value": "\"B2985A\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:VoltageSpecification1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"1000\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:Manufacturer2",
+        "p": "foaf:name",
+        "value": "\"Keysight Technologies\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:HardwareType1",
+        "p": "emmo:hasStringValue",
+        "value": "\"Femto/Picoammeter and Electrometer/High Resistance Meter\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:CurrentSpecification1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"0.01\""
+      }
+    ]
+  },
+  {
+    "figure": "11_image",
+    "columns": [
+      "hs",
+      "hardwareSpecs",
+      "p",
+      "value"
+    ],
+    "rows": [
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:CurrentSpecification1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"0.01\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:HardwareModel1",
+        "p": "emmo:hasStringValue",
+        "value": "\"B2985A\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:HardwareType1",
+        "p": "emmo:hasStringValue",
+        "value": "\"Femto/Picoammeter and Electrometer/High Resistance Meter\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:Manufacturer2",
+        "p": "foaf:name",
+        "value": "\"Keysight Technologies\""
+      },
+      {
+        "hs": "chameo:hasHardwareSpecification",
+        "hardwareSpecs": "bto:VoltageSpecification1",
+        "p": "emmo:hasNumericalValue",
+        "value": "\"1000\""
+      },
+      {
+        "hs": "chameo:hasDateOfCalibration",
+        "hardwareSpecs": "2020-01-25T00:00:00",
+        "p": "",
+        "value": ""
+      }
+    ]
+  }
+]

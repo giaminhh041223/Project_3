@@ -1,0 +1,66 @@
+{
+  "page_num": 7,
+  "rect": [
+    0.0,
+    0.0,
+    595.2760009765625,
+    793.7009887695312
+  ],
+  "blocks": [
+    {
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "text": "P. Del Nostro et al.\n",
+      "block_no": 0,
+      "type": 0
+    },
+    {
+      "bbox": [
+        145.031005859375,
+        383.2519226074219,
+        450.2466735839844,
+        393.2145080566406
+      ],
+      "text": "Fig. 3. The classes and properties involved in the process of preparing a battery sample for the testing.\n",
+      "block_no": 1,
+      "type": 0
+    },
+    {
+      "bbox": [
+        124.31500244140625,
+        726.180908203125,
+        470.968017578125,
+        736.1434936523438
+      ],
+      "text": "Fig. 4. The battery measurement process. The prefix ‘‘battery’’ in the diagram refers to the Battery Domain Ontology.\n",
+      "block_no": 2,
+      "type": 0
+    },
+    {
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "text": "Computers in Industry 164 (2025) 104203 \n",
+      "block_no": 3,
+      "type": 0
+    },
+    {
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "text": "7 \n",
+      "block_no": 4,
+      "type": 0
+    }
+  ]
+}

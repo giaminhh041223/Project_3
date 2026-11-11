@@ -1,0 +1,178 @@
+{
+  "freezeId": "FRZ-V3-003",
+  "created": "2026-11-01",
+  "policy": "POL-V3-001",
+  "definitions": [
+    "DEC-V3-002",
+    "DEC-V3-007"
+  ],
+  "ruleVersion": "3.0.0",
+  "bundles": 12,
+  "claims": 48,
+  "findings": 30,
+  "negatives": 18,
+  "split": [
+    {
+      "bundle": "b-01",
+      "cell": "urn:bev:v3:cell:isu-g1c1",
+      "clusterId": "urn:bev:v3:cell:isu-g1c1",
+      "trajectoryKind": "checkpoint",
+      "evidenceTier": "A",
+      "part": "dev"
+    },
+    {
+      "bundle": "b-02",
+      "cell": "urn:bev:v3:cell:isu-g2c1",
+      "clusterId": "urn:bev:v3:cell:isu-g2c1",
+      "trajectoryKind": "checkpoint",
+      "evidenceTier": "A",
+      "part": "dev"
+    },
+    {
+      "bundle": "b-03",
+      "cell": "urn:bev:v3:cell:isu-g3c1",
+      "clusterId": "urn:bev:v3:cell:isu-g3c1",
+      "trajectoryKind": "checkpoint",
+      "evidenceTier": "A",
+      "part": "test"
+    },
+    {
+      "bundle": "b-04",
+      "cell": "urn:bev:v3:cell:isu-g4c1",
+      "clusterId": "urn:bev:v3:cell:isu-g4c1",
+      "trajectoryKind": "checkpoint",
+      "evidenceTier": "A",
+      "part": "dev"
+    },
+    {
+      "bundle": "b-05",
+      "cell": "urn:bev:v3:cell:isu-g5c1",
+      "clusterId": "urn:bev:v3:cell:isu-g5c1",
+      "trajectoryKind": "checkpoint",
+      "evidenceTier": "A",
+      "part": "test"
+    },
+    {
+      "bundle": "b-06",
+      "cell": "urn:bev:v3:cell:isu-g6c1",
+      "clusterId": "urn:bev:v3:cell:isu-g6c1",
+      "trajectoryKind": "checkpoint",
+      "evidenceTier": "A",
+      "part": "test"
+    },
+    {
+      "bundle": "b-07",
+      "cell": "urn:bev:v3:cell:severson-c48",
+      "clusterId": "urn:bev:v3:cell:severson-c48",
+      "trajectoryKind": "per-cycle",
+      "evidenceTier": "B",
+      "part": "dev"
+    },
+    {
+      "bundle": "b-08",
+      "cell": "urn:bev:v3:cell:severson-c49",
+      "clusterId": "urn:bev:v3:cell:severson-c49",
+      "trajectoryKind": "per-cycle",
+      "evidenceTier": "B",
+      "part": "test"
+    },
+    {
+      "bundle": "b-09",
+      "cell": "urn:bev:v3:cell:severson-c50",
+      "clusterId": "urn:bev:v3:cell:severson-c50",
+      "trajectoryKind": "per-cycle",
+      "evidenceTier": "B",
+      "part": "dev"
+    },
+    {
+      "bundle": "b-10",
+      "cell": "urn:bev:v3:cell:severson-c64",
+      "clusterId": "urn:bev:v3:cell:severson-c64",
+      "trajectoryKind": "per-cycle",
+      "evidenceTier": "B",
+      "part": "test"
+    },
+    {
+      "bundle": "b-11",
+      "cell": "urn:bev:v3:cell:severson-c67",
+      "clusterId": "urn:bev:v3:cell:severson-c67",
+      "trajectoryKind": "per-cycle",
+      "evidenceTier": "B",
+      "part": "test"
+    },
+    {
+      "bundle": "b-12",
+      "cell": "urn:bev:v3:cell:severson-c82",
+      "clusterId": "urn:bev:v3:cell:severson-c82",
+      "trajectoryKind": "per-cycle",
+      "evidenceTier": "B",
+      "part": "dev"
+    }
+  ],
+  "labels": "constructed by the benchmark builder from the same trajectories; NOT independent, no IAA",
+  "labelOrigin": "constructed",
+  "splitMethod": "clusterId=cell, salted sha256, 50/50",
+  "saltCommitment": "05cf78c7edf893b047c87395aea926dbec7f292bea2f5ba8a82d79d9dd43caff",
+  "hashes": {
+    "b-01": {
+      "claims": "574b275cb5df6790c8da78e2b78dd761dda78530a1a7784567814015a21dc10d",
+      "trajectory": "f833fdd065027601e57c328b3703e8e3783a946c34698e0634365cc61a2d8b9b",
+      "labels": "818ccd39999f92f7ff2b79d181b5f229abf7b5d88b626b67ac154282c29e644d"
+    },
+    "b-02": {
+      "claims": "97762d171847d71eaff67ddd21758bb049af53a17e46846314a201238231e5e6",
+      "trajectory": "6d39cbef19f8514f19f38b15458d04e1f5df700fc7b3a2a75746bc2091cc4c3d",
+      "labels": "6baec50a0196412107ca9850751579544f420b17cc23fe5cd06979dfdcb1999d"
+    },
+    "b-03": {
+      "claims": "9e2cd435663f6db57acc0c17a813b7feb4b252ada79239959b5cba84550441a3",
+      "trajectory": "e7248254e23382e46edd48c94fdb4e494dfe2fa69d8ba006aebd5ab6adf1de4a",
+      "labels": "da7bdac5877445c35b1c535582ae3e17b22b840ee220555d3bc5ecbd99d0d6da"
+    },
+    "b-04": {
+      "claims": "f1d165ce74edd37f01c47f2de087115549b8f7fe0f882f45f11ce4d7fee5c80e",
+      "trajectory": "4f27b48bf8370bcccf99403d03c35128ab1d9fb236b3dff63611bb0c8d261890",
+      "labels": "da7023f4755122d440892c4969ce7f0bb1a3280e72d19a3e1eb239f48eac255a"
+    },
+    "b-05": {
+      "claims": "b99de5bfcacb0b9b3d52b1cd8bb7dadb363f7684bb738063fb47cdeb26650a25",
+      "trajectory": "164c54c83a0d954da0bf08c9a9e5bc9b41be85cdb61664eb6da4ba83d942603c",
+      "labels": "2e3abd3949714413f7cd791dbd648d6bad99616cd2806e55af690aaa1861c5d4"
+    },
+    "b-06": {
+      "claims": "52910f168e6b277afb97c72ac895edabc203aeab4bf78953cbb51d76cc56251b",
+      "trajectory": "cbc1385304a5cad38d061d7f36b853c958d658f4c9e0f8460e2a166697352fc9",
+      "labels": "0b20ae7e4229d4e65e311dd566a5f1426c58a299e95f61a8513c298b99df6635"
+    },
+    "b-07": {
+      "claims": "0bd7426cbb75d30388d24c658291061d6ccae60851aa441b7b7f28437760321e",
+      "trajectory": "dd03369b0280b5c0ac4e2c36ddae39b9210df1ebb4230fc820a2f7c228906c92",
+      "labels": "9ca3afd1931cee150f141ceadc5a223524f14033f5cfe2a44707b6d223183cf1"
+    },
+    "b-08": {
+      "claims": "ce3ff2eeddda997fe9155ab24a3c93ff8c5609e7a63dc5d5e2fa1298625a2e65",
+      "trajectory": "6122fbbe9951aeb43d6ef80837a38fecbd3b1fdc52ec785ddfa7bb9fb8889659",
+      "labels": "c45fe93921283a95daab9b72caa53ce9ef747a1956bba70f4994488e0cceb91f"
+    },
+    "b-09": {
+      "claims": "fbf13bdf2b5832499d30dd302faf1f3c0ed4d42a0e655a33ac50d904efd10949",
+      "trajectory": "379ef58b1f0cef7559b23da414d112e801adc907497e0e3fc845322efc85cb6f",
+      "labels": "5619edf46f3e74088a7b1c175409e625846427ff2b891954da2e2f5160897d6d"
+    },
+    "b-10": {
+      "claims": "068a5b30db3bd53e85bcd00086f9149824a256a8b7853267949f3ab07a9fd87e",
+      "trajectory": "f9ffb9c251af8983d2cf68e302ca9cc87c5b80585ccc4b0b28b40e7feda742fd",
+      "labels": "f08aab19f3798860489abfc325bf0d0dcaea5dabaa2bdaf128b73c9bab5c4384"
+    },
+    "b-11": {
+      "claims": "0f9f7b371817802667fba63dba5380bb00bbd175dd78d3766842381f269f7021",
+      "trajectory": "785cc5b6276c2a4be201eb2b4e6d23a6d29d6ada021bcf173f6bb35e818aeb88",
+      "labels": "3b91953de2f91c3573870b0315d9689527bc9ca634114132591db99783295c13"
+    },
+    "b-12": {
+      "claims": "f672cebde842d946f651f95bc023026116e19ef974abe0648c45eea4398ff798",
+      "trajectory": "9efe2c9e79e6acd447c25b15108556c27a4d2010c1d877d3667637e649753a98",
+      "labels": "56f51818f720cb348e680b9816b5b977ed70985c6f7f4c43170ee30a7af5f839"
+    }
+  }
+}

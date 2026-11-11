@@ -1,0 +1,7 @@
+[
+  {"ruleId": "R05", "focus": {"leftClaim": "t3-a", "rightClaim": "t3-b"}, "status": "not_comparable"},
+  {"ruleId": "R05", "focus": {"leftClaim": "t3-c", "rightClaim": "t3-d"}, "status": "insufficient_evidence"},
+  {"ruleId": "R05", "focus": {"leftClaim": "t3-e", "rightClaim": "t3-f"}, "status": "not_comparable"},
+  {"ruleId": "R04", "focus": {"claimId": "t3-missing-evidence"}, "status": "insufficient_evidence"},
+  {"ruleId": "R04", "focus": {"claimId": "t3-measured-doc"}, "status": "insufficient_evidence"}
+]

@@ -1,0 +1,649 @@
+{
+  "page_num": 4,
+  "blocks": [
+    {
+      "block_no": 0,
+      "bbox": [
+        37.58700180053711,
+        33.31993103027344,
+        91.45892333984375,
+        43.28253173828125
+      ],
+      "orig_text": "P. Del Nostro et al.\n",
+      "vi_text": "P. Del Nostro et al.\n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 1,
+      "bbox": [
+        37.58700180053711,
+        52.49089050292969,
+        103.3731460571289,
+        71.021484375
+      ],
+      "orig_text": "Table 1\nCompetency questions.\n",
+      "vi_text": "Bảng 1\nCác câu hỏi năng lực (Competency Questions).",
+      "is_heading": false,
+      "is_caption": true,
+      "skip": false
+    },
+    {
+      "block_no": 2,
+      "bbox": [
+        42.119998931884766,
+        71.82090759277344,
+        106.1208267211914,
+        81.78350830078125
+      ],
+      "orig_text": "Competency questions\n",
+      "vi_text": "Các câu hỏi năng lực",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 3,
+      "bbox": [
+        42.119998931884766,
+        83.70390319824219,
+        553.155029296875,
+        93.66650390625
+      ],
+      "orig_text": "ID\nQuestion\nAddressed by/comments\nIn scope\n",
+      "vi_text": "ID\nCâu hỏi\nCách giải quyết / Nhận xét\nTrong phạm vi",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 4,
+      "bbox": [
+        42.119998931884766,
+        95.58592224121094,
+        274.8164978027344,
+        114.11651611328125
+      ],
+      "orig_text": "CQ1\nWhat is being measured in the battery test (current, voltage,\ntemperature, power, time, impedance, capacitance, pressure)?\n",
+      "vi_text": "CQ1\nNhững đại lượng nào được đo trong thử nghiệm pin (dòng điện, điện áp, nhiệt độ, công suất, thời gian, trở kháng, điện dung, áp suất)?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 5,
+      "bbox": [
+        312.3019104003906,
+        95.58592224121094,
+        486.6310119628906,
+        156.95550537109375
+      ],
+      "orig_text": "This can be verified by the presence of instances of\nCurrentData, VoltageData and TimeData, which refer to the\nrespective quantities to be measured, whose actual values\ncan be found in the associated dataset(s). Pressure is a\nproperty of the battery testing environment (see CQ9 and\nCQ10). Power, impedance and capacitance are not\nconsidered in BTO at the moment.\n",
+      "vi_text": "Điều này có thể được xác minh thông qua sự hiện diện của các cá thể thuộc các lớp con của TraceData, cụ thể là CurrentData, VoltageData, TimeData, cũng như thuộc tính AmbientPressure của BatteryCharacterizationEnvironment.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 6,
+      "bbox": [
+        529.1129760742188,
+        98.29888916015625,
+        538.766357421875,
+        104.67498779296875
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 7,
+      "bbox": [
+        42.119998931884766,
+        158.8759002685547,
+        268.0647277832031,
+        177.406494140625
+      ],
+      "orig_text": "CQ2\nWhich measurement quantity is selected in the battery test\n(e.g. current, voltage)?\n",
+      "vi_text": "CQ2\nĐại lượng đo nào được lựa chọn trong thử nghiệm pin (ví dụ: dòng điện, điện áp)?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 8,
+      "bbox": [
+        312.3018798828125,
+        158.8759002685547,
+        491.2337341308594,
+        185.9744873046875
+      ],
+      "orig_text": "Instances of the subclasses of TraceData, namely CurrentData\nand VoltageData, with their references, as a property, to the\nactual experiment’s datasets.\n",
+      "vi_text": "Các cá thể thuộc các lớp con của TraceData, cụ thể là CurrentData hoặc VoltageData, được kết nối với quá trình thử nghiệm.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 9,
+      "bbox": [
+        529.1129760742188,
+        161.5888671875,
+        538.766357421875,
+        167.9649658203125
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 10,
+      "bbox": [
+        42.119998931884766,
+        187.89390563964844,
+        273.7835388183594,
+        206.42449951171875
+      ],
+      "orig_text": "CQ3\nIs the electrical measurement instrument calibrated, e.g. for\nthe high-voltage separator test, impedance, or self-discharge?\n",
+      "vi_text": "CQ3\nThiết bị đo điện có được hiệu chuẩn không, ví dụ cho thử nghiệm màng ngăn điện áp cao, trở kháng hoặc tự xả?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 11,
+      "bbox": [
+        312.30194091796875,
+        187.89390563964844,
+        485.12841796875,
+        223.56048583984375
+      ],
+      "orig_text": "Instances of CalibrationForBatteryCharacterization, whose\npresence and corresponding connected instances and\nproperties define the calibration process; this is agnostic to\nthe specific battery test performed.\n",
+      "vi_text": "Các cá thể của CalibrationForBatteryCharacterization và thuộc tính chameo:hasDateOfCalibration.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 12,
+      "bbox": [
+        529.1129760742188,
+        190.60687255859375,
+        538.766357421875,
+        196.98297119140625
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 13,
+      "bbox": [
+        42.119998931884766,
+        225.4799041748047,
+        269.2621765136719,
+        244.010498046875
+      ],
+      "orig_text": "CQ4\nWhat are the hardware instrument’s characteristics (current\nand voltage specifications)?\n",
+      "vi_text": "CQ4\nCác đặc tính của thiết bị phần cứng là gì (thông số dòng điện và điện áp)?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 14,
+      "bbox": [
+        312.3019714355469,
+        225.4799041748047,
+        491.6304016113281,
+        243.136962890625
+      ],
+      "orig_text": "Instances of the CurrentSpecification and VoltageSpecification\nclasses.\n",
+      "vi_text": "Các cá thể của các lớp CurrentSpecification và VoltageSpecification.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 15,
+      "bbox": [
+        529.1129760742188,
+        228.19287109375,
+        538.766357421875,
+        234.5689697265625
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 16,
+      "bbox": [
+        42.119998931884766,
+        245.92991638183594,
+        260.6650390625,
+        273.02850341796875
+      ],
+      "orig_text": "CQ5\nWhat are the measurement parameters (max of applied\nvoltage, time of applied voltage, sampling time) and the\nmeasurement accuracy?\n",
+      "vi_text": "CQ5\nCác tham số đo lường (điện áp đặt tối đa, thời gian đặt điện áp, thời gian lấy mẫu) và độ chính xác đo lường là gì?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 17,
+      "bbox": [
+        312.3019714355469,
+        245.92991638183594,
+        483.2998046875,
+        273.02850341796875
+      ],
+      "orig_text": "Subclasses and instances of BatteryMeasurementParameter,\nnamely MaxVoltage, EndTime and Sampling-Time, and\ninstance of the Accuracy class.\n",
+      "vi_text": "Các lớp con và cá thể của BatteryMeasurementParameter, cụ thể là MaxVoltage, EndTime và SamplingTime, cùng cá thể của lớp Accuracy.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 18,
+      "bbox": [
+        529.1129760742188,
+        248.64288330078125,
+        538.766357421875,
+        255.01898193359375
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 19,
+      "bbox": [
+        42.119998931884766,
+        274.94891357421875,
+        267.8188171386719,
+        293.4784851074219
+      ],
+      "orig_text": "CQ6\nIs the sample a cell, module, or pack. For the high-voltage\ntest, is it a single-layer or multiple-layered separator cell?\n",
+      "vi_text": "CQ6\nMẫu là tế bào (cell), mô-đun (module) hay pack? Đối với thử nghiệm điện áp cao, đó là tế bào màng ngăn đơn lớp hay đa lớp?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 20,
+      "bbox": [
+        312.30194091796875,
+        274.94891357421875,
+        491.3703918457031,
+        302.0464782714844
+      ],
+      "orig_text": "This information is related to the nature of the battery itself,\nwhich in principle should be addressed by a higher-level\n(domain) ontology, e.g. the Battery Domain Ontology.\n",
+      "vi_text": "Thông tin này liên quan đến bản chất của chính pin, về nguyên tắc cần được giải quyết bởi ontology (miền) cấp cao hơn, ví dụ Battery Domain Ontology.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 21,
+      "bbox": [
+        529.1129760742188,
+        277.661865234375,
+        537.1787719726562,
+        284.0379638671875
+      ],
+      "orig_text": "No\n",
+      "vi_text": "Không",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 22,
+      "bbox": [
+        42.119998931884766,
+        303.9669189453125,
+        274.8200378417969,
+        322.49749755859375
+      ],
+      "orig_text": "CQ7\nHow was the battery (sample, e.g. the separator layer) placed\nand the mechanical fixtures connected?\n",
+      "vi_text": "CQ7\nPin (mẫu thử, ví dụ lớp màng ngăn) được đặt như thế nào và đồ gá cơ khí được kết nối ra sao?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 23,
+      "bbox": [
+        312.3019714355469,
+        303.9669189453125,
+        479.18804931640625,
+        347.3269348144531
+      ],
+      "orig_text": "These details are modeled via instances of the\nBatterySamplePreparation class and its connected classes,\nspecifically BatteryHolder and BatteryHolderComponent,\nalong with their subclasses (Fixture, BatteryConnector,\nCable).\n",
+      "vi_text": "Những chi tiết này được mô hình hóa thông qua các cá thể của lớp BatterySamplePreparation và các lớp kết nối của nó, cụ thể là BatteryHolder và BatteryHolderComponent, cùng các lớp con của chúng (Fixture, BatteryConnector, Cable).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 24,
+      "bbox": [
+        529.1129760742188,
+        306.67987060546875,
+        538.766357421875,
+        313.05596923828125
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 25,
+      "bbox": [
+        42.119998931884766,
+        350.12091064453125,
+        472.1290283203125,
+        377.2184753417969
+      ],
+      "orig_text": "CQ8\nWhat is the thickness of the sample (separator)?\nThis can be measured via EMMO’s Height property\nassociated with an individual of BatterySample via the\nhasProperty statement.\n",
+      "vi_text": "CQ8\nĐộ dày của mẫu thử (màng ngăn) là bao nhiêu?\nĐiều này có thể được đo lường thông qua thuộc tính emmo:Height gắn liền với một cá thể BatterySample thông qua phát biểu hasProperty.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 26,
+      "bbox": [
+        529.1129760742188,
+        352.8338623046875,
+        538.766357421875,
+        359.2099609375
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 27,
+      "bbox": [
+        42.119998931884766,
+        379.138916015625,
+        261.9046630859375,
+        397.66949462890625
+      ],
+      "orig_text": "CQ9\nDoes the applied pressure on the fixture of the separator\nlayer affect the results?\n",
+      "vi_text": "CQ9\nÁp lực tác dụng lên đồ gá của lớp màng ngăn có ảnh hưởng đến kết quả không?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 28,
+      "bbox": [
+        312.3019104003906,
+        379.138916015625,
+        491.63055419921875,
+        423.3724670410156
+      ],
+      "orig_text": "The pressure considered is the one from the ambient, i.e. a\nproperty of the BatteryCharacterizationEnvironment.\nHowever, evaluating its impact on the measurement results is\noutside the scope of the ontology and would require complex\nmathematical processes upon the actual measurement data.\n",
+      "vi_text": "Áp suất được xem xét là áp suất từ môi trường xung quanh, tức là một thuộc tính của BatteryCharacterizationEnvironment. Tuy nhiên, việc đánh giá tác động của nó lên kết quả đo nằm ngoài phạm vi của ontology và sẽ đòi hỏi các quá trình toán học phức tạp trên dữ liệu đo thực tế.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 29,
+      "bbox": [
+        529.1129760742188,
+        381.85186767578125,
+        537.1787719726562,
+        388.22796630859375
+      ],
+      "orig_text": "No\n",
+      "vi_text": "Không",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 30,
+      "bbox": [
+        42.119998931884766,
+        425.29290771484375,
+        257.56781005859375,
+        443.823486328125
+      ],
+      "orig_text": "CQ10\nWhat is the characterization environment (temperature,\nhumidity, light, pressure, air, noise)?\n",
+      "vi_text": "CQ10\nMôi trường đặc tính hóa là gì (nhiệt độ, độ ẩm, ánh sáng, áp suất, không khí, tiếng ồn)?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 31,
+      "bbox": [
+        312.30194091796875,
+        425.29290771484375,
+        488.9607849121094,
+        478.0944519042969
+      ],
+      "orig_text": "Temperature, humidity, light and pressure are captured via\ninstances of the subclasses of\nBatteryCharacterizationEnvironmentProperty, namely\nAmbientTemperature, AmbientHumidity, AmbientLight and\nAmbientPressure; air and noise are not captured or modeled\nin BTO.\n",
+      "vi_text": "Nhiệt độ, độ ẩm, ánh sáng và áp suất được nắm bắt thông qua các cá thể của các lớp con thuộc BatteryCharacterizationEnvironmentProperty, cụ thể là AmbientTemperature, AmbientHumidity, AmbientLight và AmbientPressure; không khí và tiếng ồn không được nắm bắt hoặc mô hình hóa trong BTO.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 32,
+      "bbox": [
+        529.1129760742188,
+        428.005859375,
+        538.766357421875,
+        434.3819580078125
+      ],
+      "orig_text": "Yes\n",
+      "vi_text": "Có",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 33,
+      "bbox": [
+        42.119998931884766,
+        480.0149230957031,
+        264.2662048339844,
+        498.5455017089844
+      ],
+      "orig_text": "CQ11\nWhat is the sample classification after the post-processing\n(good, medium, bad)?\n",
+      "vi_text": "CQ11\nPhân loại mẫu sau khi hậu xử lý là gì (tốt, trung bình, kém)?",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 34,
+      "bbox": [
+        312.3019714355469,
+        480.0149230957031,
+        490.3246765136719,
+        506.23895263671875
+      ],
+      "orig_text": "Post-processing can be modeled via concepts from CHAMEO;\nno classification of the sample is considered in BTO at the\nmoment.\n",
+      "vi_text": "Hậu xử lý có thể được mô hình hóa thông qua các khái niệm từ CHAMEO; hiện tại không có phân loại nào về mẫu được xem xét trong BTO.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 35,
+      "bbox": [
+        529.1129760742188,
+        482.7278747558594,
+        537.1787719726562,
+        489.1039733886719
+      ],
+      "orig_text": "No\n",
+      "vi_text": "Không",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 36,
+      "bbox": [
+        37.58699035644531,
+        522.679931640625,
+        288.6741638183594,
+        595.6622924804688
+      ],
+      "orig_text": "also aligns with EDO, via the definition of subclass relationships be-\ntween some EDO’s and BTO’s classes. Besides, individuals in BTO\ncan be connected with BDO’s and EDO’s classes (see for instance\nFig. 13, where the individuals for the application scenario described\nin Section 6 are depicted; in particular, there is an instance of bat-\ntery:BatteryTimeSeriesDataSet\nand \nan \ninstance \nof\nelchem:FormFactor).\n",
+      "vi_text": "cũng liên kết với EDO, thông qua việc định nghĩa các quan hệ lớp con giữa một số lớp của EDO và BTO. Ngoài ra, các cá thể trong BTO có thể được kết nối với các lớp của BDO và EDO (xem ví dụ Hình 13, nơi các cá thể cho kịch bản ứng dụng được mô tả trong Mục 6 được thể hiện; cụ thể, có một cá thể của battery:BatteryTimeSeriesDataSet và một cá thể của elchem:FormFactor).",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 37,
+      "bbox": [
+        37.587005615234375,
+        596.0149536132812,
+        288.6727294921875,
+        647.8695068359375
+      ],
+      "orig_text": "Further information about EMMO, CHAMEO, BDO and EDO is\nreported in the following subsections, whereas a more detailed descrip-\ntion of what elements from those ontologies are connected and aligned\nwith BTO can be found in Section 5, where BTO’s classes and properties\nare listed and discussed.\n",
+      "vi_text": "Thông tin thêm về EMMO, CHAMEO, BDO và EDO được báo cáo trong các tiểu mục tiếp theo, trong khi mô tả chi tiết hơn về các phần tử nào từ những ontology đó được kết nối và liên kết với BTO có thể tìm thấy trong Mục 5, nơi các lớp và thuộc tính của BTO được liệt kê và thảo luận.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 38,
+      "bbox": [
+        37.58700180053711,
+        658.9989013671875,
+        245.10350036621094,
+        668.9614868164062
+      ],
+      "orig_text": "4.1. Elementary Multiperspective Material Ontology (EMMO)\n",
+      "vi_text": "4.1. Elementary Multiperspective Material Ontology (EMMO)",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 39,
+      "bbox": [
+        37.58697509765625,
+        680.0309448242188,
+        288.67340087890625,
+        742.3574829101562
+      ],
+      "orig_text": "EMMO (EMMC-Consortium, 2014-2022) is a foundational, top-level\nontology, designed to fulfill the need for a knowledge framework\nthat may reflect the core principles and general perspective that are\nfundamental to the applied sciences. As such, its applications are in\nparticular in scientific research and development in areas such as chem-\nistry, materials sciences and engineering. In essence, EMMO builds\n",
+      "vi_text": "EMMO (EMMC-Consortium, 2014-2022) là một foundational, top-level ontology, được thiết kế để đáp ứng nhu cầu về một khung tri thức có thể phản ánh các nguyên lý cốt lõi và góc nhìn tổng quát cơ bản đối với các ngành khoa học ứng dụng. Do đó, các ứng dụng của nó đặc biệt nằm trong nghiên cứu và phát triển khoa học trong các lĩnh vực như hóa học, khoa học vật liệu và kỹ thuật. Về bản chất, EMMO xây dựng",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 40,
+      "bbox": [
+        306.60394287109375,
+        522.679931640625,
+        557.692626953125,
+        586.3165283203125
+      ],
+      "orig_text": "on parthood and causation as foundational principles, on which a\nfour-dimensional (space–time) ontology is built. In addition, a science-\ncentric foundation for all items establishes clear criteria for identity,\nwhich are enriched by a range of ‘‘perspectives’’ — these are compat-\nible conceptual frameworks that enhance the ontology’s capability to\nexpress complex phenomena.\n",
+      "vi_text": "dựa trên nguyên lý phần-toàn thể (parthood) và quan hệ nhân quả (causation) như những nền tảng căn bản, trên đó một ontology bốn chiều (không-thời gian) được xây dựng. Ngoài ra, nền tảng tập trung vào khoa học cho tất cả các đối tượng thiết lập các tiêu chí rõ ràng về nhận diện (identity), được làm phong phú bởi một loạt các 'góc nhìn' (perspectives) - đây là các khung khái niệm tương thích giúp nâng cao khả năng của ontology trong việc diễn đạt các hiện tượng phức tạp.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 41,
+      "bbox": [
+        306.60400390625,
+        587.6369018554688,
+        557.6879272460938,
+        618.5831909179688
+      ],
+      "orig_text": "EMMO is stored in the GitHub repository: https://github.com/\nemmo-repo/EMMO, and is accessible and resolvable via the following\nURL: https://w3id.org/emmo/.\n",
+      "vi_text": "EMMO được lưu trữ trong kho lưu trữ GitHub: https://github.com/emmo-repo/EMMO, và có thể truy cập, phân giải qua URL sau: https://w3id.org/emmo/.",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 42,
+      "bbox": [
+        306.60400390625,
+        633.8639526367188,
+        499.73468017578125,
+        643.8265380859375
+      ],
+      "orig_text": "4.2. Characterization Methodology Ontology (CHAMEO)\n",
+      "vi_text": "4.2. Characterization Methodology Ontology (CHAMEO)",
+      "is_heading": true,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 43,
+      "bbox": [
+        306.60400390625,
+        657.2518920898438,
+        557.6947631835938,
+        742.3574829101562
+      ],
+      "orig_text": "The Characterization Methodology Ontology (CHAMEO) (Del Nos-\ntro et al., 2022; Del Nostro et al., 2022), a domain-level ontology\nbased on EMMO, is designed to unify the varying terminologies and\napproaches to data management for the characterization of materials.\nThis initiative springs from the CEN Workshop Agreement n. 17815,\nwith CHAMEO building its foundation on a set of standardized ter-\nminologies and the CHADA (Characterization Data) documentation\nstrategy. Its main aim is to provide a cohesive framework that brings\n",
+      "vi_text": "Characterization Methodology Ontology (CHAMEO) (Del Nostro và cs., 2022; Del Nostro và cs., 2022), một ontology cấp miền dựa trên EMMO, được thiết kế để thống nhất các thuật ngữ và cách tiếp cận khác nhau trong quản lý dữ liệu đặc tính hóa vật liệu. Sáng kiến này bắt nguồn từ Thỏa thuận Hội thảo CEN số 17815, với CHAMEO xây dựng nền tảng dựa trên một tập hợp các thuật ngữ chuẩn hóa và chiến lược tài liệu hóa CHADA (Characterization Data). Mục tiêu chính của nó là cung cấp một khung gắn kết nhằm mang lại",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": false
+    },
+    {
+      "block_no": 44,
+      "bbox": [
+        442.4100036621094,
+        33.653465270996094,
+        560.1554565429688,
+        44.08295822143555
+      ],
+      "orig_text": "Computers in Industry 164 (2025) 104203 \n",
+      "vi_text": "Computers in Industry 164 (2025) 104203 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    },
+    {
+      "block_no": 45,
+      "bbox": [
+        296.21002197265625,
+        754.4534301757812,
+        301.6678771972656,
+        764.8829345703125
+      ],
+      "orig_text": "4 \n",
+      "vi_text": "4 \n",
+      "is_heading": false,
+      "is_caption": false,
+      "skip": true
+    }
+  ]
+}

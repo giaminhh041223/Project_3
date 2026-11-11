@@ -1,0 +1,1 @@
+Figure 3: Battery cell data sheets contain useful information that can be parsed and organised in a knowledge graph. This example shows the connections between a specific LG Chem cell, its manufacturer, and its active materials (nickel manganese cobalt oxide (NMC) and graphite).

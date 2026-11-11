@@ -1,0 +1,522 @@
+{
+  "spike": "v3.0 aging/SoH exploratory spike",
+  "not": "not a benchmark, not validation, not a v3 claim set",
+  "source": {
+    "path": "v2\\data\\severson\\raw\\2018-02-20_batchdata_updated_struct_errorcorrect.mat",
+    "sha256": "3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+    "bytes": 2022599329,
+    "licence": "CC BY 4.0 (Severson et al. 2019, data.matr.io project page)"
+  },
+  "extraction": {
+    "tool": "h5py object-reference read of batch/summary only; per-cycle curves not read",
+    "python": "3.13.0",
+    "h5py": "3.16.0",
+    "numpy": "2.5.4",
+    "extracted_at_utc": "2026-10-31T11:37:42+00:00",
+    "rows": 26904,
+    "cells": 47,
+    "fields": [
+      "QDischarge",
+      "QCharge",
+      "IR",
+      "Tavg",
+      "Tmin",
+      "Tmax",
+      "chargetime",
+      "cycle"
+    ]
+  },
+  "anchors": {
+    "expected": {
+      "cycle_life": 477.0,
+      "q1": 1.1000807,
+      "tavg1": 31.71111685,
+      "n_cycles": 496,
+      "channel": 48
+    },
+    "checks": {
+      "cycle_life": true,
+      "q1": true,
+      "n_cycles": true,
+      "channel": true,
+      "tavg1": true
+    }
+  },
+  "caveats": [
+    "channel_id and barcode are MATLAB-packed uint32; only the numeric component at position 4 is reported, not a decoded string.",
+    "summary values are per-cycle scalars; they cannot support dQ/dV or impedance-spectrum analysis.",
+    "SoH computed downstream from QDischarge is a reference-cycle ratio, not a BMS SoH."
+  ],
+  "cells": [
+    {
+      "cell_index": 0,
+      "channel": 48,
+      "cell_seq": 1,
+      "policy": "5.2C(58%)-4C",
+      "cycle_life": 477.0,
+      "summary_rows": 496,
+      "qdischarge_first": 1.1000807,
+      "qdischarge_last": 0.82661337
+    },
+    {
+      "cell_index": 1,
+      "channel": 49,
+      "cell_seq": 2,
+      "policy": "5.6C(26%)-4.5C",
+      "cycle_life": 491.0,
+      "summary_rows": 513,
+      "qdischarge_first": 1.1072116,
+      "qdischarge_last": 0.82848173
+    },
+    {
+      "cell_index": 2,
+      "channel": 50,
+      "cell_seq": 3,
+      "policy": "5.2C(50%)-4.25C",
+      "cycle_life": 424.0,
+      "summary_rows": 439,
+      "qdischarge_first": 1.0739638,
+      "qdischarge_last": 0.82700932
+    },
+    {
+      "cell_index": 3,
+      "channel": 51,
+      "cell_seq": 4,
+      "policy": "4.65C(44%)-5C",
+      "cycle_life": 499.0,
+      "summary_rows": 517,
+      "qdischarge_first": 1.0961863,
+      "qdischarge_last": 0.82550967
+    },
+    {
+      "cell_index": 4,
+      "channel": 52,
+      "cell_seq": 5,
+      "policy": "4.65C(69%)-6C",
+      "cycle_life": 444.0,
+      "summary_rows": 464,
+      "qdischarge_first": 1.0891641,
+      "qdischarge_last": 0.82712674
+    },
+    {
+      "cell_index": 5,
+      "channel": 53,
+      "cell_seq": 6,
+      "policy": "3.6C(30%)-6C",
+      "cycle_life": 416.0,
+      "summary_rows": 445,
+      "qdischarge_first": 1.0967227,
+      "qdischarge_last": 0.8261537
+    },
+    {
+      "cell_index": 6,
+      "channel": 54,
+      "cell_seq": 7,
+      "policy": "3.6C(9%)-5C",
+      "cycle_life": 393.0,
+      "summary_rows": 409,
+      "qdischarge_first": 1.0867316,
+      "qdischarge_last": 0.82940364
+    },
+    {
+      "cell_index": 7,
+      "channel": 55,
+      "cell_seq": 8,
+      "policy": "4.8C(80%)-4.8C-newstructure",
+      "cycle_life": 777.0,
+      "summary_rows": 806,
+      "qdischarge_first": 1.0877842,
+      "qdischarge_last": 0.8264814
+    },
+    {
+      "cell_index": 8,
+      "channel": 56,
+      "cell_seq": 9,
+      "policy": "5.2C(58%)-4C-newstructure",
+      "cycle_life": 904.0,
+      "summary_rows": 947,
+      "qdischarge_first": 1.0904844,
+      "qdischarge_last": 0.8255862
+    },
+    {
+      "cell_index": 9,
+      "channel": 57,
+      "cell_seq": 10,
+      "policy": "5.6C(26%)-4.5C-newstructure",
+      "cycle_life": 791.0,
+      "summary_rows": 819,
+      "qdischarge_first": 1.095485,
+      "qdischarge_last": 0.82610458
+    },
+    {
+      "cell_index": 10,
+      "channel": 58,
+      "cell_seq": 11,
+      "policy": "4.8C(80%)-4.8C",
+      "cycle_life": 492.0,
+      "summary_rows": 519,
+      "qdischarge_first": 1.1081897,
+      "qdischarge_last": 0.82791102
+    },
+    {
+      "cell_index": 11,
+      "channel": 59,
+      "cell_seq": 12,
+      "policy": "5.2C(50%)-4.25C",
+      "cycle_life": 449.0,
+      "summary_rows": 468,
+      "qdischarge_first": 1.0964632,
+      "qdischarge_last": 0.82524824
+    },
+    {
+      "cell_index": 12,
+      "channel": 60,
+      "cell_seq": 13,
+      "policy": "4.65C(44%)-5C",
+      "cycle_life": 466.0,
+      "summary_rows": 493,
+      "qdischarge_first": 1.1009463,
+      "qdischarge_last": 0.82528538
+    },
+    {
+      "cell_index": 13,
+      "channel": 61,
+      "cell_seq": 14,
+      "policy": "4.65C(69%)-6C",
+      "cycle_life": 460.0,
+      "summary_rows": 483,
+      "qdischarge_first": 1.0958186,
+      "qdischarge_last": 0.82574999
+    },
+    {
+      "cell_index": 14,
+      "channel": 62,
+      "cell_seq": 15,
+      "policy": "3.6C(30%)-6C",
+      "cycle_life": 426.0,
+      "summary_rows": 461,
+      "qdischarge_first": 1.0838536,
+      "qdischarge_last": 0.82618046
+    },
+    {
+      "cell_index": 15,
+      "channel": 63,
+      "cell_seq": 16,
+      "policy": "3.6C(9%)-5C",
+      "cycle_life": 396.0,
+      "summary_rows": 414,
+      "qdischarge_first": 1.0686641,
+      "qdischarge_last": 0.82608759
+    },
+    {
+      "cell_index": 16,
+      "channel": 64,
+      "cell_seq": 17,
+      "policy": "4.8C(80%)-4.8C",
+      "cycle_life": 472.0,
+      "summary_rows": 499,
+      "qdischarge_first": 1.0956542,
+      "qdischarge_last": 0.82648873
+    },
+    {
+      "cell_index": 17,
+      "channel": 65,
+      "cell_seq": 18,
+      "policy": "5.6C(26%)-4.5C",
+      "cycle_life": 471.0,
+      "summary_rows": 494,
+      "qdischarge_first": 1.0892786,
+      "qdischarge_last": 0.8272146
+    },
+    {
+      "cell_index": 18,
+      "channel": 66,
+      "cell_seq": 19,
+      "policy": "5.2C(50%)-4.25C",
+      "cycle_life": 449.0,
+      "summary_rows": 467,
+      "qdischarge_first": 1.075542,
+      "qdischarge_last": 0.82719898
+    },
+    {
+      "cell_index": 19,
+      "channel": 67,
+      "cell_seq": 20,
+      "policy": "6C(60%)-3C",
+      "cycle_life": 392.0,
+      "summary_rows": 411,
+      "qdischarge_first": 1.0912853,
+      "qdischarge_last": 0.82597393
+    },
+    {
+      "cell_index": 20,
+      "channel": 68,
+      "cell_seq": 21,
+      "policy": "5.2C(58%)-4C",
+      "cycle_life": 489.0,
+      "summary_rows": 506,
+      "qdischarge_first": 1.0973283,
+      "qdischarge_last": 0.82856864
+    },
+    {
+      "cell_index": 21,
+      "channel": 69,
+      "cell_seq": 22,
+      "policy": "6C(60%)-3C",
+      "cycle_life": 408.0,
+      "summary_rows": 426,
+      "qdischarge_first": 1.09855,
+      "qdischarge_last": 0.82783753
+    },
+    {
+      "cell_index": 22,
+      "channel": 70,
+      "cell_seq": 23,
+      "policy": "VarCharge-2C-100cycles",
+      "cycle_life": NaN,
+      "summary_rows": 920,
+      "qdischarge_first": 1.0906003,
+      "qdischarge_last": 1.0556005
+    },
+    {
+      "cell_index": 23,
+      "channel": 71,
+      "cell_seq": 24,
+      "policy": "VarCharge-4C-100cycles",
+      "cycle_life": NaN,
+      "summary_rows": 1152,
+      "qdischarge_first": 1.0891813,
+      "qdischarge_last": 0.97824305
+    },
+    {
+      "cell_index": 24,
+      "channel": 72,
+      "cell_seq": 25,
+      "policy": "4.8C(80%)-4.8C",
+      "cycle_life": 514.0,
+      "summary_rows": 536,
+      "qdischarge_first": 1.0920496,
+      "qdischarge_last": 0.82615805
+    },
+    {
+      "cell_index": 25,
+      "channel": 73,
+      "cell_seq": 26,
+      "policy": "5.2C(58%)-4C",
+      "cycle_life": 493.0,
+      "summary_rows": 511,
+      "qdischarge_first": 1.0981549,
+      "qdischarge_last": 0.82751423
+    },
+    {
+      "cell_index": 26,
+      "channel": 74,
+      "cell_seq": 27,
+      "policy": "5.6C(26%)-4.5C",
+      "cycle_life": 450.0,
+      "summary_rows": 476,
+      "qdischarge_first": 1.1048244,
+      "qdischarge_last": 0.82529837
+    },
+    {
+      "cell_index": 27,
+      "channel": 75,
+      "cell_seq": 28,
+      "policy": "5.2C(50%)-4.25C",
+      "cycle_life": 474.0,
+      "summary_rows": 493,
+      "qdischarge_first": 1.0919615,
+      "qdischarge_last": 0.8266983
+    },
+    {
+      "cell_index": 28,
+      "channel": 76,
+      "cell_seq": 29,
+      "policy": "4.8C(80%)-4.8C",
+      "cycle_life": 437.0,
+      "summary_rows": 456,
+      "qdischarge_first": 1.0873438,
+      "qdischarge_last": 0.82741743
+    },
+    {
+      "cell_index": 29,
+      "channel": 77,
+      "cell_seq": 30,
+      "policy": "5.2C(58%)-4C",
+      "cycle_life": 452.0,
+      "summary_rows": 470,
+      "qdischarge_first": 1.1018348,
+      "qdischarge_last": 0.82541627
+    },
+    {
+      "cell_index": 30,
+      "channel": 78,
+      "cell_seq": 31,
+      "policy": "5.6C(26%)-4.5C",
+      "cycle_life": 412.0,
+      "summary_rows": 429,
+      "qdischarge_first": 1.0946058,
+      "qdischarge_last": 0.82665932
+    },
+    {
+      "cell_index": 31,
+      "channel": 79,
+      "cell_seq": 32,
+      "policy": "5.6C(26%)-4.5C",
+      "cycle_life": 425.0,
+      "summary_rows": 446,
+      "qdischarge_first": 1.0979669,
+      "qdischarge_last": 0.82528561
+    },
+    {
+      "cell_index": 32,
+      "channel": 80,
+      "cell_seq": 33,
+      "policy": "4.8C(80%)-4.8C-newstructure",
+      "cycle_life": 809.0,
+      "summary_rows": 834,
+      "qdischarge_first": 1.0884297,
+      "qdischarge_last": 0.82744044
+    },
+    {
+      "cell_index": 33,
+      "channel": 81,
+      "cell_seq": 34,
+      "policy": "5.2C(58%)-4C-newstructure",
+      "cycle_life": 1140.0,
+      "summary_rows": 1190,
+      "qdischarge_first": 1.0723264,
+      "qdischarge_last": 0.82506907
+    },
+    {
+      "cell_index": 34,
+      "channel": 82,
+      "cell_seq": 35,
+      "policy": "5.6C(26%)-4.5C-newstructure",
+      "cycle_life": 1186.0,
+      "summary_rows": 1252,
+      "qdischarge_first": 1.0663866,
+      "qdischarge_last": 0.82562441
+    },
+    {
+      "cell_index": 35,
+      "channel": 83,
+      "cell_seq": 36,
+      "policy": "VarCharge-6C-100cycles",
+      "cycle_life": NaN,
+      "summary_rows": 423,
+      "qdischarge_first": 1.0688332,
+      "qdischarge_last": 0.88112044
+    },
+    {
+      "cell_index": 36,
+      "channel": 84,
+      "cell_seq": 37,
+      "policy": "VarCharge-8C-100cycles",
+      "cycle_life": NaN,
+      "summary_rows": 280,
+      "qdischarge_first": 1.0722554,
+      "qdischarge_last": 0.88107425
+    },
+    {
+      "cell_index": 37,
+      "channel": 85,
+      "cell_seq": 38,
+      "policy": "3.6C(80%)-3.6C(SLOWCYCLE",
+      "cycle_life": NaN,
+      "summary_rows": 101,
+      "qdischarge_first": 1.0828245,
+      "qdischarge_last": 2.1693008
+    },
+    {
+      "cell_index": 38,
+      "channel": 86,
+      "cell_seq": 39,
+      "policy": "4.8C(80%)-4.8C(SLOWCYCLE",
+      "cycle_life": NaN,
+      "summary_rows": 101,
+      "qdischarge_first": 1.083521,
+      "qdischarge_last": 2.1653843
+    },
+    {
+      "cell_index": 39,
+      "channel": 87,
+      "cell_seq": 40,
+      "policy": "3.6C(9%)-5C(SLOWCYCLE",
+      "cycle_life": NaN,
+      "summary_rows": 434,
+      "qdischarge_first": 1.0710551,
+      "qdischarge_last": 0.88120419
+    },
+    {
+      "cell_index": 40,
+      "channel": 88,
+      "cell_seq": 41,
+      "policy": "5.2C(58%)-4C(SLOWCYCLE",
+      "cycle_life": NaN,
+      "summary_rows": 459,
+      "qdischarge_first": 1.0828723,
+      "qdischarge_last": 0.88021344
+    },
+    {
+      "cell_index": 41,
+      "channel": 89,
+      "cell_seq": 42,
+      "policy": "5.6C(26%)-4.5C",
+      "cycle_life": 442.0,
+      "summary_rows": 463,
+      "qdischarge_first": 1.1043886,
+      "qdischarge_last": 0.82606894
+    },
+    {
+      "cell_index": 42,
+      "channel": 90,
+      "cell_seq": 43,
+      "policy": "5.2C(50%)-4.25C",
+      "cycle_life": 474.0,
+      "summary_rows": 497,
+      "qdischarge_first": 1.1026245,
+      "qdischarge_last": 0.82577723
+    },
+    {
+      "cell_index": 43,
+      "channel": 91,
+      "cell_seq": 44,
+      "policy": "4.8C(80%)-4.8C-newstructure",
+      "cycle_life": 1029.0,
+      "summary_rows": 1061,
+      "qdischarge_first": 1.097247,
+      "qdischarge_last": 0.82532436
+    },
+    {
+      "cell_index": 44,
+      "channel": 92,
+      "cell_seq": 45,
+      "policy": "5.2C(58%)-4C-newstructure",
+      "cycle_life": 841.0,
+      "summary_rows": 874,
+      "qdischarge_first": 1.0977726,
+      "qdischarge_last": 0.82503617
+    },
+    {
+      "cell_index": 45,
+      "channel": 93,
+      "cell_seq": 46,
+      "policy": "5.6C(26%)-4.5C-newstructure",
+      "cycle_life": 997.0,
+      "summary_rows": 1027,
+      "qdischarge_first": 1.1032015,
+      "qdischarge_last": 0.82734823
+    },
+    {
+      "cell_index": 46,
+      "channel": 94,
+      "cell_seq": 47,
+      "policy": "4.8C(80%)-4.8C",
+      "cycle_life": 503.0,
+      "summary_rows": 523,
+      "qdischarge_first": 1.0992969,
+      "qdischarge_last": 0.82638663
+    }
+  ]
+}

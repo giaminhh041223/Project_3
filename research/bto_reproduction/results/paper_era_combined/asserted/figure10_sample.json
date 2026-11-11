@@ -1,0 +1,76 @@
+{
+  "columns": [
+    "sampleProperty",
+    "p",
+    "value",
+    "unitName"
+  ],
+  "rows": [
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleHeight1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "23",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": {
+        "value": "μm",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleLength1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "50",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": {
+        "value": "mm",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    },
+    {
+      "sampleProperty": {
+        "value": "http://w3id.org/emmo-bto/bto#BatterySampleWidth1",
+        "kind": "resource"
+      },
+      "p": {
+        "value": "https://w3id.org/emmo#hasNumericalValue",
+        "kind": "resource"
+      },
+      "value": {
+        "value": "70",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      },
+      "unitName": {
+        "value": "mm",
+        "kind": "literal",
+        "datatype": null,
+        "language": null
+      }
+    }
+  ]
+}

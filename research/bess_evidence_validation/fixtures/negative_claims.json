@@ -1,0 +1,44 @@
+{
+  "notes": "Negative fixtures, not benchmark cases. They are kept for manual smoke checks.",
+  "claims": [
+    {
+      "claimId": "fixture-wrong-unit",
+      "subject": "asset:byd-hvs-5.1",
+      "quantityKind": "quantitykind:Energy",
+      "quantityDefinition": "usable",
+      "rawValue": 5.12,
+      "rawUnitText": "A",
+      "unitIri": "unit:A",
+      "assertionType": "published",
+      "claimUse": "descriptive",
+      "contextId": "ctx-byd-general",
+      "sourceEvidence": ["ev-byd-datasheet"]
+    },
+    {
+      "claimId": "fixture-missing-source",
+      "subject": "asset:byd-hvs-5.1",
+      "quantityKind": "quantitykind:Energy",
+      "quantityDefinition": "usable",
+      "rawValue": 5.12,
+      "rawUnitText": "kWh",
+      "unitIri": "unit:KiloW-HR",
+      "assertionType": "published",
+      "claimUse": "descriptive",
+      "contextId": "ctx-byd-general",
+      "sourceEvidence": []
+    },
+    {
+      "claimId": "fixture-bad-level",
+      "subject": "asset:fixture-battery",
+      "quantityKind": "quantitykind:Energy",
+      "quantityDefinition": "usable",
+      "rawValue": 5.12,
+      "rawUnitText": "kWh",
+      "unitIri": "unit:KiloW-HR",
+      "assertionType": "published",
+      "claimUse": "descriptive",
+      "contextId": "ctx-byd-general",
+      "sourceEvidence": []
+    }
+  ]
+}

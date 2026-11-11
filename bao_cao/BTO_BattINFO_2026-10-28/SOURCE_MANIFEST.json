@@ -1,0 +1,1070 @@
+{
+  "date": "2026-10-28",
+  "method": "Original PDF exact crops, freshly rerendered at 360 dpi and compared pixel by pixel. No redrawing, translation, recoloring, or new figure content.",
+  "sources": {
+    "BTO": {
+      "path": "D:\\Project_3\\Battery testing ontology.pdf",
+      "sha256": "82c34c7d36167e8fb7c8eec670659d67dc6850ccedaef17c11284c9bc87cd4ea",
+      "pages": 16,
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "packaged_path": "sources/BTO_DelNostro_2025.pdf",
+      "local_path": "sources/BTO_DelNostro_2025.pdf"
+    },
+    "BattINFO": {
+      "path": "D:\\Project_3\\bai_giang_bto_battinfo\\sources\\BattINFO_Clark_2022.pdf",
+      "sha256": "96a04a269bad619a039a23d76f2d775be88345cec7c7000db173cd3811ad3bdb",
+      "pages": 28,
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "packaged_path": "sources/BattINFO_Clark_2022.pdf",
+      "local_path": "sources/BattINFO_Clark_2022.pdf"
+    }
+  },
+  "counts": {
+    "BTO": {
+      "figures": 13,
+      "tables": 1
+    },
+    "BattINFO": {
+      "figures": 10,
+      "tables": 4
+    }
+  },
+  "assets": [
+    {
+      "id": "BTO_Fig_01",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "01",
+      "pdf_page": 5,
+      "article_page": 5,
+      "rectangle_unrotated_points": [
+        79,
+        53,
+        516,
+        289
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2185,
+        1180
+      ],
+      "asset": "assets/BTO_Fig_01.png",
+      "asset_sha256": "b8a260dff9f88cc462ca56fb45d05d4bca1987fc488126ecaf21f0f320bd2136",
+      "caption": "Fig. 1. The core classes and properties of the Battery Testing Ontology for describing the overall battery testing process. The process is represented as a Bat- teryCharacterizationMethod, which is a subclass of chameo:CharacterisationMethod; instances of this process may have different steps, or tasks, including the calibration (CalibrationForBatteryCharacterization, a subclass of chameo:CalibrationProcess), the preparation of the sample (BatterySamplePreparation, subclass of chameo:SamplePreparation), and the actual measurement process (BatteryMeasurementProcess, subclass of chameo:CharacterisationMeasurementProcess). The latter is temporally subsequent with respect to the former two (calibration and sample preparation, if any, must occur before the measurement).",
+      "caption_pdf_page": 5,
+      "caption_rectangle_unrotated_points": [
+        35.58700180053711,
+        293.8929138183594,
+        559.687255859375,
+        342.1264953613281
+      ],
+      "caption_asset": "assets/BTO_Fig_01_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_02",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "02",
+      "pdf_page": 5,
+      "article_page": 5,
+      "rectangle_unrotated_points": [
+        79,
+        352,
+        516,
+        625
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2185,
+        1365
+      ],
+      "asset": "assets/BTO_Fig_02.png",
+      "asset_sha256": "64a27398f56be1b8887ba7a21b9c3b65e7d4ab9557438c29b610c40103c0a99d",
+      "caption": "Fig. 2. The task of calibration of the overall battery testing process.",
+      "caption_pdf_page": 5,
+      "caption_rectangle_unrotated_points": [
+        195.10499572753906,
+        629.0629272460938,
+        400.1711120605469,
+        643.0255126953125
+      ],
+      "caption_asset": "assets/BTO_Fig_02_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_03",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "03",
+      "pdf_page": 7,
+      "article_page": 7,
+      "rectangle_unrotated_points": [
+        79,
+        57,
+        516,
+        377
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2185,
+        1600
+      ],
+      "asset": "assets/BTO_Fig_03.png",
+      "asset_sha256": "8359096b4e133250e2cf205cb4423ee9a4c6d256e084e889257353ed7c733012",
+      "caption": "Fig. 3. The classes and properties involved in the process of preparing a battery sample for the testing.",
+      "caption_pdf_page": 7,
+      "caption_rectangle_unrotated_points": [
+        143.031005859375,
+        381.2519226074219,
+        452.2466735839844,
+        395.2145080566406
+      ],
+      "caption_asset": "assets/BTO_Fig_03_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_04",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "04",
+      "pdf_page": 7,
+      "article_page": 7,
+      "rectangle_unrotated_points": [
+        79,
+        411,
+        516,
+        720
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2185,
+        1545
+      ],
+      "asset": "assets/BTO_Fig_04.png",
+      "asset_sha256": "6bf20ed187da7cbcf78de15f96fb373c68631da03f623fe9702d8988c204ed75",
+      "caption": "Fig. 4. The battery measurement process. The prefix ‘‘battery’’ in the diagram refers to the Battery Domain Ontology.",
+      "caption_pdf_page": 7,
+      "caption_rectangle_unrotated_points": [
+        122.31500244140625,
+        724.180908203125,
+        472.968017578125,
+        738.1434936523438
+      ],
+      "caption_asset": "assets/BTO_Fig_04_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_05",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "05",
+      "pdf_page": 9,
+      "article_page": 9,
+      "rectangle_unrotated_points": [
+        112,
+        53,
+        483,
+        415
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1855,
+        1810
+      ],
+      "asset": "assets/BTO_Fig_05.png",
+      "asset_sha256": "e137ec5160e124bb5517cf2d181a8435cf89c8664f6a772629fdf925a13e1fa5",
+      "caption": "Fig. 5. The classes and properties used for representing the characterization environment for battery testing.",
+      "caption_pdf_page": 9,
+      "caption_rectangle_unrotated_points": [
+        135.9340057373047,
+        418.6919250488281,
+        459.3436584472656,
+        432.6545104980469
+      ],
+      "caption_asset": "assets/BTO_Fig_05_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_06",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "06",
+      "pdf_page": 10,
+      "article_page": 10,
+      "rectangle_unrotated_points": [
+        79,
+        53,
+        516,
+        366
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2185,
+        1565
+      ],
+      "asset": "assets/BTO_Fig_06.png",
+      "asset_sha256": "10114358704e84805e2d43f54c42674124bbf2a12f5f4e65587fadc2578ef212",
+      "caption": "Fig. 6. The classes and properties used for representing the characterization hardware for battery testing.",
+      "caption_pdf_page": 10,
+      "caption_rectangle_unrotated_points": [
+        140.48199462890625,
+        369.96490478515625,
+        454.7956848144531,
+        383.927490234375
+      ],
+      "caption_asset": "assets/BTO_Fig_06_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_07",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "07",
+      "pdf_page": 10,
+      "article_page": 10,
+      "rectangle_unrotated_points": [
+        101,
+        394,
+        494,
+        639
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1965,
+        1225
+      ],
+      "asset": "assets/BTO_Fig_07.png",
+      "asset_sha256": "fbd7ef93ff50c1942cabf86d35a0a2425063d5a4cf105676e8225bab7070e00f",
+      "caption": "Fig. 7. The representation of a battery sample.",
+      "caption_pdf_page": 10,
+      "caption_rectangle_unrotated_points": [
+        226.28399658203125,
+        642.6688842773438,
+        368.9923400878906,
+        656.6314697265625
+      ],
+      "caption_asset": "assets/BTO_Fig_07_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_08",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "08",
+      "pdf_page": 11,
+      "article_page": 11,
+      "rectangle_unrotated_points": [
+        79,
+        53,
+        516,
+        222
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2185,
+        845
+      ],
+      "asset": "assets/BTO_Fig_08.png",
+      "asset_sha256": "1a00a2d95148705616f6497fb6cecf915cf78900ed7e4570586994f669b06e65",
+      "caption": "Fig. 8. Results from the OOPS! (https://oops.linkeddata.es/index.jsp) and FOOPS! https://foops.linkeddata.es/FAIR_validator.html tools.",
+      "caption_pdf_page": 11,
+      "caption_rectangle_unrotated_points": [
+        97.20899963378906,
+        229.58787536621094,
+        498.0707702636719,
+        243.55047607421875
+      ],
+      "caption_asset": "assets/BTO_Fig_08_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_09",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "09",
+      "pdf_page": 11,
+      "article_page": 11,
+      "rectangle_unrotated_points": [
+        90,
+        253,
+        505,
+        474
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2075,
+        1105
+      ],
+      "asset": "assets/BTO_Fig_09.png",
+      "asset_sha256": "d1b7eb6f2f258cb6ae6988bb58570ef971e069f1e94e6a4d8364434941ff81ee",
+      "caption": "Fig. 9. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of battery characterization environment for a battery testing experiment. The query has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’ level for reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.",
+      "caption_pdf_page": 11,
+      "caption_rectangle_unrotated_points": [
+        35.58700180053711,
+        478.1449279785156,
+        559.688232421875,
+        509.2434997558594
+      ],
+      "caption_asset": "assets/BTO_Fig_09_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_10",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "10",
+      "pdf_page": 12,
+      "article_page": 12,
+      "rectangle_unrotated_points": [
+        90,
+        53,
+        505,
+        354
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2075,
+        1505
+      ],
+      "asset": "assets/BTO_Fig_10.png",
+      "asset_sha256": "12c07fdc42129bc4b1ff111effe3d80069192142c1860e77ff10aad15763074c",
+      "caption": "Fig. 10. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of battery samples for a battery testing experiment. The query has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’ level for reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.",
+      "caption_pdf_page": 12,
+      "caption_rectangle_unrotated_points": [
+        35.58700180053711,
+        358.18292236328125,
+        559.690185546875,
+        389.281494140625
+      ],
+      "caption_asset": "assets/BTO_Fig_10_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_11",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "11",
+      "pdf_page": 12,
+      "article_page": 12,
+      "rectangle_unrotated_points": [
+        90,
+        399,
+        505,
+        618
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2075,
+        1095
+      ],
+      "asset": "assets/BTO_Fig_11.png",
+      "asset_sha256": "42e35cdd624221216426404b7d0f0b83428632a303f58df3ef181d47048bbfe0",
+      "caption": "Fig. 11. Query in the SPARQL language, executed with reasoning active, meant to retrieve the properties of the characterization hardware for a battery testing experiment. The query has been carried out within the StarDog Studio environment against a StarDog 7+ triplestore where BTO’s schema and individuals have been stored, setting the ‘‘SL’’ level for reasoning. The query is shown in the uppermost section of the figure, whereas its results are shown in the lowermost section.",
+      "caption_pdf_page": 12,
+      "caption_rectangle_unrotated_points": [
+        35.58700180053711,
+        621.8179321289062,
+        559.6878662109375,
+        652.91650390625
+      ],
+      "caption_asset": "assets/BTO_Fig_11_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_12",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "12",
+      "pdf_page": 13,
+      "article_page": 13,
+      "rectangle_unrotated_points": [
+        150,
+        176,
+        418,
+        615
+      ],
+      "orientation_rotation_degrees_clockwise": 90,
+      "dpi": 360,
+      "dimensions_px": [
+        2195,
+        1340
+      ],
+      "asset": "assets/BTO_Fig_12.png",
+      "asset_sha256": "64064d548aaddb51ff53f29237a9fdc1837fb8c5a31af3a6a8491f7f415f230e",
+      "caption": "Fig. 12. Summary of BTO’s classes, object properties and datatype properties in a taxonomical display. All of the elements in bold are those defined in BTO; the elements in plain font are those from the aligned ontologies (EMMO, CHAMEO, etc.).",
+      "caption_pdf_page": 13,
+      "caption_rectangle_unrotated_points": [
+        422.41693115234375,
+        52.864105224609375,
+        444.073974609375,
+        738.490966796875
+      ],
+      "caption_asset": "assets/BTO_Fig_12_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Fig_13",
+      "source": "BTO",
+      "kind": "figure",
+      "label": "13",
+      "pdf_page": 14,
+      "article_page": 14,
+      "rectangle_unrotated_points": [
+        134,
+        176,
+        443,
+        615
+      ],
+      "orientation_rotation_degrees_clockwise": 90,
+      "dpi": 360,
+      "dimensions_px": [
+        2195,
+        1545
+      ],
+      "asset": "assets/BTO_Fig_13.png",
+      "asset_sha256": "480bb790451dec95ec5cf2397608a38193e5992089a1b9f13ba20f4b2e76db95",
+      "caption": "Fig. 13. Instantiation of a number of ontological classes and properties for a sample discharge test scenario.",
+      "caption_pdf_page": 14,
+      "caption_rectangle_unrotated_points": [
+        447.15692138671875,
+        234.19723510742188,
+        461.1195068359375,
+        557.157958984375
+      ],
+      "caption_asset": "assets/BTO_Fig_13_caption.png",
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_01",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "01",
+      "pdf_page": 5,
+      "article_page": 3,
+      "rectangle_unrotated_points": [
+        116,
+        68,
+        482,
+        331
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1830,
+        1315
+      ],
+      "asset": "assets/BattINFO_Fig_01.png",
+      "asset_sha256": "987efb8ccb78a667549fb3eccbce2382059b1b7667df4ea69200c5bf3b5ad3fd",
+      "caption": "Figure 1. Conceptual overview of an ontology, its aspects, and applications. The core of an ontology is knowledge, which can be expressed as a map of concepts and relations, expressed in machine-readable code. Aspects of an ontology include annotations, which provide context and elucidations of concepts and relations that support the arrangement of concepts in a logical hierarchy. An ontology defines a consistent vocabulary and common conceptualization, which has applications that include software design, data interoperability, and automation.",
+      "caption_pdf_page": 5,
+      "caption_rectangle_unrotated_points": [
+        49.02370071411133,
+        332.185791015625,
+        551.1117553710938,
+        374.2178039550781
+      ],
+      "caption_asset": "assets/BattINFO_Fig_01_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_02",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "02",
+      "pdf_page": 7,
+      "article_page": 5,
+      "rectangle_unrotated_points": [
+        115,
+        454,
+        482,
+        667
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1065
+      ],
+      "asset": "assets/BattINFO_Fig_02.png",
+      "asset_sha256": "b801e4bd1730488e472297baf953f601e0000920c02e6841a0f97c126d3c0b63",
+      "caption": "Figure 2. Overview of a hierarchical collection of ontologies, using the metaphor of a grapevine. The top-level contains relatively few core concepts, that are universally applicable, for example, physical units. Middle-level ontologies branch from the top-level and include concepts shared between many domains, for example, a measurement. Domain ontologies extend the middle level with concepts specific to some technical field, for example, a battery cycling measurement. The application ontology is the final level describing some specific use case for the ontology, for example, a specific laboratory with specific measurement equipment.",
+      "caption_pdf_page": 7,
+      "caption_rectangle_unrotated_points": [
+        48.777198791503906,
+        668.4662475585938,
+        550.8807373046875,
+        719.9942626953125
+      ],
+      "caption_asset": "assets/BattINFO_Fig_02_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_03",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "03",
+      "pdf_page": 9,
+      "article_page": 7,
+      "rectangle_unrotated_points": [
+        116,
+        67,
+        482,
+        322
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1830,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_03.png",
+      "asset_sha256": "0828850b54cbcf2f93561e912cc23ba7d3cc904592ae0a7261bb3d44cd955ae7",
+      "caption": "Figure 3. A simplified conceptual overview of the multidisciplinary links between the physical, material characterization, and modelling worlds in defined in EMMO. Terms are shown in blocks connected by arrows indicating relations. Arrows point from the subject to the object.",
+      "caption_pdf_page": 9,
+      "caption_rectangle_unrotated_points": [
+        49.02370071411133,
+        325.34588623046875,
+        551.1196899414062,
+        348.3858947753906
+      ],
+      "caption_asset": "assets/BattINFO_Fig_03_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_04",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "04",
+      "pdf_page": 12,
+      "article_page": 10,
+      "rectangle_unrotated_points": [
+        113,
+        68,
+        480,
+        318
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1250
+      ],
+      "asset": "assets/BattINFO_Fig_04.png",
+      "asset_sha256": "e0270b8dfbcf015ebfe9b21d1e002a2e04419555e30bc9a02f11c7a4372fc02c",
+      "caption": "Figure 4. Example of annotations for an entity in BattINFO as visualized in Protégé.",
+      "caption_pdf_page": 12,
+      "caption_rectangle_unrotated_points": [
+        46.18000030517578,
+        319.0594787597656,
+        329.9961242675781,
+        332.6034851074219
+      ],
+      "caption_asset": "assets/BattINFO_Fig_04_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_05",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "05",
+      "pdf_page": 13,
+      "article_page": 11,
+      "rectangle_unrotated_points": [
+        116,
+        68,
+        483,
+        323
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_05.png",
+      "asset_sha256": "8d269025a1c9ff738ee0c1e16b1c8710a41a462a0b9e68a5f2d052d06c478046",
+      "caption": "Figure 5. Simplified overview of some core concepts describing a battery in BattINFO. Arrows point from the subject to the object.",
+      "caption_pdf_page": 13,
+      "caption_rectangle_unrotated_points": [
+        49.02370071411133,
+        325.34588623046875,
+        489.1920166015625,
+        338.889892578125
+      ],
+      "caption_asset": "assets/BattINFO_Fig_05_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_06",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "06",
+      "pdf_page": 14,
+      "article_page": 12,
+      "rectangle_unrotated_points": [
+        113,
+        68,
+        480,
+        323
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_06.png",
+      "asset_sha256": "dee91f61eca23b10a41b55b940416f4807c87c54f10b0065d9e4d62ff102f8b9",
+      "caption": "Figure 6. Overview of some electrolyte relations in BattINFO.",
+      "caption_pdf_page": 14,
+      "caption_rectangle_unrotated_points": [
+        46.18899917602539,
+        325.34588623046875,
+        255.43701171875,
+        338.889892578125
+      ],
+      "caption_asset": "assets/BattINFO_Fig_06_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_07",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "07",
+      "pdf_page": 15,
+      "article_page": 13,
+      "rectangle_unrotated_points": [
+        116,
+        447,
+        483,
+        704
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1285
+      ],
+      "asset": "assets/BattINFO_Fig_07.png",
+      "asset_sha256": "1979eca7be857698d7825fdefdb4a2ea385f48ded0e43db3bd87d8c0ce35c29a",
+      "caption": "Figure 7. Overview of relations ontologizing the measurement process in BattINFO. Arrows point from the subject to the object.",
+      "caption_pdf_page": 15,
+      "caption_rectangle_unrotated_points": [
+        49.001800537109375,
+        706.5057373046875,
+        482.154052734375,
+        720.0497436523438
+      ],
+      "caption_asset": "assets/BattINFO_Fig_07_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_08",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "08",
+      "pdf_page": 17,
+      "article_page": 15,
+      "rectangle_unrotated_points": [
+        116,
+        68,
+        483,
+        323
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_08.png",
+      "asset_sha256": "fb38bae1f5d86b98d2c12bdb82fa4b872d5356c96f6d857abf1696e111c18ee1",
+      "caption": "Figure 8. Simplified overview of quantities coupling the electrochemical relations in the Butler–Volmer equation and the Nernst equation.",
+      "caption_pdf_page": 17,
+      "caption_rectangle_unrotated_points": [
+        49.10179901123047,
+        325.6607971191406,
+        511.5732727050781,
+        339.2048034667969
+      ],
+      "caption_asset": "assets/BattINFO_Fig_08_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_09",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "09",
+      "pdf_page": 18,
+      "article_page": 16,
+      "rectangle_unrotated_points": [
+        113,
+        68,
+        480,
+        324
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1280
+      ],
+      "asset": "assets/BattINFO_Fig_09.png",
+      "asset_sha256": "55f1e8e9c270b31ee559e92e20a07b724407970705286407e867687688c22c8e",
+      "caption": "Figure 9. Overview of the battery value chain definition. Arrows point from the subject to the object.",
+      "caption_pdf_page": 18,
+      "caption_rectangle_unrotated_points": [
+        46.18009948730469,
+        326.1558837890625,
+        384.06024169921875,
+        339.69989013671875
+      ],
+      "caption_asset": "assets/BattINFO_Fig_09_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Fig_10",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "10",
+      "pdf_page": 18,
+      "article_page": 16,
+      "rectangle_unrotated_points": [
+        113,
+        448,
+        480,
+        705
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1285
+      ],
+      "asset": "assets/BattINFO_Fig_10.png",
+      "asset_sha256": "3ceb6acdb1f8b68bdc0dd669b9ef3087539f576cf9a8f5b810f8a2f9637c835d",
+      "caption": "Figure 10. BVCO-BattINFO alignment.",
+      "caption_pdf_page": 18,
+      "caption_rectangle_unrotated_points": [
+        46.18009948730469,
+        706.2929077148438,
+        179.10009765625,
+        719.8369140625
+      ],
+      "caption_asset": "assets/BattINFO_Fig_10_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BTO_Table_01",
+      "source": "BTO",
+      "kind": "table",
+      "label": "01",
+      "pdf_page": 4,
+      "article_page": 4,
+      "rectangle_unrotated_points": [
+        35,
+        50,
+        560,
+        510
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2625,
+        2300
+      ],
+      "asset": "assets/BTO_Table_01.png",
+      "asset_sha256": "138bbaff2ba9da51818b66f624325c8c8d8c7a8d228325dac676e2eed190bad3",
+      "caption": "Table 1 Competency questions.",
+      "structured_asset": "assets/BTO_Table_01.csv",
+      "structured_rows_including_header": 12,
+      "structured_columns": 4,
+      "row_boundaries_points": [
+        83,
+        95,
+        158,
+        187,
+        225,
+        245,
+        274,
+        304,
+        350,
+        379,
+        425,
+        480,
+        509
+      ],
+      "column_boundaries_points": [
+        38,
+        72,
+        310,
+        528,
+        557
+      ],
+      "licence_note": "CC BY-NC-ND 4.0, stated on PDF page 1. Exact unaltered figure extracts with attribution; rotation only for orientation.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Table_01",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "01",
+      "pdf_page": 7,
+      "article_page": 5,
+      "rectangle_unrotated_points": [
+        48,
+        67,
+        550,
+        225
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2510,
+        790
+      ],
+      "asset": "assets/BattINFO_Table_01.png",
+      "asset_sha256": "525d9b578cdcf32b34774965d0cc28516015274a52483b549741916c3d8d8f1b",
+      "caption": "Table 1. Primitive elements of ontologies.",
+      "structured_asset": "assets/BattINFO_Table_01.csv",
+      "structured_rows_including_header": 7,
+      "structured_columns": 2,
+      "row_boundaries_points": [
+        91,
+        105,
+        118,
+        141,
+        164,
+        188,
+        211,
+        224
+      ],
+      "column_boundaries_points": [
+        50,
+        113,
+        548
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Table_02",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "02",
+      "pdf_page": 10,
+      "article_page": 8,
+      "rectangle_unrotated_points": [
+        45,
+        67,
+        548,
+        403
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2515,
+        1680
+      ],
+      "asset": "assets/BattINFO_Table_02.png",
+      "asset_sha256": "a03a54f17625dc2dd2016875b4530f0eb4c3dd78f9ffd65b7af81b9ca84d7e5b",
+      "caption": "Table 2. Overview of public domain and application ontologies based using the EMMO as top-level ontology.",
+      "structured_asset": "assets/BattINFO_Table_02.csv",
+      "structured_rows_including_header": 19,
+      "structured_columns": 2,
+      "row_boundaries_points": [
+        91,
+        105,
+        118,
+        131,
+        144,
+        157,
+        170,
+        184,
+        207,
+        220,
+        243,
+        256,
+        269,
+        282,
+        306,
+        329,
+        342,
+        365,
+        389,
+        402
+      ],
+      "column_boundaries_points": [
+        48,
+        205,
+        546
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Table_03",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "03",
+      "pdf_page": 12,
+      "article_page": 10,
+      "rectangle_unrotated_points": [
+        45,
+        460,
+        548,
+        718
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2515,
+        1290
+      ],
+      "asset": "assets/BattINFO_Table_03.png",
+      "asset_sha256": "359cf673fbf0125cd9e867e65158e0a6297d8ca1c13c321930647b9204b2a81f",
+      "caption": "Table 3. Definitions of some foundational terms in electrochemistry from authoritative sources.",
+      "structured_asset": "assets/BattINFO_Table_03.csv",
+      "structured_rows_including_header": 13,
+      "structured_columns": 3,
+      "row_boundaries_points": [
+        486,
+        499,
+        512,
+        545,
+        558,
+        571,
+        585,
+        598,
+        611,
+        624,
+        648,
+        671,
+        694,
+        716
+      ],
+      "column_boundaries_points": [
+        48,
+        98,
+        460,
+        546
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "fresh_pdf_crop_pixel_match": true
+    },
+    {
+      "id": "BattINFO_Table_04",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "04",
+      "pdf_page": 16,
+      "article_page": 14,
+      "rectangle_unrotated_points": [
+        45,
+        67,
+        548,
+        460
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2515,
+        1965
+      ],
+      "asset": "assets/BattINFO_Table_04.png",
+      "asset_sha256": "8c8f81d1e3d3cac9e35de76c8bcd735b74bcaa03d536e6c849e059fe00dd5aae",
+      "caption": "Table 4. Overview of selected quantities used in the battery domain, as defined in BattINFO; A more extensive list and a guide to interpreting the physical dimensions are provided in Tables S4 and S5, Supporting Information.",
+      "structured_asset": "assets/BattINFO_Table_04.csv",
+      "structured_rows_including_header": 12,
+      "structured_columns": 5,
+      "row_boundaries_points": [
+        100,
+        114,
+        157,
+        190,
+        214,
+        227,
+        290,
+        313,
+        337,
+        370,
+        393,
+        436,
+        458
+      ],
+      "column_boundaries_points": [
+        48,
+        139,
+        245,
+        435,
+        518,
+        546
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "fresh_pdf_crop_pixel_match": true
+    }
+  ]
+}

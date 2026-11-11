@@ -1,0 +1,66 @@
+{
+  "pdfs": {
+    "ATLAS_HINH_GOC_HAI_BAI.pdf": {
+      "pages": 28,
+      "off_page_text": [],
+      "empty_pages": [],
+      "missing_glyph_pages": [],
+      "contact_sheets": [
+        "qa\\ATLAS_HINH_GOC_HAI_BAI\\contact-01.png",
+        "qa\\ATLAS_HINH_GOC_HAI_BAI\\contact-07.png",
+        "qa\\ATLAS_HINH_GOC_HAI_BAI\\contact-13.png",
+        "qa\\ATLAS_HINH_GOC_HAI_BAI\\contact-19.png",
+        "qa\\ATLAS_HINH_GOC_HAI_BAI\\contact-25.png"
+      ]
+    },
+    "BAO_CAO_PHAN_TICH_TOAN_VAN.pdf": {
+      "pages": 32,
+      "off_page_text": [],
+      "empty_pages": [],
+      "missing_glyph_pages": [],
+      "contact_sheets": [
+        "qa\\BAO_CAO_PHAN_TICH_TOAN_VAN\\contact-01.png",
+        "qa\\BAO_CAO_PHAN_TICH_TOAN_VAN\\contact-07.png",
+        "qa\\BAO_CAO_PHAN_TICH_TOAN_VAN\\contact-13.png",
+        "qa\\BAO_CAO_PHAN_TICH_TOAN_VAN\\contact-19.png",
+        "qa\\BAO_CAO_PHAN_TICH_TOAN_VAN\\contact-25.png",
+        "qa\\BAO_CAO_PHAN_TICH_TOAN_VAN\\contact-31.png"
+      ]
+    },
+    "LOI_THUYET_TRINH_20_PHUT.pdf": {
+      "pages": 5,
+      "off_page_text": [],
+      "empty_pages": [],
+      "missing_glyph_pages": [],
+      "contact_sheets": [
+        "qa\\LOI_THUYET_TRINH_20_PHUT\\contact-01.png"
+      ]
+    }
+  },
+  "html": {
+    "index.html": {
+      "references": 13,
+      "missing_local_files": [],
+      "external_workspace_files": [],
+      "missing_local_anchors": []
+    },
+    "BAO_CAO_CHI_TIET.html": {
+      "references": 47,
+      "missing_local_files": [],
+      "external_workspace_files": [],
+      "missing_local_anchors": []
+    },
+    "GALLERY_HINH_GOC.html": {
+      "references": 117,
+      "missing_local_files": [],
+      "external_workspace_files": [],
+      "missing_local_anchors": []
+    },
+    "demo/index.html": {
+      "references": 12,
+      "missing_local_files": [],
+      "external_workspace_files": [],
+      "missing_local_anchors": []
+    }
+  }
+}

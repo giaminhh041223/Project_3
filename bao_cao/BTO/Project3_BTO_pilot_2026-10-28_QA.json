@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-28",
+  "task": "T16",
+  "status": "PASS_PACKAGE_AND_PORTABLE_REPLAY",
+  "archive": "bao_cao/BTO/Project3_BTO_pilot_2026-10-28.zip",
+  "archive_sha256": "134c260a291dae8b0b8545ab5f80309913ee14fb0715156f2e7bb6d9abae0b59",
+  "archive_bytes": 8057144,
+  "manifest_file_count": 208,
+  "zip_crc": "pass",
+  "unpacked_manifest_hashes": "208/208 pass",
+  "core_document_links": "pass",
+  "portable_pilot": {
+    "status": "PASS_PILOT_CHECKS",
+    "triples": 139,
+    "query_rows": 6,
+    "negative_checks": [
+      "q_as_rated_capacity",
+      "missing_source",
+      "resolved_temperature"
+    ]
+  },
+  "portable_baseline": {
+    "dataset": "combined",
+    "mode": "rdfs_strict_literals",
+    "figures": [
+      {
+        "figure": "9",
+        "rows": 3,
+        "matched": 3,
+        "expected_rows": 3
+      },
+      {
+        "figure": "10",
+        "rows": 9,
+        "matched": 7,
+        "expected_rows": 8
+      },
+      {
+        "figure": "11",
+        "rows": 6,
+        "matched": 6,
+        "expected_rows": 6
+      },
+      {
+        "figure": "11_image",
+        "rows": 6,
+        "matched": 6,
+        "expected_rows": 6
+      }
+    ]
+  },
+  "protected_previous_files_unchanged": 113,
+  "early_phase_task_count": 16,
+  "early_phase_tasks_done": 14,
+  "pending_early_phase_tasks": [
+    "T07",
+    "T12"
+  ],
+  "limits": [
+    "Package integrity and pilot/replay, not full Stardog/OWL validation, BESS benchmark or safety.",
+    "Runtime dependencies installed separately; no independent-machine test or HermiT rerun.",
+    "Archived earlier reports may link to supplemental lecture artifacts outside this compact package; core replay inputs and current report links checked.",
+    "Receipt outside ZIP so archive hash has no self-reference."
+  ]
+}

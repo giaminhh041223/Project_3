@@ -1,0 +1,54 @@
+{
+  "status": "PASS_REPLAY_VS_SAVED_COUNTS",
+  "unique_import_paths": 49,
+  "distinct_import_contents": 47,
+  "unresolved_imports": [
+    "https://w3id.org/emmo/domain/chemicalsubstance/0.4.0-beta/chemicalsubstance"
+  ],
+  "declared_iri_mismatches": 3,
+  "limit": "Known incomplete/mismatched import set; not author-identical closure or Stardog SL.",
+  "dataset": "combined",
+  "mode": "rdfs_strict_literals",
+  "triples_before": 752,
+  "triples_after": 1573,
+  "results": [
+    {
+      "figure": "9",
+      "rows": 3,
+      "matched": 3,
+      "expected_rows": 3,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "figure": "10",
+      "rows": 9,
+      "matched": 7,
+      "expected_rows": 8,
+      "missing": [
+        "bto:CurrentSpecification1 | emmo:hasNumericalValue | \"0.01\" | \"fA\""
+      ],
+      "extra": [
+        "bto:CurrentSpecification1 | emmo:hasNumericalValue | \"0.01\" | ",
+        "bto:HardwareType1 | emmo:hasStringValue | \"Femto/Picoammeter and Electrometer/High Resistance Meter\" | "
+      ]
+    },
+    {
+      "figure": "11",
+      "rows": 6,
+      "matched": 6,
+      "expected_rows": 6,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "figure": "11_image",
+      "rows": 6,
+      "matched": 6,
+      "expected_rows": 6,
+      "missing": [],
+      "extra": []
+    }
+  ],
+  "comparison": "T09 displayed-string policy; not exact RDF-term equality."
+}

@@ -1,0 +1,21 @@
+# Environments and scratch
+.venv*/
+.tmp/
+tmp/
+__pycache__/
+
+# Third-party checkouts and raw datasets (pinned by SHA-256 in the registers, not versioned here)
+external/
+*.mat
+
+# Large binaries: packages, slides, PDFs, audio
+*.zip
+*.pptx
+*.pdf
+*.wav
+
+# Credentials
+.env
+.env.*
+*api-key*
+*token*

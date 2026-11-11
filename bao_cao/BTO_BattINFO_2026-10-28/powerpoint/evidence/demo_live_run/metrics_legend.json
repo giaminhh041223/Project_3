@@ -1,0 +1,18 @@
+{
+  "energy_bill_usd": "Sum of actual grid import kW × 0.25h × tariff USD/kWh; excludes unserved penalty and battery throughput charge. Never compare alone when terminal SOC differs.",
+  "unserved_kwh": "Actual fixed-load demand not served because grid limit and actual battery output do not suffice; summed over96steps. Smaller is better under otherwise equal conditions.",
+  "served_load_kwh": "Total fixed load energy minus unserved load energy; all modes share594.6245045257102kWh demand.",
+  "grid_peak_kw": "Maximum actual grid import after plant constraints; capped at28kW in every mode by common supply limit. Identical peak values do not imply identical service.",
+  "attempted_constraint_violations": "Number of rack-step requests violating any true thermal/power/SOC constraint BEFORE common physical interlocks; each rack-step counted once even with multiple flags.",
+  "physical_constraint_violations": "Number of rack-step realized states violating actual thermal/power/SOC constraints AFTER common interlocks; computed from state, not preset zero.",
+  "interlock_rejections": "Rack-step requested power differs from thermal/power/SOC-limited actual power. Physical supply curtailment has its own supply_rejections counter.",
+  "abstained_racks": "Racks excluded by adapter for missing/invalid semantics or raw threshold; not a measurement of ontology precision or physical safety certification.",
+  "throughput_kwh": "Sum of absolute actual AC battery power ×0.25h, both charging and discharging included.",
+  "supply_rejections": "Time steps at which charging is reduced to keep grid/PV supply feasible after fixed-load service is prioritized.",
+  "terminal_soc": "Four actual end-of-day SOC fractions. Planner targets50% in its assumed model; raw metadata errors can prevent the true plant from reaching that boundary.",
+  "terminal_soc_error_max": "Maximum absolute actual terminal SOC minus0.5 across four racks, as a fraction. UI multiplies by100 to show percentage-point deviation. A24point error is0.24, not24%relative efficiency.",
+  "evaluation_objective_usd": "Actual bill +5USD/kWh×unserved energy +0.025USD/kWh×actual AC throughput. No terminal-error monetary penalty is included; feasibility must be read separately.",
+  "adapter_median_ms": "Median wall-clock time of5local adapter calls; RDF includes graph construction and SPARQL; all include validation; excludes source-term checking and planner. Hardware-dependent timing sample.",
+  "planner_ms": "One local wall-clock run of the common finite-state dynamic-programming planner; hardware-dependent, not repeated benchmark.",
+  "sign_conventions": "Python planner requestpositive=charging; UI/result rack_kw and battery_kw positive=discharging. SOC is a fraction between0and1. All fixture numbers are synthetic."
+}

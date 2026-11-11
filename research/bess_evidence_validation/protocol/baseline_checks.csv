@@ -1,0 +1,7 @@
+check_id,description,type,implemented_in_B0P,notes
+S01,required identity fields present,structural,true,R01 strict
+S02,rawValue numeric,structural,true,R01 strict
+S03,rawUnitText present,structural,true,R01 strict
+S04,subject exists in assets,structural,false,R03 not enabled in B0P
+S05,contextId present,structural,true,R01 strict
+S06,sourceEvidence key present,structural,true,R01 strict

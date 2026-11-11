@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bev:v2:measurement",
+  "title": "BEV-BESS v2 Measurement / Test / SourceRef",
+  "description": "W3.2 provisional evidence schema; SourceRef is required for every measurement/test.",
+  "oneOf": [
+    {"$ref": "#/$defs/SourceRef"},
+    {"$ref": "#/$defs/Test"},
+    {"$ref": "#/$defs/Measurement"}
+  ],
+  "$defs": {
+    "SourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourceId", "locator", "hash"],
+      "properties": {
+        "sourceId": {"type": "string", "minLength": 1},
+        "publisher": {"type": "string"},
+        "document": {"type": "string"},
+        "revision": {"type": "string"},
+        "locator": {"type": "string", "minLength": 1},
+        "page": {"type": ["string", "integer"]},
+        "table": {"type": ["string", "integer"]},
+        "row": {"type": ["string", "integer"]},
+        "file": {"type": "string"},
+        "line": {"type": ["string", "integer"]},
+        "hash": {"type": "string", "minLength": 1},
+        "license": {"type": "string"}
+      }
+    },
+    "Test": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["testId", "method", "sourceRef"],
+      "properties": {
+        "testId": {"type": "string", "minLength": 1},
+        "method": {"type": "string", "minLength": 1},
+        "equipment": {"type": "string"},
+        "calibration": {"type": "string"},
+        "sample": {"type": "string"},
+        "protocol": {"type": "string"},
+        "sourceRef": {"$ref": "#/$defs/SourceRef"}
+      }
+    },
+    "Measurement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["measurementId", "subject", "quantityKind", "value", "unit", "testId", "sourceRef"],
+      "properties": {
+        "measurementId": {"type": "string", "minLength": 1},
+        "subject": {"type": "string", "minLength": 1},
+        "quantityKind": {"type": "string", "minLength": 1},
+        "value": {"oneOf": [{"type": "number"}, {"type": "string", "minLength": 1}]},
+        "unit": {"type": "string", "minLength": 1},
+        "testId": {"type": "string", "minLength": 1},
+        "method": {"type": "string"},
+        "conditions": {"type": "object"},
+        "rawDataRef": {"type": "string", "minLength": 1},
+        "uncertainty": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "value": {"type": "number", "minimum": 0},
+            "unit": {"type": "string"}
+          }
+        },
+        "sourceRef": {"$ref": "#/$defs/SourceRef"}
+      }
+    }
+  }
+}

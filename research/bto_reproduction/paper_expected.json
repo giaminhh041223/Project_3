@@ -1,0 +1,606 @@
+{
+  "task": "T04",
+  "prepared_date": "2026-10-07",
+  "schema_version": 1,
+  "source": {
+    "pdf": "Battery testing ontology.pdf",
+    "pdf_sha256": "82c34c7d36167e8fb7c8eec670659d67dc6850ccedaef17c11284c9bc87cd4ea",
+    "doi": "10.1016/j.compind.2024.104203",
+    "figures": [
+      9,
+      10,
+      11
+    ],
+    "pdf_pages_1_based": [
+      11,
+      12
+    ]
+  },
+  "method": "manual_visual_transcription_from_original_pdf_embedded_images",
+  "expected_derived_from_runtime_outputs": false,
+  "observation_policy": {
+    "display_text": "Chép nội dung hiển thị, giữ dấu ngoặc kép; không phải serialization của RDF term.",
+    "full_iris": "Không quan sát được: ảnh chỉ có tên prefix; prefix khai báo cục bộ không thuộc expected từ ảnh.",
+    "rdf_term_kind_datatype_language": "Không xác định chắc chắn từ cách UI hiển thị; không bổ sung datatype hoặc language tag từ kết quả chạy hay Turtle.",
+    "blank_cells": "Ô trống là quan sát thị giác; không mặc định unbound, RDF null, giá trị 0 hoặc thông tin không tồn tại.",
+    "truncated_cells": "Giữ dấu ... và full_term=null; null này có nghĩa chưa biết, không phải RDF term.",
+    "unicode_glyphs": "Đơn vị micro ở Hình 10 có codepoint chưa xác định; không khẳng định lexical equality từ raster.",
+    "units": "Chỉ ghi đơn vị hiện trong cột; không thêm V cho giá trị 1000 từ phần văn xuôi.",
+    "elapsed_time": "Không sử dụng thời gian UI trong ảnh làm benchmark có thể tái lập."
+  },
+  "figures": [
+    {
+      "figure": 9,
+      "pdf_page_1_based": 11,
+      "embedded_image": {
+        "size_px": [
+          1700,
+          893
+        ],
+        "sha256": "0c80b87085be20f974bc44610e1494f34830a7a63b056831a74e38cfc45769ff"
+      },
+      "paper_execution_context": {
+        "source": "figure caption and visible UI",
+        "platform": "Stardog Studio / Stardog 7+",
+        "reasoning_level": "SL",
+        "reasoning_ui": "on",
+        "database_label": "BTO",
+        "complete_database_snapshot": "not_available_from_image"
+      },
+      "columns": [
+        "ambientSpecs",
+        "value",
+        "unitName"
+      ],
+      "observed_row_count": 3,
+      "rows": [
+        {
+          "source_row": 1,
+          "cells": {
+            "ambientSpecs": {
+              "display_text": "bto:AmbientHumidity1",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "65",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "\"%\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 2,
+          "cells": {
+            "ambientSpecs": {
+              "display_text": "bto:AmbientTemperature1",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "15",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "\"C\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 3,
+          "cells": {
+            "ambientSpecs": {
+              "display_text": "bto:AmbientPressure1",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "102",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "\"kPa\"",
+              "visibility": "visible"
+            }
+          }
+        }
+      ],
+      "query_observed_without_prefixes": "select ?ambientSpecs ?value ?unitName\nwhere {\n  ?ambient a bto:BatteryCharacterizationEnvironment .\n  ?ambient chameo:hasCharacterisationEnvironmentProperty ?ambientSpecs .\n  ?ambientSpecs emmo:hasReferenceUnit ?unit .\n  ?unit emmo:hasStringValue ?unitName\n  ?ambientSpecs emmo:hasNumericalValue ?value .\n} order by ASC(?unitName)",
+      "query_audit": {
+        "local_file": "research/bto_reproduction/queries/figure09_environment.rq",
+        "local_file_sha256": "acfa7272c78bffabb45f4669080d710c9d50243a32969e4adfec3ba827b3d480",
+        "status": "differences_observed",
+        "case_whitespace_comments": "Khác cách viết hoa, khoảng trắng và comments; không dùng để chứng minh giống từng byte.",
+        "prefix_declarations_visible_in_image": false,
+        "prefixes_added_in_local_file": {
+          "bto": "http://w3id.org/emmo-bto/bto#",
+          "chameo": "http://w3id.org/emmo-chameo/chameo#",
+          "emmo": "https://w3id.org/emmo#"
+        },
+        "prefix_provenance": "Chỉ đọc từ file .rq cục bộ để hỗ trợ parser; không chứng minh namespace đầy đủ trong ảnh bài báo.",
+        "differences": [
+          {
+            "category": "punctuation",
+            "image_observation": "Không thấy dấu chấm sau ?unit emmo:hasStringValue ?unitName ở dòng 6.",
+            "local_observation": "Có dấu chấm sau triple này.",
+            "effect": "Bản chép phần nhìn thấy không qua parser RDFLib; chưa xác minh cú pháp được Stardog chấp nhận hoặc truy vấn gốc tác giả đã dùng."
+          }
+        ],
+        "image_transcription_syntax_check_with_local_prefixes": {
+          "status": "parse_error",
+          "engine": "rdflib.plugins.sparql.parser.parseQuery",
+          "version": "7.6.0",
+          "executed": false,
+          "error_type": "ParseException",
+          "message": "Expected SelectQuery, found '?'  (at char 394), (line:10, col:3)"
+        },
+        "local_query_syntax_check": {
+          "status": "parsed",
+          "engine": "rdflib.plugins.sparql.parser.parseQuery",
+          "version": "7.6.0",
+          "executed": false
+        },
+        "syntax_check_limit": "Chỉ kiểm tra parse, không chạy query, không chứng minh tương đương Stardog SL."
+      }
+    },
+    {
+      "figure": 10,
+      "pdf_page_1_based": 12,
+      "embedded_image": {
+        "size_px": [
+          1700,
+          1231
+        ],
+        "sha256": "f734d429ceee609585d2e4b0f7e795023f2dcf8d29540db189f44407d0cdda1a"
+      },
+      "paper_execution_context": {
+        "source": "figure caption and visible UI",
+        "platform": "Stardog Studio / Stardog 7+",
+        "reasoning_level": "SL",
+        "reasoning_ui": "on",
+        "database_label": "BTO",
+        "complete_database_snapshot": "not_available_from_image"
+      },
+      "columns": [
+        "sampleProperty",
+        "p",
+        "value",
+        "unitName"
+      ],
+      "observed_row_count": 8,
+      "rows": [
+        {
+          "source_row": 1,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:BatteryPartNumber1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasStringValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"FS 3011-23\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "",
+              "visibility": "blank_cell",
+              "binding_status": "not_observable_from_image"
+            }
+          }
+        },
+        {
+          "source_row": 2,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:BatterySampleHeight1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasNumericalValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"23\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "\"μm\"",
+              "visibility": "visible",
+              "note": "Glyph micro đọc là μ; ảnh raster không phân biệt chắc chắn U+03BC (μ) với U+00B5 (µ).",
+              "unicode_identity": "not_observable_from_image"
+            }
+          }
+        },
+        {
+          "source_row": 3,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:BatterySampleLength1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasNumericalValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"50\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "\"mm\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 4,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:BatterySampleWidth1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasNumericalValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"70\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "\"mm\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 5,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:CurrentSpecification1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasNumericalValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"0.01\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "\"fA\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 6,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:FormFactor1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasStringValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"electrodes and separators without pouch foil housings\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "",
+              "visibility": "blank_cell",
+              "binding_status": "not_observable_from_image"
+            }
+          }
+        },
+        {
+          "source_row": 7,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:HardwareModel1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasStringValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"B2985A\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "",
+              "visibility": "blank_cell",
+              "binding_status": "not_observable_from_image"
+            }
+          }
+        },
+        {
+          "source_row": 8,
+          "cells": {
+            "sampleProperty": {
+              "display_text": "bto:VoltageSpecification1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasNumericalValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"1000\"",
+              "visibility": "visible"
+            },
+            "unitName": {
+              "display_text": "",
+              "visibility": "blank_cell",
+              "binding_status": "not_observable_from_image"
+            }
+          }
+        }
+      ],
+      "query_observed_without_prefixes": "select distinct ?sampleProperty ?p ?value ?unitName\nwhere {\n  ?sample ?sp ?sampleProperty .\n  filter (?sp = emmo:hasProperty || ?sp = bto:btoObjectProperty) .\n  ?sampleProperty ?p ?value .\n  filter (?p = emmo:hasStringValue || ?p = emmo:hasNumericalValue) .\n  optional {\n    ?sampleProperty ?u ?unit .\n    ?unit a emmo:LengthUnit .\n    ?unit emmo:hasStringValue ?unitName\n  } .\n} order by ASC(?sampleProperty)",
+      "query_audit": {
+        "local_file": "research/bto_reproduction/queries/figure10_sample.rq",
+        "local_file_sha256": "78f0976aa9c62fc4df212e2abc2fc5a8036558c18daa877e314c5b26445a1a9e",
+        "status": "differences_observed",
+        "case_whitespace_comments": "Khác cách viết hoa, khoảng trắng và comments; không dùng để chứng minh giống từng byte.",
+        "prefix_declarations_visible_in_image": false,
+        "prefixes_added_in_local_file": {
+          "bto": "http://w3id.org/emmo-bto/bto#",
+          "emmo": "https://w3id.org/emmo#"
+        },
+        "prefix_provenance": "Chỉ đọc từ file .rq cục bộ để hỗ trợ parser; không chứng minh namespace đầy đủ trong ảnh bài báo.",
+        "differences": [
+          {
+            "category": "punctuation",
+            "image_observation": "Không có dấu chấm cuối triple cuối OPTIONAL; có dấu chấm sau dấu } của OPTIONAL.",
+            "local_observation": "Có dấu chấm cuối triple cuối OPTIONAL; không có dấu chấm sau dấu } của OPTIONAL.",
+            "effect": "Cả hai bản qua parser RDFLib; đây là thay đổi dấu phân cách, không thấy thay đổi graph pattern."
+          }
+        ],
+        "image_transcription_syntax_check_with_local_prefixes": {
+          "status": "parsed",
+          "engine": "rdflib.plugins.sparql.parser.parseQuery",
+          "version": "7.6.0",
+          "executed": false
+        },
+        "local_query_syntax_check": {
+          "status": "parsed",
+          "engine": "rdflib.plugins.sparql.parser.parseQuery",
+          "version": "7.6.0",
+          "executed": false
+        },
+        "syntax_check_limit": "Chỉ kiểm tra parse, không chạy query, không chứng minh tương đương Stardog SL."
+      }
+    },
+    {
+      "figure": 11,
+      "pdf_page_1_based": 12,
+      "embedded_image": {
+        "size_px": [
+          1700,
+          884
+        ],
+        "sha256": "e9fb657123f221ef6086bd5f0849e0e1a0b7099dfa0ae3bf6251d8678bd474ac"
+      },
+      "paper_execution_context": {
+        "source": "figure caption and visible UI",
+        "platform": "Stardog Studio / Stardog 7+",
+        "reasoning_level": "SL",
+        "reasoning_ui": "on",
+        "database_label": "BTO",
+        "complete_database_snapshot": "not_available_from_image"
+      },
+      "columns": [
+        "hs",
+        "hardwareSpecs",
+        "p",
+        "value"
+      ],
+      "observed_row_count": 6,
+      "rows": [
+        {
+          "source_row": 1,
+          "cells": {
+            "hs": {
+              "display_text": "chameo:hasHardwareSpecification",
+              "visibility": "visible"
+            },
+            "hardwareSpecs": {
+              "display_text": "bto:CurrentSpecification1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasNumericalValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"0.01\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 2,
+          "cells": {
+            "hs": {
+              "display_text": "chameo:hasHardwareSpecification",
+              "visibility": "visible"
+            },
+            "hardwareSpecs": {
+              "display_text": "bto:HardwareModel1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasStringValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"B2985A\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 3,
+          "cells": {
+            "hs": {
+              "display_text": "chameo:hasHardwareSpecification",
+              "visibility": "visible"
+            },
+            "hardwareSpecs": {
+              "display_text": "bto:HardwareType1",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "emmo:hasStringValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"Femto/Picoammeter and Electrometer/High Resistance Meter\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 4,
+          "cells": {
+            "hs": {
+              "display_text": "chameo:hasHardwareSpecification",
+              "visibility": "visible"
+            },
+            "hardwareSpecs": {
+              "display_text": "bto:Manufacturer2",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "foaf:name",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"Keysight Technologies\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 5,
+          "cells": {
+            "hs": {
+              "display_text": "chameo:hasHardwareSpecification",
+              "visibility": "visible"
+            },
+            "hardwareSpecs": {
+              "display_text": "bto:VoltageSpecificatio...",
+              "visibility": "truncated",
+              "full_term": null,
+              "note": "Không khôi phục tên đầy đủ từ nguồn Turtle hoặc kết quả chạy."
+            },
+            "p": {
+              "display_text": "emmo:hasNumericalValue",
+              "visibility": "visible"
+            },
+            "value": {
+              "display_text": "\"1000\"",
+              "visibility": "visible"
+            }
+          }
+        },
+        {
+          "source_row": 6,
+          "cells": {
+            "hs": {
+              "display_text": "chameo:hasDateOfCalibration",
+              "visibility": "visible"
+            },
+            "hardwareSpecs": {
+              "display_text": "2020-01-25T00:00:00",
+              "visibility": "visible"
+            },
+            "p": {
+              "display_text": "",
+              "visibility": "blank_cell",
+              "binding_status": "not_observable_from_image"
+            },
+            "value": {
+              "display_text": "",
+              "visibility": "blank_cell",
+              "binding_status": "not_observable_from_image"
+            }
+          }
+        }
+      ],
+      "query_observed_without_prefixes": "select distinct ?hs ?hardwareSpecs ?hardwareSpecs ?p ?value\nwhere {\n  ?hardware a bto:BatteryCharacterizationHardware .\n  ?hardware ?hs ?hardwareSpecs .\n  filter (?hs = chameo:hasHardwareSpecification || ?hs = chameo:hasDateOfCalibration) .\n  optional {\n    ?hardwareSpecs ?p ?value .\n    filter (?p = emmo:hasStringValue || ?p = emmo:hasNumericalValue || ?p = foaf:name) .\n  }\n} order by ASC(?hardwareSpecs)",
+      "query_audit": {
+        "local_file": "research/bto_reproduction/queries/figure11_hardware.rq",
+        "local_file_sha256": "b5004a147e3e037ea48c0d946f9a2d2c9c87f2c8ee813766f8f399d1014f26f5",
+        "status": "differences_observed",
+        "case_whitespace_comments": "Khác cách viết hoa, khoảng trắng và comments; không dùng để chứng minh giống từng byte.",
+        "prefix_declarations_visible_in_image": false,
+        "prefixes_added_in_local_file": {
+          "bto": "http://w3id.org/emmo-bto/bto#",
+          "chameo": "http://w3id.org/emmo-chameo/chameo#",
+          "emmo": "https://w3id.org/emmo#",
+          "foaf": "http://xmlns.com/foaf/0.1/"
+        },
+        "prefix_provenance": "Chỉ đọc từ file .rq cục bộ để hỗ trợ parser; không chứng minh namespace đầy đủ trong ảnh bài báo.",
+        "differences": [
+          {
+            "category": "distinct",
+            "image_observation": "SELECT DISTINCT",
+            "local_observation": "SELECT không DISTINCT",
+            "effect": "Có thể ảnh hưởng số binding lặp giống hệt; chưa xác định ảnh hưởng với kết quả đã lưu."
+          },
+          {
+            "category": "projection",
+            "image_observation": "?hardwareSpecs xuất hiện hai lần trong SELECT; bảng kết quả chỉ có một cột hardwareSpecs.",
+            "local_observation": "?hardwareSpecs xuất hiện một lần.",
+            "effect": "Giữ nguyên bản chép ảnh và ghi sự không khớp projection/bảng; không tự sửa hoặc suy ra hành vi Stardog."
+          },
+          {
+            "category": "ordering",
+            "image_observation": "ORDER BY ASC(?hardwareSpecs)",
+            "local_observation": "Không có ORDER BY.",
+            "effect": "Khác yêu cầu thứ tự; ORDER BY tự nó không loại dòng."
+          }
+        ],
+        "image_transcription_syntax_check_with_local_prefixes": {
+          "status": "parsed",
+          "engine": "rdflib.plugins.sparql.parser.parseQuery",
+          "version": "7.6.0",
+          "executed": false
+        },
+        "local_query_syntax_check": {
+          "status": "parsed",
+          "engine": "rdflib.plugins.sparql.parser.parseQuery",
+          "version": "7.6.0",
+          "executed": false
+        },
+        "syntax_check_limit": "Chỉ kiểm tra parse, không chạy query, không chứng minh tương đương Stardog SL."
+      }
+    }
+  ],
+  "summary": {
+    "observed_rows": 17,
+    "observed_cells": 65,
+    "blank_cells": 6,
+    "truncated_cells": 1,
+    "unicode_ambiguous_cells": 1
+  },
+  "comparison_policy": {
+    "target": "display_level_expected_with_explicit_unknowns",
+    "row_order": "source_row giữ thứ tự trong ảnh; không dùng thứ tự làm pass/fail binding khi chưa đồng bộ query, RDF terms và engine.",
+    "duplicates": "Không gộp binding chỉ vì cùng chuỗi hiển thị; DISTINCT không gộp hai RDF literal khác language tag.",
+    "unknown_fields": "Chưa thể kết luận exact RDF-term match cho datatype, language, IRI, ô trống hoặc tên bị cắt.",
+    "normalization": "Không tự đổi chuỗi thành số, suy ra ngày có datatype/timezone, mở rộng prefix hoặc chuẩn hóa μ/µ; nếu dùng phải ghi thành chính sách/thí nghiệm riêng.",
+    "acceptance": "Hoàn thành T04 là có expected độc lập và query audit; không phải tái lập thành công BTO.",
+    "next_tasks": "T05 xác định phiên bản/imports; T09 phân tích từng binding và query version trước khi kết luận nguyên nhân sai khác."
+  }
+}

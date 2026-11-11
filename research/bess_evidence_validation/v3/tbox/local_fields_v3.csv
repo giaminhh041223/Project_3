@@ -1,0 +1,12 @@
+field,decision,purpose,reasonNoOntologyTerm
+referenceCycle,D3-2,chu kỳ tham chiếu cho Q_ref,"không có term nguồn; là trường dữ liệu, không phải ontology term"
+sohDefinition,D3-1,ghi D1/D2,"SoH là tỉ lệ theo D3-1, không dùng lớp StateOfHealth (RQ3.2 đóng)"
+stage,D3-4,BOL/MOL/EOL theo %SoH,"không có term nguồn; là nhãn suy ra, không phải lớp"
+kneeObserved,D3-5,cờ knee + phương pháp,không có term nguồn; cấm gán cơ chế
+evidenceTier,D3-7,A/B,"khái niệm của v3, không có term nguồn"
+measurementRate,D3-6/D3-8,C-rate của phép đo,"thuộc tính của context, không tự chế quantity class"
+temperatureBasis,D3-6,nhiệt độ cell/buồng,như trên
+socBasis,D3-8,cơ sở tham chiếu SOC,"RQ3.2 đóng; chỉ ghi cơ sở, không tạo SoC class"
+socWindowAchieved,D3-6,cửa sổ SOC thực đạt,như trên
+eolThreshold,D3-3,80%,"config, không phải ontology term"
+definitionId,provenance,trỏ DEC-V3-002,"provenance, không phải term"

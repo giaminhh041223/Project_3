@@ -1,0 +1,24 @@
+{
+  "task": "T15",
+  "status": "PASS_SOURCE_VALUES",
+  "method": "scipy.io.loadmat; actual MAT branch ch; zero-based index 839",
+  "source_sha256": "144cdf5aec7467bcce5445e132495e8477f4e08d9963c221d8ba5d7970a7a97d",
+  "branch_samples": 840,
+  "source_values": {
+    "t": 189322.0,
+    "v": 4.19986,
+    "i": 1482.74,
+    "q": 345.193,
+    "T": 40.663
+  },
+  "expected_values_checked": 5,
+  "python": "3.13.0",
+  "packages": {
+    "scipy": "1.14.1",
+    "numpy": "2.4.6"
+  },
+  "warnings": [
+    "A NumPy version >=1.23.5 and <2.3.0 is required for this version of SciPy (detected version 2.4.6)"
+  ],
+  "limit": "Reader comparison, not physical validation or independent domain approval."
+}

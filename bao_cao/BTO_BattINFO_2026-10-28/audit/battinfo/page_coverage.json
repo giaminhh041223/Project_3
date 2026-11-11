@@ -1,0 +1,291 @@
+{
+  "source_sha256": "96a04a269bad619a039a23d76f2d775be88345cec7c7000db173cd3811ad3bdb",
+  "manual_read_complete": true,
+  "pages_read": 28,
+  "denominator": 28,
+  "main_article_pages": 26,
+  "supporting_information_read": false,
+  "supporting_information_status": "not_obtained; official Wiley route inaccessible in web tool on 2026-10-28",
+  "coverage": [
+    {
+      "pdf_page": 1,
+      "article_page": null,
+      "topic": "DTU cover, citation/year/DOI and general rights",
+      "text_characters_fresh_extraction": 1621,
+      "text_sha256": "11f878c58af2a3d6dddfc39221dcc8f7c2ac35b3755116003a321b02ef5cd507",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 2,
+      "article_page": null,
+      "topic": "Image-only Wiley Analytical Science advertisement; no article page",
+      "text_characters_fresh_extraction": 0,
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": "Advertisement is an image; text extraction is empty, visually reviewed"
+    },
+    {
+      "pdf_page": 3,
+      "article_page": 1,
+      "topic": "Abstract, Section 1 beginning, author affiliations, CC attribution notice",
+      "text_characters_fresh_extraction": 4618,
+      "text_sha256": "351b7ef8b9ba7c2470104df08d1f9cc8c2f5a9c6cc07471a441fb4505c630556",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 4,
+      "article_page": 2,
+      "topic": "Section 1 data heterogeneity, FAIR and battery ambiguity",
+      "text_characters_fresh_extraction": 7589,
+      "text_sha256": "790c4fe0eb8f2c07daacad725133fb549a7584624dedcf725b9b624a643a4ab8",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 5,
+      "article_page": 3,
+      "topic": "Figure 1, Section 1 ending, Section 2 Semantic Web beginning",
+      "text_characters_fresh_extraction": 4212,
+      "text_sha256": "e983cff657fd73db2da351768017bcdebd8c7956fce3acb61ca04b51826fcb08",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 6,
+      "article_page": 4,
+      "topic": "Section 2 RDF/IRI, Section 3 ontology/OWL/reasoners, Section 3.1 beginning",
+      "text_characters_fresh_extraction": 6907,
+      "text_sha256": "dc323715130292b992e955f0b0ceb87d39990234cfcc049218c979cfc7b19de2",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 7,
+      "article_page": 5,
+      "topic": "Table 1 primitives, Figure 2 ontology hierarchy, Section 3.1",
+      "text_characters_fresh_extraction": 4371,
+      "text_sha256": "5b934ed783fa05144f3cdb3ef7f94aa139acf17ce2cab50db60f1fd079cf0ea6",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 8,
+      "article_page": 6,
+      "topic": "Sections 3.1 ending, 3.2 EMMO perspectives, 3.3 beginning",
+      "text_characters_fresh_extraction": 7006,
+      "text_sha256": "efd6dc071c07d939c8ead729e9a61d1973455f6ea710f3c2b9fe77d2259bef36",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 9,
+      "article_page": 7,
+      "topic": "Figure 3 physical/measurement/model worlds, Section 3.3 MODA/OSMO",
+      "text_characters_fresh_extraction": 4395,
+      "text_sha256": "05a9c01b3f54966169da4b8371d5e5afa8c6252264bb5932b06536ab26c72951",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 10,
+      "article_page": 8,
+      "topic": "Table 2 EMMO ecosystem, CHADA, Section 4 beginning",
+      "text_characters_fresh_extraction": 5746,
+      "text_sha256": "ecc65697189a0d3dadcff4fb9e9cba17a5daf44dd7d69af00c0ebc89d5726d91",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 11,
+      "article_page": 9,
+      "topic": "Section 4 initiatives, Section 4.1 BattINFO, historical release plans",
+      "text_characters_fresh_extraction": 7076,
+      "text_sha256": "68b8477b69a6df08572a41928daf60c2b590e460a070b0ac73f130fa9f83dd5b",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 12,
+      "article_page": 10,
+      "topic": "Figure 4 annotations, Section 4.1.1 electrode, Table 3 definitions",
+      "text_characters_fresh_extraction": 3460,
+      "text_sha256": "78847382567aa92bba3bae24be67ae4fb62ee45482443ce09da8e02002d448ba",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 13,
+      "article_page": 11,
+      "topic": "Figure 5 components, electrode roles/wording error, Section 4.1.2 electrolyte",
+      "text_characters_fresh_extraction": 4139,
+      "text_sha256": "1af79140897133145784bb9cd0fd1934adc8a38c4ceb5f70facf95d61ac8a9ee",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 14,
+      "article_page": 12,
+      "topic": "Figure 6 electrolyte, Section 4.1.3 ion bridge and separator",
+      "text_characters_fresh_extraction": 4121,
+      "text_sha256": "225bf5bbb9db307cd39ea03ea167cc3a456c51ce9ae8cf95c38e35699b2e4431",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 15,
+      "article_page": 13,
+      "topic": "Sections 4.1.4 battery and 4.1.5 measurement, Figure 7",
+      "text_characters_fresh_extraction": 3963,
+      "text_sha256": "b0b113e36f8ffe864f2a612ac2d431ed9ef802d1198cfc88779a984b3e3fb5c0",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 16,
+      "article_page": 14,
+      "topic": "Table 4 eleven quantities, Nernst and Butler-Volmer equations",
+      "text_characters_fresh_extraction": 5095,
+      "text_sha256": "92ec77a647263889e0cc5ea96c5301e491c6eabc23c6054b7372cf4966a3fe7e",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 17,
+      "article_page": 15,
+      "topic": "Figure 8 equation dependencies, Sections 4.1.6 outlook and 4.2 BVCO",
+      "text_characters_fresh_extraction": 3722,
+      "text_sha256": "325dd32ae1979c3ec233876cc3d31ced4d62c9ad1564b535d0c85bcfb916e43e",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 18,
+      "article_page": 16,
+      "topic": "Figures 9 value chain and 10 BVCO-BattINFO alignment",
+      "text_characters_fresh_extraction": 1201,
+      "text_sha256": "20d0ac4834b002e37095fdc49b96e874ea6abf7507291a4b4690cb8e8923fe6d",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 19,
+      "article_page": 17,
+      "topic": "Manufactured vs functional parts, Section 5 applications and 5.1 beginning",
+      "text_characters_fresh_extraction": 6833,
+      "text_sha256": "a26f982008a9b349a3eb8c73128df6eadf277821149bfbb12d6ae4ba0e3ba95e",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 20,
+      "article_page": 18,
+      "topic": "Sections 5.1 neutral authoring, 5.2 concept search, 5.3 common access",
+      "text_characters_fresh_extraction": 6877,
+      "text_sha256": "b0105f1443ce5b262975869c821a5d05d52a2095b932ed594daad6026a02c1a9",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 21,
+      "article_page": 19,
+      "topic": "Section 5.3 shared services/AI, Section 6 challenges beginning",
+      "text_characters_fresh_extraction": 7153,
+      "text_sha256": "2e5cdb2def6776dcc6929e63c178341d64330d55af6c3d2e28adb19ecd6a740c",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 22,
+      "article_page": 20,
+      "topic": "Section 6 challenges/tools, Section 7 summary beginning",
+      "text_characters_fresh_extraction": 7183,
+      "text_sha256": "f9c3db61e01291fb3e5b774f00a470e25a07f7b6722d934732d12fc4738a2b9a",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 23,
+      "article_page": 21,
+      "topic": "Summary ending, SI declaration, acknowledgements, COI and refs [1]-[14]",
+      "text_characters_fresh_extraction": 6366,
+      "text_sha256": "b6a6895ea056792645494fa9be287d45307991ca37d6f71c5b19b9cfd4ccd208",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 24,
+      "article_page": 22,
+      "topic": "References [15]-[70]",
+      "text_characters_fresh_extraction": 7357,
+      "text_sha256": "46d0a76e913b31bd7aa4df0ff7bb298e6e0a93d402709cd7b94ba9d06accfd44",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 25,
+      "article_page": 23,
+      "topic": "References [71]-[112]",
+      "text_characters_fresh_extraction": 5979,
+      "text_sha256": "5cd924ba5f5c096767368d5d75601436d66465201252f836b43127bdb6623943",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 26,
+      "article_page": 24,
+      "topic": "Biographies: Clark, Bleken, Stier, Flores",
+      "text_characters_fresh_extraction": 2769,
+      "text_sha256": "73ac672dee0f2384f3bce550bbd153ab326bed7f5d306524d0aec73c75f15cb1",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 27,
+      "article_page": 25,
+      "topic": "Biographies: Andersen, Marcinek, Szczesna-Chrzan, Gaberscek",
+      "text_characters_fresh_extraction": 2898,
+      "text_sha256": "a3e5e89e9abd133a5492141241989fdbd0f79699e3008a8459e25c1c9114286f",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    },
+    {
+      "pdf_page": 28,
+      "article_page": 26,
+      "topic": "Biographies: Palacin, Uhrin, Friis",
+      "text_characters_fresh_extraction": 2234,
+      "text_sha256": "f1217524aa2a3c0e82a1ecf2c1f2a397f46cc665df9dd7d541a58d4b2ef1a165",
+      "text_read": true,
+      "visual_review": "existing 360-dpi full-page contact sheet checked; individual source figures/tables additionally checked",
+      "special_note": null
+    }
+  ]
+}

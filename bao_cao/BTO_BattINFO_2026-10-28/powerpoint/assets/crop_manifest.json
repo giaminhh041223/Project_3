@@ -1,0 +1,12 @@
+{
+  "source": "sources/BTO_DelNostro_2025.pdf",
+  "pdf_page": 12,
+  "figure": 10,
+  "rectangle_pdf_points": [
+    90,
+    227,
+    505,
+    354
+  ],
+  "method": "Exact unaltered clipped rendering at 360dpi"
+}

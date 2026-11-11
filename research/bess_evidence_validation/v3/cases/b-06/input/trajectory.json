@@ -1,0 +1,180 @@
+{
+  "trajectoryId": "T3-isu-g6c1",
+  "cellId": "urn:bev:v3:cell:isu-g6c1",
+  "subjectLevel": "cell",
+  "sourceId": "ISU_ILCC",
+  "metric": "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5",
+  "claimClass": "trajectory",
+  "trajectoryKind": "checkpoint",
+  "evidenceTier": "A",
+  "measurementRate": "C/5",
+  "temperatureBasis": "cell 30 C incubator",
+  "socBasis": "protocol label = % of fixed BOL capacity; reconstructed SoC = % of cycle capacity",
+  "socWindowAchieved": "0-100% SoC (C/5 CC/CV)",
+  "sohDefinition": "D2",
+  "referenceCycle": {
+    "method": "first-checkpoint",
+    "indexes": [
+      1
+    ],
+    "value": 0.283246
+  },
+  "points": [
+    {
+      "checkpointIndex": 1,
+      "capacityAh": 0.283246,
+      "soh": 1.0
+    },
+    {
+      "checkpointIndex": 2,
+      "capacityAh": 0.280444,
+      "soh": 0.99011
+    },
+    {
+      "checkpointIndex": 3,
+      "capacityAh": 0.277211,
+      "soh": 0.978694
+    },
+    {
+      "checkpointIndex": 4,
+      "capacityAh": 0.274618,
+      "soh": 0.96954
+    },
+    {
+      "checkpointIndex": 5,
+      "capacityAh": 0.273092,
+      "soh": 0.964151
+    },
+    {
+      "checkpointIndex": 6,
+      "capacityAh": 0.270864,
+      "soh": 0.956286
+    },
+    {
+      "checkpointIndex": 7,
+      "capacityAh": 0.268333,
+      "soh": 0.947351
+    },
+    {
+      "checkpointIndex": 8,
+      "capacityAh": 0.266078,
+      "soh": 0.939388
+    },
+    {
+      "checkpointIndex": 9,
+      "capacityAh": 0.265274,
+      "soh": 0.936549
+    },
+    {
+      "checkpointIndex": 10,
+      "capacityAh": 0.263582,
+      "soh": 0.930577
+    },
+    {
+      "checkpointIndex": 11,
+      "capacityAh": 0.260956,
+      "soh": 0.921304
+    },
+    {
+      "checkpointIndex": 12,
+      "capacityAh": 0.259536,
+      "soh": 0.916293
+    },
+    {
+      "checkpointIndex": 13,
+      "capacityAh": 0.257428,
+      "soh": 0.908849
+    },
+    {
+      "checkpointIndex": 14,
+      "capacityAh": 0.255422,
+      "soh": 0.901769
+    },
+    {
+      "checkpointIndex": 15,
+      "capacityAh": 0.254124,
+      "soh": 0.897184
+    },
+    {
+      "checkpointIndex": 16,
+      "capacityAh": 0.252493,
+      "soh": 0.891427
+    },
+    {
+      "checkpointIndex": 17,
+      "capacityAh": 0.251378,
+      "soh": 0.88749
+    },
+    {
+      "checkpointIndex": 18,
+      "capacityAh": 0.250151,
+      "soh": 0.88316
+    },
+    {
+      "checkpointIndex": 19,
+      "capacityAh": 0.248765,
+      "soh": 0.878266
+    },
+    {
+      "checkpointIndex": 20,
+      "capacityAh": 0.246225,
+      "soh": 0.869298
+    },
+    {
+      "checkpointIndex": 21,
+      "capacityAh": 0.24665,
+      "soh": 0.870798
+    },
+    {
+      "checkpointIndex": 22,
+      "capacityAh": 0.244023,
+      "soh": 0.861523
+    },
+    {
+      "checkpointIndex": 23,
+      "capacityAh": 0.240775,
+      "soh": 0.850058
+    },
+    {
+      "checkpointIndex": 24,
+      "capacityAh": 0.23785,
+      "soh": 0.83973
+    },
+    {
+      "checkpointIndex": 25,
+      "capacityAh": 0.23449,
+      "soh": 0.827868
+    },
+    {
+      "checkpointIndex": 26,
+      "capacityAh": 0.230492,
+      "soh": 0.813751
+    },
+    {
+      "checkpointIndex": 27,
+      "capacityAh": 0.22617,
+      "soh": 0.798495
+    },
+    {
+      "checkpointIndex": 28,
+      "capacityAh": 0.224447,
+      "soh": 0.792411
+    },
+    {
+      "checkpointIndex": 29,
+      "capacityAh": 0.218075,
+      "soh": 0.769914
+    },
+    {
+      "checkpointIndex": 30,
+      "capacityAh": 0.21219,
+      "soh": 0.749138
+    }
+  ],
+  "evidence": {
+    "locator": "external/data_src/isu_ilcc/RPT_json.zip!Release 1.0/G6C1.json",
+    "sha256": "3d72b176789b07d9547ad6fda4c2531f276a6fd039a36ed407051c1cf9563072"
+  },
+  "amendmentId": "DEC-V3-007",
+  "definitionId": "DEC-V3-002"
+}

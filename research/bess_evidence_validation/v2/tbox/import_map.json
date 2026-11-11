@@ -1,0 +1,30 @@
+{
+  "bto": {
+    "https://w3id.org/emmo/domain/characterisation-methodology/chameo": "chameo_1.0.0.ttl",
+    "https://w3id.org/emmo/1.0.2/reference/symbolic": "emmo_1.0.2.ttl",
+    "https://w3id.org/emmo/domain/battery/battery": "bdo_0.18.6_battery.ttl",
+    "https://w3id.org/emmo/domain/battery/reference/battery-quantities": "bdo_0.18.6_battery-quantities.ttl",
+    "https://w3id.org/emmo/domain/battery/0.18.6/dependencies": "bdo_0.18.6_battery-dependencies.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/electrochemistry": "edo_0.31.1_electrochemistry.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities": "edo_0.31.1_electrochemistry-quantities.ttl"
+  },
+  "battinfo": {
+    "https://w3id.org/emmo": "emmo_1.0.2.ttl",
+    "https://w3id.org/battinfo/0.8.0/battinfo": "battinfo_5617393.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/battery": "bdo_0.21.0_battery.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/dependencies": "bdo_0.21.0_dependencies.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/reference/battery-quantities": "bdo_0.21.0_battery-quantities.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-cell-geometry": "bdo_0.21.0_modules/battery-cell-geometry.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-manufacturing": "bdo_0.21.0_modules/battery-manufacturing.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-testing": "bdo_0.21.0_modules/battery-testing.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-products": "bdo_0.21.0_modules/battery-products.ttl",
+    "https://w3id.org/emmo/domain/battery/0.21.0/reference/battery-reference": "bdo_0.21.0_modules/battery-reference.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/0.39.0/electrochemistry": "edo_0.39.0_electrochemistry.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/0.39.0/dependencies": "edo_0.39.0_electrochemistry-dependencies.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/0.39.0/modules/electrochemistry-manufacturing": "edo_0.39.0_modules_electrochemistry-manufacturing.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/0.39.0/modules/electrochemistry-testing": "edo_0.39.0_modules_electrochemistry-testing.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/0.39.0/reference/electrochemistry-quantities": "edo_0.39.0_reference_electrochemistry-quantities.ttl",
+    "https://w3id.org/emmo/domain/electrochemistry/0.39.0/reference/electrochemistry-reference": "edo_0.39.0_reference_electrochemistry-reference.ttl",
+    "https://w3id.org/emmo/domain/chemical-substance/0.15.0/chemical-substance": "chemsub_0.15.0_chemical-substance.ttl"
+  }
+}

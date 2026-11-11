@@ -1,0 +1,690 @@
+{
+  "checked_date": "2026-10-28",
+  "paper_doi": "https://doi.org/10.1002/aenm.202102702",
+  "source_pdf": "D:\\Project_3\\bai_giang_bto_battinfo\\sources\\BattINFO_Clark_2022.pdf",
+  "source_sha256": "96a04a269bad619a039a23d76f2d775be88345cec7c7000db173cd3811ad3bdb",
+  "pdf_pages": 28,
+  "article_page_offset": 2,
+  "figure_count": 10,
+  "table_count": 4,
+  "fresh_render_method": "PyMuPDF 1.27.2.3 at 360 dpi, same recorded clip, unmodified pixels compared with existing source assets",
+  "pixel_match_count": 14,
+  "pixel_mismatches": [],
+  "assets": [
+    {
+      "id": "BattINFO_Fig_01",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "01",
+      "pdf_page": 5,
+      "article_page": 3,
+      "rectangle_unrotated_points": [
+        116,
+        68,
+        482,
+        331
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1830,
+        1315
+      ],
+      "asset": "assets/BattINFO_Fig_01.png",
+      "asset_sha256": "987efb8ccb78a667549fb3eccbce2382059b1b7667df4ea69200c5bf3b5ad3fd",
+      "caption": "Figure 1. Conceptual overview of an ontology, its aspects, and applications. The core of an ontology is knowledge, which can be expressed as a map of concepts and relations, expressed in machine-readable code. Aspects of an ontology include annotations, which provide context and elucidations of concepts and relations that support the arrangement of concepts in a logical hierarchy. An ontology defines a consistent vocabulary and common conceptualization, which has applications that include software design, data interoperability, and automation.",
+      "caption_pdf_page": 5,
+      "caption_rectangle_unrotated_points": [
+        49.02370071411133,
+        332.185791015625,
+        551.1117553710938,
+        374.2178039550781
+      ],
+      "caption_asset": "assets/BattINFO_Fig_01_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_01.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_01_caption.png",
+      "actual_sha256": "987efb8ccb78a667549fb3eccbce2382059b1b7667df4ea69200c5bf3b5ad3fd",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1830,
+        1315
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_02",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "02",
+      "pdf_page": 7,
+      "article_page": 5,
+      "rectangle_unrotated_points": [
+        115,
+        454,
+        482,
+        667
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1065
+      ],
+      "asset": "assets/BattINFO_Fig_02.png",
+      "asset_sha256": "b801e4bd1730488e472297baf953f601e0000920c02e6841a0f97c126d3c0b63",
+      "caption": "Figure 2. Overview of a hierarchical collection of ontologies, using the metaphor of a grapevine. The top-level contains relatively few core concepts, that are universally applicable, for example, physical units. Middle-level ontologies branch from the top-level and include concepts shared between many domains, for example, a measurement. Domain ontologies extend the middle level with concepts specific to some technical field, for example, a battery cycling measurement. The application ontology is the final level describing some specific use case for the ontology, for example, a specific laboratory with specific measurement equipment.",
+      "caption_pdf_page": 7,
+      "caption_rectangle_unrotated_points": [
+        48.777198791503906,
+        668.4662475585938,
+        550.8807373046875,
+        719.9942626953125
+      ],
+      "caption_asset": "assets/BattINFO_Fig_02_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_02.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_02_caption.png",
+      "actual_sha256": "b801e4bd1730488e472297baf953f601e0000920c02e6841a0f97c126d3c0b63",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1065
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_03",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "03",
+      "pdf_page": 9,
+      "article_page": 7,
+      "rectangle_unrotated_points": [
+        116,
+        67,
+        482,
+        322
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1830,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_03.png",
+      "asset_sha256": "0828850b54cbcf2f93561e912cc23ba7d3cc904592ae0a7261bb3d44cd955ae7",
+      "caption": "Figure 3. A simplified conceptual overview of the multidisciplinary links between the physical, material characterization, and modelling worlds in defined in EMMO. Terms are shown in blocks connected by arrows indicating relations. Arrows point from the subject to the object.",
+      "caption_pdf_page": 9,
+      "caption_rectangle_unrotated_points": [
+        49.02370071411133,
+        325.34588623046875,
+        551.1196899414062,
+        348.3858947753906
+      ],
+      "caption_asset": "assets/BattINFO_Fig_03_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_03.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_03_caption.png",
+      "actual_sha256": "0828850b54cbcf2f93561e912cc23ba7d3cc904592ae0a7261bb3d44cd955ae7",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": true,
+      "portable_talk_asset": "talk_assets/BattINFO_Fig_03.png",
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1830,
+        1275
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_04",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "04",
+      "pdf_page": 12,
+      "article_page": 10,
+      "rectangle_unrotated_points": [
+        113,
+        68,
+        480,
+        318
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1250
+      ],
+      "asset": "assets/BattINFO_Fig_04.png",
+      "asset_sha256": "e0270b8dfbcf015ebfe9b21d1e002a2e04419555e30bc9a02f11c7a4372fc02c",
+      "caption": "Figure 4. Example of annotations for an entity in BattINFO as visualized in Protégé.",
+      "caption_pdf_page": 12,
+      "caption_rectangle_unrotated_points": [
+        46.18000030517578,
+        319.0594787597656,
+        329.9961242675781,
+        332.6034851074219
+      ],
+      "caption_asset": "assets/BattINFO_Fig_04_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_04.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_04_caption.png",
+      "actual_sha256": "e0270b8dfbcf015ebfe9b21d1e002a2e04419555e30bc9a02f11c7a4372fc02c",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1250
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_05",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "05",
+      "pdf_page": 13,
+      "article_page": 11,
+      "rectangle_unrotated_points": [
+        116,
+        68,
+        483,
+        323
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_05.png",
+      "asset_sha256": "8d269025a1c9ff738ee0c1e16b1c8710a41a462a0b9e68a5f2d052d06c478046",
+      "caption": "Figure 5. Simplified overview of some core concepts describing a battery in BattINFO. Arrows point from the subject to the object.",
+      "caption_pdf_page": 13,
+      "caption_rectangle_unrotated_points": [
+        49.02370071411133,
+        325.34588623046875,
+        489.1920166015625,
+        338.889892578125
+      ],
+      "caption_asset": "assets/BattINFO_Fig_05_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_05.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_05_caption.png",
+      "actual_sha256": "8d269025a1c9ff738ee0c1e16b1c8710a41a462a0b9e68a5f2d052d06c478046",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": true,
+      "portable_talk_asset": "talk_assets/BattINFO_Fig_05.png",
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1275
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_06",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "06",
+      "pdf_page": 14,
+      "article_page": 12,
+      "rectangle_unrotated_points": [
+        113,
+        68,
+        480,
+        323
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_06.png",
+      "asset_sha256": "dee91f61eca23b10a41b55b940416f4807c87c54f10b0065d9e4d62ff102f8b9",
+      "caption": "Figure 6. Overview of some electrolyte relations in BattINFO.",
+      "caption_pdf_page": 14,
+      "caption_rectangle_unrotated_points": [
+        46.18899917602539,
+        325.34588623046875,
+        255.43701171875,
+        338.889892578125
+      ],
+      "caption_asset": "assets/BattINFO_Fig_06_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_06.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_06_caption.png",
+      "actual_sha256": "dee91f61eca23b10a41b55b940416f4807c87c54f10b0065d9e4d62ff102f8b9",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1275
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_07",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "07",
+      "pdf_page": 15,
+      "article_page": 13,
+      "rectangle_unrotated_points": [
+        116,
+        447,
+        483,
+        704
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1285
+      ],
+      "asset": "assets/BattINFO_Fig_07.png",
+      "asset_sha256": "1979eca7be857698d7825fdefdb4a2ea385f48ded0e43db3bd87d8c0ce35c29a",
+      "caption": "Figure 7. Overview of relations ontologizing the measurement process in BattINFO. Arrows point from the subject to the object.",
+      "caption_pdf_page": 15,
+      "caption_rectangle_unrotated_points": [
+        49.001800537109375,
+        706.5057373046875,
+        482.154052734375,
+        720.0497436523438
+      ],
+      "caption_asset": "assets/BattINFO_Fig_07_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_07.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_07_caption.png",
+      "actual_sha256": "1979eca7be857698d7825fdefdb4a2ea385f48ded0e43db3bd87d8c0ce35c29a",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": true,
+      "portable_talk_asset": "talk_assets/BattINFO_Fig_07.png",
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1285
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_08",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "08",
+      "pdf_page": 17,
+      "article_page": 15,
+      "rectangle_unrotated_points": [
+        116,
+        68,
+        483,
+        323
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1275
+      ],
+      "asset": "assets/BattINFO_Fig_08.png",
+      "asset_sha256": "fb38bae1f5d86b98d2c12bdb82fa4b872d5356c96f6d857abf1696e111c18ee1",
+      "caption": "Figure 8. Simplified overview of quantities coupling the electrochemical relations in the Butler–Volmer equation and the Nernst equation.",
+      "caption_pdf_page": 17,
+      "caption_rectangle_unrotated_points": [
+        49.10179901123047,
+        325.6607971191406,
+        511.5732727050781,
+        339.2048034667969
+      ],
+      "caption_asset": "assets/BattINFO_Fig_08_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_08.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_08_caption.png",
+      "actual_sha256": "fb38bae1f5d86b98d2c12bdb82fa4b872d5356c96f6d857abf1696e111c18ee1",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": true,
+      "portable_talk_asset": "talk_assets/BattINFO_Fig_08.png",
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1275
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_09",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "09",
+      "pdf_page": 18,
+      "article_page": 16,
+      "rectangle_unrotated_points": [
+        113,
+        68,
+        480,
+        324
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1280
+      ],
+      "asset": "assets/BattINFO_Fig_09.png",
+      "asset_sha256": "55f1e8e9c270b31ee559e92e20a07b724407970705286407e867687688c22c8e",
+      "caption": "Figure 9. Overview of the battery value chain definition. Arrows point from the subject to the object.",
+      "caption_pdf_page": 18,
+      "caption_rectangle_unrotated_points": [
+        46.18009948730469,
+        326.1558837890625,
+        384.06024169921875,
+        339.69989013671875
+      ],
+      "caption_asset": "assets/BattINFO_Fig_09_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_09.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_09_caption.png",
+      "actual_sha256": "55f1e8e9c270b31ee559e92e20a07b724407970705286407e867687688c22c8e",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1280
+      ]
+    },
+    {
+      "id": "BattINFO_Fig_10",
+      "source": "BattINFO",
+      "kind": "figure",
+      "label": "10",
+      "pdf_page": 18,
+      "article_page": 16,
+      "rectangle_unrotated_points": [
+        113,
+        448,
+        480,
+        705
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        1835,
+        1285
+      ],
+      "asset": "assets/BattINFO_Fig_10.png",
+      "asset_sha256": "3ceb6acdb1f8b68bdc0dd669b9ef3087539f576cf9a8f5b810f8a2f9637c835d",
+      "caption": "Figure 10. BVCO-BattINFO alignment.",
+      "caption_pdf_page": 18,
+      "caption_rectangle_unrotated_points": [
+        46.18009948730469,
+        706.2929077148438,
+        179.10009765625,
+        719.8369140625
+      ],
+      "caption_asset": "assets/BattINFO_Fig_10_caption.png",
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Exact PDF render; native raster detail is limited by embedded source resolution.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_10.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Fig_10_caption.png",
+      "actual_sha256": "3ceb6acdb1f8b68bdc0dd669b9ef3087539f576cf9a8f5b810f8a2f9637c835d",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": true,
+      "portable_talk_asset": "talk_assets/BattINFO_Fig_10.png",
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        1835,
+        1285
+      ]
+    },
+    {
+      "id": "BattINFO_Table_01",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "01",
+      "pdf_page": 7,
+      "article_page": 5,
+      "rectangle_unrotated_points": [
+        48,
+        67,
+        550,
+        225
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2510,
+        790
+      ],
+      "asset": "assets/BattINFO_Table_01.png",
+      "asset_sha256": "525d9b578cdcf32b34774965d0cc28516015274a52483b549741916c3d8d8f1b",
+      "caption": "Table 1. Primitive elements of ontologies.",
+      "structured_asset": "assets/BattINFO_Table_01.csv",
+      "structured_rows_including_header": 7,
+      "structured_columns": 2,
+      "row_boundaries_points": [
+        91,
+        105,
+        118,
+        141,
+        164,
+        188,
+        211,
+        224
+      ],
+      "column_boundaries_points": [
+        50,
+        113,
+        548
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_01.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_01.png",
+      "actual_sha256": "525d9b578cdcf32b34774965d0cc28516015274a52483b549741916c3d8d8f1b",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        2510,
+        790
+      ]
+    },
+    {
+      "id": "BattINFO_Table_02",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "02",
+      "pdf_page": 10,
+      "article_page": 8,
+      "rectangle_unrotated_points": [
+        45,
+        67,
+        548,
+        403
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2515,
+        1680
+      ],
+      "asset": "assets/BattINFO_Table_02.png",
+      "asset_sha256": "a03a54f17625dc2dd2016875b4530f0eb4c3dd78f9ffd65b7af81b9ca84d7e5b",
+      "caption": "Table 2. Overview of public domain and application ontologies based using the EMMO as top-level ontology.",
+      "structured_asset": "assets/BattINFO_Table_02.csv",
+      "structured_rows_including_header": 19,
+      "structured_columns": 2,
+      "row_boundaries_points": [
+        91,
+        105,
+        118,
+        131,
+        144,
+        157,
+        170,
+        184,
+        207,
+        220,
+        243,
+        256,
+        269,
+        282,
+        306,
+        329,
+        342,
+        365,
+        389,
+        402
+      ],
+      "column_boundaries_points": [
+        48,
+        205,
+        546
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_02.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_02.png",
+      "actual_sha256": "a03a54f17625dc2dd2016875b4530f0eb4c3dd78f9ffd65b7af81b9ca84d7e5b",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        2515,
+        1680
+      ]
+    },
+    {
+      "id": "BattINFO_Table_03",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "03",
+      "pdf_page": 12,
+      "article_page": 10,
+      "rectangle_unrotated_points": [
+        45,
+        460,
+        548,
+        718
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2515,
+        1290
+      ],
+      "asset": "assets/BattINFO_Table_03.png",
+      "asset_sha256": "359cf673fbf0125cd9e867e65158e0a6297d8ca1c13c321930647b9204b2a81f",
+      "caption": "Table 3. Definitions of some foundational terms in electrochemistry from authoritative sources.",
+      "structured_asset": "assets/BattINFO_Table_03.csv",
+      "structured_rows_including_header": 13,
+      "structured_columns": 3,
+      "row_boundaries_points": [
+        486,
+        499,
+        512,
+        545,
+        558,
+        571,
+        585,
+        598,
+        611,
+        624,
+        648,
+        671,
+        694,
+        716
+      ],
+      "column_boundaries_points": [
+        48,
+        98,
+        460,
+        546
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_03.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_03.png",
+      "actual_sha256": "359cf673fbf0125cd9e867e65158e0a6297d8ca1c13c321930647b9204b2a81f",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": false,
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        2515,
+        1290
+      ]
+    },
+    {
+      "id": "BattINFO_Table_04",
+      "source": "BattINFO",
+      "kind": "table",
+      "label": "04",
+      "pdf_page": 16,
+      "article_page": 14,
+      "rectangle_unrotated_points": [
+        45,
+        67,
+        548,
+        460
+      ],
+      "orientation_rotation_degrees_clockwise": 0,
+      "dpi": 360,
+      "dimensions_px": [
+        2515,
+        1965
+      ],
+      "asset": "assets/BattINFO_Table_04.png",
+      "asset_sha256": "8c8f81d1e3d3cac9e35de76c8bcd735b74bcaa03d536e6c849e059fe00dd5aae",
+      "caption": "Table 4. Overview of selected quantities used in the battery domain, as defined in BattINFO; A more extensive list and a guide to interpreting the physical dimensions are provided in Tables S4 and S5, Supporting Information.",
+      "structured_asset": "assets/BattINFO_Table_04.csv",
+      "structured_rows_including_header": 12,
+      "structured_columns": 5,
+      "row_boundaries_points": [
+        100,
+        114,
+        157,
+        190,
+        214,
+        227,
+        290,
+        313,
+        337,
+        370,
+        393,
+        436,
+        458
+      ],
+      "column_boundaries_points": [
+        48,
+        139,
+        245,
+        435,
+        518,
+        546
+      ],
+      "licence_note": "Creative Commons Attribution, stated on article page 1 (PDF page 3); licence version is not explicit in the PDF. Publisher version via DTU Orbit; PDF includes 2 front pages.",
+      "notes": "Coordinate-based selectable-text transcription. Merged cells are blank after first occurrence. Source render is authoritative; dimension exponents are textual, not validated symbolic units.",
+      "absolute_asset_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_04.png",
+      "absolute_caption_path": "D:\\Project_3\\bai_giang_bto_battinfo\\assets\\BattINFO_Table_04.png",
+      "actual_sha256": "8c8f81d1e3d3cac9e35de76c8bcd735b74bcaa03d536e6c849e059fe00dd5aae",
+      "hash_matches_recorded": true,
+      "recommended_for_talk": true,
+      "portable_talk_asset": "talk_assets/BattINFO_Table_04.png",
+      "fresh_render_pixel_matches": true,
+      "fresh_render_size": [
+        2515,
+        1965
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caseId": "H-001",
+  "bundleId": "H-001",
+  "origin": "synthetic",
+  "stratum": "holdout",
+  "split": "holdout",
+  "familyId": "byd-holdout",
+  "labeler": null,
+  "independentReview": false,
+  "operators": [
+    "invalid_quantity_definition",
+    "value_shift"
+  ],
+  "note": "Generated input only; intentionally no labels."
+}

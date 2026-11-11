@@ -1,0 +1,24 @@
+{
+  "columns": [
+    "hs",
+    "hardwareSpecs",
+    "p",
+    "value"
+  ],
+  "rows": [
+    {
+      "hs": {
+        "value": "http://w3id.org/emmo-chameo/chameo#hasDateOfCalibration",
+        "kind": "resource"
+      },
+      "hardwareSpecs": {
+        "value": "2020-01-25T00:00:00",
+        "kind": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "language": null
+      },
+      "p": null,
+      "value": null
+    }
+  ]
+}

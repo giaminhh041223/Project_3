@@ -1,0 +1,21 @@
+{
+  "missing_source_asset_coverage": [],
+  "source_assets": 37,
+  "equations_typeset": 3,
+  "main_pdf_pages": 78,
+  "atlas_pdf_pages": 37,
+  "pdf_font_missing_glyphs": {
+    "segoeui.ttf": [],
+    "segoeuib.ttf": [],
+    "segoeuii.ttf": [],
+    "segoeuiz.ttf": []
+  },
+  "packaged_source_hashes": "PASS",
+  "pdf_text_bbox_overflow": [],
+  "html_broken_images": [],
+  "html_console_errors": [],
+  "html_gallery_assets": 37,
+  "html_csv_links": 5,
+  "modal_open_zoom_close": "PASS",
+  "visual_inspection": "Reviewed all 78 final pages in contact sheets, selected full-resolution pages, desktop/mobile HTML, zoomed graph, and largest atlas pages. No visible clipping, overlaps, missing panels or broken glyphs found in inspected views. This is layout QA, not full reproduction or physical validation."
+}

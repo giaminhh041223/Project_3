@@ -1,0 +1,47 @@
+[
+  {
+    "evidenceId": "ev-byd-datasheet",
+    "type": "SourceDocument",
+    "publisher": "BYD",
+    "document": "Battery-Box Premium HVS BCU2.0 Datasheet",
+    "revision": "V1.0",
+    "sourceLocator": "p.2, table: technical parameters",
+    "hash": "sha256:c3de612d4595cab0c43170e315f88dc43589670e08ce84b9337999ba4d16735d",
+    "appliesToSubject": "asset:byd-hvs-5.1",
+    "licenceNote": "public access; no PDF redistribution assumed"
+  },
+  {
+    "evidenceId": "ev-byd-module-datasheet",
+    "type": "SourceDocument",
+    "publisher": "BYD",
+    "document": "Battery-Box Premium HVS BCU2.0 Datasheet",
+    "revision": "V1.0",
+    "sourceLocator": "p.2, module HVS parameters",
+    "hash": "sha256:c3de612d4595cab0c43170e315f88dc43589670e08ce84b9337999ba4d16735d",
+    "appliesToSubject": "asset:byd-hvs-module",
+    "licenceNote": "public access; no PDF redistribution assumed"
+  },
+  {
+    "evidenceId": "ev-oxford-readme",
+    "type": "SourceDocument",
+    "publisher": "University of Oxford",
+    "document": "Oxford Battery Degradation Dataset 1 Readme.txt",
+    "revision": "June 2017",
+    "sourceLocator": "Test subjects: 8 x Kokam CO LTD, SLPB533459H4, 740mAh",
+    "hash": "sha256:f04c8bdae97e98632b9daeaa7c71631990dbf5ecbf38711347fc470baefc0def",
+    "appliesToSubject": "asset:oxford-cell-group",
+    "licenceNote": "ODbL 1.0 / DbCL 1.0; cite DOI and Birkl 2017"
+  },
+  {
+    "evidenceId": "ev-oxford-mat",
+    "type": "MeasurementRecord",
+    "testId": "oxford-v1:ExampleDC_C1:ch:839",
+    "subject": "asset:oxford-cell-group",
+    "method": "ExampleDC 2C constant-current charge",
+    "source": "MAT",
+    "sourceLocator": "ExampleDC_C1.ch[839]",
+    "hash": "sha256:144cdf5aec7467bcce5445e132495e8477f4e08d9963c221d8ba5d7970a7a97d",
+    "appliesToSubject": "asset:oxford-cell-group",
+    "licenceNote": "ODbL 1.0 / DbCL 1.0"
+  }
+]

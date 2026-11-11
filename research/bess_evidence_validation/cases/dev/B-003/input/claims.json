@@ -1,0 +1,77 @@
+[
+  {
+    "claimId": "bto-separator-thickness",
+    "subject": "asset:bto-separator-sample",
+    "quantityKind": "quantitykind:Length",
+    "quantityDefinition": "test-reference",
+    "rawValue": 23,
+    "rawUnitText": "um",
+    "unitIri": "unit:MicroM",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-bto-separator",
+    "sourceEvidence": [
+      "ev-bto-paper"
+    ]
+  },
+  {
+    "claimId": "bto-separator-width",
+    "subject": "asset:bto-separator-sample",
+    "quantityKind": "quantitykind:Length",
+    "quantityDefinition": "test-reference",
+    "rawValue": 70,
+    "rawUnitText": "mm",
+    "unitIri": "unit:MilliM",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-bto-separator",
+    "sourceEvidence": [
+      "ev-bto-paper"
+    ]
+  },
+  {
+    "claimId": "bto-separator-length",
+    "subject": "asset:bto-separator-sample",
+    "quantityKind": "quantitykind:Length",
+    "quantityDefinition": "test-reference",
+    "rawValue": 50,
+    "rawUnitText": "mm",
+    "unitIri": "unit:MilliM",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-bto-separator",
+    "sourceEvidence": [
+      "ev-bto-paper"
+    ]
+  },
+  {
+    "claimId": "bto-ambient-temperature",
+    "subject": "asset:bto-separator-sample",
+    "quantityKind": "quantitykind:Temperature",
+    "quantityDefinition": "test-reference",
+    "rawValue": 15,
+    "rawUnitText": "°C",
+    "unitIri": "unit:DEG_C",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-bto-separator",
+    "sourceEvidence": [
+      "ev-bto-paper"
+    ]
+  },
+  {
+    "claimId": "bto-relative-humidity",
+    "subject": "asset:bto-separator-sample",
+    "quantityKind": "quantitykind:RelativeHumidity",
+    "quantityDefinition": "test-reference",
+    "rawValue": 65,
+    "rawUnitText": "%",
+    "unitIri": "unit:PERCENT",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-bto-separator",
+    "sourceEvidence": [
+      "ev-bto-paper"
+    ]
+  }
+]

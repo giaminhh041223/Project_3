@@ -1,0 +1,50 @@
+[
+  {
+    "assetId": "asset:byd-hvs-5.1",
+    "level": "stack",
+    "partOf": null,
+    "sourceEvidence": []
+  },
+  {
+    "assetId": "asset:oxford-cell-group",
+    "level": "cell",
+    "partOf": null,
+    "sourceEvidence": []
+  },
+  {
+    "assetId": "asset:bad-module",
+    "level": "module",
+    "partOf": "asset:oxford-cell-group",
+    "sourceEvidence": []
+  },
+  {
+    "assetId": "asset:bad-pack",
+    "level": "pack",
+    "partOf": "asset:missing",
+    "sourceEvidence": []
+  },
+  {
+    "assetId": "asset:bad-level",
+    "level": "battery",
+    "partOf": null,
+    "sourceEvidence": []
+  },
+  {
+    "assetId": "asset:cycle-a",
+    "level": "module",
+    "partOf": "asset:cycle-b",
+    "sourceEvidence": []
+  },
+  {
+    "assetId": "asset:cycle-b",
+    "level": "pack",
+    "partOf": "asset:cycle-a",
+    "sourceEvidence": []
+  },
+  {
+    "assetId": "asset:good-module",
+    "level": "module",
+    "partOf": "asset:byd-hvs-5.1",
+    "sourceEvidence": []
+  }
+]

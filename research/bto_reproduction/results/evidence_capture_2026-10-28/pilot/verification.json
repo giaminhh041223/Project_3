@@ -1,0 +1,43 @@
+{
+  "task": "T15",
+  "status": "PASS_PILOT_CHECKS",
+  "triples": 139,
+  "records": 1,
+  "subject_scope": "study_subject_description; physical cell ID unknown",
+  "query_rows": 6,
+  "mat_readings": 5,
+  "study_reported_statements": 1,
+  "unresolved_assertions": [
+    "study_capacity",
+    "T"
+  ],
+  "independent_expected": "expected.json; hand-authored separately from TTL/query",
+  "negative_checks_rejected": [
+    "q_as_rated_capacity",
+    "missing_source",
+    "resolved_temperature"
+  ],
+  "referenced_classes_verified": 9,
+  "term_source_files_checked": 5,
+  "runtime": {
+    "rdflib": "7.6.0",
+    "reasoning": "none",
+    "network": false
+  },
+  "input_sha256": {
+    "oxford_sample.ttl": "a5501a1260c8ecb401b93733a64d6642f93efe37d985dd534a418ab6efad2b79",
+    "inspect_record.rq": "088cd93364c4914e93ec8e5349a9a050958d06e4ae39954e18a4b5e73ff76533",
+    "expected.json": "b8bcab4b3d865f8c9e21e0c0c203a05181cea50e7e83af3cd8e1d37322800a72",
+    "verify_pilot.py": "647b2afffcc00c0e725101b7916c9f44e39612aab92bb10213d2ff0bfbb282d0",
+    "term_sources.json": "f06d4533b22aa0356bbe15100c30a779f47d730918c7c6e31d5ca8af8669a204"
+  },
+  "source_hashes": {
+    "MAT": "144cdf5aec7467bcce5445e132495e8477f4e08d9963c221d8ba5d7970a7a97d",
+    "README": "f04c8bdae97e98632b9daeaa7c71631990dbf5ecbf38711347fc470baefc0def"
+  },
+  "limits": [
+    "Application metadata referencing ontology classes; not full EMMO instance modeling.",
+    "Checks of one manually transcribed record are not a benchmark or a BESS validator.",
+    "No OWL consistency, physical safety, manufacturer-rated capacity, SoH or LLM result established."
+  ]
+}

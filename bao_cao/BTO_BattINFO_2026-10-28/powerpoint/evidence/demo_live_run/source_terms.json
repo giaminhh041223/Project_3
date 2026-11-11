@@ -1,0 +1,69 @@
+{
+  "sources": [
+    {
+      "file": "reference_terms/bto.ttl",
+      "sha256": "3c99b498f0084832bebd3ed5c40547575d596dd25b1a76d4f4893f81d7664839",
+      "repository": "emmo-repo/application-battery-testing-ontology",
+      "commit": "c4bcc82580861e18d08a6e3bebe893caf4c8c314",
+      "version_iris": [
+        "http://w3id.org/emmo-bto/1.0.2/bto"
+      ]
+    },
+    {
+      "file": "reference_terms/battery.ttl",
+      "sha256": "955e72b8c8ea80e2310a362ef814caa5934ee1272fe0f88173406a1b834d0884",
+      "repository": "emmo-repo/domain-battery",
+      "commit": "1b4e96c0667ed86d5e1e30d2ba4ef6f8a7937cb5",
+      "version_iris": [
+        "https://w3id.org/emmo/domain/battery/0.9.0-beta/battery"
+      ]
+    },
+    {
+      "file": "reference_terms/isq.ttl",
+      "sha256": "a81213f2f1373bc6995f583c14265360665e00186dfffa4d7ff3b02bcb598bfa",
+      "repository": "emmo-repo/EMMO",
+      "commit": "515f2663708bd7017abe614c3017cde66e027dc7",
+      "version_iris": [
+        "https://w3id.org/emmo/1.0.0-beta7/disciplines/isq"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "label": "Energy",
+      "iri": "https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2",
+      "verified": true
+    },
+    {
+      "label": "Power",
+      "iri": "https://w3id.org/emmo#EMMO_09b9021b_f97b_43eb_b83d_0a764b472bc2",
+      "verified": true
+    },
+    {
+      "label": "ElectricCharge",
+      "iri": "https://w3id.org/emmo#EMMO_1604f495_328a_4f28_9962_f4cc210739dd",
+      "verified": true
+    },
+    {
+      "label": "ThermodynamicTemperature",
+      "iri": "https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f",
+      "verified": true
+    },
+    {
+      "label": "BatteryModule",
+      "iri": "https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec",
+      "verified": true
+    },
+    {
+      "label": "BatteryCharacterizationHardware",
+      "iri": "http://w3id.org/emmo-bto/bto#BatteryCharacterizationHardware",
+      "verified": true
+    },
+    {
+      "label": "AmbientTemperature",
+      "iri": "http://w3id.org/emmo-bto/bto#AmbientTemperature",
+      "verified": true
+    }
+  ],
+  "scope": "Exact term references only; no import closure, owl:sameAs, equivalence alignment or EMMO-complete instance model."
+}

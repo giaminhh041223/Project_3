@@ -1,0 +1,418 @@
+{
+  "bto": {
+    "artifactId": "bto_subset",
+    "rev": 4,
+    "profile": "urn:bev:v2:tbox:bto-subset",
+    "source": "v2/tbox/upstream/bto_c4bcc825.ttl",
+    "sourceSha256": "1dfa0b755246fb980209698ca5edf15616ab9555d0c9bafa37ffab38212da897",
+    "output": "v2/tbox/bto_subset.ttl",
+    "outputSha256": "d1c3b4c8c89a37fb7fded90830655dc1588f1218e70b7b3d53317e835c15c3ab",
+    "graphSha256": "d03f691efdcba88a86f42f85f55943d4f6e628fc35c2a3f72aa072ad31228057",
+    "sourceTriples": 654,
+    "outputTriples": 711,
+    "classes": 68,
+    "properties": 38,
+    "restrictions": 32,
+    "restrictionSemantics": {
+      "total": 32,
+      "resolved": 32,
+      "danglingRestrictionCount": 0,
+      "dangling": 0,
+      "danglingRefs": [],
+      "builtinDatatypeRefs": []
+    },
+    "termSources": {
+      "battery_testing": "v2/tbox/upstream/bdo_0.18.6_battery-testing.ttl",
+      "battery_dependencies": "v2/tbox/upstream/bdo_0.18.6_battery-dependencies.ttl"
+    },
+    "bnodeSubjects": 32,
+    "imports": [
+      "https://w3id.org/emmo/1.0.2/reference/symbolic",
+      "https://w3id.org/emmo/domain/battery/battery",
+      "https://w3id.org/emmo/domain/battery/reference/battery-quantities",
+      "https://w3id.org/emmo/domain/characterisation-methodology/chameo",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry",
+      "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities"
+    ],
+    "importMap": {
+      "https://w3id.org/emmo/domain/characterisation-methodology/chameo": "chameo_1.0.0.ttl",
+      "https://w3id.org/emmo/1.0.2/reference/symbolic": "emmo_1.0.2.ttl",
+      "https://w3id.org/emmo/domain/battery/battery": "bdo_0.18.6_battery.ttl",
+      "https://w3id.org/emmo/domain/battery/reference/battery-quantities": "bdo_0.18.6_battery-quantities.ttl",
+      "https://w3id.org/emmo/domain/battery/0.18.6/dependencies": "bdo_0.18.6_battery-dependencies.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry": "edo_0.31.1_electrochemistry.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/reference/electrochemistry-quantities": "edo_0.31.1_electrochemistry-quantities.ttl"
+    },
+    "importAliases": {
+      "https://w3id.org/emmo/1.0.2/reference/symbolic": "https://w3id.org/emmo (EMMO monolith pin)",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry": "https://w3id.org/emmo/domain/electrochemistry (EDO 0.31.1 unversioned ontology IRI)"
+    },
+    "externalDefinitions": [
+      "https://w3id.org/emmo#Component",
+      "https://w3id.org/emmo#Height",
+      "https://w3id.org/emmo#Length",
+      "https://w3id.org/emmo#LengthUnit",
+      "https://w3id.org/emmo#Manufacturer",
+      "https://w3id.org/emmo#MeasurementUnit",
+      "https://w3id.org/emmo#Property",
+      "https://w3id.org/emmo#Width",
+      "https://w3id.org/emmo#hasBeginTask",
+      "https://w3id.org/emmo#hasDataValue",
+      "https://w3id.org/emmo#hasEndTask",
+      "https://w3id.org/emmo#hasInput",
+      "https://w3id.org/emmo#hasMeasurementUnit",
+      "https://w3id.org/emmo#hasNext",
+      "https://w3id.org/emmo#hasNumericalValue",
+      "https://w3id.org/emmo#hasOutput",
+      "https://w3id.org/emmo#hasProperPart",
+      "https://w3id.org/emmo#hasProperty",
+      "https://w3id.org/emmo#hasReferenceUnit",
+      "https://w3id.org/emmo#hasStringValue",
+      "https://w3id.org/emmo#hasTask",
+      "https://w3id.org/emmo#hasTemporaryParticipant",
+      "https://w3id.org/emmo#hasUriValue",
+      "https://w3id.org/emmo/domain/battery/battery#Battery",
+      "https://w3id.org/emmo/domain/battery/battery#BatteryMeasurement",
+      "https://w3id.org/emmo/domain/battery/battery#BatteryTimeSeriesDataSet",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#Anode",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#Cathode",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#FormFactor",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#OutputCable"
+    ],
+    "bridgeTerms": [
+      "https://w3id.org/emmo#hasInput",
+      "https://w3id.org/emmo#hasNext",
+      "https://w3id.org/emmo#hasOutput",
+      "https://w3id.org/emmo/domain/battery/battery#Battery",
+      "https://w3id.org/emmo/domain/battery/battery#BatteryMeasurement",
+      "https://w3id.org/emmo/domain/battery/battery#BatteryTimeSeriesDataSet",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#Anode",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#Cathode",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#FormFactor",
+      "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#OutputCable"
+    ],
+    "bridgeCandidates": "v2/tbox/bridge_candidates.csv",
+    "legacyEquivalenceDemoted": [
+      [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#Cathode",
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#electrochemistry_35c650ab_3b23_4938_b312_1b0dede2e6d5"
+      ],
+      [
+        "https://w3id.org/emmo/domain/battery/battery#Battery",
+        "https://w3id.org/emmo/domain/battery/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17"
+      ],
+      [
+        "https://w3id.org/emmo/domain/battery/battery#BatteryMeasurement",
+        "https://w3id.org/emmo/domain/battery/battery#battery_6c481323_498b_42c6_915a_53490f409430"
+      ],
+      [
+        "http://w3id.org/emmo-bto/bto#Fixture",
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#OutputCable"
+      ],
+      [
+        "https://w3id.org/emmo/domain/battery/battery#BatteryTimeSeriesDataSet",
+        "https://w3id.org/emmo/domain/battery/battery#battery_d9b99b14_44e8_473b_af8f_2a160429df69"
+      ],
+      [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#Anode",
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#electrochemistry_b6319c74_d2ce_48c0_a75a_63156776b302"
+      ],
+      [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#FormFactor",
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#electrochemistry_1586ef26_6d30_49e3_ae32_b4c9fc181941"
+      ],
+      [
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#OutputCable",
+        "https://w3id.org/emmo/domain/electrochemistry/electrochemistry#electrochemistry_76df6e7b_fc3b_4a1f_98b1_0ca9c0539e4c"
+      ]
+    ],
+    "importGaps": {
+      "emmo_symbolic": "mapped to EMMO core file; symbolic module not separately pinned",
+      "edo_quantities": "BTO stack uses EDO 0.31.1 quantities; not BattINFO 0.39",
+      "bdo_root_terms": "bdo_0.18.6_battery.ttl is a root/header; BatteryMeasurement/TimeSeries terms live in battery-testing"
+    },
+    "rdflibVersion": "7.6.0",
+    "pythonVersion": "3.13.0",
+    "selection": "BTO namespace + external class/property definitions in BTO file + blank-node closure; no transitive imports"
+  },
+  "battinfoBdo": {
+    "artifactId": "battinfo_bdo_subset",
+    "rev": 6,
+    "profile": "urn:bev:v2:tbox:battinfo-bdo-subset",
+    "sources": [
+      "battinfo_5617393.ttl",
+      "bdo_0.21.0_battery.ttl",
+      "bdo_0.21.0_battery-quantities.ttl",
+      "bdo_0.21.0_modules/battery-products.ttl",
+      "bdo_0.21.0_modules/battery-testing.ttl",
+      "bdo_0.21.0_modules/battery-reference.ttl",
+      "bdo_0.21.0_modules/battery-cell-geometry.ttl",
+      "bdo_0.21.0_modules/battery-manufacturing.ttl",
+      "bdo_0.21.0_modules/battery-manufacturing-lithium-ion.ttl"
+    ],
+    "sourceSha256": {
+      "battinfo_5617393.ttl": "b41ffa3c54fce383119f45d71de7c70b7e202973e633b8abd2b71defb8020488",
+      "bdo_0.21.0_battery.ttl": "e364ffa1d0e0409e6bcece64171160d2f0da449bc7b39ef2c0bb344fc12977ec",
+      "bdo_0.21.0_battery-quantities.ttl": "918d8d75d735cb076e4bb7ecd778d102d0f8ffbc81c02a86d772661a147c6283",
+      "bdo_0.21.0_modules/battery-products.ttl": "d1ffc7b0c085691f39767fc1e72492b0825a635b260d5a40cb72e0128b5a7fc7",
+      "bdo_0.21.0_modules/battery-testing.ttl": "5737ec7e001f66dc08418facb47a6ac06718e5f32a95ddd1695f2c92c8276636",
+      "bdo_0.21.0_modules/battery-reference.ttl": "4616b1ce13d24c55d7261bef1d6fa23550a6863f95a91afcf141ce2e843b19ee",
+      "bdo_0.21.0_modules/battery-cell-geometry.ttl": "1e26665d06610032e6519cacd9d1d1a0ad542e4f7cff1fdda60d9ba91a4dfa7f",
+      "bdo_0.21.0_modules/battery-manufacturing.ttl": "1e26ef99c74cfb019b841fdf492e698b1f21a200cea9ca68a996071532d55b24",
+      "bdo_0.21.0_modules/battery-manufacturing-lithium-ion.ttl": "cde9a3dd0271e4cc9f6d768234f60830a36ff15797b9829c7671f50e5ae625d8"
+    },
+    "output": "v2/tbox/battinfo_bdo_subset.ttl",
+    "outputSha256": "df9284e373bfa1a6a3883dc07b86f5c9b4e2432ede195733aa1eac2c63f48fd5",
+    "graphSha256": "12638b6e18bb79946a4eaf4c279fe0fade69858fcbbd58e8c6b0ca4e3361901f",
+    "sourceTriples": 2900,
+    "outputTriples": 2210,
+    "seedIris": [
+      "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17",
+      "https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0",
+      "https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec",
+      "https://w3id.org/emmo/domain/battery#battery_be3b35a7_75a3_4be0_9265_beb178ea7b00",
+      "https://w3id.org/emmo/domain/battery#battery_88b7849f_4c33_4206_a674_2489bf08d8b8",
+      "https://w3id.org/emmo/domain/battery#battery_392b3f47_d62a_4bd4_a819_b58b09b8843a",
+      "https://w3id.org/emmo/domain/battery#battery_ac604ecd_cc60_4b98_b57c_74cd5d3ccd40",
+      "https://w3id.org/emmo/domain/battery#battery_86c9ca80_de6f_417f_afdc_a7e52fa6322d",
+      "https://w3id.org/emmo/domain/battery#battery_1cfbba6c_8824_4932_a23e_2141483acef7",
+      "https://w3id.org/emmo/domain/battery#battery_142a444e_2575_41dd_8d69_52e438fc66d3",
+      "https://w3id.org/emmo/domain/battery#battery_c25c3fb4_14ce_4640_abcc_d4a6e641fee4",
+      "https://w3id.org/emmo/domain/battery#battery_10702b58_1640_439a_8db6_ffda82beda70",
+      "https://w3id.org/emmo/domain/battery#battery_a4ba7f50_5fe0_43f4_9862_4dd57e87a44c",
+      "https://w3id.org/emmo/domain/battery#battery_dca7729a_421a_4921_90cf_9692bb9eb081",
+      "https://w3id.org/emmo/domain/battery#battery_1d33b96d_f362_41e5_b670_d33cd6a7ab28",
+      "https://w3id.org/emmo/domain/battery#battery_6c481323_498b_42c6_915a_53490f409430",
+      "https://w3id.org/emmo/domain/battery#battery_14ea92c1_2682_4c52_83a5_632adcfdb1ce",
+      "https://w3id.org/emmo/domain/battery#battery_2fbaf395_f3d4_4b86_8e8e_97a1fb6783f9",
+      "https://w3id.org/emmo/domain/battery#battery_d9b99b14_44e8_473b_af8f_2a160429df69",
+      "https://w3id.org/emmo/domain/battery#battery_23e6170d_a70b_4de9_a4db_458e24a327ac",
+      "https://w3id.org/emmo/domain/battery#battery_bc033b97_a5b7_455c_94ce_e95676cb816b",
+      "https://w3id.org/emmo/domain/battery#battery_d07216b3_f8df_4905_8a6d_e8ec0abf0557",
+      "https://w3id.org/emmo/domain/battery#battery_230809da_bc18_42ec_ac94_4ca6a86292d1",
+      "https://w3id.org/emmo/domain/battery#battery_87bb15ff_4fc2_4929_9938_0b31d9166001",
+      "https://w3id.org/emmo/domain/battery#battery_fb9baf9b_680e_493e_a755_da9bb1fc9fae",
+      "https://w3id.org/emmo/domain/battery#battery_5129704d_3e08_4bee_b2d3_7b9e193cb481"
+    ],
+    "seedCount": 26,
+    "selectedTerms": 26,
+    "classCount": 150,
+    "restrictions": 118,
+    "restrictionSemantics": {
+      "total": 118,
+      "resolved": 118,
+      "danglingRestrictionCount": 0,
+      "dangling": 0,
+      "danglingRefs": [],
+      "builtinDatatypeRefs": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ]
+    },
+    "restrictionRefPolicy": {
+      "http://www.w3.org/2001/XMLSchema#string": "W3C XML Schema built-in datatype; no local definition required"
+    },
+    "termSources": {
+      "bdo_quantities": "v2/tbox/upstream/bdo_0.21.0_battery-quantities.ttl",
+      "bdo_modules": "v2/tbox/upstream/bdo_0.21.0_modules/*.ttl"
+    },
+    "bnodeSubjects": 144,
+    "parentContext": {
+      "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17": [
+        "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_0acd0fc2_1048_4604_8e90_bf4e84bd87df"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0": [
+        "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17",
+        "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_0acd0fc2_1048_4604_8e90_bf4e84bd87df"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_9acfeea6_ca7f_4b97_9844_c38edf6387ec": [
+        "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_be3b35a7_75a3_4be0_9265_beb178ea7b00": [
+        "https://w3id.org/emmo/domain/battery#battery_74ed2670_657d_4f0b_b0a6_3f13bc2e9c17"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_88b7849f_4c33_4206_a674_2489bf08d8b8": [
+        "https://w3id.org/emmo#EMMO_65a007dc_2550_46b0_b394_3346c67fbb69"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_392b3f47_d62a_4bd4_a819_b58b09b8843a": [
+        "https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_ac604ecd_cc60_4b98_b57c_74cd5d3ccd40": [
+        "https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_86c9ca80_de6f_417f_afdc_a7e52fa6322d": [
+        "https://w3id.org/emmo/domain/battery#battery_68ed592a_7924_45d0_a108_94d6275d57f0"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_1cfbba6c_8824_4932_a23e_2141483acef7": [
+        "https://w3id.org/emmo/domain/battery#battery_a4ba7f50_5fe0_43f4_9862_4dd57e87a44c"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_142a444e_2575_41dd_8d69_52e438fc66d3": [
+        "https://w3id.org/emmo/domain/battery#battery_a4ba7f50_5fe0_43f4_9862_4dd57e87a44c"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_c25c3fb4_14ce_4640_abcc_d4a6e641fee4": [
+        "https://w3id.org/emmo/domain/battery#battery_a4ba7f50_5fe0_43f4_9862_4dd57e87a44c"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_10702b58_1640_439a_8db6_ffda82beda70": [
+        "https://w3id.org/emmo/domain/battery#battery_a4ba7f50_5fe0_43f4_9862_4dd57e87a44c"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_a4ba7f50_5fe0_43f4_9862_4dd57e87a44c": [
+        "https://w3id.org/emmo#EMMO_35d4c439_fcb6_4399_a855_a89a207b41e9"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_dca7729a_421a_4921_90cf_9692bb9eb081": [
+        "https://w3id.org/emmo#EMMO_22522299_4091_4d1f_82a2_3890492df6db"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_1d33b96d_f362_41e5_b670_d33cd6a7ab28": [
+        "https://w3id.org/emmo/domain/battery#battery_6c481323_498b_42c6_915a_53490f409430"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_6c481323_498b_42c6_915a_53490f409430": [
+        "https://w3id.org/emmo#EMMO_463bcfda_867b_41d9_a967_211d4d437cfb"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_14ea92c1_2682_4c52_83a5_632adcfdb1ce": [
+        "https://w3id.org/emmo#EMMO_0f6f0120_c079_4d95_bb11_4ddee05e530e"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_2fbaf395_f3d4_4b86_8e8e_97a1fb6783f9": [
+        "https://w3id.org/emmo#EMMO_2a888cdf_ec4a_4ec5_af1c_0343372fc978"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_d9b99b14_44e8_473b_af8f_2a160429df69": [
+        "https://w3id.org/emmo#EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a",
+        "https://w3id.org/emmo#EMMO_4db96fb7_e9e0_466d_942b_f6f17bfdc145"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_23e6170d_a70b_4de9_a4db_458e24a327ac": [
+        "https://w3id.org/emmo#EMMO_f2d5d3ad_2e00_417f_8849_686f3988d929"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_bc033b97_a5b7_455c_94ce_e95676cb816b": [
+        "https://w3id.org/emmo#EMMO_7dea2572_ab42_45bd_9fd7_92448cec762a"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_d07216b3_f8df_4905_8a6d_e8ec0abf0557": [
+        "https://w3id.org/emmo#EMMO_494b372c_cfdf_47d3_a4de_5e037c540de8"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_230809da_bc18_42ec_ac94_4ca6a86292d1": [
+        "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_87bb15ff_4fc2_4929_9938_0b31d9166001": [
+        "https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2",
+        "https://w3id.org/emmo/domain/battery#battery_230809da_bc18_42ec_ac94_4ca6a86292d1"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_fb9baf9b_680e_493e_a755_da9bb1fc9fae": [
+        "https://w3id.org/emmo#EMMO_909415d1_7c43_4d5e_bbeb_7e1910159f66"
+      ],
+      "https://w3id.org/emmo/domain/battery#battery_5129704d_3e08_4bee_b2d3_7b9e193cb481": [
+        "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_50044b99_b858_433b_a32d_23d1e1cf88b2"
+      ]
+    },
+    "ancestorsAddedFromPins": [
+      "https://w3id.org/emmo#EMMO_008fd3b2_4013_451f_8827_52bceab11841",
+      "https://w3id.org/emmo#EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62",
+      "https://w3id.org/emmo#EMMO_02c0621e_a527_4790_8a0f_2bb51973c819",
+      "https://w3id.org/emmo#EMMO_0527413c_b286_4e9c_b2d0_03fb2a038dee",
+      "https://w3id.org/emmo#EMMO_0650c031_42b6_4f0a_b62d_d88f071da6bf",
+      "https://w3id.org/emmo#EMMO_0f6f0120_c079_4d95_bb11_4ddee05e530e",
+      "https://w3id.org/emmo#EMMO_10a5fd39_06aa_4648_9e70_f962a9cb2069",
+      "https://w3id.org/emmo#EMMO_194100e1_e11a_4b7c_bb5a_171655679fc8",
+      "https://w3id.org/emmo#EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a",
+      "https://w3id.org/emmo#EMMO_1a40459e_10d8_49b3_bb8c_c3595fb1d0bb",
+      "https://w3id.org/emmo#EMMO_1b52ee70_121e_4d8d_8419_3f97cd0bd89c",
+      "https://w3id.org/emmo#EMMO_1e877c70_3b01_45a8_a8f6_8ce4f6a24660",
+      "https://w3id.org/emmo#EMMO_1efe8b96_e006_4a33_bc9a_421406cbb9f0",
+      "https://w3id.org/emmo#EMMO_22522299_4091_4d1f_82a2_3890492df6db",
+      "https://w3id.org/emmo#EMMO_2946d40b_24a1_47fa_8176_e3f79bb45064",
+      "https://w3id.org/emmo#EMMO_2a888cdf_ec4a_4ec5_af1c_0343372fc978",
+      "https://w3id.org/emmo#EMMO_2d72e38c_d587_437f_98f6_f2718fb130eb",
+      "https://w3id.org/emmo#EMMO_31ec09ba_1713_42cb_83c7_b38bf6f9ced2",
+      "https://w3id.org/emmo#EMMO_32e701c0_a925_49df_9829_0931b8554807",
+      "https://w3id.org/emmo#EMMO_33dc57d7_68bd_460c_a440_26a78d57ea0d",
+      "https://w3id.org/emmo#EMMO_35d2e130_6e01_41ed_94f7_00b333d46cf9",
+      "https://w3id.org/emmo#EMMO_35d4c439_fcb6_4399_a855_a89a207b41e9",
+      "https://w3id.org/emmo#EMMO_38f31ba5_348f_4ac2_9a67_a62b5dd7aadd",
+      "https://w3id.org/emmo#EMMO_3b19eab4_79be_4b02_bdaf_ecf1f0067a68",
+      "https://w3id.org/emmo#EMMO_3e7add3d_e6ed_489a_a796_8e31fef9b490",
+      "https://w3id.org/emmo#EMMO_4292fdcd_bbba_4d99_95c6_daa533d952ef",
+      "https://w3id.org/emmo#EMMO_43e9a05d_98af_41b4_92f6_00f79a09bfce",
+      "https://w3id.org/emmo#EMMO_463bcfda_867b_41d9_a967_211d4d437cfb",
+      "https://w3id.org/emmo#EMMO_472a0ca2_58bf_4618_b561_6fe68bd9fd49",
+      "https://w3id.org/emmo#EMMO_47bf3513_4ae6_4858_9c45_76e23230d68d",
+      "https://w3id.org/emmo#EMMO_49267eba_5548_4163_8f36_518d65b583f9",
+      "https://w3id.org/emmo#EMMO_494b372c_cfdf_47d3_a4de_5e037c540de8",
+      "https://w3id.org/emmo#EMMO_4a2bf359_c47b_4aa3_9811_b59c3e1dac1e",
+      "https://w3id.org/emmo#EMMO_4d5621e8_af7f_4aef_abd5_f905a34f62af",
+      "https://w3id.org/emmo#EMMO_4db96fb7_e9e0_466d_942b_f6f17bfdc145",
+      "https://w3id.org/emmo#EMMO_4f226cf3_6d02_4d35_8566_a9e641bc6ff3",
+      "https://w3id.org/emmo#EMMO_53ed8611_2cd7_4286_9ef0_36572117b963",
+      "https://w3id.org/emmo#EMMO_57c75ca1_bf8a_42bc_85d9_58cfe38c7df2",
+      "https://w3id.org/emmo#EMMO_65a007dc_2550_46b0_b394_3346c67fbb69",
+      "https://w3id.org/emmo#EMMO_71f6ab56_342c_484b_bbe0_de86b7367cb3",
+      "https://w3id.org/emmo#EMMO_7286b164_df4c_4c14_a4b5_d41ad9c121f3",
+      "https://w3id.org/emmo#EMMO_79751276_b2d0_4e2f_bbd4_99d412f43d55",
+      "https://w3id.org/emmo#EMMO_7dea2572_ab42_45bd_9fd7_92448cec762a",
+      "https://w3id.org/emmo#EMMO_802d3e92_8770_4f98_a289_ccaaab7fdddf",
+      "https://w3id.org/emmo#EMMO_82fc8506_1f84_4add_9683_abea077bd1e3",
+      "https://w3id.org/emmo#EMMO_86ca9b93_1183_4b65_81b8_c0fcd3bba5ad",
+      "https://w3id.org/emmo#EMMO_8bb6b688_812a_4cb9_b76c_d5a058928719",
+      "https://w3id.org/emmo#EMMO_909415d1_7c43_4d5e_bbeb_7e1910159f66",
+      "https://w3id.org/emmo#EMMO_90ae56e4_d197_49b6_be1a_0049e4756606",
+      "https://w3id.org/emmo#EMMO_9159bb16_8a70_49f9_bac4_f5cf2a82c39a",
+      "https://w3id.org/emmo#EMMO_946b5162_95b0_4801_81d4_efef43842a0d",
+      "https://w3id.org/emmo#EMMO_9be5fcc4_0d8b_481d_b984_6338d4b55588",
+      "https://w3id.org/emmo#EMMO_9c407ac0_fd4c_4178_8763_95fad9fe29ec",
+      "https://w3id.org/emmo#EMMO_a49c2441_1e54_43f0_a1cf_2f553a23ac34",
+      "https://w3id.org/emmo#EMMO_b21a56ed_f969_4612_a6ec_cb7766f7f31d",
+      "https://w3id.org/emmo#EMMO_b4494d69_6393_4eb4_8346_7fedd4df0bc5",
+      "https://w3id.org/emmo#EMMO_b7bcff25_ffc3_474e_9ab5_01b1664bd4ba",
+      "https://w3id.org/emmo#EMMO_b803f122_4acb_4064_9d71_c1e5fd091fc9",
+      "https://w3id.org/emmo#EMMO_bafc17b5_9be4_4823_8bbe_ab4e90b6738c",
+      "https://w3id.org/emmo#EMMO_be8592a7_68d1_4a06_ad23_82f2b56ef926",
+      "https://w3id.org/emmo#EMMO_c5ddfdba_c074_4aa4_ad6b_1ac4942d300d",
+      "https://w3id.org/emmo#EMMO_c66ad523_3937_485e_91bb_ad488ddb373f",
+      "https://w3id.org/emmo#EMMO_dbbbf0ed_a446_4f9e_877c_8c46e7842f43",
+      "https://w3id.org/emmo#EMMO_e04884d9_eda6_487e_93d5_7722d7eda96b",
+      "https://w3id.org/emmo#EMMO_ea67caa5_2609_4e91_98ae_81103f2d5c25",
+      "https://w3id.org/emmo#EMMO_eb3a768e_d53e_4be9_a23b_0714833c36de",
+      "https://w3id.org/emmo#EMMO_eb50c9cb_9576_4a61_95ec_f81fb8218187",
+      "https://w3id.org/emmo#EMMO_edcb3871_900f_407f_912e_89f96d3e28de",
+      "https://w3id.org/emmo#EMMO_f2d5d3ad_2e00_417f_8849_686f3988d929",
+      "https://w3id.org/emmo#EMMO_f35cff4d_dc09_44cf_a729_22fb79e3bfb2",
+      "https://w3id.org/emmo#EMMO_f53f45f2_c354_417c_a904_a2606ad584d7",
+      "https://w3id.org/emmo#EMMO_fcae603e_aa6e_4940_9fa1_9f0909cabf3b",
+      "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_0acd0fc2_1048_4604_8e90_bf4e84bd87df",
+      "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_50044b99_b858_433b_a32d_23d1e1cf88b2",
+      "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_94d9d5e2_9e9b_4eb7_b3ce_f3d658b7ae64",
+      "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_aecc6094_c6a5_4a36_a825_8a497a2ae112"
+    ],
+    "missingAncestors": [],
+    "forbiddenLabelHits": [],
+    "importMap": {
+      "https://w3id.org/emmo": "emmo_1.0.2.ttl",
+      "https://w3id.org/battinfo/0.8.0/battinfo": "battinfo_5617393.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/battery": "bdo_0.21.0_battery.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/dependencies": "bdo_0.21.0_dependencies.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/reference/battery-quantities": "bdo_0.21.0_battery-quantities.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-cell-geometry": "bdo_0.21.0_modules/battery-cell-geometry.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-manufacturing": "bdo_0.21.0_modules/battery-manufacturing.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-testing": "bdo_0.21.0_modules/battery-testing.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/modules/battery-products": "bdo_0.21.0_modules/battery-products.ttl",
+      "https://w3id.org/emmo/domain/battery/0.21.0/reference/battery-reference": "bdo_0.21.0_modules/battery-reference.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/0.39.0/electrochemistry": "edo_0.39.0_electrochemistry.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/0.39.0/dependencies": "edo_0.39.0_electrochemistry-dependencies.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/0.39.0/modules/electrochemistry-manufacturing": "edo_0.39.0_modules_electrochemistry-manufacturing.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/0.39.0/modules/electrochemistry-testing": "edo_0.39.0_modules_electrochemistry-testing.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/0.39.0/reference/electrochemistry-quantities": "edo_0.39.0_reference_electrochemistry-quantities.ttl",
+      "https://w3id.org/emmo/domain/electrochemistry/0.39.0/reference/electrochemistry-reference": "edo_0.39.0_reference_electrochemistry-reference.ttl",
+      "https://w3id.org/emmo/domain/chemical-substance/0.15.0/chemical-substance": "chemsub_0.15.0_chemical-substance.ttl"
+    },
+    "missingImports": [
+      "https://w3id.org/emmo/domain/chemical-substance/0.15.0/dependencies"
+    ],
+    "importGaps": {
+      "chemsub_dependencies": "not pinned; documented in import_coverage.json",
+      "version_aliases": "declared version gaps are recorded in import_coverage.json; map keys are checked against owl:versionIRI",
+      "bdo_modules": "selected modules pinned and mapped; terms copied selectively"
+    },
+    "modelingNotes": {
+      "BatterySystem": "subClassOf EMMO HolisticSystem, not Battery; W2 must not infer BatterySystem ⊂ Battery",
+      "BatteryEnergy": "owl:deprecated in BDO 0.21; W1.3 must choose replacement/quantity mapping"
+    },
+    "scopeNote": "BDO entity/test/minimal quantity seeds plus class ancestors and restriction dependencies from pinned EDO 0.39/EMMO. Ancestor closure may include Electrolyte/Separator; electrode-specific engine use remains outside W1.2. Capacity/C-rate remain W1.3 mapping inputs.",
+    "rdflibVersion": "7.6.0",
+    "pythonVersion": "3.13.0",
+    "selection": "BDO entity/test/quantity seeds + class ancestors + blank-node/restriction dependency closure from pinned sources; no full import closure; SoC/SoH excluded from output"
+  }
+}

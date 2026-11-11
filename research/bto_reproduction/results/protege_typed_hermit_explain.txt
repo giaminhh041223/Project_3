@@ -1,0 +1,17 @@
+# java ProtegeCheck.java protege/typed/bto_protege_wrapper.ttl --explain   (17/10/2026, Protégé 5.6.5 jars, HermiT 1.4.3.456, owlexplanation 2.0.1)
+MISSING https://w3id.org/emmo/domain/chemicalsubstance/0.4.0-beta/chemicalsubstance <- OWLOntologyCreationIOException
+file:/external/bto/battery-testing-ontology-schema-and-individuals.ttl  OntologyID(OntologyIRI(<http://w3id.org/emmo-bto/bto>) VersionIRI(<http://w3id.org/emmo-bto/1.0.0-beta1/bto>))
+file:/research/bto_reproduction/protege/typed/bto_protege_wrapper.ttl  OntologyID(OntologyIRI(<urn:x-bto-reproduction:protege-wrapper-typed>) VersionIRI(<null>))
+file:/research/bto_reproduction/protege/typed/bto_typed_properties.ttl  OntologyID(OntologyIRI(<urn:x-bto-reproduction:typed-properties>) VersionIRI(<null>))
+closure: 50 ontologies, 21835 axioms
+HermiT isConsistent = false (0 s)
+JUSTIFICATION (9 axioms)
+    InverseFunctionalObjectProperty(<https://w3id.org/emmo#EMMO_67fc0a36_8dcb_4ffa_9a43_31074efa3296>)
+    ObjectPropertyAssertion(<https://w3id.org/emmo#hasMeasurementUnit> <http://w3id.org/emmo-bto/bto#BatterySampleWidth1> <http://w3id.org/emmo-bto/bto#MeasurementUnit1>)
+    DataPropertyAssertion(<https://w3id.org/emmo#hasNumericalValue> <http://w3id.org/emmo-bto/bto#BatterySampleLength1> "50"^^xsd:string)
+    ObjectPropertyAssertion(<https://w3id.org/emmo#hasMeasurementUnit> <http://w3id.org/emmo-bto/bto#BatterySampleLength1> <http://w3id.org/emmo-bto/bto#MeasurementUnit1>)
+    DataPropertyAssertion(<https://w3id.org/emmo#hasNumericalValue> <http://w3id.org/emmo-bto/bto#BatterySampleWidth1> "70"^^xsd:string)
+    EquivalentObjectProperties(<https://w3id.org/emmo#EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569> <https://w3id.org/emmo#hasMeasurementUnit>)
+    SubObjectPropertyOf(<https://w3id.org/emmo#EMMO_bed1d005_b04e_4a90_94cf_02bc678a8569> <https://w3id.org/emmo#EMMO_67fc0a36_8dcb_4ffa_9a43_31074efa3296>)
+    EquivalentDataProperties(<https://w3id.org/emmo#EMMO_faf79f53_749d_40b2_807c_d34244c192f4> <https://w3id.org/emmo#hasNumericalValue>)
+    FunctionalDataProperty(<https://w3id.org/emmo#EMMO_faf79f53_749d_40b2_807c_d34244c192f4>)

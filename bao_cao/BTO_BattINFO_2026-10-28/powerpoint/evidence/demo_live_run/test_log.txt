@@ -1,0 +1,16 @@
+test_independent_oracle_interlocks_and_energy_balance (test_simulator.SemanticExperimentTests.test_independent_oracle_interlocks_and_energy_balance)
+Recompute energy, limits and bus balance without trusting metrics. ... ok
+test_no_energy_from_accumulated_charge (test_simulator.SemanticExperimentTests.test_no_energy_from_accumulated_charge) ... ok
+test_nominal_raw_matches_strong (test_simulator.SemanticExperimentTests.test_nominal_raw_matches_strong) ... ok
+test_one_optimizer_and_identical_strong_schedules (test_simulator.SemanticExperimentTests.test_one_optimizer_and_identical_strong_schedules) ... ok
+test_optimizer_constant_price_expected_stay_at_initial_soc (test_simulator.SemanticExperimentTests.test_optimizer_constant_price_expected_stay_at_initial_soc) ... ok
+test_optimizer_two_step_arbitrage_hand_calculation (test_simulator.SemanticExperimentTests.test_optimizer_two_step_arbitrage_hand_calculation) ... ok
+test_provenance_scope_identity_freshness_and_units_mutations (test_simulator.SemanticExperimentTests.test_provenance_scope_identity_freshness_and_units_mutations) ... ok
+test_saved_results_have_no_fabricated_strong_advantage (test_simulator.SemanticExperimentTests.test_saved_results_have_no_fabricated_strong_advantage) ... ok
+test_strong_baseline_and_rdf_canonical_equality (test_simulator.SemanticExperimentTests.test_strong_baseline_and_rdf_canonical_equality) ... ok
+test_unit_representation_invariance (test_simulator.SemanticExperimentTests.test_unit_representation_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.283s
+
+OK
