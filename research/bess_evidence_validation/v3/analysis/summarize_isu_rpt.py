@@ -16,25 +16,28 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import json
 import os
-import re
 import zipfile
 from pathlib import Path
 
 KEY = "capacity_discharge_C_5"
-NUM = re.compile(r"[-+0-9.eE]+")
 
 
-def head_capacity(raw: bytes, key: str = KEY) -> list[float]:
+def head_capacity(raw: bytes, key: str = KEY) -> list[float | None]:
+    """Capacities in RPT-slot order. A missing RPT is stored upstream as `[]` and is
+    returned as None, so the array must be closed by bracket depth, not at the first `]`."""
     text = raw.decode("utf-8", "ignore")
     i = text.find(key)
-    if i < 0:
+    b = text.find("[", i) if i >= 0 else -1
+    if b < 0:
         return []
-    b = text.find("[", i)
-    e = text.find("]", b)
-    if b < 0 or e < 0:
-        return []
-    return [float(x) for x in NUM.findall(text[b + 1 : e]) if x not in {"", "-", "."}]
+    depth = 0
+    for e in range(b, len(text)):
+        depth += (text[e] == "[") - (text[e] == "]")
+        if depth == 0:
+            return [x if isinstance(x, (int, float)) else None for x in json.loads(text[b : e + 1])]
+    return []  # array not closed within the bytes read
 
 
 def main() -> int:
@@ -53,14 +56,15 @@ def main() -> int:
         release = name.split("/")[1] if "/" in name else ""
         with z.open(name) as f:
             raw = f.read(6 << 20)
-        caps = head_capacity(raw)
+        slots = head_capacity(raw)
+        caps = [c for c in slots if c is not None]
         if not caps:
-            rows.append({"cell": cell, "release": release, "n_rpt": 0, "cap_first_ah": "", "cap_last_ah": "",
-                         "cap_min_ah": "", "fade_pct": "", "note": "no C/5 capacity found in head"})
+            rows.append({"cell": cell, "release": release, "n_slots": len(slots), "n_rpt": 0, "cap_first_ah": "",
+                         "cap_last_ah": "", "cap_min_ah": "", "fade_pct": "", "note": "no C/5 capacity found in head"})
             continue
         c0, cl = caps[0], caps[-1]
         rows.append({
-            "cell": cell, "release": release, "n_rpt": len(caps),
+            "cell": cell, "release": release, "n_slots": len(slots), "n_rpt": len(caps),
             "cap_first_ah": round(c0, 4), "cap_last_ah": round(cl, 4),
             "cap_min_ah": round(min(caps), 4),
             "fade_pct": round((c0 - cl) / c0 * 100, 2) if c0 else "",
@@ -72,8 +76,10 @@ def main() -> int:
         w.writeheader()
         w.writerows(rows)
     ok = [r for r in rows if r["n_rpt"]]
-    print(f"cells={len(rows)} parsed={len(ok)}")
+    print(f"cells={len(rows)} parsed={len(ok)} with_missing_slot={sum(r['n_slots'] != r['n_rpt'] for r in rows)}")
     if ok:
+        n = [r["n_slots"] for r in ok]
+        print(f"n_slots min/median/max={min(n)}/{sorted(n)[len(n)//2]}/{max(n)}")
         n = [r["n_rpt"] for r in ok]
         f0 = [r["cap_first_ah"] for r in ok]
         print(f"n_rpt min/median/max={min(n)}/{sorted(n)[len(n)//2]}/{max(n)}")

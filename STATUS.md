@@ -47,6 +47,16 @@ Nhánh `research/bess_evidence_validation/` chạy song song, không sửa basel
 - **Còn chờ người:** gửi email SNL (tuỳ chọn, ISU đã thay vai trò campaign 2); IR vẫn defer; baseline hash `v2/` đã có. `DEC‑V3‑005` (đóng RQ3.2) và `DEC‑V3‑006` (SoC audit) đã ký 01/11/2026.
 - **Giới hạn chung:** chưa có real-data validation, chưa có pair đo thật, chưa được gọi implemented/validated/approved ngoài phạm vi đã ghi.
 
+## Cập nhật 11/11/2026 (audit và phản biện bằng AI, không có review của người)
+
+- **Số liệu v3 ở mục trên đã lỗi thời.** Không dùng "54/54", "116 test", "V1–V4 đã xong": review 01/11 đã rút các tuyên bố này; `v3/bench/` ngừng dùng làm bằng chứng ([lý do](research/bess_evidence_validation/v3/bench/README.md)).
+- **Lỗi parse ISU đã sửa:** 40/251 cell từng sai; RPT/cell median 19, fade C/5 median 52,79%. Chi tiết: [v3/TASK_STATUS.md](research/bess_evidence_validation/v3/TASK_STATUS.md).
+- **Git đã khởi tạo ở gốc dự án** (`.gitignore` loại `external/`, venv, `*.mat`, zip/pdf/pptx; `.gitattributes` tắt chuyển đổi EOL để giữ các manifest SHA-256).
+- **Môi trường v2/v3:** `.venv-bev` (Python 3.13) theo `research/bess_evidence_validation/requirements.v3.lock.txt`; `.venv-bto` chỉ dùng cho tái lập BTO và v1.
+- **Nhánh paper:** [kế hoạch](research/bess_evidence_validation/plan/paper/PAPER_PLAN_2026-11-11.md) — nghiên cứu độ nhạy định nghĩa cấp cell, tách khỏi sản phẩm môn học.
+- **Còn dở:** `v2/tbox` (W1.2 rev.6 ngày 11/11): `verify_subsets.py` báo 2 lỗi, hash baseline v2 lệch 17 file, chưa cập nhật `v2/TASK_STATUS.md`.
+- **Chưa có** báo cáo tuần 03/11 và 10/11; chưa báo cáo nào được gửi giảng viên.
+
 ## Đang cần xử lý
 
 - Hình 10: fA và HardwareType1 không tái lập được từ artefact công khai. Giả thuyết về DB tác giả, ảnh cắt hoặc Stardog chưa kiểm chứng được. Không sửa đơn vị hay xóa dòng để ép 8 dòng.

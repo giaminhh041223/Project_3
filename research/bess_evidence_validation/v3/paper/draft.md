@@ -1,5 +1,7 @@
 # DRAFT v3 — Evidence-aware validation of battery degradation claims (RQ3.1)
 
+> ⚠️ **BẢN NHÁP ĐÃ LỖI THỜI (11/11/2026).** Hướng paper đã đổi sang nghiên cứu độ nhạy định nghĩa: `plan/paper/PAPER_PLAN_2026-11-11.md`. Các số ở §4 mục 1–4 không được trích (`v3/bench/README.md`); số ISU ở §3 là số trước khi sửa lỗi parse (`v3/TASK_STATUS.md`, mục Cải chính).
+
 **Trạng thái:** **DRAFT — KHÔNG nộp/công bố cho đến khi có IR người.** Không có tuyên bố validated/external validity/IAA.
 **Ngày:** 02/11/2026. **Phạm vi:** v3.0, RQ3.1 (RQ3.2 đóng bởi `DEC-V3-005`).
 

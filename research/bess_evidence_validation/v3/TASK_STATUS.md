@@ -1,5 +1,12 @@
 ﻿# TASK STATUS — v3.0, V0 (scope, định nghĩa, dữ liệu)
 
+> 🔧 **CẢI CHÍNH 11/11/2026 (audit AI, không có review của người):**
+> - **Lỗi parse ISU đã sửa.** Parser cũ cắt mảng tại `[]` (RPT thiếu) → 40/251 cell sai `n_rpt`/`cap_last`/`fade`. Số đúng: RPT/cell **2–80, median 19** (không phải 17); fade C/5 median **52,79%** (không phải 51,05%). `v3/data/isu_rpt_summary.csv` và `v3/data/campaign2/isu_cells.csv` đã sinh lại, khớp 251/251 với bản audit độc lập. Mọi số ISU ghi trước ngày này trong file này, `paper/draft.md`, `data/ACQUISITION_LOG.md`, `analysis/EVIDENCE_DEPTH_v3.md` là **số cũ**.
+> - **`v3/bench/` ngừng dùng làm bằng chứng** (xem `v3/bench/README.md`). Không trích: 54/54, 52/54, 48/48, 0,875, "2/6 cell", "EOL 4/4", ablation 0/24 và 0/66.
+> - **Test v3 hiện là 43** (40 + 3 test parser); con số "35" và "116" bên dưới là số cũ.
+> - C/2 **có** trong cả 251 file RPT; bảng nhóm→điều kiện của ISU **vẫn thiếu**.
+> - Hướng paper đã đổi: `plan/paper/PAPER_PLAN_2026-11-11.md`.
+
 **Ngày:** 01/11/2026 — **cập nhật sau review độc lập: các gate V1–V4 MỞ LẠI.**  
 > ⚠️ **RÚT TUYÊN BỐ:** review độc lập ngày 01/11/2026 phát hiện blocker (benchmark circular, 6/6 nhãn conflict sai cell, leakage/split, policy bị tune sau khi xem outcome, Tier B/absolute và stage chỉ kiểm nhãn tự khai). **Không dùng "accuracy 54/54" hay "gate đã đóng"** cho đến khi sửa. Biên bản: `v3/reviews/INDEPENDENT_REVIEW_2026-11-01.md`; sửa chữa: `v3/reviews/REMEDIATION_2026-11-02.md`. Đã sửa B1–B4 + coverage/trace + SHACL tier/stage + mapping; **còn nợ** claim schema, D3-2 strictness, checkpoint key, fade cap, comparability 4 trục, CQ. Benchmark hiện là **conformance 48/48 với nhãn tự dựng, slot-baseline 0,875** — không phải accuracy; **kết quả lịch sử cần báo là 52/54 (POL v1.0.0)**.
 **Phạm vi:** V0 đóng có điều kiện; V1–V5 **mở lại ở mức tuyên bố**.

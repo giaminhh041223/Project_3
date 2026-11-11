@@ -24,7 +24,7 @@ import csv
 import hashlib
 import io
 import json
-import re
+import sys
 import zipfile
 from pathlib import Path
 
@@ -37,16 +37,15 @@ ISU_SHA = "3d72b176789b07d9547ad6fda4c2531f276a6fd039a36ed407051c1cf9563072"
 SEV_SUMMARY = ROOT / "v3_spike" / "out" / "cells_summary.csv"
 SEV_SUMMARY_SHA = "7019a2014032ff81a7f9ef4395d3125b03b8bebab73575a5496879b3281e64b7"
 CAP = "https://w3id.org/emmo/domain/electrochemistry#electrochemistry_791c1915_a791_4450_acd8_7f94764743b5"
-NUM = re.compile(r"[-+0-9.eE]+")
 
 
 def head_capacity(member: str, key: str = "capacity_discharge_C_5") -> list[float]:
+    # One parser only: the copy that used to live here closed the array at the first `]`.
+    sys.path.insert(0, str(ROOT / "v3" / "analysis"))
+    from summarize_isu_rpt import head_capacity as parse
     with zipfile.ZipFile(ISU_ZIP) as z:
         with z.open(member) as f:
-            raw = f.read(6 << 20).decode("utf-8", "ignore")
-    i = raw.find(key)
-    b, e = raw.find("[", i), raw.find("]", raw.find("[", i))
-    return [float(x) for x in NUM.findall(raw[b + 1:e]) if x not in {"", "-", "."}]
+            return [c for c in parse(f.read(6 << 20), key) if c is not None]
 
 
 def isu_record(cell: str) -> dict:
