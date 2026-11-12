@@ -21,7 +21,7 @@ Cập nhật 12/11/2026. Kế hoạch tổng và checklist: [MASTER_PLAN_2026-11
 | 3 | Quy tắc/SHACL có ca thử | `src/bev/rules.py`, `protocol/rule_register.csv`, `protocol/cq_register.csv`, `shapes/` | 6 rule R01–R06, 5 CQ. |
 | 4 | Bộ đánh giá có oracle riêng | `cases/{dev,test}/` (R-, MD-, MT-), `protocol/benchmark_protocol.md`, `bench/freeze_2026-11-12_a3_r2.json`, `report/ERROR_ANALYSIS.md` | A3 freeze 12/11: 42 bundle (10 nguồn thật + 32 đột biến), nhãn một người gán (AI, không mù), chưa có người chấm thứ hai. E1 (A4) đã chạy; xem giới hạn trước khi trích số. |
 | 5 | Demo xem hồ sơ và lý do | `demo.py`, `demo/alpha.md` | Một lệnh: `python demo.py` (A5). |
-| 6 | Báo cáo + hướng dẫn tái lập | `report/FINAL_REPORT_DRAFT.md` | Bản thảo 13/11 (AI viết, chưa người đọc); định dạng nộp chưa chọn. |
+| 6 | Báo cáo + hướng dẫn tái lập | `report/FINAL_REPORT_DRAFT.md` (nguồn), `python report/build_docx.py` → `.docx` | Bản thảo 13/11 (AI viết, chưa người đọc); nộp dạng docx. |
 
 ## Chạy lại
 

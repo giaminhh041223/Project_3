@@ -2,7 +2,7 @@
 
 **Báo cáo cuối kỳ Project 3 — bản thảo**
 **Ngày bản thảo:** 13/11/2026 (hạn bản thảo theo kế hoạch: 22/12/2026)
-**Trạng thái:** bản thảo do Claude (AI) viết từ các file trong repo; **AI-assisted; no human review**. Chưa có giảng viên hay người thứ hai đọc. Định dạng nộp (Markdown/docx/PDF) chưa chốt.
+**Trạng thái:** bản thảo do Claude (AI) viết từ các file trong repo; **AI-assisted; no human review**. Chưa có giảng viên hay người thứ hai đọc. Định dạng nộp: docx (owner chọn 13/11/2026), dựng từ file Markdown này bằng `python report/build_docx.py`.
 
 > Quy ước của bản thảo: mỗi con số đều có file kết quả hoặc lệnh tái lập ghi ngay bên cạnh hoặc ở mục 9. Mọi đường dẫn tính từ `research/bess_evidence_validation/` trừ khi ghi khác.
 
@@ -199,7 +199,7 @@ v3 mô hình hoá quỹ đạo lão hoá cấp cell (trajectory/stage, 4 quy t�
 2. **Ca đột biến bám sát ngữ nghĩa quy tắc**; B3 hoàn hảo là kiểm tra nhất quán triển khai, không phải hiệu năng ngoài thực tế.
 3. **Không có phép đo pack/BESS.** BYD là thông số công bố; dữ liệu đo chỉ ở cấp cell.
 4. **Ca nguồn thật ít** (10) và ít đa dạng: 3 ca chỉ là đối chứng hợp lệ; một nguồn thứ cấp (Herle et al.) không có hash.
-5. **So sánh công bố ↔ đo luôn `not_comparable`**; claim tuổi thọ/retention chưa mã hoá được.
+5. **So sánh công bố ↔ đo luôn ra** `not_comparable`; claim tuổi thọ/retention chưa mã hoá được.
 6. **Profile engine chưa import subset v2**; phân cấp Module/Pack/BESS chưa làm; review mapping là AI-assisted.
 7. **BTO chưa tái lập đầy đủ:** không có Stardog SL; closure imports thiếu một mục và trộn hai phiên bản EMMO; Hình 10 còn 1/8 dòng chưa giải thích.
 8. **Không có độ bất định đo**; R06 dùng dung sai theo policy, không lan truyền bất định; chưa có trục thời gian/tuổi.
@@ -224,6 +224,7 @@ python tools/audit_cases.py                               # rò rỉ dev/test
 python tools/run_e1.py                                    # E1 trên bộ A3 (kiểm hash freeze r3)
 python report/cell_extension_numbers.py                   # số liệu chương 7
 python demo.py                                            # demo: mở hồ sơ, kiểm tra, in finding
+python report/build_docx.py                               # dựng báo cáo .docx từ file Markdown này
 ```
 
 Tái lập BTO: `research/bto_reproduction/README.md` và T13 trong `GHI_CHEP_GIAI_DOAN.md`.
@@ -236,5 +237,5 @@ Dữ liệu thô lớn không nằm trong repo; đường dẫn và SHA-256 ghi 
 
 - Người chấm thứ hai (hạn tìm người 28/11): nếu có, chạy `tools/rater2.py`, báo κ và tạo freeze mới; nếu không, giữ giới hạn mục 8.1.
 - Giảng viên xác nhận phạm vi mục 1 và quyết định có làm lớp LLM (A6).
-- Chọn định dạng nộp; thêm hình (F1 theo cấu hình) nếu cần.
+- Thêm hình (F1 theo cấu hình) nếu cần; điền thông tin sinh viên, giảng viên, trường trên trang bìa.
 - Chạy lại sạch trên venv mới từ hai lock file và đóng gói (A8, 29/12).

@@ -254,7 +254,7 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 - [x] A4 E1 chạy xong, có bảng kết quả (12/11; `report/ERROR_ANALYSIS.md` mục A)
 - [x] A5 demo một lệnh (12/11; `python demo.py`)
 - [ ] A6 quyết định LLM (làm / bỏ) đã ghi
-- [x] A7 bản thảo báo cáo cuối (13/11; `report/FINAL_REPORT_DRAFT.md`, AI viết, chưa người đọc; chờ chọn định dạng)
+- [x] A7 bản thảo báo cáo cuối (13/11; `report/FINAL_REPORT_DRAFT.md` → docx bằng `report/build_docx.py`; AI viết, chưa người đọc)
 - [ ] A8 chạy lại sạch + gói nộp
 - [ ] Báo cáo tuần: 24/11 · 01/12 · 08/12 · 15/12 · 22/12 · 29/12 · 31/12
 
