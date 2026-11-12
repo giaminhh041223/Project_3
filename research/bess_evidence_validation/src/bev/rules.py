@@ -15,7 +15,7 @@ INC = "inconsistent"
 INS = "insufficient_evidence"
 NC = "not_comparable"
 
-RULE_VERSION = "1.0.0"
+RULE_VERSION = "1.1.0"
 CLAIM_LEVELS = {"cell", "module", "pack", "stack", "system", "sample"}
 LEVEL_RANK = {"cell": 0, "module": 1, "pack": 2, "stack": 3, "system": 4}
 DEFINITIONS = {"nominal", "rated", "usable", "limit", "test-reference"}
@@ -87,8 +87,10 @@ def run_r01(bundle: Bundle, strict: bool = True) -> list[dict]:
             required += ["quantityDefinition", "assertionType", "claimUse", "contextId", "sourceEvidence"]
         for field in required:
             value = getattr(claim, _snake(field), None)
-            if value is None or value == "":
+            if value is None or value == "" or (field == "sourceEvidence" and not claim.source_evidence_declared):
                 missing.append(field)
+        if claim.claim_id in bundle.duplicate_claim_ids:
+            invalid.append("claimId:duplicate")
 
         if claim.raw_value is not None and (
             not isinstance(claim.raw_value, (int, float)) or isinstance(claim.raw_value, bool)

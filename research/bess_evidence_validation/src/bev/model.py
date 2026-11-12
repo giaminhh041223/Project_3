@@ -154,6 +154,7 @@ class Claim:
     unit_iri: str | None = None
     uncertainty: dict | None = None
     derived_from: list[str] = field(default_factory=list)
+    source_evidence_declared: bool = True  # False when the key is absent (R01 missing), not merely []
 
     @classmethod
     def from_dict(cls, data: dict) -> "Claim":
@@ -171,6 +172,7 @@ class Claim:
             unit_iri=data.get("unitIri"),
             uncertainty=data.get("uncertainty"),
             derived_from=list(data.get("derivedFrom", [])),
+            source_evidence_declared="sourceEvidence" in data,
         )
 
 
@@ -205,6 +207,7 @@ class Bundle:
     contexts: dict[str, Context]
     policies: dict[str, Policy]
     comparison_groups: list[ComparisonGroup]
+    duplicate_claim_ids: list[str] = field(default_factory=list)  # R01 finding, not a load error
 
     @property
     def bundle_id(self) -> str:
@@ -223,10 +226,16 @@ class Bundle:
             key: Asset.from_dict(item)
             for key, item in _index_unique(assets_raw, "assetId").items()
         }
-        claims = {
-            key: Claim.from_dict(item)
-            for key, item in _index_unique(claims_raw, "claimId").items()
-        }
+        # Duplicate claimIds keep the first claim and become an R01 finding (rule_register R01 "duplicate ID").
+        claims: dict[str, Claim] = {}
+        duplicate_claim_ids: list[str] = []
+        for item in claims_raw:
+            if item.get("claimId") is None:
+                raise ValueError("missing claimId")
+            if item["claimId"] in claims:
+                duplicate_claim_ids.append(item["claimId"])
+            else:
+                claims[item["claimId"]] = Claim.from_dict(item)
         evidence = {
             key: Evidence.from_dict(item)
             for key, item in _index_unique(evidence_raw, "evidenceId").items()
@@ -252,4 +261,5 @@ class Bundle:
             contexts=contexts,
             policies=policies,
             comparison_groups=groups,
+            duplicate_claim_ids=sorted(set(duplicate_claim_ids)),
         )

@@ -2,7 +2,7 @@
 
 ## A. E1 trên bộ A3 đã freeze (12/11/2026)
 
-**AI-assisted; no human review.** Freeze `bench/freeze_2026-11-12_a3.json` (commit `4324cfc`); nhãn commit `50b55fe` trước mọi lần chạy engine trên ca A3. Sau đó có bản `freeze_2026-11-12_a3_r2.json`: chỉ sửa harness (`src/bev/benchmark.py`, `run_all.py` lọc ca MVP), code rule và ca không đổi; E1 chạy lại trên r2 cho kết quả trùng khớp hoàn toàn với r1. Lệnh: `python tools/run_e1.py` (tự kiểm hash freeze, từ chối chạy nếu lệch). Kết quả đầy đủ: `results/E1/A3_E1_RESULTS.md`, `results/E1/a3_e1.json` (thư mục `results/` không được git theo dõi; chạy lại lệnh để tái tạo).
+**AI-assisted; no human review.** Freeze `bench/freeze_2026-11-12_a3.json` (commit `4324cfc`); nhãn commit `50b55fe` trước mọi lần chạy engine trên ca A3. Sau đó có bản `freeze_2026-11-12_a3_r2.json`: chỉ sửa harness (`src/bev/benchmark.py`, `run_all.py` lọc ca MVP), code rule và ca không đổi; E1 chạy lại trên r2 cho kết quả trùng khớp hoàn toàn với r1. Bản `freeze_2026-11-12_a3_r3.json` là engine rules **1.1.0** (sửa ER13/ER14, mục A.4); ca, nhãn, policy không đổi. Lệnh: `python tools/run_e1.py` (tự kiểm hash freeze r3, từ chối chạy nếu lệch). Kết quả đầy đủ: `results/E1/A3_E1_RESULTS_rules-<phiên bản>.md` và `.json` (thư mục `results/` không được git theo dõi; kết quả 1.0.0 được chạy trên freeze r2). Bảng A.1 là rules 1.0.0.
 
 ### A.1 Kết quả chính — A3 test (22 bundle, 80 claim, 42 finding kỳ vọng)
 
@@ -38,14 +38,31 @@ Phần có thông tin thật hơn là thứ hạng giữa các profile (B0 < B1 
 
 | ID | Vấn đề | Bằng chứng | Hành động |
 |---|---|---|---|
-| ER13 | R01 không báo khi claim **thiếu hẳn khoá** `sourceEvidence`, dù register liệt kê trường này cho R01 (R04 vẫn bắt) | A3 dev MD-01: kỳ vọng R01 `insufficient_evidence`, B3 trả `consistent` | Lỗi engine so với đặc tả. Không sửa sau freeze; sửa ở phiên bản engine sau và báo cả hai |
-| ER14 | Trùng `claimId` bị **loader từ chối cả bundle** thay vì thành finding R01 `inconsistent` như register ghi | A3 dev MD-02: `ValueError: duplicate claimId`, mọi finding của bundle bị bỏ sót | Quyết định thiết kế cần chọn: hoặc sửa register (lỗi đầu vào, không phải finding) hoặc sửa loader |
+| ER13 | R01 không báo khi claim **thiếu hẳn khoá** `sourceEvidence`, dù register liệt kê trường này cho R01 (R04 vẫn bắt) | A3 dev MD-01: kỳ vọng R01 `insufficient_evidence`, B3 trả `consistent` | **Đã sửa ở rules 1.1.0** (mục A.4) |
+| ER14 | Trùng `claimId` bị **loader từ chối cả bundle** thay vì thành finding R01 `inconsistent` như register ghi | A3 dev MD-02: `ValueError: duplicate claimId`, mọi finding của bundle bị bỏ sót | **Đã sửa ở rules 1.1.0** theo register (mục A.4). Trùng ID của asset/evidence/context vẫn là lỗi nạp |
 | ER15 | Mọi so sánh claim công bố ↔ đo thật đều ra `not_comparable` vì khác `quantityDefinition` (nominal/rated vs test-reference) | R-001, R-003, R-006 | Đúng đặc tả, nhưng nghĩa là engine chưa bao giờ kết luận được "datasheet đúng/sai" trên dữ liệu thật. Cần một chính sách so sánh nominal ↔ đo có nguồn, nếu muốn |
 | ER16 | Claim tuổi thọ (chu kỳ) và retention (%) không mã hoá được: bảng đơn vị không có đơn vị chu kỳ và không có quantityKind tỷ lệ | A123 "over 1000 cycles", retention ~93%; Kokam 500 cycles | Loại khỏi bộ ca; ghi là giới hạn phạm vi. Đây là loại claim quan trọng nhất của datasheet |
 | ER17 | Bảng đơn vị đặt `K` và `°C` cùng hệ số 1,0 (không có offset 273,15) | `src/bev/units.py` dòng 13, thấy khi đọc code; **không có ca nào kiểm** | Cần một ca biên và sửa ở phiên bản sau |
 | ER18 | Dữ liệu BYD trùng giữa MVP dev (B-001/B-004) và test (MVP T-00x, A3 `byd-real`): 4 chữ ký claim | `results/leakage_audit.json` `allCrossSplitDetail`; trong riêng bộ A3 là 0 | Không ảnh hưởng vì engine không chỉnh sau MVP; ghi là giới hạn |
 | ER20 | Lời giải thích R05 chung chung ("khác context/policy") cả khi lý do là khác `quantityDefinition`; check R06 in |Δ| theo đơn vị nội bộ, không ghi đơn vị | `python demo.py` trên R-001 và MT-12 | Lỗi truy vết (ER6 cũ); sửa text ở phiên bản engine sau |
 | ER19 | Ca nguồn thật ít đa dạng: 10 bundle, 3 ca chỉ có đối chứng hợp lệ, 1 claim thứ cấp (Herle) không có hash | R-002/R-004/R-007; `ev-herle-table1` | Ghi giới hạn; không gọi là external validation |
+
+### A.4 Engine rules 1.1.0 — sửa ER13/ER14 sau freeze (12/11/2026)
+
+- **Nguyên nhân gốc ER13:** `Claim.from_dict` đổi khoá `sourceEvidence` vắng mặt thành `[]`, nên R01 (kiểm `None`/`""`) không thấy thiếu. Sửa: `Claim.source_evidence_declared`; R01 coi khoá vắng là thiếu. `sourceEvidence: []` khai báo rõ vẫn để R04 xử lý (giữ nhãn MVP B-004).
+- **Nguyên nhân gốc ER14:** `Bundle.load` dùng `_index_unique` cho claim, ném lỗi trước khi rule chạy. Sửa: giữ claim đầu, ghi `Bundle.duplicate_claim_ids`; R01 trả `inconsistent` cho ID trùng.
+- Test hồi quy: `tests/test_engine.py::test_r01_flags_duplicate_id_and_absent_source_evidence_key` (thay test cũ khẳng định hành vi lỗi). Vẫn 29 test v1.
+- `RULE_VERSION` 1.0.0 → 1.1.0; freeze r3 ghi file đổi (`model.py`, `rules.py`, `__init__.py`).
+
+| Tập | Profile | rules 1.0.0 (TP/FP/FN, F1) | rules 1.1.0 (TP/FP/FN, F1) |
+|---|---|---|---|
+| A3 test | mọi profile | không đổi | không đổi (B3 42/0/0) |
+| MVP test | mọi profile | không đổi | không đổi (B3 20/0/0) |
+| A3 dev | B0′ | 1/0/31, 0,061 | 3/0/29, 0,171 |
+| A3 dev | B2 | 20/0/12, 0,769 | 23/0/9, 0,836 |
+| A3 dev | B3 | 29/0/3, 0,951 | 32/0/0, 1,000 |
+
+**Không đọc dev 32/32 là cải thiện được kiểm chứng:** bản sửa nhắm đúng hai ca dev đã thấy lỗi (MD-01, MD-02). Tập test không có ca nào chạm hai lỗi này, nên E1 trên test không đo được bản sửa; bằng chứng duy nhất là test hồi quy.
 
 ---
 

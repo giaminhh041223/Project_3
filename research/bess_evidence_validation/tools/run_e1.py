@@ -25,10 +25,10 @@ sys.path.insert(0, str(ROOT / "src"))
 from bev.benchmark import _focus_key  # noqa: E402
 from bev.engine import run_bundle  # noqa: E402
 from bev.model import Bundle  # noqa: E402
-from bev.rules import INC, INS, NC, PASS  # noqa: E402
+from bev.rules import INC, INS, NC, PASS, RULE_VERSION  # noqa: E402
 from bev.structural_baseline import run_structural_six  # noqa: E402
 
-FREEZE = ROOT / "bench" / "freeze_2026-11-12_a3_r2.json"
+FREEZE = ROOT / "bench" / "freeze_2026-11-12_a3_r3.json"
 OUT = ROOT / "results" / "E1"
 PROFILES = ["B0", "B0P", "B1", "B2", "B3", "B3_NO_R04", "B3_NO_R05", "B3_NO_R06"]
 SETS = {"a3_test": ("test", ("R-", "MT-")), "a3_dev": ("dev", ("R-", "MD-")), "mvp_test": ("test", ("T-",))}
@@ -145,7 +145,7 @@ def main() -> None:
     freeze = check_freeze()
     result = {"freezeId": freeze["freezeId"], "sets": {}}
     md = ["# E1 trên bộ A3 đã freeze", "",
-          f"Freeze `{freeze['freezeId']}`. Strict match (ruleId, focus, status). CI = bootstrap {BOOT} lần theo bundle, seed {SEED}.",
+          f"Freeze `{freeze['freezeId']}`, engine rules {RULE_VERSION}. Strict match (ruleId, focus, status). CI = bootstrap {BOOT} lần theo bundle, seed {SEED}.",
           "Nhãn một người gán (AI, không mù); xem giới hạn trong report/ERROR_ANALYSIS.md.", ""]
     for set_name, (split, prefixes) in SETS.items():
         cases = load_cases(split, prefixes)
@@ -198,12 +198,12 @@ def main() -> None:
     except OSError:
         commit = None
     result["runManifest"] = {"utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "gitCommit": commit,
-                             "python": platform.python_version(), "freezeVerified": True,
+                             "python": platform.python_version(), "ruleVersion": RULE_VERSION, "freezeVerified": True,
                              "command": "python tools/run_e1.py"}
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "a3_e1.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (OUT / "A3_E1_RESULTS.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(OUT / "A3_E1_RESULTS.md")
+    (OUT / f"a3_e1_rules-{RULE_VERSION}.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (OUT / f"A3_E1_RESULTS_rules-{RULE_VERSION}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    print(OUT / f"A3_E1_RESULTS_rules-{RULE_VERSION}.md")
 
 
 if __name__ == "__main__":

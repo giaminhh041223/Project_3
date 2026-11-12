@@ -74,16 +74,22 @@ class UnitTests(unittest.TestCase):
         row = next(item for item in result if item["focus"]["claimId"] == "byd-module-usable-energy")
         self.assertEqual(row["status"], INC)
 
-    def test_duplicate_claim_id_is_rejected(self):
+    def test_r01_flags_duplicate_id_and_absent_source_evidence_key(self):
+        # v1.1 (ER14, ER13): duplicate claimId is an R01 finding, not a load error;
+        # an absent sourceEvidence key is R01 missing, while an explicit [] is left to R04.
         with tempfile.TemporaryDirectory() as tmp:
             src = ROOT / "cases/dev/B-001/input"
             dst = Path(tmp) / "input"
             shutil.copytree(src, dst)
             claims = json.loads((dst / "claims.json").read_text(encoding="utf-8"))
             claims.append(dict(claims[0]))
+            del claims[1]["sourceEvidence"]
             (dst / "claims.json").write_text(json.dumps(claims), encoding="utf-8")
-            with self.assertRaises(ValueError):
-                Bundle.load(dst)
+            r01 = {a["focus"]["claimId"]: a["status"] for a in run_bundle(Bundle.load(dst), "B3")["assessments"]
+                   if a["ruleId"] == "R01"}
+            self.assertEqual(r01[claims[0]["claimId"]], INC)
+            self.assertEqual(r01[claims[1]["claimId"]], INS)
+            self.assertEqual(r01[claims[2]["claimId"]], PASS)
 
     def test_canonical_conversion(self):
         bundle = Bundle.load(ROOT / "cases/dev/B-001/input")
