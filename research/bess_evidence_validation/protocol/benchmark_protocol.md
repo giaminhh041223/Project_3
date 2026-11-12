@@ -58,7 +58,13 @@ File `labels/expected_assessments.json`: danh sách `{ruleId, focus, status}`.
 | `rawValue` không phải số | R01 `inconsistent` (sai kiểu trường bắt buộc). Register chưa liệt kê kiểm kiểu, nên ca này cố ý kiểm phần đặc tả còn hở |
 | `subject` trỏ tới asset không tồn tại | R03 `inconsistent` |
 | Đổi đơn vị cùng thứ nguyên (Wh ↔ kWh) | Không là lỗi; R06 so sau khi đổi đơn vị |
-| Ah ↔ kWh | Không đổi (R02 `never`). Nếu cặp claim khác thứ nguyên → R05 `not_comparable` |
+| Ah ↔ kWh | Không đổi (R02 `never`). Cặp claim khác `quantityKind` → R05 `not_comparable` |
+| Đơn vị sai thứ nguyên nhưng `quantityKind` đúng | R02 `inconsistent`; với cặp comparable chứa claim đó, R06 `insufficient_evidence` (không đổi đơn vị được) |
+| Thứ tự trong R05 | (1) khác subject, `quantityKind` hoặc `quantityDefinition` → `not_comparable`; (2) một trục có ở cả hai vế mà lệch ngoài dung sai → `not_comparable`; (3) thiếu trục bắt buộc ở một vế → `insufficient_evidence`; (4) còn lại → comparable. `not_comparable` thắng `insufficient_evidence` vì đã chắc chắn không so được |
+| Mẫu số của dung sai tương đối (R06) | `abs(a − b) ≤ tol × max(abs(a), abs(b))`, sau khi đổi về cùng đơn vị |
+| Enum sai giá trị | Rule kiểm enum đó (R01; R02 cho `quantityDefinition`) → `inconsistent`. Rule khác chỉ dùng trường đó làm đầu vào (ví dụ R04 dùng `assertionType`, `claimUse`) → `status_on_unknown` của rule đó |
+| Phạm vi bằng chứng (R04) | Chỉ kiểm khi evidence khai báo `appliesToSubject`; khác subject của claim → `insufficient_evidence`. Evidence không khai báo → không tạo finding phạm vi |
+| `rawValue` không phải số | Thêm: với cặp comparable chứa claim đó, R06 `insufficient_evidence` |
 
 ### 3.5 Bất đồng và người chấm thứ hai
 
@@ -77,11 +83,11 @@ File `labels/expected_assessments.json`: danh sách `{ruleId, focus, status}`.
 |---|---|---|---|
 | F1 thiếu trường | M01 | Xoá một trường bắt buộc của claim (`quantityKind`, `quantityDefinition`, `rawValue`, `rawUnitText`, `subject`, `sourceEvidence`, `contextId`…) | R01 `insufficient_evidence` + mọi rule khác có trường đó trong `checks` cũng `insufficient_evidence` (3.3 bước 3) |
 | F1 | M02 | Hai claim trùng `claimId` | R01 `inconsistent` trên claimId đó |
-| F1 | M03 | Giá trị enum ngoài danh sách (`assertionType`, `claimUse`) | R01 `inconsistent` |
-| F2 sai kiểu/đơn vị | M04 | Đơn vị khác thứ nguyên với `quantityKind` (năng lượng ghi Ah) | R02 `inconsistent` |
+| F1 | M03 | Giá trị enum ngoài danh sách (`assertionType`, `claimUse`) | R01 `inconsistent` + R04 `insufficient_evidence` (quy ước enum, 3.4) |
+| F2 sai kiểu/đơn vị | M04 | Đơn vị khác thứ nguyên với `quantityKind` (năng lượng ghi Ah) | R02 `inconsistent`; R06 `insufficient_evidence` cho cặp comparable chứa claim đó |
 | F2 | M05 | `quantityDefinition` ngoài enum (ví dụ `measured`) — **chỉ ở test** | R01 `inconsistent` + R02 `inconsistent` |
-| F2 | M06 | `rawValue` là chuỗi không phải số | R01 `inconsistent` (quy ước 3.4) |
-| F3 sai cấp | M07 | `subject` trỏ tới asset không tồn tại | R03 `inconsistent` |
+| F2 | M06 | `rawValue` là chuỗi không phải số | R01 `inconsistent`; R06 `insufficient_evidence` cho cặp comparable chứa claim đó (quy ước 3.4) |
+| F3 sai cấp | M07 | `subject` trỏ tới asset không tồn tại | R03 `inconsistent`; R04 `insufficient_evidence` nếu evidence khai báo subject khác; R05 `not_comparable` cho cặp trong nhóm |
 | F3 | M08 | Asset có `level` ngoài danh sách cấp | R03 `inconsistent` |
 | F3 | M09 | Tạo chu trình `partOf` | R03 `inconsistent` cho claim có subject trong chu trình |
 | F3 | M10 | Bằng chứng đo cấp cell gắn cho claim cấp pack | R04 `insufficient_evidence` |
@@ -132,6 +138,7 @@ Giữ theo `protocol/analysis_plan.md`: F1 theo rule và theo họ lỗi, tỷ l
 | Ngày | Sửa | Lý do |
 |---|---|---|
 | 12/11/2026 | Bản đầu | A3a |
+| 12/11/2026 | Thêm 5 quy ước ở 3.4 (thứ tự R05, mẫu số dung sai, enum sai, phạm vi bằng chứng, đơn vị sai thứ nguyên) và bổ sung finding kéo theo cho M03, M04, M06, M07 | Lộ ra khi thiết kế ca A3b/A3c, trước khi viết nhãn mới nào và trước khi chạy engine trên ca mới. Nhãn MVP 28/10 không chấm lại |
 
 ---
 
