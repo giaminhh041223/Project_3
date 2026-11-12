@@ -1,12 +1,45 @@
 # Project 3
 
-Hướng hiện tại: ontology tích hợp bằng chứng thử nghiệm cho hồ sơ kỹ thuật BESS, lấy BTO làm bài nền và BattINFO/domain-battery làm nguồn bổ trợ.
+Đề tài môn học: ontology tích hợp bằng chứng thử nghiệm để kiểm tra tính nhất quán của hồ sơ kỹ thuật BESS, lấy BTO làm bài nền và BattINFO/BDO làm nguồn bổ trợ. Hạn: **31/12/2026**.
 
-- Phạm vi và kế hoạch hiện hành: [SCOPE_VA_PLAN_PROJECT3_2026-10-07.md](ke_hoach/SCOPE_VA_PLAN_PROJECT3_2026-10-07.md).
-- Các bước làm từ 07 đến 27/10: [PLAN_CHI_TIET_GIAI_DOAN_BTO_07-27_10_2026.md](ke_hoach/PLAN_CHI_TIET_GIAI_DOAN_BTO_07-27_10_2026.md).
-- Hiện trạng: [STATUS.md](STATUS.md).
-- Môi trường BTO và cách chạy: [README](research/bto_reproduction/README.md).
-- Kết quả kiểm tra ban đầu: [SUMMARY](research/bto_reproduction/results/SUMMARY.md).
-- Các sai khác cần xử lý: [GAPS](research/bto_reproduction/GAPS.md).
+Cập nhật 12/11/2026. Kế hoạch tổng và checklist: [MASTER_PLAN_2026-11-12.md](ke_hoach/MASTER_PLAN_2026-11-12.md). Hiện trạng: [STATUS.md](STATUS.md). Phạm vi gốc: [SCOPE 07/10](ke_hoach/SCOPE_VA_PLAN_PROJECT3_2026-10-07.md).
 
-Các kế hoạch ngày 06/10 được giữ làm lịch sử. Không sửa báo cáo 06/10 để ghi các thí nghiệm làm ngày 07/10.
+## Phạm vi môn học (chốt 12/11/2026, chờ giảng viên xác nhận)
+
+- **Sản phẩm môn học = engine v1 + phần v2 đã xong.** Engine v1 kiểm một claim bundle có cấu trúc và trả finding `consistent_with_checked_rules` / `inconsistent` / `insufficient_evidence` / `not_comparable`, kèm rule ID, locator bằng chứng và lý do.
+- **Bằng chứng:** đo cấp cell (Oxford, Severson, ISU-ILCC) + hồ sơ pack BYD HVS **chỉ ở mức thông số công bố**. Không có phép đo pack/BESS; không suy diễn cell → module/pack/BESS.
+- **v3** (trajectory lão hóa cấp cell) là một chương "use case mở rộng cấp cell" trong báo cáo, không phải sản phẩm chính.
+- **LLM** chỉ làm nếu giảng viên yêu cầu (mặc định bỏ, quyết định 24/11).
+- Nhánh paper 2027 (độ nhạy định nghĩa EOL) tách riêng: `research/bess_evidence_validation/v3/`, `plan/paper/`.
+
+## Sản phẩm cuối kỳ (scope 07/10 mục 8) → vị trí và trạng thái
+
+| # | Sản phẩm | Ở đâu | Trạng thái |
+|---|---|---|---|
+| 1 | Baseline BTO + báo cáo sai khác | [research/bto_reproduction/](research/bto_reproduction/README.md), [GAPS](research/bto_reproduction/GAPS.md), [ghi chép](research/bto_reproduction/GHI_CHEP_GIAI_DOAN.md) | Xong ở mức đối chiếu chức năng (RDFS strict: Hình 9/10/11 khớp 3/3, 7/8, 6/6 expected). Không đào thêm. |
+| 2 | Ontology/profile mở rộng + mapping | `research/bess_evidence_validation/profile/`, `schema/`, `v2/tbox/` | v1 profile + v2 subset/mapping (verifier 0 lỗi). Phân cấp Module/Pack/BESS (v2 W2.2) chưa làm. |
+| 3 | Quy tắc/SHACL có ca thử | `src/bev/rules.py`, `protocol/rule_register.csv`, `protocol/cq_register.csv`, `shapes/` | 6 rule R01–R06, 5 CQ. |
+| 4 | Bộ đánh giá có oracle riêng | `cases/{dev,test,holdout}/`, `protocol/benchmark_protocol.md` | **Đang làm (A3).** Hiện 8 bundle + 1 holdout, nhãn do tác giả viết; F1 trên bộ này chỉ là kết quả fixture. |
+| 5 | Demo xem hồ sơ và lý do | `run.py`, `demo/alpha.md` | CLI có; kịch bản một lệnh chưa có (A5). |
+| 6 | Báo cáo + hướng dẫn tái lập | `report/OUTLINE.md`, `report/MVP_REPORT.md` | Bản thảo cuối kỳ chưa có (A7). |
+
+## Chạy lại
+
+Môi trường: `.venv-bto` (Python 3.12) cho BTO và v1; `.venv-bev` (Python 3.13, lock `research/bess_evidence_validation/requirements.v3.lock.txt`) cho v2/v3. Trước khi chạy, đặt `TMP`, `TEMP`, `TMPDIR` = `D:\Project_3\.tmp` và `BEV_DATA_ROOT` = `D:\Project_3`.
+
+Từ `research/bess_evidence_validation`:
+
+```bash
+python -m unittest discover -s tests -p "test_*.py"       # v1: 29 test
+python -m unittest discover -s v2/tests -p "test_*.py"    # v2: 52 test
+python -m unittest discover -s v3/tests -p "test_*.py"    # v3: 43 test
+python run_all.py                                         # tái lập MVP v1
+```
+
+Danh sách verifier đầy đủ: master plan mục 3.3.
+
+## Thư mục khác
+
+- `bao_cao/BTO/`: báo cáo tuần (chưa báo cáo nào được ghi nhận đã nộp).
+- `external/`: upstream BTO và dữ liệu thô, chỉ đọc, không được git theo dõi.
+- Kế hoạch cũ trong `ke_hoach/` và `research/bess_evidence_validation/plan/` giữ làm lịch sử; master plan 12/11 thay thế ở chỗ mâu thuẫn.

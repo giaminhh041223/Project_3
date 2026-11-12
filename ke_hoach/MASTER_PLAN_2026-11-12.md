@@ -245,8 +245,8 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 **Nhánh A**
 - [x] A0 `v2/tbox` ổn định, verifier 0 lỗi, baseline hash cập nhật (12/11)
 - [ ] A1 báo cáo gộp 17/11 đã viết
-- [ ] A2 README gốc và phạm vi môn học đã chốt
-- [ ] A3a giao thức + rubric đã commit
+- [x] A2 README gốc và phạm vi môn học đã chốt (12/11; chưa nêu trong báo cáo vì owner bỏ qua báo cáo tuần)
+- [x] A3a giao thức + rubric đã commit (12/11)
 - [ ] A3b ca nguồn thật
 - [ ] A3c ca đột biến, chia dev/test
 - [ ] A3d người chấm thứ hai (hoặc ghi giới hạn)
@@ -260,7 +260,7 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 
 **Nhánh B**
 - [x] G1 git, lock, sửa parse ISU (11/11)
-- [ ] B1a đọc toàn văn Lecu và Preger, cập nhật phán quyết
+- [ ] B1a đọc toàn văn Lecu và Preger, cập nhật phán quyết (Preger xong 12/11, R1 §7; còn Lecu)
 - [ ] B1b `admissible_sources.csv`
 - [ ] B1c bảng nhóm→điều kiện ISU
 - [ ] B1d bộ đọc Severson từ raw có SHA

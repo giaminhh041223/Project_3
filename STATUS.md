@@ -60,6 +60,9 @@ Nhánh `research/bess_evidence_validation/` chạy song song, không sửa basel
 ## Cập nhật 12/11/2026 (AI-assisted; no human review)
 
 - 12/11/2026 — A0 xong: manifest/TTL `v2/tbox` ngày 11/11 sinh trước lần sửa builder cuối; sinh lại bằng `build_subsets.py` + `build_mapping.py` (BDO subset 2818 triple/135 restriction, 0 dangling), sắp xếp `legacyEquivalenceDemoted` cho manifest tất định, ghi lại baseline hash v2 có chủ đích. Kiểm: 4 verifier `v2/tbox` và 4 verifier v3 Failures 0; test 29/52/43 pass; `hash_baseline.py --verify` changed=0. Owner xác nhận phiên sửa 11/11 đã dừng.
+- 12/11/2026 — B1a một nửa: đã đọc toàn văn Preger 2026 (JEECS, CC BY): chỉ xét capacity vs energy trên 12 dataset (gồm Oxford, Severson 124 cell), reference/ngưỡng 80% cố định, không so nhiễu cell lặp, không CI. Trục energy bị chiếm; phân rã nhiều trục còn mở, tiêu chí dừng không kích hoạt. Chi tiết: [R1 §7](research/bess_evidence_validation/plan/paper/reports/R1_lecu_positioning.md). Còn chờ toàn văn Lecu.
+- 12/11/2026 — A2: chốt phạm vi môn học trong [README gốc](README.md): sản phẩm = engine v1 + phần v2 đã xong; bằng chứng đo cấp cell + hồ sơ pack BYD chỉ ở mức công bố; v3 là chương use case mở rộng cấp cell; LLM chỉ làm nếu giảng viên yêu cầu. Chờ giảng viên xác nhận. Owner bỏ qua báo cáo tuần nên phạm vi chưa được nêu trong báo cáo 17/11.
+- 12/11/2026 — A3a: viết [giao thức + rubric](research/bess_evidence_validation/protocol/benchmark_protocol.md) (AI-assisted; no human review): người chấm thấy gì, bộ nhãn, quy ước biên (bao gồm biên), xử lý bất đồng + κ trên tập mục cố định, bảng 20 toán tử đột biến + 3 đối chứng + 4 ca biên → finding kỳ vọng, chia dev/test theo family, thứ tự commit. Đã đối chiếu tay: rubric khớp 8 bộ nhãn MVP. Phải commit trước khi tạo ca A3b/A3c.
 
 ## Đang cần xử lý
 
