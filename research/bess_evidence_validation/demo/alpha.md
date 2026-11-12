@@ -1,5 +1,21 @@
 # Demo — MVP alpha
 
+## 0. Demo một lệnh (A5, 12/11/2026)
+
+Từ `research/bess_evidence_validation`, với `.venv-bev` hoặc `.venv-bto`:
+
+```powershell
+& 'D:\Project_3\.venv-bev\Scripts\python.exe' demo.py
+```
+
+Mở ba hồ sơ mẫu, chạy B3 và in từng finding kèm rule ID, lý do, kiểm tra lệch, trường thiếu và locator bằng chứng. Không ghi file.
+
+- `R-001`: datasheet A123 (nominal 1,1 Ah) và đo Severson cell 0 → R05 `not_comparable` (khác định nghĩa).
+- `R-008`: BYD HVS 5.1, năng lượng stack công bố và dẫn xuất → R05 `insufficient_evidence` (dẫn xuất không có điều kiện thử).
+- `MT-12`: ba cell Severson cùng policy, một giá trị bị đột biến −5% → R06 `inconsistent` hai cặp.
+
+Một hồ sơ bất kỳ: `python demo.py cases/test/R-008` (thư mục ca hoặc `input/`); đổi profile: `--profile B2`.
+
 ## 1. Validate một bundle
 
 ```powershell

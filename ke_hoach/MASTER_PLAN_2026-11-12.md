@@ -247,12 +247,12 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 - [ ] A1 báo cáo gộp 17/11 đã viết
 - [x] A2 README gốc và phạm vi môn học đã chốt (12/11; chưa nêu trong báo cáo vì owner bỏ qua báo cáo tuần)
 - [x] A3a giao thức + rubric đã commit (12/11)
-- [ ] A3b ca nguồn thật
-- [ ] A3c ca đột biến, chia dev/test
-- [ ] A3d người chấm thứ hai (hoặc ghi giới hạn)
-- [ ] A3e freeze 01/12
-- [ ] A4 E1 chạy xong, có bảng kết quả
-- [ ] A5 demo một lệnh
+- [x] A3b ca nguồn thật (12/11; 10 bundle R-001..R-010)
+- [x] A3c ca đột biến, chia dev/test (12/11; 32 bundle, chia theo họ nguồn, rò rỉ A3 = 0)
+- [ ] A3d người chấm thứ hai (hoặc ghi giới hạn) — giới hạn "nhãn một tác giả (AI)" đã ghi; mẫu 15 ca `cases/rater2_sample.json` sẵn sàng; còn chờ owner tìm người tới 28/11
+- [x] A3e freeze (12/11, sớm hơn 01/12; `bench/freeze_2026-11-12_a3_r2.json`)
+- [x] A4 E1 chạy xong, có bảng kết quả (12/11; `report/ERROR_ANALYSIS.md` mục A)
+- [x] A5 demo một lệnh (12/11; `python demo.py`)
 - [ ] A6 quyết định LLM (làm / bỏ) đã ghi
 - [ ] A7 bản thảo báo cáo cuối
 - [ ] A8 chạy lại sạch + gói nộp

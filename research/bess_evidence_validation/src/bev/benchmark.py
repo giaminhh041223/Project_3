@@ -32,14 +32,19 @@ def _expected_list(path: Path) -> list[dict]:
         return json.load(handle)
 
 
-def _case_dirs(cases_root: Path, split: str) -> list[Path]:
+MVP_PREFIXES = ("B-", "T-")  # MVP fixture cases; A3 cases (R-, MD-, MT-) are scored by tools/run_e1.py
+
+
+def _case_dirs(cases_root: Path, split: str, prefixes: tuple[str, ...] | None = None) -> list[Path]:
     split_root = cases_root / split
     if not split_root.exists():
         return []
-    return sorted(path for path in split_root.iterdir() if path.is_dir())
+    return sorted(
+        path for path in split_root.iterdir() if path.is_dir() and (prefixes is None or path.name.startswith(prefixes))
+    )
 
 
-def evaluate_profile(cases_root: Path, split: str, profile: str) -> dict:
+def evaluate_profile(cases_root: Path, split: str, profile: str, prefixes: tuple[str, ...] | None = None) -> dict:
     per_case = []
     totals = {rule: {"tp": 0, "fp": 0, "fn": 0} for rule in RULES}
     actual_counts = {PASS: 0, INC: 0, INS: 0, NC: 0}
@@ -59,7 +64,7 @@ def evaluate_profile(cases_root: Path, split: str, profile: str) -> dict:
         "traceCompleteCount": 0,
     }
 
-    for case_dir in _case_dirs(cases_root, split):
+    for case_dir in _case_dirs(cases_root, split, prefixes):
         input_dir = case_dir / "input"
         labels_path = case_dir / "labels" / "expected_assessments.json"
         bundle = Bundle.load(input_dir)
@@ -204,8 +209,9 @@ def evaluate_profile(cases_root: Path, split: str, profile: str) -> dict:
     }
 
 
-def benchmark(cases_root: str | Path, split: str = "test", profiles: list[str] | None = None) -> dict:
+def benchmark(cases_root: str | Path, split: str = "test", profiles: list[str] | None = None,
+              prefixes: tuple[str, ...] | None = None) -> dict:
     root = Path(cases_root)
     profiles = profiles or list(PROFILES)
-    results = {profile: evaluate_profile(root, split, profile) for profile in profiles}
+    results = {profile: evaluate_profile(root, split, profile, prefixes) for profile in profiles}
     return {"split": split, "profiles": results}

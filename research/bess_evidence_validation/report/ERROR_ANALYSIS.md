@@ -2,7 +2,7 @@
 
 ## A. E1 trên bộ A3 đã freeze (12/11/2026)
 
-**AI-assisted; no human review.** Freeze `bench/freeze_2026-11-12_a3.json` (commit `4324cfc`); nhãn commit `50b55fe` trước mọi lần chạy engine trên ca A3. Lệnh: `python tools/run_e1.py` (tự kiểm hash freeze, từ chối chạy nếu lệch). Kết quả đầy đủ: `results/E1/A3_E1_RESULTS.md`, `results/E1/a3_e1.json` (thư mục `results/` không được git theo dõi; chạy lại lệnh để tái tạo).
+**AI-assisted; no human review.** Freeze `bench/freeze_2026-11-12_a3.json` (commit `4324cfc`); nhãn commit `50b55fe` trước mọi lần chạy engine trên ca A3. Sau đó có bản `freeze_2026-11-12_a3_r2.json`: chỉ sửa harness (`src/bev/benchmark.py`, `run_all.py` lọc ca MVP), code rule và ca không đổi; E1 chạy lại trên r2 cho kết quả trùng khớp hoàn toàn với r1. Lệnh: `python tools/run_e1.py` (tự kiểm hash freeze, từ chối chạy nếu lệch). Kết quả đầy đủ: `results/E1/A3_E1_RESULTS.md`, `results/E1/a3_e1.json` (thư mục `results/` không được git theo dõi; chạy lại lệnh để tái tạo).
 
 ### A.1 Kết quả chính — A3 test (22 bundle, 80 claim, 42 finding kỳ vọng)
 
@@ -44,6 +44,7 @@ Phần có thông tin thật hơn là thứ hạng giữa các profile (B0 < B1 
 | ER16 | Claim tuổi thọ (chu kỳ) và retention (%) không mã hoá được: bảng đơn vị không có đơn vị chu kỳ và không có quantityKind tỷ lệ | A123 "over 1000 cycles", retention ~93%; Kokam 500 cycles | Loại khỏi bộ ca; ghi là giới hạn phạm vi. Đây là loại claim quan trọng nhất của datasheet |
 | ER17 | Bảng đơn vị đặt `K` và `°C` cùng hệ số 1,0 (không có offset 273,15) | `src/bev/units.py` dòng 13, thấy khi đọc code; **không có ca nào kiểm** | Cần một ca biên và sửa ở phiên bản sau |
 | ER18 | Dữ liệu BYD trùng giữa MVP dev (B-001/B-004) và test (MVP T-00x, A3 `byd-real`): 4 chữ ký claim | `results/leakage_audit.json` `allCrossSplitDetail`; trong riêng bộ A3 là 0 | Không ảnh hưởng vì engine không chỉnh sau MVP; ghi là giới hạn |
+| ER20 | Lời giải thích R05 chung chung ("khác context/policy") cả khi lý do là khác `quantityDefinition`; check R06 in |Δ| theo đơn vị nội bộ, không ghi đơn vị | `python demo.py` trên R-001 và MT-12 | Lỗi truy vết (ER6 cũ); sửa text ở phiên bản engine sau |
 | ER19 | Ca nguồn thật ít đa dạng: 10 bundle, 3 ca chỉ có đối chứng hợp lệ, 1 claim thứ cấp (Herle) không có hash | R-002/R-004/R-007; `ev-herle-table1` | Ghi giới hạn; không gọi là external validation |
 
 ---

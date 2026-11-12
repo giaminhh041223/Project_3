@@ -11,7 +11,7 @@ from dataclasses import replace
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from bev.benchmark import benchmark
+from bev.benchmark import MVP_PREFIXES, benchmark
 from bev.engine import run_bundle
 from bev.model import Bundle, Evidence
 from bev.rdf_export import export_bundle
@@ -232,7 +232,7 @@ class RuleTests(unittest.TestCase):
 
 class BenchmarkTests(unittest.TestCase):
     def test_benchmark_profiles(self):
-        result = benchmark(ROOT / "cases", split="test", profiles=["B0", "B0P", "B1", "B2", "B3"])
+        result = benchmark(ROOT / "cases", split="test", profiles=["B0", "B0P", "B1", "B2", "B3"], prefixes=MVP_PREFIXES)
         self.assertEqual(result["profiles"]["B3"]["micro"]["f1"], 1.0)
         self.assertEqual(result["profiles"]["B0"]["micro"]["recall"], 0.1)
 

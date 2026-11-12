@@ -12,7 +12,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from bev.benchmark import benchmark
+from bev.benchmark import MVP_PREFIXES, benchmark
 from bev.engine import run_bundle
 from bev.model import Bundle
 from bev.rdf_export import export_bundle
@@ -65,8 +65,8 @@ def main() -> int:
     # Per-bundle outputs
     for split in ("dev", "test"):
         for case_dir in sorted((ROOT / "cases" / split).iterdir()):
-            if not case_dir.is_dir():
-                continue
+            if not case_dir.is_dir() or not case_dir.name.startswith(MVP_PREFIXES):
+                continue  # A3 cases: tools/run_e1.py
             bundle = Bundle.load(case_dir / "input")
             result = run_bundle(bundle, "B3")
             out = results / "cases" / case_dir.name
@@ -74,15 +74,15 @@ def main() -> int:
             write_text(out / "report.md", render_markdown(bundle, result))
 
     # E1 and E2
-    e1 = benchmark(ROOT / "cases", split="test", profiles=["B0", "B0P", "B1", "B2", "B3"])
+    e1 = benchmark(ROOT / "cases", split="test", profiles=["B0", "B0P", "B1", "B2", "B3"], prefixes=MVP_PREFIXES)
     write_json(results / "E1" / "benchmark.json", e1)
     write_text(results / "E1" / "benchmark.md", benchmark_markdown(e1))
 
-    e2 = benchmark(ROOT / "cases", split="test", profiles=["B3", "B3_NO_R04", "B3_NO_R05", "B3_NO_R06"])
+    e2 = benchmark(ROOT / "cases", split="test", profiles=["B3", "B3_NO_R04", "B3_NO_R05", "B3_NO_R06"], prefixes=MVP_PREFIXES)
     write_json(results / "E2" / "benchmark.json", e2)
     write_text(results / "E2" / "benchmark.md", benchmark_markdown(e2))
 
-    dev = benchmark(ROOT / "cases", split="dev", profiles=["B0", "B0P", "B1", "B2", "B3"])
+    dev = benchmark(ROOT / "cases", split="dev", profiles=["B0", "B0P", "B1", "B2", "B3"], prefixes=MVP_PREFIXES)
     write_json(results / "dev" / "benchmark.json", dev)
     write_text(results / "dev" / "benchmark.md", benchmark_markdown(dev))
 

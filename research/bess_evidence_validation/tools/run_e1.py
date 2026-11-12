@@ -28,7 +28,7 @@ from bev.model import Bundle  # noqa: E402
 from bev.rules import INC, INS, NC, PASS  # noqa: E402
 from bev.structural_baseline import run_structural_six  # noqa: E402
 
-FREEZE = ROOT / "bench" / "freeze_2026-11-12_a3.json"
+FREEZE = ROOT / "bench" / "freeze_2026-11-12_a3_r2.json"
 OUT = ROOT / "results" / "E1"
 PROFILES = ["B0", "B0P", "B1", "B2", "B3", "B3_NO_R04", "B3_NO_R05", "B3_NO_R06"]
 SETS = {"a3_test": ("test", ("R-", "MT-")), "a3_dev": ("dev", ("R-", "MD-")), "mvp_test": ("test", ("T-",))}
