@@ -1,0 +1,12 @@
+{
+  "caseId": "MD-09",
+  "bundleId": "MD-09",
+  "origin": "synthetic-mutation",
+  "stratum": "F5",
+  "split": "dev",
+  "familyId": "isu-real",
+  "baseCase": "R-007",
+  "operator": "M16",
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

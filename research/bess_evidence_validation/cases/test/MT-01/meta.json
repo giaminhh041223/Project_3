@@ -1,0 +1,12 @@
+{
+  "caseId": "MT-01",
+  "bundleId": "MT-01",
+  "origin": "synthetic-mutation",
+  "stratum": "F1",
+  "split": "test",
+  "familyId": "a123-severson",
+  "baseCase": "R-002",
+  "operator": "M01",
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

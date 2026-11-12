@@ -1,0 +1,13 @@
+[
+  {
+    "groupId": "CG-rated-vs-measured",
+    "subject": "asset:isu-g10c1",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "rated",
+    "claimIds": [
+      "isu-rated-cap",
+      "isu-g10c1-cap"
+    ],
+    "policyId": "policy-meas"
+  }
+]

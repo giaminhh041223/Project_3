@@ -1,0 +1,13 @@
+[
+  {
+    "groupId": "CG-capacity",
+    "subject": "asset:a123-sev-cell0",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "nominal",
+    "claimIds": [
+      "r1-nom-cap",
+      "r1-meas-cap"
+    ],
+    "policyId": "policy-severson"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "claimId": "ox-readme-nom",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "nominal",
+    "rawValue": 740,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-spec-readme",
+    "sourceEvidence": [
+      "ev-oxford-readme"
+    ]
+  },
+  {
+    "claimId": "ox-herle-nom",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "nominal",
+    "rawValue": 740,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-spec-herle",
+    "sourceEvidence": [
+      "ev-herle-table1"
+    ]
+  },
+  {
+    "claimId": "ox-c1-cap",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 739.111,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-ox-1c",
+    "sourceEvidence": [
+      "ev-ox-cell1-cyc0"
+    ]
+  }
+]

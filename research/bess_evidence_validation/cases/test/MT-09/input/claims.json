@@ -1,0 +1,62 @@
+[
+  {
+    "claimId": "byd-stack-usable-energy",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-energy",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-stack-usable-energy-derived",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 5.12,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "derived",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-derived",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-module-usable-energy",
+    "subject": "asset:byd-hvs-module",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "rawValue": 2.56,
+    "rawUnitText": "kWh",
+    "unitIri": "unit:KiloW-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-module",
+    "sourceEvidence": [
+      "ev-byd-module-datasheet"
+    ]
+  },
+  {
+    "claimId": "byd-stack-nominal-voltage",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Voltage",
+    "quantityDefinition": "nominal",
+    "rawValue": 204.8,
+    "rawUnitText": "V",
+    "unitIri": "unit:V",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-byd-general",
+    "sourceEvidence": [
+      "ev-byd-datasheet"
+    ]
+  }
+]

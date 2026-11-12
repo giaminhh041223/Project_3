@@ -1,0 +1,14 @@
+[
+  {
+    "groupId": "CG-group10",
+    "subject": "asset:isu-group10-cells",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "claimIds": [
+      "isu-g10c1-cap",
+      "isu-g10c2-cap",
+      "isu-g10c3-cap"
+    ],
+    "policyId": "policy-meas"
+  }
+]

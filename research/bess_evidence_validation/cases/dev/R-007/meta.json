@@ -1,0 +1,12 @@
+{
+  "caseId": "R-007",
+  "bundleId": "R-007",
+  "origin": "real",
+  "stratum": "real-source",
+  "split": "dev",
+  "familyId": "isu-real",
+  "baseCase": null,
+  "operator": null,
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

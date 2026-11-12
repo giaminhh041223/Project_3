@@ -1,0 +1,25 @@
+[
+  {
+    "evidenceId": "ev-a123-datasheet",
+    "type": "SourceDocument",
+    "publisher": "A123 Systems (transcribed by Lecu et al., batterykG annotator A1)",
+    "document": "A123 APR18650M1A datasheet MD100009 (c) 2009; transcription v2/data/lecu/claims/a123_apr18650m1a.yaml",
+    "revision": "MD100009",
+    "sourceLocator": "datasheet p.1; yaml claims[0..1], claims[7..8]",
+    "hash": "sha256:134a5c2beeafa8c8c9de080b760aa9662985b7032b1ec374cb33265294d09e9d",
+    "appliesToSubject": "asset:a123-sev-cell0",
+    "licenceNote": "facts only; transcription MIT (Lecu 2026); datasheet not redistributed"
+  },
+  {
+    "evidenceId": "ev-sev-c0",
+    "type": "MeasurementRecord",
+    "testId": "severson-2018-02-20:cell0:ch48:cycle1",
+    "subject": "asset:a123-sev-cell0",
+    "method": "Severson 2019 cycling, charge policy 5.2C(58%)-4C, cycle 1 discharge capacity",
+    "source": "Severson et al. 2019, batch 2018-02-20 (MAT)",
+    "sourceLocator": "2018-02-20_batchdata_updated_struct_errorcorrect.mat#batch/summary[0]/QDischarge[0]",
+    "hash": "sha256:3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+    "appliesToSubject": "asset:a123-sev-cell0",
+    "licenceNote": "CC BY 4.0"
+  }
+]

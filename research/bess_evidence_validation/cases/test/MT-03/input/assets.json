@@ -1,0 +1,10 @@
+[
+  {
+    "assetId": "asset:a123-sev-cell0",
+    "level": "cell",
+    "partOf": null,
+    "sourceEvidence": [
+      "ev-sev-c0"
+    ]
+  }
+]

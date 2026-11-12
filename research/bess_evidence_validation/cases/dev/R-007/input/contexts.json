@@ -1,0 +1,10 @@
+[
+  {
+    "contextId": "ctx-isu-rpt",
+    "subject": "asset:isu-group10-cells",
+    "method": "RPT C/5 CC discharge, week 0",
+    "cRate": 0.2,
+    "temperatureC": 30,
+    "policyId": "policy-meas"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "contextId": "ctx-ds",
+    "subject": "asset:a123-sev-cell0",
+    "method": "manufacturer datasheet",
+    "policyId": "policy-severson"
+  },
+  {
+    "contextId": "ctx-ds-25",
+    "subject": "asset:a123-sev-cell0",
+    "method": "manufacturer datasheet",
+    "temperatureC": 25,
+    "policyId": "policy-severson"
+  },
+  {
+    "contextId": "ctx-sev",
+    "subject": "asset:a123-sev-cell0",
+    "method": "Severson 2019 cycling, charge policy 5.2C(58%)-4C, cycle 1",
+    "policyId": "policy-severson"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "caseId": "MD-12",
+  "bundleId": "MD-12",
+  "origin": "synthetic-mutation",
+  "stratum": "boundary",
+  "split": "dev",
+  "familyId": "oxford-real",
+  "baseCase": "R-004",
+  "operator": "E01",
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

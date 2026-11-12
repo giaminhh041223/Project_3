@@ -1,0 +1,13 @@
+[
+  {
+    "groupId": "CG-stack-energy",
+    "subject": "asset:byd-hvs-5.1",
+    "quantityKind": "quantitykind:Energy",
+    "quantityDefinition": "usable",
+    "claimIds": [
+      "byd-stack-usable-energy",
+      "byd-stack-usable-energy-derived"
+    ],
+    "policyId": "policy-byd-energy"
+  }
+]

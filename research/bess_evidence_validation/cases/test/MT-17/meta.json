@@ -1,0 +1,12 @@
+{
+  "caseId": "MT-17",
+  "bundleId": "MT-17",
+  "origin": "synthetic-mutation",
+  "stratum": "boundary",
+  "split": "test",
+  "familyId": "byd-real",
+  "baseCase": "R-008",
+  "operator": "E04a",
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

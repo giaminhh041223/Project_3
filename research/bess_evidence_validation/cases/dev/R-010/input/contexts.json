@@ -1,0 +1,16 @@
+[
+  {
+    "contextId": "ctx-spec",
+    "subject": "asset:oxford-cell-group",
+    "method": "manufacturer specification (as cited)",
+    "policyId": "policy-spec"
+  },
+  {
+    "contextId": "ctx-ox-1c",
+    "subject": "asset:oxford-cell-group",
+    "method": "1C discharge characterisation, char cycle 0",
+    "cRate": 1.0,
+    "temperatureC": 40,
+    "policyId": "policy-meas"
+  }
+]

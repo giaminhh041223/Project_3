@@ -1,0 +1,14 @@
+[
+  {
+    "groupId": "CG-cells",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "claimIds": [
+      "ox-c1",
+      "ox-c2",
+      "ox-c3"
+    ],
+    "policyId": "policy-meas"
+  }
+]

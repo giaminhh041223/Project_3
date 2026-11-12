@@ -1,0 +1,11 @@
+[
+  {
+    "assetId": "asset:a123-sev-batch-2018-02-20",
+    "level": "cell",
+    "partOf": null,
+    "sourceEvidence": [
+      "ev-sev-c0",
+      "ev-sev-c34"
+    ]
+  }
+]

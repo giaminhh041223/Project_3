@@ -1,0 +1,11 @@
+{
+  "bundleId": "R-007",
+  "profileVersion": "bev-1.0.0",
+  "ontologyPins": {
+    "bto": "c4bcc82580861e18d08a6e3bebe893caf4c8c314",
+    "bdo": "not_pinned_mvp",
+    "battinfo": "not_pinned_mvp",
+    "qudt": "iris_verified_2026-10-28"
+  },
+  "notes": "A3 bundle; labels are outside input/."
+}

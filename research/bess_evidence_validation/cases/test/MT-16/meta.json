@@ -1,0 +1,12 @@
+{
+  "caseId": "MT-16",
+  "bundleId": "MT-16",
+  "origin": "synthetic-mutation",
+  "stratum": "boundary",
+  "split": "test",
+  "familyId": "a123-severson",
+  "baseCase": "R-002",
+  "operator": "E02",
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

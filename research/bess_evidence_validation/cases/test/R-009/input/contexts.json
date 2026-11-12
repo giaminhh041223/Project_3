@@ -1,0 +1,14 @@
+[
+  {
+    "contextId": "ctx-sev-p58",
+    "subject": "asset:a123-sev-batch-2018-02-20",
+    "method": "Severson 2019 cycling, charge policy 5.2C(58%)-4C, cycle 1",
+    "policyId": "policy-severson"
+  },
+  {
+    "contextId": "ctx-sev-p26",
+    "subject": "asset:a123-sev-batch-2018-02-20",
+    "method": "Severson 2019 cycling, charge policy 5.6C(26%)-4.5C-newstructure, cycle 1",
+    "policyId": "policy-severson"
+  }
+]

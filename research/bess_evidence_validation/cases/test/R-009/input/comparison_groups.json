@@ -1,0 +1,13 @@
+[
+  {
+    "groupId": "CG-batch",
+    "subject": "asset:a123-sev-batch-2018-02-20",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "claimIds": [
+      "sev-c0",
+      "sev-c34"
+    ],
+    "policyId": "policy-severson"
+  }
+]

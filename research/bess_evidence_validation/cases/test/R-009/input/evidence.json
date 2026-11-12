@@ -1,0 +1,26 @@
+[
+  {
+    "evidenceId": "ev-sev-c0",
+    "type": "MeasurementRecord",
+    "testId": "severson-2018-02-20:cell0:ch48:cycle1",
+    "subject": "asset:a123-sev-batch-2018-02-20",
+    "method": "Severson 2019 cycling, charge policy 5.2C(58%)-4C, cycle 1 discharge capacity",
+    "source": "Severson et al. 2019, batch 2018-02-20 (MAT)",
+    "sourceLocator": "2018-02-20_batchdata_updated_struct_errorcorrect.mat#batch/summary[0]/QDischarge[0]",
+    "hash": "sha256:3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+    "appliesToSubject": "asset:a123-sev-batch-2018-02-20",
+    "licenceNote": "CC BY 4.0"
+  },
+  {
+    "evidenceId": "ev-sev-c34",
+    "type": "MeasurementRecord",
+    "testId": "severson-2018-02-20:cell34:ch82:cycle1",
+    "subject": "asset:a123-sev-batch-2018-02-20",
+    "method": "Severson 2019 cycling, charge policy 5.6C(26%)-4.5C-newstructure, cycle 1 discharge capacity",
+    "source": "Severson et al. 2019, batch 2018-02-20 (MAT)",
+    "sourceLocator": "2018-02-20_batchdata_updated_struct_errorcorrect.mat#batch/summary[34]/QDischarge[0]",
+    "hash": "sha256:3487db505ad08b6c805f41dd0560e73b54077c76aca04f706f06e2356ccf7845",
+    "appliesToSubject": "asset:a123-sev-batch-2018-02-20",
+    "licenceNote": "CC BY 4.0"
+  }
+]

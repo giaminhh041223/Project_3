@@ -1,0 +1,49 @@
+[
+  {
+    "evidenceId": "ev-isu-readme",
+    "type": "SourceDocument",
+    "publisher": "ISU / ILCC",
+    "document": "ISU-ILCC dataset README_V2.0.pdf",
+    "revision": "V2.0",
+    "sourceLocator": "p.2 §3.1 Cell specification (rated 250 mAh; 3.0-4.2 V); p.2 §3.2 incubators 30 C",
+    "hash": "sha256:46fb983297a4590c9fa3274172fbfe60a23e19242ecae21f2fee9fa424c85a57",
+    "appliesToSubject": "asset:isu-group10-cells",
+    "licenceNote": "CC BY 4.0"
+  },
+  {
+    "evidenceId": "ev-isu-g10c1",
+    "type": "MeasurementRecord",
+    "testId": "isu-ilcc:G10C1:RPT-week0",
+    "subject": "asset:isu-group10-cells",
+    "method": "RPT C/5 CC discharge after CC/CV charge, week 0",
+    "source": "ISU-ILCC RPT JSON",
+    "sourceLocator": "G10C1.json capacity_discharge_C_5[Week 0]; extracted row G10C1 cap_first_ah in v3/data/isu_rpt_summary.csv",
+    "hash": "sha256:f233ed175178f5d8652184fc3ebdb247226173d8241bbd5e0d4f3982eebc8c6e",
+    "appliesToSubject": "asset:isu-group10-cells",
+    "licenceNote": "CC BY 4.0"
+  },
+  {
+    "evidenceId": "ev-isu-g10c2",
+    "type": "MeasurementRecord",
+    "testId": "isu-ilcc:G10C2:RPT-week0",
+    "subject": "asset:isu-group10-cells",
+    "method": "RPT C/5 CC discharge after CC/CV charge, week 0",
+    "source": "ISU-ILCC RPT JSON",
+    "sourceLocator": "G10C2.json capacity_discharge_C_5[Week 0]; extracted row G10C2 cap_first_ah in v3/data/isu_rpt_summary.csv",
+    "hash": "sha256:f233ed175178f5d8652184fc3ebdb247226173d8241bbd5e0d4f3982eebc8c6e",
+    "appliesToSubject": "asset:isu-group10-cells",
+    "licenceNote": "CC BY 4.0"
+  },
+  {
+    "evidenceId": "ev-isu-g10c3",
+    "type": "MeasurementRecord",
+    "testId": "isu-ilcc:G10C3:RPT-week0",
+    "subject": "asset:isu-group10-cells",
+    "method": "RPT C/5 CC discharge after CC/CV charge, week 0",
+    "source": "ISU-ILCC RPT JSON",
+    "sourceLocator": "G10C3.json capacity_discharge_C_5[Week 0]; extracted row G10C3 cap_first_ah in v3/data/isu_rpt_summary.csv",
+    "hash": "sha256:f233ed175178f5d8652184fc3ebdb247226173d8241bbd5e0d4f3982eebc8c6e",
+    "appliesToSubject": "asset:isu-group10-cells",
+    "licenceNote": "CC BY 4.0"
+  }
+]

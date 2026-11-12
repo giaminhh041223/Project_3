@@ -1,0 +1,38 @@
+[
+  {
+    "contextId": "ctx-byd-energy",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.2,
+    "socWindow": "100%DOD",
+    "policyId": "policy-byd-energy"
+  },
+  {
+    "contextId": "ctx-byd-derived",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "derived: 2 x module usable energy",
+    "policyId": "policy-byd-energy"
+  },
+  {
+    "contextId": "ctx-byd-module",
+    "subject": "asset:byd-hvs-module",
+    "method": "datasheet",
+    "policyId": "policy-general"
+  },
+  {
+    "contextId": "ctx-byd-general",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "policyId": "policy-general"
+  },
+  {
+    "contextId": "ctx-byd-energy-b",
+    "subject": "asset:byd-hvs-5.1",
+    "method": "datasheet",
+    "temperatureC": 25,
+    "cRate": 0.25,
+    "socWindow": "100%DOD",
+    "policyId": "policy-byd-energy"
+  }
+]

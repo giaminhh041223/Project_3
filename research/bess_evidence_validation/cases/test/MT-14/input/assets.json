@@ -1,0 +1,12 @@
+[
+  {
+    "assetId": "asset:a123-sev-policy-5.2C58-4C",
+    "level": "cell",
+    "partOf": null,
+    "sourceEvidence": [
+      "ev-sev-c0",
+      "ev-sev-c20",
+      "ev-sev-c25"
+    ]
+  }
+]

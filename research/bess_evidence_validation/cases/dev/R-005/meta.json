@@ -1,0 +1,12 @@
+{
+  "caseId": "R-005",
+  "bundleId": "R-005",
+  "origin": "real",
+  "stratum": "real-source",
+  "split": "dev",
+  "familyId": "oxford-real",
+  "baseCase": null,
+  "operator": null,
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

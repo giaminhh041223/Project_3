@@ -1,0 +1,24 @@
+[
+  {
+    "groupId": "CG-nominal",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "nominal",
+    "claimIds": [
+      "ox-readme-nom",
+      "ox-herle-nom"
+    ],
+    "policyId": "policy-spec"
+  },
+  {
+    "groupId": "CG-nominal-vs-measured",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "nominal",
+    "claimIds": [
+      "ox-readme-nom",
+      "ox-c1-cap"
+    ],
+    "policyId": "policy-meas"
+  }
+]

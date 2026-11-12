@@ -1,0 +1,15 @@
+[
+  {
+    "policyId": "policy-meas",
+    "requiredAxes": [
+      "method",
+      "cRate",
+      "temperatureC"
+    ],
+    "tolerances": {
+      "cRate": 0.05,
+      "temperatureC": 2.0
+    },
+    "valueToleranceRelative": 0.02
+  }
+]

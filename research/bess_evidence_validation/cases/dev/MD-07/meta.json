@@ -1,0 +1,12 @@
+{
+  "caseId": "MD-07",
+  "bundleId": "MD-07",
+  "origin": "synthetic-mutation",
+  "stratum": "F4",
+  "split": "dev",
+  "familyId": "oxford-real",
+  "baseCase": "R-003",
+  "operator": "M11",
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

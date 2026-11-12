@@ -1,0 +1,21 @@
+[
+  {
+    "policyId": "policy-byd-energy",
+    "requiredAxes": [
+      "temperatureC",
+      "cRate",
+      "socWindow"
+    ],
+    "tolerances": {
+      "temperatureC": 2.0,
+      "cRate": 0.05
+    },
+    "valueToleranceRelative": 0.02
+  },
+  {
+    "policyId": "policy-general",
+    "requiredAxes": [],
+    "tolerances": {},
+    "valueToleranceRelative": 0.02
+  }
+]

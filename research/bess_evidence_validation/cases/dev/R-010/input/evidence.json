@@ -1,0 +1,25 @@
+[
+  {
+    "evidenceId": "ev-oxford-readme",
+    "type": "SourceDocument",
+    "publisher": "University of Oxford",
+    "document": "Oxford Battery Degradation Dataset 1 Readme.txt",
+    "revision": "June 2017",
+    "sourceLocator": "line 34 'Test subjects: 8 x Kokam CO LTD, SLPB533459H4, 740mAh'; line 36 chamber 40 degC; line 39 1-C = 740 mA",
+    "hash": "sha256:f04c8bdae97e98632b9daeaa7c71631990dbf5ecbf38711347fc470baefc0def",
+    "appliesToSubject": "asset:oxford-cell-group",
+    "licenceNote": "ODbL 1.0 / DbCL 1.0"
+  },
+  {
+    "evidenceId": "ev-ox-cell1-cyc0",
+    "type": "MeasurementRecord",
+    "testId": "oxford-v1:Cell1:cyc0000:C1dc",
+    "subject": "asset:oxford-cell-group",
+    "method": "1C discharge characterisation (740 mA), char cycle 0",
+    "source": "Oxford_Battery_Degradation_Dataset_1.mat",
+    "sourceLocator": "Cell1.cyc0000.C1dc final q; extracted row cell=1,char_cycle=0 in v3/data/oxford_rpt_capacity.csv",
+    "hash": "sha256:a8f0b928f4ea77d7ba98b97194b78cc77336f2338fee8b57573d043f0cf26781",
+    "appliesToSubject": "asset:oxford-cell-group",
+    "licenceNote": "ODbL 1.0 / DbCL 1.0"
+  }
+]

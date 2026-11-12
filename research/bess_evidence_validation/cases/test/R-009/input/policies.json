@@ -1,0 +1,10 @@
+[
+  {
+    "policyId": "policy-severson",
+    "requiredAxes": [
+      "method"
+    ],
+    "tolerances": {},
+    "valueToleranceRelative": 0.02
+  }
+]

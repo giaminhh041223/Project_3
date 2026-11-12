@@ -1,0 +1,12 @@
+{
+  "caseId": "R-001",
+  "bundleId": "R-001",
+  "origin": "real",
+  "stratum": "real-source",
+  "split": "test",
+  "familyId": "a123-severson",
+  "baseCase": null,
+  "operator": null,
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

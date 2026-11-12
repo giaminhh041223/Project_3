@@ -1,0 +1,32 @@
+[
+  {
+    "claimId": "ox-c1-cap",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 739.111,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-ox-1c",
+    "sourceEvidence": [
+      "ev-ox-cell1-cyc0"
+    ]
+  },
+  {
+    "claimId": "ox-example-charge",
+    "subject": "asset:oxford-cell-group",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 345.193,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-ox-example",
+    "sourceEvidence": [
+      "ev-oxford-example"
+    ]
+  }
+]

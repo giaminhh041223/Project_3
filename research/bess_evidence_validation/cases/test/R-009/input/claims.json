@@ -1,0 +1,32 @@
+[
+  {
+    "claimId": "sev-c0",
+    "subject": "asset:a123-sev-batch-2018-02-20",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 1.1000807,
+    "rawUnitText": "Ah",
+    "unitIri": "unit:A-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-sev-p58",
+    "sourceEvidence": [
+      "ev-sev-c0"
+    ]
+  },
+  {
+    "claimId": "sev-c34",
+    "subject": "asset:a123-sev-batch-2018-02-20",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 1.0663866,
+    "rawUnitText": "Ah",
+    "unitIri": "unit:A-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-sev-p26",
+    "sourceEvidence": [
+      "ev-sev-c34"
+    ]
+  }
+]

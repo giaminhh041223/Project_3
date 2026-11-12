@@ -1,0 +1,47 @@
+[
+  {
+    "claimId": "isu-g10c1-cap",
+    "subject": "asset:isu-group10-cells",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 0.2827,
+    "rawUnitText": "Ah",
+    "unitIri": "unit:A-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-isu-rpt",
+    "sourceEvidence": [
+      "ev-isu-g10c1"
+    ]
+  },
+  {
+    "claimId": "isu-g10c2-cap",
+    "subject": "asset:isu-group10-cells",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 0.285,
+    "rawUnitText": "Ah",
+    "unitIri": "unit:A-HR",
+    "assertionType": "estimated",
+    "claimUse": "descriptive",
+    "contextId": "ctx-isu-rpt",
+    "sourceEvidence": [
+      "ev-isu-g10c2"
+    ]
+  },
+  {
+    "claimId": "isu-g10c3-cap",
+    "subject": "asset:isu-group10-cells",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 0.2848,
+    "rawUnitText": "Ah",
+    "unitIri": "unit:A-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-isu-rpt",
+    "sourceEvidence": [
+      "ev-isu-g10c3"
+    ]
+  }
+]

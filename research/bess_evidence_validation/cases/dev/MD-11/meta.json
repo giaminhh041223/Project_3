@@ -1,0 +1,12 @@
+{
+  "caseId": "MD-11",
+  "bundleId": "MD-11",
+  "origin": "synthetic-mutation",
+  "stratum": "control",
+  "split": "dev",
+  "familyId": "isu-real",
+  "baseCase": "R-007",
+  "operator": "C01",
+  "labeler": "claude-ai-author",
+  "independentReview": false
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "evidenceId": "ev-byd-datasheet",
+    "type": "SourceDocument",
+    "publisher": "BYD",
+    "document": "Battery-Box Premium HVS BCU2.0 Datasheet",
+    "revision": "V1.0",
+    "sourceLocator": "p.2, table: technical parameters",
+    "hash": "sha256:c3de612d4595cab0c43170e315f88dc43589670e08ce84b9337999ba4d16735d",
+    "appliesToSubject": "asset:byd-hvs-5.1",
+    "licenceNote": "public access; no PDF redistribution"
+  },
+  {
+    "evidenceId": "ev-byd-module-datasheet",
+    "type": "SourceDocument",
+    "publisher": "BYD",
+    "document": "Battery-Box Premium HVS BCU2.0 Datasheet",
+    "revision": "V1.0",
+    "sourceLocator": "p.2, module HVS parameters",
+    "hash": "sha256:c3de612d4595cab0c43170e315f88dc43589670e08ce84b9337999ba4d16735d",
+    "appliesToSubject": "asset:byd-hvs-module",
+    "licenceNote": "public access; no PDF redistribution"
+  },
+  {
+    "evidenceId": "ev-byd-derivation",
+    "type": "DerivationRecord",
+    "formula": "E_stack_usable = 2 * E_module_usable (HVS 5.1 = 2 x HVS module)",
+    "inputs": [
+      "byd-module-usable-energy"
+    ],
+    "units": [
+      "kWh"
+    ],
+    "sourceLocator": "derived from datasheet p.2 module parameters",
+    "appliesToSubject": "asset:byd-hvs-5.1"
+  }
+]

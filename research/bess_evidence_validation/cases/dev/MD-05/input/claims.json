@@ -1,0 +1,62 @@
+[
+  {
+    "claimId": "isu-rated-cap",
+    "subject": "asset:isu-g10c1",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "rated",
+    "rawValue": 250,
+    "rawUnitText": "mAh",
+    "unitIri": "unit:MilliA-HR",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-isu-readme",
+    "sourceEvidence": [
+      "ev-isu-readme"
+    ]
+  },
+  {
+    "claimId": "isu-volt-upper",
+    "subject": "asset:isu-missing",
+    "quantityKind": "quantitykind:Voltage",
+    "quantityDefinition": "limit",
+    "rawValue": 4.2,
+    "rawUnitText": "V",
+    "unitIri": "unit:V",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-isu-readme",
+    "sourceEvidence": [
+      "ev-isu-readme"
+    ]
+  },
+  {
+    "claimId": "isu-volt-lower",
+    "subject": "asset:isu-g10c1",
+    "quantityKind": "quantitykind:Voltage",
+    "quantityDefinition": "limit",
+    "rawValue": 3.0,
+    "rawUnitText": "V",
+    "unitIri": "unit:V",
+    "assertionType": "published",
+    "claimUse": "descriptive",
+    "contextId": "ctx-isu-readme",
+    "sourceEvidence": [
+      "ev-isu-readme"
+    ]
+  },
+  {
+    "claimId": "isu-g10c1-cap",
+    "subject": "asset:isu-g10c1",
+    "quantityKind": "quantitykind:ElectricCharge",
+    "quantityDefinition": "test-reference",
+    "rawValue": 0.2827,
+    "rawUnitText": "Ah",
+    "unitIri": "unit:A-HR",
+    "assertionType": "measured",
+    "claimUse": "descriptive",
+    "contextId": "ctx-isu-rpt",
+    "sourceEvidence": [
+      "ev-isu-g10c1"
+    ]
+  }
+]
