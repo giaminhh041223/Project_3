@@ -9,7 +9,7 @@
 | File | Nội dung |
 |---|---|
 | `bto_subset.ttl` | BTO namespace + external class/property definitions trong file BTO + blank-node closure; 711 triple, 68 class, 38 property, 32 restriction (32/32 resolved trong subset) |
-| `battinfo_bdo_subset.ttl` | 26 seed BDO 0.21 + EDO 0.39/EMMO ancestors + restriction dependencies; 2210 triple, 150 class, 118 restriction (118/118 resolved; `xsd:string` là built-in) |
+| `battinfo_bdo_subset.ttl` | 26 seed BDO 0.21 + EDO 0.39/EMMO ancestors + restriction dependencies; 2818 triple, 212 class, 135 restriction (135/135 resolved; `xsd:string` là built-in) — sinh lại 12/11/2026 bằng `build_subsets.py` hiện tại |
 | `bto_import_map.json` | Import BTO chưa version → file pin BTO stack; hai alias được khai báo và kiểm IRI đích |
 | `battinfo_import_map.json` | 17 import BattINFO/BDO 0.21/EDO 0.39/Chemsub → file pin; key khớp ontology IRI hoặc `owl:versionIRI` |
 | `bridge_candidates.csv` | Legacy BTO BDO/EDO IRI → pinned local ID; bốn EDO candidate đã defined nhưng vẫn `needs_w1_3_review` |

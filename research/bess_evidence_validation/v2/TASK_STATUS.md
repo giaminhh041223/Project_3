@@ -1,6 +1,6 @@
 # TASK STATUS — v2 implementation
 
-**Ngày:** 30/10/2026; cập nhật 01/11/2026 (W1.2 rev.5 + G1c theo DEC-V3-003)
+**Ngày:** 30/10/2026; cập nhật 01/11/2026 (W1.2 rev.5 + G1c theo DEC-V3-003); 12/11/2026 (W1.2 rev.6 đóng phần kỹ thuật)
 **Nguyên tắc:** task chỉ Done khi có artefact + review độc lập; G0/G0.5 chưa đóng.
 
 ## W0 — Governance
@@ -29,7 +29,7 @@
 | ID | Task | Status | Evidence |
 |---|---|---|---|
 | W1.1 | BTO subset snapshot | **Done — Proposed** | `tbox/bto_subset.ttl` 711 triple; 32/32 restriction; review closure |
-| W1.2 | BattINFO/BDO subset | **Done — Proposed (rev.5 re-review kỹ thuật; IR người chưa có)** | `battinfo_bdo_subset.ttl` 1982 triple/116 restriction/26 seed; `import_coverage.json` phân loại 47 import: 13 mapped + 1 other-stack + 11 alias_exact + 7 alias_version + 15 absent có lý do; `verify_imports.py` Failures 0 + mutation bị bắt; `reviews/W1.2/review_coverage_rev5.md` |
+| W1.2 | BattINFO/BDO subset | **Done — Proposed (rev.6, kiểm bằng verifier; AI-assisted; no human review/IR)** | rev.6 (12/11/2026): `battinfo_bdo_subset.ttl` 2818 triple/212 class/135 restriction (135/135 resolved, 0 dangling)/26 seed; `bto_subset.ttl` 711 triple/32 restriction; `import_coverage.json` 47 import = 21 mapped + 1 other-stack + 5 alias_exact + 5 alias_version + 15 absent; `mapping_v2.csv` 49 dòng. Lệnh: `verify_imports/verify_mapping/verify_subsets/verify_pins` Failures 0, 52 test v2 pass. Sửa 12/11: manifest và TTL ngày 11/11 sinh trước lần sửa builder cuối → sinh lại bằng `build_subsets.py` + `build_mapping.py`; sắp xếp `legacyEquivalenceDemoted` để manifest tất định; baseline hash ghi lại có chủ đích. Bản rev.5 cũ: 1982 triple/116 restriction (`reviews/W1.2/review_coverage_rev5.md`) |
 | W1.3 | Mapping exact IRI 30–50 term | **Done — Proposed (AI audit trả lại 6 row open + A2/A4/A6/A7)** | `mapping_v2.csv` 50 row (45 exact +5 bridge); `verify_mapping.py` 0 fail; sha post-audit `52151329…` (pre-audit `bd571abc…`); review columns do AI-assisted audit điền |
 | W1.4 | Mapping audit độc lập | **IR-DEFERRED (IR-D1) — AI-assisted technical audit complete; không tính IR** | `v2/reviews/W1.4/mapping_review.md`; `audit_sheet.csv` 50/50 row; `audit_findings.json`; `audit_check.py`; decisions 44 accepted / 5 needs_review / 1 rejected; 10 MAJOR-MINOR findings + A1–A9; `mapping_v2.csv` review_status accepted 44 / needs_review 2 / deferred 4, reviewer ghi rõ "not human IR"; `verify_mapping.py` 0 fail; defer theo `DEC-V3-003` §4 |
 | W1.5 | CQ register v2 (8 CQ) | **Done — Proposed** | `v2/cq/cq_v2.csv`; verify 0 fail; review closure |

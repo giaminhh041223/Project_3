@@ -258,6 +258,7 @@ def bto_subset() -> tuple[Graph, dict]:
             out.remove((subject, OWL.equivalentClass, target))
             out.add((subject, RDFS.seeAlso, target))
             demoted.append([str(subject), str(target)])
+    demoted.sort()  # graph iteration order varies per run; keep the manifest byte-stable
 
     out.bind("prov", PROV)
     out.add((BTO_PROFILE, RDF.type, OWL.Ontology))

@@ -57,6 +57,10 @@ Nhánh `research/bess_evidence_validation/` chạy song song, không sửa basel
 - **Còn dở:** `v2/tbox` (W1.2 rev.6 ngày 11/11): `verify_subsets.py` báo 2 lỗi, hash baseline v2 lệch 17 file, chưa cập nhật `v2/TASK_STATUS.md`.
 - **Chưa có** báo cáo tuần 03/11 và 10/11; chưa báo cáo nào được gửi giảng viên.
 
+## Cập nhật 12/11/2026 (AI-assisted; no human review)
+
+- 12/11/2026 — A0 xong: manifest/TTL `v2/tbox` ngày 11/11 sinh trước lần sửa builder cuối; sinh lại bằng `build_subsets.py` + `build_mapping.py` (BDO subset 2818 triple/135 restriction, 0 dangling), sắp xếp `legacyEquivalenceDemoted` cho manifest tất định, ghi lại baseline hash v2 có chủ đích. Kiểm: 4 verifier `v2/tbox` và 4 verifier v3 Failures 0; test 29/52/43 pass; `hash_baseline.py --verify` changed=0. Owner xác nhận phiên sửa 11/11 đã dừng.
+
 ## Đang cần xử lý
 
 - Hình 10: fA và HardwareType1 không tái lập được từ artefact công khai. Giả thuyết về DB tác giả, ảnh cắt hoặc Stardog chưa kiểm chứng được. Không sửa đơn vị hay xóa dòng để ép 8 dòng.

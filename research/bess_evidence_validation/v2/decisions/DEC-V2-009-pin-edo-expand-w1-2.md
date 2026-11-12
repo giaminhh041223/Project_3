@@ -30,7 +30,7 @@
 
 ## 4. Cập nhật thực thi rev.6 — 11/11/2026
 
-- Subset hiện có 2210 triple/150 class/118 restriction; 118/118 restriction resolved, 0 non-builtin dangling ref. `xsd:string` được ghi riêng là built-in datatype.
+- Subset ghi lúc 11/11 có 2210 triple/150 class/118 restriction, nhưng bản đó sinh trước lần sửa builder cuối. Sinh lại 12/11/2026: 2818 triple/212 class/135 restriction; 135/135 restriction resolved, 0 non-builtin dangling ref. `xsd:string` được ghi riêng là built-in datatype.
 - `missingAncestors` stale đã thay bằng `ancestorsAddedFromPins`; `missingAncestors=[]`.
 - Import map có 17 key và được kiểm bằng ontology IRI/`owl:versionIRI`; import coverage còn **5 gap version + 15 absent có lý do** (trong đó một `chemical-substance/0.15.0/dependencies` chưa pin), thay số 7 gap do hai manufacturing module đã khớp versionIRI chính xác.
 - Bốn EDO bridge giữ `needs_review`; review cũ về target bị thiếu không còn áp dụng cho rev.6.

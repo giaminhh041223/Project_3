@@ -82,18 +82,20 @@ Tạo lại venv: `python -m venv .venv-bev`, rồi cài theo `research/bess_evi
 
 ### 3.3 Lệnh kiểm chứng (chạy từ `research/bess_evidence_validation`)
 
+Đặt `TMP=TEMP=TMPDIR=D:\Project_3\.tmp` trước; thiếu thì 5 test RDF/SHACL của v1 lỗi "No usable temporary directory".
+
 ```bash
 python -m unittest discover -s tests -p "test_*.py"       # 29
 python -m unittest discover -s v2/tests -p "test_*.py"    # 52
 python -m unittest discover -s v3/tests -p "test_*.py"    # 43
 python v2/tbox/verify_imports.py      # Failures: 0
 python v2/tbox/verify_mapping.py      # Failures: 0
-python v2/tbox/verify_subsets.py      # hiện Failures: 2 (việc A0)
+python v2/tbox/verify_subsets.py      # Failures: 0 (A0 xong 12/11)
 python v3/tbox/verify_v3_subset.py    # Failures: 0
 python v3/tbox/verify_mapping_v3.py   # Failures: 0
 python v3/shapes/verify_shapes_v3.py  # Failures: 0
 python v3/cq/verify_cq_v3.py          # Failures: 0
-python v2/tools/hash_baseline.py --verify   # hiện lệch 17 file (việc A0)
+python v2/tools/hash_baseline.py --verify   # changed=0 (A0 xong 12/11)
 python run_all.py                     # tái lập MVP v1: validation, benchmark, ablation, RDF
 ```
 
@@ -241,7 +243,7 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 ## 9. Checklist (đánh dấu khi xong, ghi ngày)
 
 **Nhánh A**
-- [ ] A0 `v2/tbox` ổn định, verifier 0 lỗi, baseline hash cập nhật
+- [x] A0 `v2/tbox` ổn định, verifier 0 lỗi, baseline hash cập nhật (12/11)
 - [ ] A1 báo cáo gộp 17/11 đã viết
 - [ ] A2 README gốc và phạm vi môn học đã chốt
 - [ ] A3a giao thức + rubric đã commit
