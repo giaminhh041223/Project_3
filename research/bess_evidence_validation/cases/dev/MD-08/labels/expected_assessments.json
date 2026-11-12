@@ -1,0 +1,18 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "ox-c1",
+      "rightClaim": "ox-c3"
+    },
+    "status": "not_comparable"
+  },
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "ox-c2",
+      "rightClaim": "ox-c3"
+    },
+    "status": "not_comparable"
+  }
+]

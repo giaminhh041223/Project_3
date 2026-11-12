@@ -1,0 +1,24 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "ox-readme-nom",
+      "rightClaim": "ox-c1-cap"
+    },
+    "status": "not_comparable"
+  },
+  {
+    "ruleId": "R01",
+    "focus": {
+      "claimId": "ox-herle-nom"
+    },
+    "status": "insufficient_evidence"
+  },
+  {
+    "ruleId": "R04",
+    "focus": {
+      "claimId": "ox-herle-nom"
+    },
+    "status": "insufficient_evidence"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "ox-c1-cap",
+      "rightClaim": "ox-example-charge"
+    },
+    "status": "not_comparable"
+  }
+]

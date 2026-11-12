@@ -1,0 +1,10 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "isu-rated-cap",
+      "rightClaim": "isu-g10c1-cap"
+    },
+    "status": "not_comparable"
+  }
+]

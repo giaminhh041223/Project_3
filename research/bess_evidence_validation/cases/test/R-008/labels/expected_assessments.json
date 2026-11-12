@@ -1,0 +1,10 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "byd-stack-usable-energy",
+      "rightClaim": "byd-stack-usable-energy-derived"
+    },
+    "status": "insufficient_evidence"
+  }
+]

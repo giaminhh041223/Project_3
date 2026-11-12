@@ -1,0 +1,17 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "isu-rated-cap",
+      "rightClaim": "isu-g10c1-cap"
+    },
+    "status": "not_comparable"
+  },
+  {
+    "ruleId": "R01",
+    "focus": {
+      "claimId": "isu-volt-upper"
+    },
+    "status": "inconsistent"
+  }
+]

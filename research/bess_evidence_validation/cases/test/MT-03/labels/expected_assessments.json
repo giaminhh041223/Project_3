@@ -1,0 +1,24 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "r1-nom-cap",
+      "rightClaim": "r1-meas-cap"
+    },
+    "status": "not_comparable"
+  },
+  {
+    "ruleId": "R01",
+    "focus": {
+      "claimId": "r1-nom-volt"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R02",
+    "focus": {
+      "claimId": "r1-nom-volt"
+    },
+    "status": "inconsistent"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "sev-c0",
+      "rightClaim": "sev-c34"
+    },
+    "status": "not_comparable"
+  }
+]

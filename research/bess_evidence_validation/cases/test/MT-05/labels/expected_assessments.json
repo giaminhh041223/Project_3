@@ -1,0 +1,38 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "byd-stack-usable-energy",
+      "rightClaim": "byd-stack-usable-energy-derived"
+    },
+    "status": "insufficient_evidence"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "byd-stack-usable-energy"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "byd-stack-usable-energy-derived"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "byd-module-usable-energy"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "byd-stack-nominal-voltage"
+    },
+    "status": "inconsistent"
+  }
+]

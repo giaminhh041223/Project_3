@@ -79,6 +79,19 @@ def main() -> None:
                 }
             )
 
+    split_of = {b["caseId"]: b["split"] for b in bundles}
+
+    def cross_split(prefixes):
+        # claim signatures that occur in both dev and test among the selected cases
+        hits = {}
+        for sig, occ in signature_map.items():
+            cases = {o.split(":", 1)[0] for o in occ if o.startswith(prefixes)}
+            if {split_of[c] for c in cases} == {"dev", "test"}:
+                hits[str(sig)] = sorted(cases)
+        return hits
+
+    a3_cross = cross_split(("R-", "MD-", "MT-"))
+    all_cross = cross_split(("",))
     duplicates = {k: v for k, v in claim_ids.items() if len(v) > 1}
     near_duplicates = {str(k): v for k, v in signature_map.items() if len(v) > 1}
     near_duplicate_occurrences = sum(len(v) for v in near_duplicates.values())
@@ -93,6 +106,10 @@ def main() -> None:
         "nearDuplicateSignatures": near_duplicates,
         "nearDuplicateClaimOccurrences": near_duplicate_occurrences,
         "maxNearDuplicateGroup": max_near_group,
+        "a3CrossSplitNearDuplicates": len(a3_cross),
+        "a3CrossSplitDetail": a3_cross,
+        "allCrossSplitNearDuplicates": len(all_cross),
+        "allCrossSplitDetail": all_cross,
         "sourceFamilies": {
             "BYD-base": ["B-001", "B-004", "T-001", "T-002", "T-003", "T-004"],
             "Oxford": ["B-002"],

@@ -1,0 +1,34 @@
+{
+  "purpose": "A3d second-rater sample (protocol 3.5): 15 A3 bundles, round-robin over strata after seeded shuffle",
+  "seed": 20261112,
+  "strata": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "boundary",
+    "control",
+    "real-source"
+  ],
+  "cases": [
+    "MD-02",
+    "MD-03",
+    "MD-05",
+    "MD-07",
+    "MD-08",
+    "MD-09",
+    "MD-12",
+    "MT-03",
+    "MT-04",
+    "MT-06",
+    "MT-08",
+    "MT-12",
+    "MT-13",
+    "MT-15",
+    "R-010"
+  ],
+  "chosenBeforeAnyRating": true,
+  "note": "Rater 2 gets input/ without meta.json and manifest.notes; no engine output, no rater-1 labels."
+}

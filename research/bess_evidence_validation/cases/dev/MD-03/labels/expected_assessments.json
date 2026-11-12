@@ -1,0 +1,16 @@
+[
+  {
+    "ruleId": "R01",
+    "focus": {
+      "claimId": "isu-g10c2-cap"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R04",
+    "focus": {
+      "claimId": "isu-g10c2-cap"
+    },
+    "status": "insufficient_evidence"
+  }
+]

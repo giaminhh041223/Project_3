@@ -1,0 +1,25 @@
+[
+  {
+    "ruleId": "R02",
+    "focus": {
+      "claimId": "sev-c20"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R06",
+    "focus": {
+      "leftClaim": "sev-c0",
+      "rightClaim": "sev-c20"
+    },
+    "status": "insufficient_evidence"
+  },
+  {
+    "ruleId": "R06",
+    "focus": {
+      "leftClaim": "sev-c20",
+      "rightClaim": "sev-c25"
+    },
+    "status": "insufficient_evidence"
+  }
+]

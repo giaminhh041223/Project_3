@@ -1,0 +1,9 @@
+[
+  {
+    "ruleId": "R04",
+    "focus": {
+      "claimId": "ox-c1-cap-qualified"
+    },
+    "status": "insufficient_evidence"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "r1-nom-cap",
+      "rightClaim": "r1-meas-cap"
+    },
+    "status": "not_comparable"
+  },
+  {
+    "ruleId": "R04",
+    "focus": {
+      "claimId": "r1-meas-cap"
+    },
+    "status": "insufficient_evidence"
+  }
+]

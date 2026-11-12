@@ -1,0 +1,25 @@
+[
+  {
+    "ruleId": "R02",
+    "focus": {
+      "claimId": "ox-c1"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R06",
+    "focus": {
+      "leftClaim": "ox-c1",
+      "rightClaim": "ox-c2"
+    },
+    "status": "insufficient_evidence"
+  },
+  {
+    "ruleId": "R06",
+    "focus": {
+      "leftClaim": "ox-c1",
+      "rightClaim": "ox-c3"
+    },
+    "status": "insufficient_evidence"
+  }
+]

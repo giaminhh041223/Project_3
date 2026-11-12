@@ -1,0 +1,26 @@
+[
+  {
+    "ruleId": "R06",
+    "focus": {
+      "leftClaim": "sev-c0",
+      "rightClaim": "sev-c0-dup"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R06",
+    "focus": {
+      "leftClaim": "sev-c20",
+      "rightClaim": "sev-c0-dup"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R06",
+    "focus": {
+      "leftClaim": "sev-c25",
+      "rightClaim": "sev-c0-dup"
+    },
+    "status": "inconsistent"
+  }
+]

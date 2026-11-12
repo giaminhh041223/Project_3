@@ -1,0 +1,9 @@
+[
+  {
+    "ruleId": "R04",
+    "focus": {
+      "claimId": "sev-c0"
+    },
+    "status": "insufficient_evidence"
+  }
+]

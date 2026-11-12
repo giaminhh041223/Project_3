@@ -1,0 +1,18 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "sev-c0",
+      "rightClaim": "sev-c25"
+    },
+    "status": "not_comparable"
+  },
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "sev-c20",
+      "rightClaim": "sev-c25"
+    },
+    "status": "not_comparable"
+  }
+]

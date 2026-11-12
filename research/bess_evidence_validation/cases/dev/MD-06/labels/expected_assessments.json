@@ -1,0 +1,38 @@
+[
+  {
+    "ruleId": "R05",
+    "focus": {
+      "leftClaim": "isu-rated-cap",
+      "rightClaim": "isu-g10c1-cap"
+    },
+    "status": "not_comparable"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "isu-rated-cap"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "isu-volt-upper"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "isu-volt-lower"
+    },
+    "status": "inconsistent"
+  },
+  {
+    "ruleId": "R03",
+    "focus": {
+      "claimId": "isu-g10c1-cap"
+    },
+    "status": "inconsistent"
+  }
+]
