@@ -1,4 +1,54 @@
-# Error analysis — MVP
+# Error analysis
+
+## A. E1 trên bộ A3 đã freeze (12/11/2026)
+
+**AI-assisted; no human review.** Freeze `bench/freeze_2026-11-12_a3.json` (commit `4324cfc`); nhãn commit `50b55fe` trước mọi lần chạy engine trên ca A3. Lệnh: `python tools/run_e1.py` (tự kiểm hash freeze, từ chối chạy nếu lệch). Kết quả đầy đủ: `results/E1/A3_E1_RESULTS.md`, `results/E1/a3_e1.json` (thư mục `results/` không được git theo dõi; chạy lại lệnh để tái tạo).
+
+### A.1 Kết quả chính — A3 test (22 bundle, 80 claim, 42 finding kỳ vọng)
+
+Strict match (rule, focus, status). CI95 = bootstrap 2000 lần theo bundle, seed 20261112.
+
+| Profile | TP | FP | FN | F1 | CI95 F1 | Kết luận `consistent` khi kỳ vọng `insufficient_evidence` |
+|---|---:|---:|---:|---:|---|---:|
+| B0 (R01 lỏng) | 1 | 0 | 41 | 0,047 | [0,038; 0,140] | 19/19 |
+| B0′ (R01 strict) | 3 | 0 | 39 | 0,133 | [0,045; 0,259] | 18/19 |
+| B1 (R01–R03) | 9 | 0 | 33 | 0,353 | [0,105; 0,559] | 18/19 |
+| B2 (B1 + R05) | 28 | 0 | 14 | 0,800 | [0,635; 0,920] | 8/19 |
+| **B3 (đủ 6 rule)** | **42** | **0** | **0** | **1,000** | [1,000; 1,000] | **0/19** |
+| B3 bỏ R04 | 38 | 0 | 4 | 0,950 | [0,885; 0,989] | 4/19 |
+| B3 bỏ R05 | 13 | 0 | 29 | 0,473 | [0,267; 0,640] | 14/19 |
+| B3 bỏ R06 | 32 | 0 | 10 | 0,865 | [0,719; 0,971] | 4/19 |
+
+- Theo họ lỗi (B3): F1–F6, ca biên và ca nguồn thật đều 100% khớp nhãn; 2 ca đối chứng không sinh finding nào (đúng kỳ vọng).
+- `not_comparable` bị kết luận thành `inconsistent`: 0/9 ở mọi profile. Con số này bằng 0 do cấu trúc engine (R06 chỉ chạy khi R05 kết luận comparable), không phải bằng chứng độ bền.
+- Claim-level, B0′ sáu kiểm tra cấu trúc (`structural_baseline.py`): recall 0,167 (2/12 claim có lỗi R01–R04); B3: 12/12.
+- A3 dev (20 bundle, 32 finding): B3 TP 29, FN 3, FP 0 (F1 0,951). MVP test (4 bundle): B3 20/20, chỉ là kết quả fixture giai đoạn MVP.
+
+### A.2 Diễn giải — đọc trước khi trích số
+
+B3 khớp 42/42 **không** phải bằng chứng engine đúng. Lý do:
+
+1. **Nhãn không độc lập với engine.** Người gán nhãn duy nhất là AI đã dựng ca và đã đọc code engine (danh sách enum, trường bắt buộc, bảng đơn vị) trước khi viết 5 quy ước rubric bổ sung (`04c36ec`). Quy ước như thứ tự R05 hay mẫu số dung sai có thể đã được viết khớp với cách engine làm. Phép đo này chủ yếu cho thấy engine nhất quán với đặc tả do chính người đó viết.
+2. **Ca đột biến bám sát ngữ nghĩa rule** (ER1 ở phần MVP vẫn đúng): mỗi toán tử được thiết kế từ cột `checks` của register.
+3. **Không có người chấm thứ hai** (A3d chưa có người): nhãn một tác giả, không κ.
+
+Phần có thông tin thật hơn là thứ hạng giữa các profile (B0 < B1 < B2 < B3) và ablation: bỏ R05 làm mất nhiều nhất (F1 0,473), bỏ R04 mất ít nhất (0,950). Thứ hạng này phụ thuộc vào cách phân bổ toán tử trong bộ ca, nên cũng chỉ là mô tả.
+
+### A.3 Lỗi và giới hạn phát hiện ở lượt này
+
+| ID | Vấn đề | Bằng chứng | Hành động |
+|---|---|---|---|
+| ER13 | R01 không báo khi claim **thiếu hẳn khoá** `sourceEvidence`, dù register liệt kê trường này cho R01 (R04 vẫn bắt) | A3 dev MD-01: kỳ vọng R01 `insufficient_evidence`, B3 trả `consistent` | Lỗi engine so với đặc tả. Không sửa sau freeze; sửa ở phiên bản engine sau và báo cả hai |
+| ER14 | Trùng `claimId` bị **loader từ chối cả bundle** thay vì thành finding R01 `inconsistent` như register ghi | A3 dev MD-02: `ValueError: duplicate claimId`, mọi finding của bundle bị bỏ sót | Quyết định thiết kế cần chọn: hoặc sửa register (lỗi đầu vào, không phải finding) hoặc sửa loader |
+| ER15 | Mọi so sánh claim công bố ↔ đo thật đều ra `not_comparable` vì khác `quantityDefinition` (nominal/rated vs test-reference) | R-001, R-003, R-006 | Đúng đặc tả, nhưng nghĩa là engine chưa bao giờ kết luận được "datasheet đúng/sai" trên dữ liệu thật. Cần một chính sách so sánh nominal ↔ đo có nguồn, nếu muốn |
+| ER16 | Claim tuổi thọ (chu kỳ) và retention (%) không mã hoá được: bảng đơn vị không có đơn vị chu kỳ và không có quantityKind tỷ lệ | A123 "over 1000 cycles", retention ~93%; Kokam 500 cycles | Loại khỏi bộ ca; ghi là giới hạn phạm vi. Đây là loại claim quan trọng nhất của datasheet |
+| ER17 | Bảng đơn vị đặt `K` và `°C` cùng hệ số 1,0 (không có offset 273,15) | `src/bev/units.py` dòng 13, thấy khi đọc code; **không có ca nào kiểm** | Cần một ca biên và sửa ở phiên bản sau |
+| ER18 | Dữ liệu BYD trùng giữa MVP dev (B-001/B-004) và test (MVP T-00x, A3 `byd-real`): 4 chữ ký claim | `results/leakage_audit.json` `allCrossSplitDetail`; trong riêng bộ A3 là 0 | Không ảnh hưởng vì engine không chỉnh sau MVP; ghi là giới hạn |
+| ER19 | Ca nguồn thật ít đa dạng: 10 bundle, 3 ca chỉ có đối chứng hợp lệ, 1 claim thứ cấp (Herle) không có hash | R-002/R-004/R-007; `ev-herle-table1` | Ghi giới hạn; không gọi là external validation |
+
+---
+
+## B. MVP (28/10/2026, giữ làm lịch sử)
 
 **Ngày:** 28/10/2026  
 **Phạm vi:** test/dev fixture suite; không phải external validation.
