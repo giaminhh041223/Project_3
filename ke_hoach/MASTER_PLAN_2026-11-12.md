@@ -249,12 +249,12 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 - [x] A3a giao thức + rubric đã commit (12/11)
 - [x] A3b ca nguồn thật (12/11; 10 bundle R-001..R-010)
 - [x] A3c ca đột biến, chia dev/test (12/11; 32 bundle, chia theo họ nguồn, rò rỉ A3 = 0)
-- [ ] A3d người chấm thứ hai (hoặc ghi giới hạn) — giới hạn "nhãn một tác giả (AI)" đã ghi; mẫu 15 ca `cases/rater2_sample.json` sẵn sàng; còn chờ owner tìm người tới 28/11
+- [ ] A3d người chấm thứ hai (hoặc ghi giới hạn) — giới hạn "nhãn một tác giả (AI)" đã ghi; mẫu 15 ca và gói chấm mù sẵn sàng (`python tools/rater2.py packet <dir>`, κ: `agree`); còn chờ owner tìm người tới 28/11
 - [x] A3e freeze (12/11, sớm hơn 01/12; `bench/freeze_2026-11-12_a3_r2.json`)
 - [x] A4 E1 chạy xong, có bảng kết quả (12/11; `report/ERROR_ANALYSIS.md` mục A)
 - [x] A5 demo một lệnh (12/11; `python demo.py`)
 - [ ] A6 quyết định LLM (làm / bỏ) đã ghi
-- [ ] A7 bản thảo báo cáo cuối
+- [x] A7 bản thảo báo cáo cuối (13/11; `report/FINAL_REPORT_DRAFT.md`, AI viết, chưa người đọc; chờ chọn định dạng)
 - [ ] A8 chạy lại sạch + gói nộp
 - [ ] Báo cáo tuần: 24/11 · 01/12 · 08/12 · 15/12 · 22/12 · 29/12 · 31/12
 
@@ -262,7 +262,7 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 - [x] G1 git, lock, sửa parse ISU (11/11)
 - [ ] B1a đọc toàn văn Lecu và Preger, cập nhật phán quyết (Preger xong 12/11, R1 §7; còn Lecu)
 - [ ] B1b `admissible_sources.csv`
-- [ ] B1c bảng nhóm→điều kiện ISU
+- [x] B1c bảng nhóm→điều kiện ISU (13/11; `plan/paper/data/isu_group_conditions.csv` từ README_V2.0 Phụ lục A1, 63 nhóm)
 - [ ] B1d bộ đọc Severson từ raw có SHA
 - [ ] G2 có chuyên gia pin
 - [ ] B2 bản nháp pre-registration
