@@ -260,12 +260,12 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 
 **Nhánh B**
 - [x] G1 git, lock, sửa parse ISU (11/11)
-- [ ] B1a đọc toàn văn Lecu và Preger, cập nhật phán quyết (Preger xong 12/11, R1 §7; còn Lecu)
-- [ ] B1b `admissible_sources.csv`
+- [x] B1a đọc toàn văn Lecu và Preger, cập nhật phán quyết (Preger 12/11, R1 §7; Lecu 14/11, R1 §8: tiêu chí dừng kích hoạt một nửa — Lecu đã có comparability claim↔đo, nên case study E6 trên A123 không còn là đóng góp; phần đa dataset còn mở; owner quyết)
+- [x] B1b `admissible_sources.csv` (14/11; 59 dòng nguồn; 16/28 mức có ≥2 nguồn độc lập = 57%, **chưa đạt 70% của G2**; đếm bằng `plan/paper/data/count_admissible.py`)
 - [x] B1c bảng nhóm→điều kiện ISU (13/11; `plan/paper/data/isu_group_conditions.csv` từ README_V2.0 Phụ lục A1, 63 nhóm)
-- [ ] B1d bộ đọc Severson từ raw có SHA
+- [x] B1d bộ đọc Severson từ raw có SHA (14/11; `plan/paper/explore/severson_axes.py extract`; batch 1, 2 và 2018-02-20 = 131 cell, khớp `cells_summary.csv` trên 26.904 điểm; **batch 3 tải thiếu, chờ owner tải lại**)
 - [ ] G2 có chuyên gia pin
-- [ ] B2 bản nháp pre-registration
+- [x] B2 bản nháp pre-registration (14/11, sớm hơn lịch vì nhánh A đang trước tiến độ; `plan/paper/PREREG_DRAFT.md`; NHÁP, AI viết, còn các mục [MỞ])
 
 ---
 
@@ -281,6 +281,8 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 | Tìm một chuyên gia pin cho nhánh paper | 15/12 (muộn nhất 31/01) | G2 |
 | Quyết định định dạng báo cáo cuối và có làm LLM không | 24/11 | A6, A7 |
 | Cho phép hoặc từ chối tải dataset xác nhận | 01/2027 | E4 |
+| Tải lại batch 3 Severson (`2018-04-12_batchdata_updated_struct_errorcorrect.mat`, file trên máy thiếu khoảng 408 MB) | 01/2027 | bộ 124 cell |
+| Quyết định giữ hay bỏ case study E6 sau khi Lecu đã công bố kết luận tương tự (R1 §8) | 15/12 | B2 freeze |
 
 ---
 

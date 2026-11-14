@@ -87,3 +87,49 @@ Quy ước nhãn: **[FT]** = verified-from-full-text (KHÔNG CÓ mục nào, xem
 ## 6. Không xác minh được
 
 Toàn văn Lecu (cấu trúc section, thiết kế comparability/abstention, kappa A1–A2, baselines, limitations, future work, ontology reuse); code `src/` của Lecu; cách đếm 103 claim; URL repo upstream; nội dung đầy đủ Fierro ngoài abstract. Cần người có quyền truy cập MDPI (OA CC BY, 403 với bot) cung cấp PDF để hoàn thiện §1 và nâng verdict §3 từ [ABS/INF] lên [FT].
+
+## 7. Bổ sung 12/11/2026 — Preger et al. 2026 đã đọc toàn văn [FT]
+
+AI-assisted; no human review. Nguồn: Preger, Wittman, Harris, Dubarry, "Are Capacity and Energy Loss Equivalent Metrics for Battery Aging Reporting?", JEECS 23(2):021109, doi:10.1115/1.4071224, bản eScholarship CC BY 4.0 (https://escholarship.org/uc/item/0wp7j174). Locator theo mục của bài.
+
+| Mục | Nội dung | Locator |
+|---|---|---|
+| Dữ liệu | 12 dataset (2 LCO, 4 NMC, 3 NCA, 2 LFP, 1 NMC-LCO), tổng cộng Table 1 ≈ 379 cell; **gồm Oxford (8 cell, chỉ RPT 1C) và Severson (124 cell)** | §2.1, Table 1 |
+| Trục được thay đổi | Chỉ capacity vs energy (và mean voltage, tương đương toán học) | §2.2, Eq. 1–9 |
+| Cố định | Reference = chu kỳ chuẩn đầu tiên sau formation/RPT; EOL 80%; dùng chu kỳ chuẩn, **không** dùng RPT (trừ Oxford) | §2.2 |
+| Kết quả chính | Ở điều kiện vừa phải, energy loss tại EOL lớn hơn capacity loss <1 điểm %; chênh lớn hơn khi nhiệt độ thấp, DOD cao, rate cao; tới 15% chu kỳ ít hơn khi dùng 80% energy. Oxford: energy/capacity 99,5% sau 7000 chu kỳ | §3, §4 |
+| Không có | Mẫu số danh định vs đo, quét ngưỡng, quy tắc reference, RPT vs in-protocol, so với phân tán cell lặp, CI/bootstrap, checklist báo cáo | tìm từ khoá trong toàn văn: 0 kết quả cho replicate/cell-to-cell/bootstrap/confidence/knee/85%/90% |
+| Future work | Cơ sở cơ chế của xu hướng (không phải định nghĩa khác) | §4 |
+
+**Phán quyết cho nhánh paper:**
+- Trục capacity vs energy: **SUBSUMED** (kể cả trên Oxford và Severson). Chỉ giữ như một dòng trong bảng phân rã, trích Preger; không là contribution. Trên Oxford hiệu ứng gần bằng 0.
+- Phân rã nhiều trục định nghĩa/điều kiện/ước lượng + so với nhiễu cell lặp + CI + checklist: **SURVIVES** — tiêu chí dừng "Preger đã phủ nhiều trục trên nhiều dataset" (PAPER_PLAN §6) **không kích hoạt**.
+- Severson: Preger dùng 124 cell (3 batch), nhánh này mới có 47 → cân nhắc lấy đủ 3 batch (cần owner đồng ý tải).
+- B1a còn thiếu toàn văn Lecu.
+
+## 8. Bổ sung 14/11/2026 — Lecu et al. 2026 đã đọc toàn văn [FT]
+
+AI-assisted; no human review. Nguồn: trang HTML của bài trên MDPI (mở qua doi:10.3390/batteries12080314 bằng trình duyệt, 26 trang, CC BY 4.0), đọc phần chữ từ Abstract đến Phụ lục A. **Giới hạn của lần đọc:** nội dung ô của các bảng (Table 1–16, A1) và các giá trị trong công thức nội dòng (ρ, p, F1 ở một số câu) không nằm trong phần chữ trích được; chỉ có chú thích bảng. Các ô §1 ghi [ABS]/[INF] ở trên nay được thay bằng bảng dưới ở những điểm có nêu.
+
+| Mục | Nội dung | Locator |
+|---|---|---|
+| Dữ liệu đo | 276 cell từ 4 study, **cùng một model A123 APR18650M1A**: Severson 124 (3 batch 41/43/40, dựng lại từ raw, bỏ 4 cell QC → 120 cell, 66 fold), HUST 77, Attia 45, SNL 30 | §1, §3.2, §4.5, §4.7 |
+| Gold claim | 62 claim (4 tài liệu, 3 cell) + 41 claim held-out (Samsung 25R) = 103; người chấm thứ hai (đồng tác giả) chấm cả 5 tài liệu, 164 claim; 101/103 có cặp; κ Cohen 0,744 trên **tên thuộc tính** (0,895 nếu bỏ nhóm bảng lưới); 1 cặp lệch giá trị | §3.2, Table 2 |
+| Comparability claim↔đo | Quy tắc theo trường; với claim↔đo, **bất kỳ điều kiện nào không khai ⇒ `conditions_comparable = false`**. Cả 3 so sánh claim↔đo trong bài (cycle life A123 vs Severson, vs SNL; dung lượng 1,1 Ah vs 30 cell SNL) đều `false`. Bài tự kết luận: phát hiện chính là claim thiếu đặc tả, không phải khoảng lệch % | §3.6, Table 3–4, §4.4, §4.7 |
+| Claim↔claim | 43 so sánh chéo tài liệu: 29 nhất quán, 3 lệch điều kiện, 11 lệch giá trị; dung sai 2% được **hiệu chỉnh trên chính corpus** (cặp nhất quán gần nhất 1,5%, cặp mâu thuẫn gần nhất 2,1%) | §3.6, §4.4, Table 11 |
+| Abstention | Chỉ ở **đầu dự đoán cycle life**: gate theo coverage của đồ thị (tổng trọng số top-5 cạnh behavior-view), so với bỏ ngẫu nhiên và độ bất định nội tại của model bằng AURC + bootstrap theo fold; từ chối toàn bộ HUST (77) và SNL (30), nhận 17/45 Attia. Không có cơ chế abstention riêng cho kết luận claim↔đo ngoài cờ comparability | §3.4, §4.2, §4.5 |
+| **Định nghĩa cycle life** | Tính theo **hai mẫu số**: 80% danh định (0,88 Ah) và 80% dung lượng đo ban đầu (≈0,856 Ah). Danh định: 124/124 có nhãn (147–2236, trung vị 736); ban đầu: chỉ 46/124 chạm ngưỡng, 78 cell ghi right-censored, Kaplan–Meier chững ở ≈0,61 | §3.3, Phụ lục A, Figure A1 |
+| **Độ nhạy của nhãn** | Quét cửa sổ làm trơn (1–9), dung sai "gần ngưỡng" (0,5–2% hoặc bỏ), cách nội suy: thay đổi RMSE ≤1,2 chu kỳ. **81/124 nhãn sinh từ quy tắc "kết thúc trong 1% quanh ngưỡng"**, chỉ 43 cell cắt ngưỡng thật; bỏ quy tắc đó thì còn 43 nhãn | §3.3, Phụ lục A, Table A1 |
+| Ontology | Schema Neo4j riêng (Claim gắn Cell, Measurement gắn CellInstance, Source, Discrepancy). Không dùng BTO/BattINFO/EMMO; coi các trường điều kiện là "ontology nhẹ" của reference conditions và nêu căn chỉnh với chuẩn IEC là hướng mở rộng | §3.1, §5 |
+| Giới hạn tự nêu | Một hoá học, một model cell; gold nhỏ; hai bộ chấm khác độ mịn; lỗi gán nhầm hàng bảng; không tự động promote nguồn | §6 |
+| Tái lập | Code + gold + artefact tại GitHub `AlexLecu/BatteryKG`; mọi số tái lập được với seed cố định (theo lời bài, chưa tự kiểm) | Data Availability |
+
+**Phán quyết cho nhánh paper (thay §3 ở những điểm trùng):**
+
+- **Tiêu chí dừng "Lecu đã có comparability + abstention cho kết luận claim–đo" (master plan B1): kích hoạt MỘT NỬA.** Comparability cho claim↔đo: **có** [FT §3.6], gồm đúng kết luận mà case study E6 định đưa ra cho A123 (claim ">1000 cycles" thiếu chế độ sạc, nhiệt độ, ngưỡng EOL ⇒ không so được), và còn thêm cặp lệch ngược dấu Severson/SNL. Abstention cho kết luận claim↔đo: **không** (chỉ ở dự đoán). Hệ quả: E6 trên A123 **không còn là đóng góp**; chỉ giữ như minh hoạ có trích Lecu, hoặc bỏ. Quyết định dừng hay tiếp là của owner.
+- **Trục mẫu số SoH (danh định vs đo ban đầu) trên Severson: PARTIAL.** Lecu đã báo cả hai định nghĩa và hậu quả censoring (46/124) trên đúng 124 cell. Bài của ta không được trình bày việc này như phát hiện mới trên Severson.
+- **Trục ước lượng (làm trơn, nội suy, quy tắc gần ngưỡng) trên Severson: PARTIAL.** Lecu đo tác động lên sai số dự đoán, không đo dịch EOL so với nhiễu cell lặp. Điểm phải đưa vào tập định nghĩa của ta: **quy tắc xử lý cell dừng ngay tại ngưỡng** là một mức của trục ước lượng (81/124 nhãn phụ thuộc vào nó).
+- **Còn mở (SURVIVES):** phân rã nhiều trục trên **nhiều dataset và hoá học** (ISU, Oxford), ngưỡng EOL và quy tắc chu kỳ tham chiếu, so độ lệch định nghĩa với phân tán cell lặp, EOL dạng khoảng, checklist. Tiêu chí "dừng hẳn nếu có bài tương đương (đa dataset + phân rã trục)" của PAPER_PLAN §6 **không kích hoạt**: Lecu một model cell, Preger một trục.
+- Sau Lecu + Preger, riêng trên Severson chỉ còn ngưỡng EOL, quy tắc tham chiếu và phép so với nhiễu cell lặp là chưa ai báo. Giá trị của bài dồn vào ISU/Oxford và phép so với nhiễu; điều này làm cổng G4 khó hơn, không dễ hơn.
+- Nguồn nên thêm vào danh sách trích: Park et al. 2026, arXiv:2603.21592 (lệch giữa SoH hãng báo và đo độc lập ở quy mô đội xe; Lecu trích [2], chưa tự đọc).
+- **B1a xong.** §0 và §6 ở trên (không có toàn văn) đã lỗi thời đối với Lecu; code `src/` của Lecu vẫn chưa xem.

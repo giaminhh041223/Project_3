@@ -1,0 +1,60 @@
+group,axis,level,source,locator,source_type,source_group,verification,checked,note
+definition,soh_denominator,nominal_rated,"Severson et al. 2019, doi:10.1038/s41560-019-0356-8","cycle life = cycles to 80% of nominal (1.1 Ah); dataset field cycle_life",dataset_paper,severson,LOCAL,2026-11-14,"Paper text seen only as search snippet; checked on data: nominal + first crossing reproduces cycle_life 43/43 (b1+b2) and 39/39 (b4) within 1 cycle (explore/severson_axes.py)"
+definition,soh_denominator,nominal_rated,"Lecu et al. 2026, doi:10.3390/batteries12080314","Sec. 3.3: 80% of nominal (0.88 Ah) is the prediction target",paper,severson,FT,2026-11-14,"Derivative: adopts the Severson definition on the Severson cells; not an independent source"
+definition,soh_denominator,nominal_rated,"Li et al., ISU-ILCC dataset paper, arXiv:2307.08382","Sec. 3.3 and Fig. 2: EOL at 200 mAh = 80% of rated 250 mAh",dataset_paper,isu,WF,2026-11-14,"Dataset authors use the rated denominator although first C/5 capacity is 0.276-0.292 Ah; so nominal IS a published definition on ISU (C1/C2 assumed it was not)"
+definition,soh_denominator,nominal_rated,"USABC Electric Vehicle Battery Test Procedures Manual, Rev. 2 (1996)","Appendix F 'end-of-life' (PDF p. 77) and Procedure 14 (p. 39): net delivered capacity < 80% of rated capacity",test_manual,usabc,LOCAL,2026-11-14,"Read from the PDF the fetch tool saved; Rev. 4 (2025) wording not checked"
+definition,soh_denominator,nominal_rated,"Samsung INR18650-25R datasheet, via Lecu gold file","external/data_src/lecu_batterykG/data__gold__samsung_inr18650_25r_gold.yaml line 411: capacity >= 1500 mAh (60% of the nominal capacity) after 250 cycles",datasheet,samsung,LOCAL,2026-11-14,"Third-party transcription of the datasheet; datasheet PDF itself not read"
+definition,soh_denominator,nominal_rated,"Tan et al., BatteryLife, arXiv:2502.18807","SoH usually relative to nominal Q0",benchmark_paper,batterylife,FT,2026-11-11,"Read in the R2 session (reports/R2 sec. 1A); not re-read"
+definition,soh_denominator,measured_initial,"Lecu et al. 2026, doi:10.3390/batteries12080314","Sec. 3.3 and App. A: 80% of initial measured capacity (~0.856 Ah); only 46/124 cells reach it",paper,lecu,FT,2026-11-14,"Calls it common in the machine-learning literature"
+definition,soh_denominator,measured_initial,"Preger et al. 2026, doi:10.1115/1.4071224","Sec. 2.2: reference = first standard cycle after formation/RPT",paper,sandia,FT,2026-11-12,"12 datasets"
+definition,soh_denominator,measured_initial,"Tan et al., BatteryLife, arXiv:2502.18807","some works and the CALB subset use first-cycle Q1",benchmark_paper,batterylife,FT,2026-11-11,"R2 session"
+definition,soh_denominator,measured_initial,"Battery Archive (Sandia) study summaries","cycle life to 85% of initial capacity",repository,sandia,SN,2026-11-11,"Search snippet only (R2); same group as Preger"
+definition,reference_rule,first_cycle_or_first_rpt,"Preger et al. 2026, doi:10.1115/1.4071224","Sec. 2.2: first standard cycle after formation/RPT",paper,sandia,FT,2026-11-12,
+definition,reference_rule,first_cycle_or_first_rpt,"Tan et al., BatteryLife, arXiv:2502.18807","Q1 = first-cycle capacity",benchmark_paper,batterylife,FT,2026-11-11,"R2 session"
+definition,reference_rule,mean_first_k,none found,,none,none,NONE,2026-11-14,"k=3 is this project's own v3 convention (D3-2); one search found no external source. Needs a source or the battery expert, else drop"
+definition,reference_rule,max_early_cycles,none found,,none,none,NONE,2026-11-14,"Motivated by early capacity rise in LFP (C1, domain knowledge, unverified); no source found. Needs a source or the expert, else drop"
+definition,eol_threshold,0.80,"Severson et al. 2019, doi:10.1038/s41560-019-0356-8","80% of nominal",dataset_paper,severson,LOCAL,2026-11-14,"See soh_denominator row"
+definition,eol_threshold,0.80,"Li et al., ISU-ILCC dataset paper, arXiv:2307.08382","Sec. 3.3: 80% of rated",dataset_paper,isu,WF,2026-11-14,
+definition,eol_threshold,0.80,"USABC Manual Rev. 2 (1996)","Appendix F, p. 77",test_manual,usabc,LOCAL,2026-11-14,
+definition,eol_threshold,0.80,"Preger et al. 2026, doi:10.1115/1.4071224","Sec. 2.2: EOL 80%",paper,sandia,FT,2026-11-12,
+definition,eol_threshold,0.80,"Tan et al., BatteryLife, arXiv:2502.18807","EOL = SoH <= 80%",benchmark_paper,batterylife,FT,2026-11-11,"R2 session"
+definition,eol_threshold,0.80,"UN GTR No. 22 (in-vehicle battery durability)","minimum performance requirement 80% SOCE at 5 years/100000 km",regulation,ungtr22,SN,2026-11-14,"Search snippet of a UNECE working document; adopted text not read"
+definition,eol_threshold,0.70,"NASA PCoE battery data set README","EOL criterion = 30% fade of rated capacity (2 Ah to 1.4 Ah)",dataset_readme,nasa,FT,2026-11-11,"Read in the R4 session (reports/R4 sec. 2d). Used only as a source for the level; NASA data stay excluded"
+definition,eol_threshold,0.70,"Panasonic NCR18650B specification, via Lecu 2026","Sec. 4.4: pass criterion at about 70% retention",datasheet,panasonic,FT,2026-11-14,"Value as reported by Lecu; datasheet not read"
+definition,eol_threshold,0.70,"UN GTR No. 22","70% SOCE at 8 years/160000 km",regulation,ungtr22,SN,2026-11-14,"Search snippet"
+definition,eol_threshold,0.60,"Samsung INR18650-25R datasheet, via Lecu gold file","gold yaml line 411: 60% of nominal after 250 cycles",datasheet,samsung,LOCAL,2026-11-14,
+definition,eol_threshold,0.60,"LG INR18650HG2 specification, via Lecu 2026","Sec. 4.4: pass criterion at 60% retention (a third-party echo says 70%)",datasheet,lg,FT,2026-11-14,"Value as reported by Lecu"
+definition,eol_threshold,0.60,"IEC 61960-3:2017","endurance test pass level",standard,iec,SN,2026-11-11,"Paywalled; secondary summaries disagree (60% vs 80%, R2 sec. 3). Do not cite as the basis"
+definition,eol_threshold,0.85,"Battery Archive (Sandia) study summaries","cycle life to 85% of initial capacity",repository,sandia,SN,2026-11-11,"Single source, snippet only"
+definition,eol_threshold,0.90,"Tan et al., BatteryLife, arXiv:2502.18807","CALB subset uses 90%",benchmark_paper,batterylife,FT,2026-11-11,"Single source"
+definition,eol_threshold,0.75,"UN GTR No. 22","75% for category 2 vehicles",regulation,ungtr22,SN,2026-11-14,"Single source, snippet of a draft amendment"
+definition,quantity,capacity_ah,"Severson et al. 2019, doi:10.1038/s41560-019-0356-8","discharge capacity",dataset_paper,severson,LOCAL,2026-11-14,
+definition,quantity,capacity_ah,"Li et al., ISU-ILCC dataset paper, arXiv:2307.08382","RPT discharge capacity",dataset_paper,isu,WF,2026-11-14,
+definition,quantity,capacity_ah,"USABC Manual Rev. 2 (1996)","Appendix F: net delivered capacity",test_manual,usabc,LOCAL,2026-11-14,
+definition,quantity,energy_wh,"Preger et al. 2026, doi:10.1115/1.4071224","Sec. 2.2, Eq. 1-9: 80% energy vs 80% capacity",paper,sandia,FT,2026-11-12,"This axis is already covered by Preger on 12 datasets; cite, not a contribution"
+definition,quantity,energy_wh,"UN GTR No. 22","SOCE = usable battery energy / certified usable battery energy",regulation,ungtr22,SN,2026-11-14,"Search snippet"
+definition,quantity,energy_wh,"Bilfinger et al. 2025, arXiv:2508.15517","capacity- and energy-based SoH at vehicle level",paper,bilfinger,AB,2026-11-11,"Abstract only (R2); pack/vehicle level"
+definition,quantity,energy_wh,"Regulation (EU) 2023/1542, Annex IV and VII","not read",regulation,eu,UNVERIFIED,2026-11-14,"EUR-Lex did not load in two attempts; only Lecu's paraphrase (Sec. 1) is known. Not counted"
+condition,rpt_rate,C/5,"ISU-ILCC README_V2.0.pdf","p. 4: RPT has one cycle at C/5 and one at C/2; C/5 used for the fade plots",dataset_readme,isu,LOCAL,2026-11-14,
+condition,rpt_rate,C/5,"Mendeley dataset doi:10.17632/npjy7vdgky.1 (Samsung INR18650-25R)","check-up at 0.2C every 30 cycles",dataset_page,mendeley,FT,2026-11-11,"Read in the R4 session; dataset not downloaded (planned confirmation set)"
+condition,rpt_rate,C/2,"ISU-ILCC README_V2.0.pdf","p. 4",dataset_readme,isu,LOCAL,2026-11-14,
+condition,rpt_rate,C/2,"SNL study (Preger et al. 2020), via Lecu 2026","Sec. 4.5: capacity measurements are RPT-based at 0.5C",paper,sandia,FT,2026-11-14,"As reported by Lecu"
+condition,rpt_rate,C/3,"USABC Manual Rev. 2 (1996)","Procedure 14 reference performance tests: C/3 constant-current discharge (p. 43)",test_manual,usabc,LOCAL,2026-11-14,
+condition,rpt_rate,C/3,"IEC 62660-1:2018","capacity test rate",standard,iec,SN,2026-11-11,"Paywalled; secondary summaries disagree (R2 sec. 3)"
+condition,rpt_rate,1C,"Oxford Battery Degradation Dataset 1 Readme","lines 39-41: 1-C cycles (740 mA) every 100 drive cycles",dataset_readme,oxford,LOCAL,2026-11-14,
+condition,rpt_rate,1C,"A123 APR18650M1A datasheet","retention curve at 1C/1C",datasheet,a123,FT,2026-11-11,"Graph read in the R4 session (claims A6-A7)"
+condition,rpt_rate,in_protocol,"Severson et al. 2019 dataset","per-cycle QDischarge at the 4C cycling discharge; no separate RPT",dataset_paper,severson,LOCAL,2026-11-14,"batch summary fields read by explore/severson_axes.py"
+condition,rpt_rate,in_protocol,"Preger et al. 2026, doi:10.1115/1.4071224","Sec. 2.2: uses standard cycles, not RPT (except Oxford)",paper,sandia,FT,2026-11-12,
+condition,temperature,25C,"Samsung INR18650-25R datasheet, via Lecu gold file","gold yaml line 411: at 25 C",datasheet,samsung,LOCAL,2026-11-14,
+condition,temperature,25C,"A123 APR18650M1A datasheet","cut-off voltages stated at 25 C",datasheet,a123,FT,2026-11-11,"R4 session (claims A3-A4)"
+condition,temperature,30C,"ISU-ILCC README_V2.0.pdf","p. 2: incubators at constant 30 C",dataset_readme,isu,LOCAL,2026-11-14,
+condition,temperature,30C,"Severson et al. 2019, via Lecu 2026","Sec. 3.2: cycled at 30 C",paper,severson,FT,2026-11-14,"As reported by Lecu"
+condition,temperature,40C,"Oxford Battery Degradation Dataset 1 Readme","line 36: chamber at 40 C",dataset_readme,oxford,LOCAL,2026-11-14,"Single source; a property of the dataset, not a choice"
+estimation,crossing_rule,first_below,"Severson et al. 2019 dataset","cycle_life field equals first cycle below 0.88 Ah",dataset_paper,severson,LOCAL,2026-11-14,"43/43 and 39/39 within 1 cycle"
+estimation,crossing_rule,first_below,"USABC Manual Rev. 2 (1996)","Appendix F: end-of-life when the reference performance test delivers < 80%",test_manual,usabc,LOCAL,2026-11-14,"First checkpoint below, no interpolation"
+estimation,crossing_rule,linear_interpolation,"Lecu et al. 2026, doi:10.3390/batteries12080314","Sec. 3.3: crossing linearly interpolated",paper,lecu,FT,2026-11-14,"Single source"
+estimation,crossing_rule,rolling_median_smoothing,"Lecu et al. 2026, doi:10.3390/batteries12080314","Sec. 3.3 and App. A: rolling-median window 1-9 cycles",paper,lecu,FT,2026-11-14,"Single source"
+estimation,crossing_rule,sustained_k_below,none found,,none,none,NONE,2026-11-14,"Suggested by the AI domain review (C1); no source"
+estimation,stop_at_threshold,right_censor,"Lecu et al. 2026, doi:10.3390/batteries12080314","Sec. 3.3 and App. A: cells not reaching the threshold recorded as right-censored; Kaplan-Meier",paper,lecu,FT,2026-11-14,"Single source"
+estimation,stop_at_threshold,proximity_rule_1pct,"Lecu et al. 2026, doi:10.3390/batteries12080314","Sec. 3.3 and App. A: a cell ending within 1% of the threshold counts as EOL at its last cycle; 81/124 labels",paper,lecu,FT,2026-11-14,"Single source"
+estimation,stop_at_threshold,linear_extrapolation,"Tan et al., BatteryLife, arXiv:2502.18807","extrapolate if the last SoH is within threshold + 2.5%",benchmark_paper,batterylife,FT,2026-11-11,"Single source; R2 session"
