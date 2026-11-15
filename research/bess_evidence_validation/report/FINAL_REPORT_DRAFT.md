@@ -224,8 +224,11 @@ python tools/audit_cases.py                               # rò rỉ dev/test
 python tools/run_e1.py                                    # E1 trên bộ A3 (kiểm hash freeze r3)
 python report/cell_extension_numbers.py                   # số liệu chương 7
 python demo.py                                            # demo: mở hồ sơ, kiểm tra, in finding
-python report/build_docx.py                               # dựng báo cáo .docx từ file Markdown này
+python report/build_docx.py                               # dựng báo cáo .docx (cần python-docx, không có trong lock)
+python tools/build_submission.py <out.zip>                # gói nộp + MANIFEST.sha256 bên trong zip
 ```
+
+Quy trình chạy sạch (A8): `git clone` repo vào thư mục mới; tạo hai venv mới từ hai lock file (Python 3.12 cho `research/bto_reproduction/requirements.lock.txt`, Python 3.13 cho `requirements.v3.lock.txt`), cài bằng `pip install --only-binary :all: -r <lock>`; chạy toàn bộ lệnh trên trong bản clone; dựng gói bằng `tools/build_submission.py`; giải nén gói vào thư mục khác, xoá `results/` và chạy lại để kiểm kết quả trùng. `plan/paper/data/extract_isu_conditions.py` cần thêm PyMuPDF, chỉ dùng khi dựng lại bảng điều kiện ISU.
 
 Tái lập BTO: `research/bto_reproduction/README.md` và T13 trong `GHI_CHEP_GIAI_DOAN.md`.
 
@@ -238,4 +241,4 @@ Dữ liệu thô lớn không nằm trong repo; đường dẫn và SHA-256 ghi 
 - Người chấm thứ hai (hạn tìm người 28/11): nếu có, chạy `tools/rater2.py`, báo κ và tạo freeze mới; nếu không, giữ giới hạn mục 8.1.
 - Giảng viên xác nhận phạm vi mục 1 và quyết định có làm lớp LLM (A6).
 - Thêm hình (F1 theo cấu hình) nếu cần; điền thông tin sinh viên, giảng viên, trường trên trang bìa.
-- Chạy lại sạch trên venv mới từ hai lock file và đóng gói (A8, 29/12).
+- Chạy lại sạch và đóng gói lần cuối (A8, 29/12), sau khi báo cáo đã được người đọc. Bản chạy thử 15/11 đã qua (mục 9).

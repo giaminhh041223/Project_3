@@ -4,6 +4,9 @@ AI-assisted; no human review. Checks the PDF SHA-256 first, parses the text laye
 (PyMuPDF), and cross-checks the group set against the cell IDs in v3/data/isu_rpt_summary.csv.
 
     python plan/paper/data/extract_isu_conditions.py      # writes isu_group_conditions.csv next to this file
+
+Needs PyMuPDF, which is NOT in requirements.v3.lock.txt: run it with a Python that has
+`fitz` (the 13/11 run used the system Python). Only needed to regenerate the CSV.
 """
 from __future__ import annotations
 

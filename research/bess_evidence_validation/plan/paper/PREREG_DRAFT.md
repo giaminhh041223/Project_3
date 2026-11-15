@@ -41,7 +41,7 @@ Không gộp dataset. Không so "chu kỳ" giữa dataset: Severson tính theo c
 
 ## 4. Tập định nghĩa
 
-Nguồn: `admissible_sources.csv` (59 dòng; đếm bằng `python plan/paper/data/count_admissible.py`). Ngày 14/11: 16/28 mức có ≥ 2 nguồn độc lập (57%); nếu chỉ tính nguồn đã đọc toàn văn hoặc có file trên máy: 14/28 (50%). **Chưa đạt 70% của cổng G2.**
+Nguồn: `admissible_sources.csv` (đếm bằng `python plan/paper/data/count_admissible.py`). Ngày 15/11: 18/28 mức có ≥ 2 nguồn độc lập (64%); nếu chỉ tính nguồn đã đọc toàn văn hoặc có file trên máy: 14/28 (50%). **Chưa đạt 70% của cổng G2.**
 
 - **Core** = mức có ≥ 2 nguồn độc lập theo cách đếm chặt tại thời điểm freeze, và được chuyên gia chấp nhận. **Extended** = mọi mức còn lại có ít nhất 1 nguồn; báo cả hai.
 - Mức chưa có nguồn nào (`mean_first_k`, `max_early_cycles`, `sustained_k_below`) bị loại khi freeze nếu không tìm được nguồn.
