@@ -4,7 +4,7 @@
 
 Handles the Markdown subset the report uses: #/##/### headings, paragraphs, '- ' bullets,
 '1. ' numbered items (numbers kept as text so separate lists do not continue each other),
-'> ' quotes, pipe tables, ``` code blocks, '---' rules, **bold** and `code` inline.
+'> ' quotes, pipe tables, ``` code blocks, '---' rules, **bold**, *italic* and `code` inline.
 Style follows the project's earlier report_build.py: A4, Times New Roman.
 """
 from __future__ import annotations
@@ -20,7 +20,7 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
 FONT, MONO = "Times New Roman", "Consolas"
-INLINE = re.compile(r"(\*\*[^*]+\*\*|`[^`]+`)")
+INLINE = re.compile(r"(\*\*[^*]+\*\*|`[^`]+`|(?<![\w*])\*[^*\s][^*]*\*(?![\w*]))")
 
 
 def set_font(run, name=FONT, size=None, bold=None, italic=None):
@@ -43,6 +43,8 @@ def add_inline(par, text, size=None, italic=None, bold=None):
             set_font(par.add_run(part[2:-2]), size=size, bold=True, italic=italic)
         elif part.startswith("`"):
             set_font(par.add_run(part[1:-1]), MONO, size=(size or 12) - 2, bold=bold, italic=italic)
+        elif part.startswith("*") and part.endswith("*") and len(part) > 2:
+            set_font(par.add_run(part[1:-1]), size=size, bold=bold, italic=True)
         else:
             set_font(par.add_run(part), size=size, bold=bold, italic=italic)
 

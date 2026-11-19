@@ -249,7 +249,7 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 - [x] A3a giao thức + rubric đã commit (12/11)
 - [x] A3b ca nguồn thật (12/11; 10 bundle R-001..R-010)
 - [x] A3c ca đột biến, chia dev/test (12/11; 32 bundle, chia theo họ nguồn, rò rỉ A3 = 0)
-- [ ] A3d người chấm thứ hai (hoặc ghi giới hạn) — giới hạn "nhãn một tác giả (AI)" đã ghi; mẫu 15 ca và gói chấm mù sẵn sàng (`python tools/rater2.py packet <dir>`, κ: `agree`); còn chờ owner tìm người tới 28/11
+- [x] A3d người chấm thứ hai (hoặc ghi giới hạn) — 19/11 owner quyết định không tìm người chấm thứ hai; giới hạn "nhãn một người gán, có công cụ AI hỗ trợ" ghi trong báo cáo; gói chấm `tools/rater2.py` giữ lại nếu sau này có người
 - [x] A3e freeze (12/11, sớm hơn 01/12; `bench/freeze_2026-11-12_a3_r2.json`)
 - [x] A4 E1 chạy xong, có bảng kết quả (12/11; `report/ERROR_ANALYSIS.md` mục A)
 - [x] A5 demo một lệnh (12/11; `python demo.py`)

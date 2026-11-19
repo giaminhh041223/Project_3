@@ -139,7 +139,7 @@ Nguồn: `bench/freeze_2026-11-12_a3.json` mục `counts`.
 
 ### 5.2 Người chấm thứ hai
 
-Chưa có. Mẫu 15 bundle đã chọn trước bằng seed cố định (`cases/rater2_sample.json`); gói chấm mù tạo bằng `python tools/rater2.py packet <thư mục>` (đổi tên ca thành P01–P15, bỏ meta và nhãn); tập mục tính đồng thuận cố định 272 mục; độ đồng thuận và κ tính bằng `python tools/rater2.py agree <thư mục>`. Đến khi có người chấm, nhãn là **nhãn một tác giả**.
+Không tổ chức trong khuôn khổ môn học (quyết định 19/11/2026). Nhãn là **nhãn một người gán**, có công cụ AI hỗ trợ; không có κ. Công cụ đã chuẩn bị vẫn giữ nếu sau này có người chấm: mẫu 15 bundle chọn trước bằng seed cố định (`cases/rater2_sample.json`), gói chấm mù `python tools/rater2.py packet <thư mục>`, đồng thuận và κ trên 272 mục cố định `python tools/rater2.py agree <thư mục>`.
 
 ---
 
@@ -238,7 +238,6 @@ Dữ liệu thô lớn không nằm trong repo; đường dẫn và SHA-256 ghi 
 
 ## 10. Việc chưa xong trước khi nộp
 
-- Người chấm thứ hai (hạn tìm người 28/11): nếu có, chạy `tools/rater2.py`, báo κ và tạo freeze mới; nếu không, giữ giới hạn mục 8.1.
 - Giảng viên xác nhận phạm vi mục 1 và quyết định có làm lớp LLM (A6).
 - Thêm hình (F1 theo cấu hình) nếu cần; điền thông tin sinh viên, giảng viên, trường trên trang bìa.
 - Chạy lại sạch và đóng gói lần cuối (A8, 29/12), sau khi báo cáo đã được người đọc. Bản chạy thử 15/11 đã qua (mục 9).
