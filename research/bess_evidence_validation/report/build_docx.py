@@ -4,7 +4,7 @@
 
 Handles the Markdown subset the report uses: #/##/### headings, paragraphs, '- ' bullets,
 '1. ' numbered items (numbers kept as text so separate lists do not continue each other),
-'> ' quotes, pipe tables, ``` code blocks, '---' rules, **bold**, *italic* and `code` inline.
+'> ' quotes, '![caption](image)' figures, pipe tables, ``` code blocks, '---' rules, **bold**, *italic* and `code` inline.
 Style follows the project's earlier report_build.py: A4, Times New Roman.
 """
 from __future__ import annotations
@@ -90,7 +90,7 @@ def add_table(doc, rows):
     table.style = "Table Grid"
     table.autofit = False
     # column width ~ longest cell text (clamped), scaled to the 16.5 cm text width
-    need = [min(max(8, min(len(header[j]), 15), max((len(r[j]) for r in body if j < len(r)), default=0)), 50)
+    need = [min(max(10, min(len(header[j]), 15), max((len(r[j]) for r in body if j < len(r)), default=0)), 50)
             for j in range(len(header))]  # body text drives width; long headers wrap instead
     longest_word = [max(len(w) for r in [header] + body if j < len(r) for w in (r[j].split() or [""])) for j in range(len(header))]
     need = [max(n, int(1.6 * w)) for n, w in zip(need, longest_word)]  # never split a word mid-way
@@ -161,6 +161,15 @@ def build(md_path: Path) -> Path:
             continue
         if line.strip() == "---":
             bottom_rule(doc.add_paragraph())
+        elif m := re.fullmatch(r"!\[(.*)\]\((.+)\)", line.strip()):
+            # figure: image (path relative to the .md file), then its caption centred below
+            pic = doc.add_paragraph()
+            pic.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            pic.paragraph_format.keep_with_next = True
+            pic.add_run().add_picture(str(md_path.parent / m.group(2)), width=Cm(16))
+            cap = doc.add_paragraph()
+            cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            add_inline(cap, m.group(1), size=10, italic=True)
         elif m := re.match(r"(#{1,3}) (.*)", line):
             level = len(m.group(1))
             par = doc.add_heading(level=0 if level == 1 else level - 1)

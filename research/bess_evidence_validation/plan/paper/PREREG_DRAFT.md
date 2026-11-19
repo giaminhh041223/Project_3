@@ -1,6 +1,8 @@
 # Bản nháp pre-registration — nhánh paper (B2)
 
-**Trạng thái: NHÁP, chưa freeze, chưa có giá trị đăng ký.** AI viết ngày 14/11/2026; no human review; chưa có chuyên gia pin đọc. Mọi mục đánh dấu **[MỞ]** phải được owner hoặc chuyên gia chốt trước khi freeze. Căn cứ: `PAPER_PLAN_2026-11-11.md` (thí nghiệm E2–E4, cổng G4–G5), `reports/C1`, `reports/C2`, `reports/R1` §7–§8, `admissible_sources.csv`.
+**Trạng thái: NHÁP, chưa freeze, chưa có giá trị đăng ký.** AI viết ngày 14/11/2026; no human review; chưa có chuyên gia pin đọc. Mọi mục đánh dấu **[MỞ]** phải được owner hoặc chuyên gia chốt trước khi freeze. Căn cứ: `PAPER_PLAN_2026-11-11.md` (thí nghiệm E2–E4, cổng G4–G5), `reports/C1`, `reports/C2`, `reports/R1` §7–§8, `reports/R5_stage_soc_survey.md`, `admissible_sources.csv`.
+
+**Cập nhật 19/11/2026 (owner đồng ý theo khuyến nghị của R5):** thêm H5 (theo giai đoạn) và H6 (theo chế độ vận hành) ở dạng mô tả và thăm dò, không thuộc cổng G4; thêm trục định nghĩa knee để phân tầng; bỏ phần định nghĩa SoC và hoãn lão hoá lưu trữ ở SoC cao (mục 8).
 
 ## 1. Những gì đã bị nhìn trước (khai báo)
 
@@ -10,6 +12,8 @@ Cả ba dataset dev đã được phân tích thăm dò, nên **mọi kết qu�
 - Severson 47 cell (batch 2018-02-20): mẫu số SoH lệch EOL trung vị 2 chu kỳ, tối đa 35; ngưỡng 0,85 so với 0,80 lệch trung vị 26–27 chu kỳ (`report/cell_extension_numbers.py`).
 - Thăm dò 12–14/11 bằng `explore/severson_axes.py` trên batch 1, 2 (84 cell) và batch 2018-02-20 (47 cell): mỗi trục đổi một lần, so với độ lệch chuẩn EOL giữa các cell lặp cùng (batch, policy). Ở 47 cell: trục mẫu số, quy tắc tham chiếu và ước lượng đều có tỷ số trung vị |ΔEOL|/SD ≤ 0,06; chỉ ngưỡng EOL đạt quanh 1 hoặc hơn. Số này không được trích như kết quả xác nhận.
 - Lecu 2026 (Phụ lục A) đã báo danh định so với đo ban đầu và độ nhạy ước lượng trên 124 cell Severson; Preger 2026 đã báo capacity so với energy trên 12 dataset.
+
+- Khảo sát văn liệu R5 (19/11) đã đọc Attia 2022 (định nghĩa knee phụ thuộc quy ước và điều kiện) và Preger 2026 (capacity so với energy phụ thuộc chế độ). **Chưa** chạy phân tầng theo giai đoạn hay chế độ trên dữ liệu nào; bảng điều kiện 63 nhóm ISU (`data/isu_group_conditions.csv`) đã được trích nhưng chưa ghép với kết quả EOL.
 
 Hệ quả phải nói trước: trên Severson, giả thuyết H2 dưới đây **nhiều khả năng không đạt**; kết cục của bài phụ thuộc ISU và Oxford.
 
@@ -21,6 +25,9 @@ Hệ quả phải nói trước: trên Severson, giả thuyết H2 dưới đây
 - **H2 (lớn hơn nhiễu cell lặp).** Có ít nhất một trục ngoài ngưỡng mà tỷ số r = |ΔEOL do đổi mức| / SD của EOL giữa các cell lặp cùng nhóm có trung vị > 1, với cận dưới khoảng tin cậy 95% > 1, ở ít nhất 2 dataset. **[MỞ]** cách đo nhiễu (SD hay range trong nhóm; số cell tối thiểu mỗi nhóm) cần chuyên gia xác nhận.
 - **H3 (ngưỡng EOL).** Chỉ báo mô tả: đường EOL theo ngưỡng, số cell đổi trạng thái censor, độ ổn định thứ hạng (Kendall τ). Không coi là phát hiện.
 - **H4 (xác nhận).** Trên dataset xác nhận, w theo từng trục nằm trong vùng dự đoán đăng ký từ dev. **[MỞ]** hệ số của vùng dự đoán chốt sau E2 trên dev và trước freeze.
+
+- **H5 (theo giai đoạn; mô tả, không thuộc G4).** Tỷ số r của H2 khác nhau giữa các tầng giai đoạn sống của cell, xác định trước khi xem kết quả theo hai cách: (a) tercile của độ dốc |dSoH/dN| tại điểm cắt ngưỡng, tính riêng trong từng dataset; (b) điểm cắt nằm trước hay sau knee, với knee xác định bằng ít nhất 2 phương pháp ở mục 4. Cell không có knee theo một phương pháp được báo là mức "không áp dụng", không loại bỏ. Nói trước phần hiển nhiên: với trục ngưỡng và trục mẫu số, ΔN ≈ ΔSoH / độ dốc, nên w nhỏ ở đoạn dốc là hệ quả toán học, không phải phát hiện; phần cần dữ liệu là r (so với nhiễu cell lặp, mà nhiễu cũng đổi theo giai đoạn) và các trục ước lượng.
+- **H6 (theo chế độ vận hành; thăm dò, không thuộc G4).** r và w khác nhau theo tốc độ sạc và độ sâu xả. ISU: phân nhóm theo `data/isu_group_conditions.csv`, tốc độ sạc ≤ 1,0C / (1,0; 2,0]C / > 2,0C và độ sâu xả trung bình < 40% / 40–80% / > 80%. Severson: theo policy sạc, báo theo cụm (batch, policy). **[MỞ]** các điểm cắt trên là đề xuất, phải chốt trước E2 và không sửa sau khi xem kết quả. Ở Severson, tốc độ sạc quyết định cả độ dốc lẫn vị trí knee, nên H5 và H6 bị trộn; chỉ báo song song, không quy nguyên nhân. Dataset xác nhận Samsung 25R chỉ có một điều kiện nên **không** xác nhận được H6.
 
 Cổng G4 của PAPER_PLAN = H1 và H2 cùng đạt, kèm điều kiện một trục ngoài ngưỡng chiếm ≥ 25% phương sai. Không đạt thì hạ xuống short communication, đúng như kế hoạch; **không sửa ngưỡng 5%, 25% hay 1 sau khi xem kết quả**.
 
@@ -51,11 +58,13 @@ Nguồn: `admissible_sources.csv` (đếm bằng `python plan/paper/data/count_a
 - Mẫu số danh định trên ISU được giữ vì chính bài mô tả dataset dùng 80% dung lượng định mức; kèm tỷ số Q đầu/Q danh định của từng cell. **[MỞ]** có đặt giới hạn |Q đầu/Q danh định − 1| hay không là việc của chuyên gia.
 - Đối chứng âm (phải cho w lớn, để kiểm phương pháp phân biệt được): tham chiếu = chu kỳ cuối; ngưỡng 0,50.
 - Sau Lecu 2026: quy tắc xử lý cell dừng ngay tại ngưỡng (right-censor, "trong 1% quanh ngưỡng", ngoại suy) là một trục ước lượng bắt buộc trên Severson.
+- **Trục định nghĩa knee** (thêm 19/11, chỉ để phân tầng cho H5, không phải đóng góp): Bacon–Watts hoặc double Bacon–Watts (Fermín-Cueto et al. 2020, doi:10.1016/j.egyai.2020.100006), Kneedle (Satopää et al. 2011) là hai phương pháp chính; bisector (Greenbank & Howey 2021) hoặc tangent-ratio (Diao et al. 2019) làm kiểm tra độ nhạy. Báo mức bất đồng giữa các phương pháp và số cell không có knee. Căn cứ: Attia et al. 2022 (doi:10.1149/1945-7111/ac6d13), so sánh phương pháp chỉ trên một cell và nêu cộng đồng chưa có định nghĩa chuẩn. **[MỞ]** tham số làm trơn của từng phương pháp, chốt trước E2.
 
 ## 5. Thước đo và suy diễn
 
 - **Chính:** trung vị và p90 của w theo dataset × trục và theo toàn bộ tập core; đổi một trục mỗi lần và đầy đủ tổ hợp.
 - **Phụ:** tỷ số r của H2; số cell đổi trạng thái censor; Kendall τ của EOL giữa các bộ định nghĩa; kiểm công thức bậc nhất ΔN ≈ ΔSoH / độ dốc; đường flip–tolerance trên lưới claim tổng hợp (claim/EOL từ 0,5 đến 1,5; dung sai quét 0–20%), tách "chắc chắn lật" (hai khoảng EOL rời nhau) với "có thể lật". Không có một con số flip-rate ở phần tóm tắt.
+- **H5, H6:** báo trung vị và p90 của w và r theo từng tầng, kèm khoảng tin cậy; ghi rõ là mô tả hoặc thăm dò. ISU chỉ có 3–4 cell mỗi nhóm, nên khoảng tin cậy theo tầng sẽ rộng; không diễn giải khác biệt khi khoảng tin cậy chồng nhau.
 - **Khoảng tin cậy:** bootstrap bách phân vị theo cụm, B = 2000, seed cố định; cụm như bảng mục 3. Báo cỡ hiệu ứng, không báo p-value.
 - **Không làm:** accuracy/F1; coverage–risk trên claim thật; kết luận về cơ chế lão hoá; suy từ cell lên pack.
 
@@ -72,3 +81,12 @@ Nguồn: `admissible_sources.csv` (đếm bằng `python plan/paper/data/count_a
 3. Owner tải lại batch 3 của Severson và cho phép (hoặc từ chối) tải dataset xác nhận.
 4. Chốt các mục **[MỞ]** ở trên.
 5. Owner quyết số phận case study claim thật (E6): sau khi đọc toàn văn Lecu, kết luận dự kiến của E6 trên A123 đã được Lecu công bố (`reports/R1` §8).
+6. Owner kiểm trên Google Scholar danh sách bài trích Preger 2026 và Lecu 2026 (công cụ tự động không lấy được; tiêu chí dừng của PAPER_PLAN §6).
+7. Thêm nguồn cho các phương pháp knee vào `admissible_sources.csv`; chốt điểm cắt tầng của H5, H6 và tham số làm trơn knee.
+8. Xác minh giấy phép dữ liệu Severson (data.matr.io); R5 chưa xác minh được.
+
+## 8. Ngoài phạm vi (quyết định 19/11/2026)
+
+- **Định nghĩa SoC: bỏ khỏi bài.** Không dataset nào có SoC đo hoặc BMS làm chuẩn (DEC-V3-005); phần chỉ đổi mẫu số là phép nhân đã biết (SoC theo danh định = SoC theo dung lượng hiện tại × SoH); phần định nghĩa "đầy" và OCV so với đếm dòng cần SoC chuẩn. Tối đa một đoạn trong phần thảo luận.
+- **Lão hoá lưu trữ ở SoC cao: hoãn** sang sau bài này. Cần tải dataset mới (ví dụ Stanford/Sandia, WMG LGM50, KIT; phải có owner cho phép và xác minh giấy phép) và định nghĩa EOL theo thời gian, khác hẳn bài này.
+- "Pin đầy" theo nghĩa xả sâu hoặc sạc đầy nằm trong H6 qua các nhóm độ sâu xả cao của ISU.
