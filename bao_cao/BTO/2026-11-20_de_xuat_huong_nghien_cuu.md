@@ -10,7 +10,7 @@ Ngày báo cáo: 20/11/2026. Thời gian thực hiện dự kiến: tháng 11/20
 
 ## Tóm tắt
 
-Trong đề tài môn học (kiểm tra tính nhất quán của hồ sơ kỹ thuật BESS), em nhận thấy phát biểu về tuổi thọ pin là loại phát biểu mà kết luận "phù hợp" hay "không phù hợp" phụ thuộc rất mạnh vào cách định nghĩa "hết tuổi thọ". Từ đó em đề xuất một hướng nghiên cứu riêng, hướng tới một bài báo khoa học năm 2027.
+Trong đề tài môn học (kiểm tra tính nhất quán của hồ sơ kỹ thuật BESS), em nhận thấy kết luận "phù hợp" hay "không phù hợp" về phát biểu tuổi thọ pin **có thể** phụ thuộc vào cách định nghĩa "hết tuổi thọ". Mức phụ thuộc thật sự lớn hay nhỏ thì chưa ai đo một cách hệ thống; kết quả thăm dò của em (mục 8) cho thấy trên một bộ dữ liệu, chỉ việc đổi ngưỡng là đáng kể. Từ đó em đề xuất một hướng nghiên cứu riêng, hướng tới một bài báo khoa học năm 2027.
 
 Câu hỏi chính: khi đổi giữa các cách định nghĩa tuổi thọ đều hợp lệ (đều có trong tài liệu chuẩn hoặc bài báo), số chu kỳ tuổi thọ và kết luận về phát biểu của hãng thay đổi bao nhiêu; mức thay đổi đó có lớn hơn độ chênh tự nhiên giữa các cell giống hệt nhau chạy cùng điều kiện không; nó lớn nhất ở giai đoạn sống nào của cell và ở chế độ vận hành nào (tốc độ sạc, độ sâu xả); và kết quả có lặp lại trên một bộ dữ liệu được giữ kín đến cuối không.
 
@@ -108,7 +108,7 @@ Có ba giới hạn em nêu trước:
 |---|---|---:|---|---|
 | Phát triển | Severson và cộng sự, 2019 (Nature Energy) | 131 đã đọc, cần thêm 40 | Cell A123 dạng trụ, nhiều quy trình sạc nhanh, đo mỗi chu kỳ | Đọc từ file gốc có kiểm mã băm; một file tải về bị thiếu, cần tải lại |
 | Phát triển | Iowa State University (ISU-ILCC, Li và cộng sự, 2023) | 251 | 63 nhóm điều kiện, đo dung lượng định kỳ hằng tuần ở C/5 và C/2 | Đã trích bảng điều kiện 63 nhóm từ phụ lục tài liệu gốc |
-| Phát triển | Đại học Oxford, bộ 1 | 8 | Cell dạng túi, chu kỳ lái xe, đo đặc tính mỗi 100 chu kỳ | Đã đọc; chỉ dùng mô tả |
+| Phát triển | Đại học Oxford, bộ 1 | 8 | Cell dạng túi, chu kỳ lái xe, đo đặc tính mỗi 100 chu kỳ; 8 cell cùng một điều kiện | Đã đọc; khoảng tin cậy tính bằng lấy lại từng cell, sẽ rộng vì chỉ có 8 cell |
 | Xác nhận | Samsung INR18650-25R (Mendeley Data) | 28 | Một điều kiện thử | Chưa tải; chỉ mở sau khi khóa kế hoạch |
 
 Giấy phép: Severson và Iowa theo CC BY 4.0 (em đã kiểm tra trang dữ liệu Severson ngày 19/11/2026), Oxford theo ODbL, bộ xác nhận theo CC BY 4.0.
@@ -117,7 +117,7 @@ Ba nguyên tắc về dữ liệu:
 
 - Không gộp các bộ dữ liệu. Mỗi bộ khác hóa học, kích thước cell và lịch đo; gộp lại thì bộ lớn nhất sẽ áp đảo. Kết quả chỉ được coi là tổng quát nếu lặp lại riêng trên từng bộ.
 - Không so số chu kỳ giữa các bộ, vì đơn vị thời gian khác nhau (chu kỳ, tuần, mốc 100 chu kỳ). Do đó độ rộng được tính tương đối, chia cho trung vị.
-- Các cell cùng nhóm không độc lập với nhau, nên khoảng tin cậy được tính bằng bootstrap lấy lại cả nhóm (2000 lần lặp, cố định hạt giống ngẫu nhiên). Em báo độ lớn hiệu ứng kèm khoảng tin cậy, không báo p-value.
+- Các cell cùng nhóm không độc lập với nhau, nên khoảng tin cậy được tính bằng bootstrap lấy lại cả nhóm (2000 lần lặp, cố định hạt giống ngẫu nhiên); riêng Oxford chỉ có một nhóm nên lấy lại từng cell. Em báo độ lớn hiệu ứng kèm khoảng tin cậy, không báo p-value.
 
 ## 6. Phương pháp
 
@@ -130,7 +130,7 @@ Quy trình gồm sáu bước:
 5. Chia tầng theo giai đoạn và chế độ như mục 4.
 6. Vẽ đường "kết luận bị lật theo dung sai": tạo một lưới phát biểu giả định (tỷ số phát biểu trên tuổi thọ từ 0,5 đến 1,5), quét dung sai từ 0 đến 20%. Kết luận "chắc chắn lật" khi khoảng tuổi thọ theo hai định nghĩa nằm hẳn về hai phía ranh giới phù hợp; "có thể lật" khi hai khoảng chồng qua ranh giới. Ví dụ: hãng ghi 1000 chu kỳ, dung sai 10%, ranh giới là 900 chu kỳ; định nghĩa thứ nhất cho tuổi thọ trong khoảng 880 đến 890, định nghĩa thứ hai cho 905 đến 915, vậy kết luận chắc chắn lật. Em không đưa ra một con số "tỷ lệ lật" duy nhất, vì nó phụ thuộc hoàn toàn vào lưới phát biểu tự chọn.
 
-Mỗi cách định nghĩa chỉ được đưa vào nếu có ít nhất hai nguồn độc lập sử dụng (tài liệu chuẩn như IEC 61960-3, IEC 62660-1, Quy định pin của Liên minh châu Âu, sổ tay thử nghiệm USABC, hoặc bài báo và tài liệu bộ dữ liệu). Việc này để tránh tự chọn những định nghĩa làm phồng độ lệch. Hiện có 18 trên 28 lựa chọn (64%) có đủ hai nguồn, hoặc 14 trên 28 (50%) nếu chỉ tính nguồn đã đọc toàn văn; mục tiêu là 70% trước khi khóa kế hoạch. Em cũng đưa vào hai định nghĩa vô lý có chủ đích (lấy chu kỳ cuối làm tham chiếu, ngưỡng 50%) để kiểm tra rằng phương pháp phát hiện được độ lệch lớn khi nó thật sự có.
+Mỗi cách định nghĩa chỉ được đưa vào nếu có ít nhất hai nguồn độc lập sử dụng (sổ tay thử nghiệm USABC, các bài báo và tài liệu mô tả bộ dữ liệu). Các tiêu chuẩn IEC 61960-3, IEC 62660-1 và Quy định pin của Liên minh châu Âu em chưa đọc được bản gốc (IEC phải trả phí, trang EUR-Lex không tải được), nên hiện chưa dùng làm căn cứ. Việc này để tránh tự chọn những định nghĩa làm phồng độ lệch. Hiện có 18 trên 28 lựa chọn (64%) có đủ hai nguồn, hoặc 14 trên 28 (50%) nếu chỉ tính nguồn đã đọc toàn văn; mục tiêu là 70% trước khi khóa kế hoạch, tính trên cả 28 lựa chọn theo cách đếm thứ nhất và luôn báo kèm cách đếm chặt. Em cũng đưa vào hai định nghĩa vô lý có chủ đích (lấy chu kỳ cuối làm tham chiếu, ngưỡng 50%) để kiểm tra rằng phương pháp phát hiện được độ lệch lớn khi nó thật sự có.
 
 ## 7. Kiểm chứng tính đúng của phép tính và kiểm định kết luận
 
@@ -142,7 +142,7 @@ Em tách hai câu hỏi. Kiểm chứng (verification) hỏi "phép tính có đ
 | Bộ đọc đúng | Tái tạo con số tuổi thọ do chính tác giả bộ dữ liệu công bố | Đọc sai cột, lệch chỉ số chu kỳ, sai đơn vị | Đã đạt: 43 trên 43 cell và 39 trên 39 cell khớp, sai không quá 1 chu kỳ |
 | Chương trình tính đúng | Chạy trên đường suy giảm tổng hợp đã biết trước tuổi thọ; kiểm công thức lượng dịch ngưỡng chia độ dốc | Lỗi lệch một vị trí khi cắt ngưỡng, xử lý khoảng sai | Làm cùng chương trình, tháng 1/2027 |
 | Phương pháp phân biệt được | Hai định nghĩa vô lý phải cho độ lệch lớn | Phương pháp "mù", trục nào cũng ra lệch nhỏ | Đã ghi trong kế hoạch |
-| Chia giai đoạn vững | Điểm gãy bằng ít nhất hai phương pháp | Kết quả chỉ là sản phẩm của một thuật toán | Đã có nguồn cho bốn phương pháp |
+| Chia giai đoạn vững | Điểm gãy bằng ít nhất hai phương pháp | Kết quả chỉ là sản phẩm của một thuật toán | Có bài gốc của bốn phương pháp (mới đọc tóm tắt) và bài tổng quan của Attia (đã đọc toàn văn) |
 | Chạy lại được | Chạy lại trên môi trường mới, cố định hạt giống, ghi mã băm khi khóa | "Chỉ chạy được trên máy em" | Quy trình đã dùng ở đề tài môn học |
 
 | Kiểm định kết luận | Cách làm | Trạng thái |
@@ -150,7 +150,7 @@ Em tách hai câu hỏi. Kiểm chứng (verification) hỏi "phép tính có đ
 | Không chỉnh sau khi xem | Viết và khóa trước giả thuyết, ngưỡng, điểm cắt tầng, tham số làm trơn; mọi thay đổi sau khi khóa ghi rõ là "sai khác so với kế hoạch" kèm lý do | Đã có bản nháp; còn một số mục chờ chuyên gia |
 | Định nghĩa hợp lệ | Hai nguồn độc lập cho mỗi lựa chọn; chuyên gia pin ký xác nhận | 64%; chưa có chuyên gia |
 | Lặp lại ngoài dữ liệu đã xem | Bộ dữ liệu Samsung chỉ mở sau khi khóa | Chưa tải |
-| Nhất quán với công trình trước | Trục dung lượng và năng lượng phải cùng chiều với Preger và Dubarry; hai mẫu số trên Severson phải khớp Lecu | Đã đọc toàn văn Preger và Lecu |
+| Nhất quán với công trình trước | Trục dung lượng và năng lượng phải cùng chiều với Preger và Dubarry; hai mẫu số trên Severson phải khớp Lecu | Đã đọc toàn văn Preger và Lecu, nhưng chưa trích được số trong bảng của Lecu nên phép so khớp này còn phải làm; Dubarry mới đọc tóm tắt |
 | Đánh giá độc lập | Chuyên gia, thầy/cô, phản biện tạp chí | Chưa có |
 
 Lý do bài này đặc biệt cần khóa kế hoạch trước: bài nói rằng người phân tích có nhiều lựa chọn và mỗi lựa chọn cho kết quả khác nhau. Nếu chính em chọn ngưỡng hay điểm cắt sau khi xem kết quả, em mắc đúng lỗi mà bài đang chỉ ra.
@@ -180,14 +180,14 @@ Hệ quả em nói thẳng: trên bộ Severson, giả thuyết 2 nhiều khả 
 
 | Mốc | Điều kiện | Nếu đạt | Nếu không đạt |
 |---|---|---|---|
-| 31/01/2027 | Giả thuyết 1 và 2 cùng đạt | Viết bài đầy đủ | Viết bài ngắn (short communication) |
+| 31/01/2027 | Giả thuyết 1 và 2 cùng đạt, kèm một trục (không phải ngưỡng) giải thích ít nhất 25% phương sai | Viết bài đầy đủ | Viết bài ngắn (short communication) |
 | 28/02/2027 | Kết quả lặp lại trên bộ xác nhận | Kết luận tổng quát | Trình bày như nghiên cứu điển hình trên 3 bộ dữ liệu |
 | 01/03/2027 | Có người chấm thứ hai cho phần đối chiếu phát biểu thật | Giữ phần này | Bỏ (em đang nghiêng về bỏ, vì Lecu và cộng sự đã làm trên cell A123) |
 | 15/04/2027 | Bản thảo hoàn chỉnh và chạy lại sạch | Nộp tạp chí | Đăng bản preprint và một bài dữ liệu (Data in Brief) |
 
 Ba kịch bản thực tế:
 
-- Tốt: giả thuyết 2 đạt trên Iowa và Oxford, không đạt trên Severson, và lặp lại trên bộ xác nhận. Kết luận là độ nhạy phụ thuộc hình dạng đường suy giảm.
+- Tốt: giả thuyết 2 đạt trên Iowa và Oxford (khoảng tin cậy của Oxford rộng vì chỉ 8 cell, nên đây là kịch bản khó), không đạt trên Severson, và lặp lại trên bộ xác nhận. Kết luận là độ nhạy phụ thuộc hình dạng đường suy giảm.
 - Trung bình: giả thuyết 1 đạt, giả thuyết 2 không đạt. Kết luận là định nghĩa làm tuổi thọ lệch đo được nhưng nhỏ hơn độ chênh tự nhiên. Đây là kết quả âm có ích, viết thành bài ngắn.
 - Xấu: không có chuyên gia đúng hạn. Dừng ở báo cáo kỹ thuật kèm bảng tuổi thọ theo từng định nghĩa cho mọi cell, công bố dạng bài dữ liệu.
 
@@ -200,7 +200,7 @@ Trong cả ba kịch bản đều có sản phẩm công bố được.
 | Thời gian | Công việc | Sản phẩm | Giờ ước lượng |
 |---|---|---|---|
 | Tháng 11/2026 | Sửa bộ đọc Iowa, khóa môi trường, bộ đọc Severson có kiểm mã băm, bảng điều kiện Iowa, đọc toàn văn hai bài gần nhất, khảo sát hướng giai đoạn và chế độ (đã xong); tải lại file Severson | Bộ đọc dữ liệu, bảng điều kiện | Phần lớn đã dùng |
-| 26/11 đến 31/12/2026 | Nâng bảng nguồn lên 70%; chốt tập định nghĩa chính và mở rộng; chốt điểm cắt tầng và tham số làm trơn; viết quy tắc loại cell; hoàn chỉnh kế hoạch phân tích; chuyên gia ký | Bảng nguồn, kế hoạch phân tích | 25 đến 35 (không quá một phần ba thời gian) |
+| 26/11 đến 31/12/2026 | Nâng bảng nguồn lên 70%; chốt tập định nghĩa chính và mở rộng; chốt điểm cắt tầng và tham số làm trơn; viết quy tắc loại cell; hoàn chỉnh kế hoạch phân tích; chuyên gia ký | Bảng nguồn, kế hoạch phân tích | Phần còn lại của trần 25 đến 35 giờ, trần này tính cho cả tháng 11 và tháng 12 (không quá một phần ba thời gian) |
 | Tháng 1/2027 | Viết chương trình tính tuổi thọ có tham số và kiểm thử; phân tích trên 3 bộ phát triển; giả thuyết 1, 2, 3; chia tầng giai đoạn và chế độ; đường kết luận bị lật | Bảng kết quả, hình theo tầng | 40 đến 70 |
 | Tháng 2/2027 | Khóa kế hoạch (một lần lưu chứa kế hoạch, bảng nguồn, mã nguồn và mã băm dữ liệu); mở bộ xác nhận; giả thuyết 4 | Kết quả xác nhận | 20 đến 40 |
 | Tháng 3/2027 | Gói chạy lại, danh mục những gì một bài về tuổi thọ phải ghi rõ, bảng tuổi thọ theo từng định nghĩa; viết bản thảo | Bản thảo, gói chạy lại | 25 đến 45 |
@@ -233,42 +233,40 @@ Những phần em chủ động không làm trong bài này: định nghĩa tr�
 
 ## 12. Đề xuất hợp tác với anh Võ Duy Thanh (xin ý kiến thầy/cô)
 
-Phần này chưa nằm trong kế hoạch phân tích. Em chỉ đưa ra để xin ý kiến, và sẽ không thay đổi kế hoạch nếu chưa được thầy/cô đồng ý.
+Phần này chưa nằm trong kế hoạch phân tích. Em chỉ đưa ra để xin ý kiến, và sẽ không thay đổi kế hoạch nếu chưa được thầy/cô đồng ý. Nội dung dưới đây em tóm tắt từ bản đề cương anh Thanh gửi; em chưa trao đổi chi tiết với anh và các thầy hướng dẫn của anh.
 
-### 12.1 Nghiên cứu của anh Thành
+### 12.1 Nghiên cứu của anh Thanh
 
-Anh Võ Duy Thanh (VinUniversity) nghiên cứu ngưỡng lithium plating trong thiết kế quy trình sạc nhanh.
+Anh Võ Duy Thanh (VinUniversity, hướng dẫn bởi TS. Ahmad Hajjar và TS. Phạm Hải Hưng) nghiên cứu ngưỡng điện thế chống lithium plating khi thiết kế quy trình sạc nhanh.
 
-Về vật lý: khi sạc, ion lithium chèn vào lớp graphite của điện cực âm. Nếu điện thế điện cực âm (so với Li/Li⁺) tụt xuống dưới 0 V, lithium có xu hướng đóng thành kim loại trên bề mặt thay vì chèn vào graphite. Hiện tượng này dễ xảy ra khi sạc nhanh, ở nhiệt độ thấp, ở trạng thái sạc cao và ở vùng sát lớp phân cách. Hậu quả là mất dung lượng, lớp SEI dày thêm, và trường hợp nặng có thể tạo nhánh kim loại gây chập trong. Plating cũng thường là nguyên nhân của điểm gãy trên đường suy giảm dung lượng.
+Về vật lý: khi sạc, ion lithium chèn vào lớp graphite của điện cực âm. Nếu điện thế điện cực âm (so với Li/Li⁺) tụt xuống dưới 0 V, lithium có xu hướng đóng thành kim loại trên bề mặt thay vì chèn vào graphite. Hiện tượng này dễ xảy ra khi sạc nhanh, ở nhiệt độ thấp và trạng thái sạc cao, gây mất dung lượng, làm dày lớp SEI, và trường hợp nặng có thể gây chập trong. Không đo trực tiếp được điện thế này trong cell thương mại, nên các nghiên cứu dùng mô hình vật lý để ước lượng và đặt một ngưỡng làm ràng buộc khi tối ưu quy trình sạc. Ngưỡng là quy ước: có bài dùng 0 mV, có bài dùng 20 hoặc 40 mV.
 
-Không đo trực tiếp được điện thế điện cực âm bên trong cell thương mại, nên các nghiên cứu dùng mô hình vật lý để ước lượng và đặt một ngưỡng an toàn làm ràng buộc khi tối ưu quy trình sạc. Ngưỡng này cũng là quy ước: có bài dùng 0 mV, có bài dùng 15, 20 hoặc 40 mV. Ngưỡng càng an toàn thì sạc càng chậm, và phần lớn các nghiên cứu chỉ kiểm qua ít chu kỳ.
+Đề cương của anh Thanh có hai câu hỏi: (1) mô hình vật lý đã hiệu chỉnh bằng dữ liệu suy giảm dung lượng gợi ý ngưỡng bao nhiêu, so với ngưỡng cố định 0 và 15 mV; (2) các quy trình sạc tối ưu theo từng ngưỡng hoạt động thế nào khi chạy dài hạn, về thời gian sạc, nguy cơ plating và mức suy giảm. Phương pháp: cell lăng trụ thương mại 122 Ah trên hệ thử Arbin; mô hình điện hóa, nhiệt và lão hóa trên PyBaMM; tối ưu quy trình sạc bằng thuật toán iL-SHADE; chạy chu kỳ dài hạn với phép đo định kỳ (dung lượng, điện trở trong một chiều), rồi phân tích điện cực bằng SEM và XPS. Kết quả mô phỏng sơ bộ: thời gian sạc 26 đến 30 phút tùy ngưỡng; phần thực nghiệm dài hạn đang chạy.
 
-Phương pháp của anh Thành:
+### 12.2 Vì sao hai hướng ghép được với nhau
 
-- Thực nghiệm trên cell lăng trụ 122 Ah bằng hệ thống thử Arbin.
-- Xây dựng mô hình điện hóa, nhiệt và lão hóa trên PyBaMM, hiệu chỉnh bằng điện áp, nhiệt độ và dung lượng đo được.
-- Tối ưu quy trình sạc bằng thuật toán iL-SHADE, so ba ngưỡng: 0 mV, 15 mV và ngưỡng suy ra từ mô hình.
-- Kiểm chứng ngắn hạn và dài hạn bằng các phép đo định kỳ (dung lượng, điện trở trong một chiều), rồi phân tích bề mặt điện cực bằng SEM và XPS.
+Hai hướng hỏi cùng một kiểu câu hỏi: một ngưỡng chọn theo quy ước làm thay đổi kết luận khoa học đến mức nào. Ở nghiên cứu của anh Thanh, ngưỡng nằm ở đầu vào (ràng buộc khi thiết kế quy trình sạc). Ở nghiên cứu của em, ngưỡng nằm ở đầu ra (định nghĩa dùng để đánh giá lão hóa).
 
-### 12.2 Điểm chung giữa hai hướng
+Chỗ nối cụ thể nhất là câu hỏi thứ hai của anh. Kết luận dự kiến là "quy trình theo ngưỡng suy từ mô hình giữ dung lượng tốt hơn". Đó chính là loại phát biểu mà nghiên cứu của em kiểm tra: kết luận có giữ nguyên không khi đổi mẫu số của SoH, đổi dung lượng sang năng lượng, đổi cách đo định kỳ, hay đo lão hóa bằng điện trở thay vì dung lượng. Ngoài ra, bộ dữ liệu Severson mà em dùng cũng là pin sạc nhanh với nhiều quy trình sạc khác nhau, và cùng nhóm tác giả đã công bố việc tối ưu quy trình sạc nhanh trên dữ liệu này (Attia và cộng sự, 2020, Nature), nên kết quả của em trên Severson có thể làm đối chứng cho dữ liệu của anh.
 
-Hai hướng cùng hỏi một kiểu câu hỏi: một ngưỡng chọn theo quy ước làm thay đổi kết luận khoa học đến mức nào. Ở nghiên cứu của anh Thành, ngưỡng nằm ở đầu vào, là ràng buộc khi thiết kế quy trình sạc. Ở nghiên cứu của em, ngưỡng nằm ở đầu ra, là định nghĩa dùng để đánh giá lão hóa. Hai hướng nằm ở hai đầu của cùng một chuỗi nên ghép lại khá tự nhiên.
+### 12.3 Bốn phương án kết hợp, xếp theo giá trị trên chi phí
 
-### 12.3 Ba phương án kết hợp
-
-1. **Kiểm tra độ vững của thứ hạng các quy trình sạc.** Đây là phương án em thấy có giá trị nhất. Nghiên cứu của anh Thành sẽ kết luận kiểu "quy trình dùng ngưỡng suy ra từ mô hình bền hơn quy trình dùng 0 mV". Em áp toàn bộ tập định nghĩa đã đăng ký lên dữ liệu đo định kỳ của anh: các mẫu số, ngưỡng 80% và 70%, dung lượng hay năng lượng nếu có đường điện áp theo dung lượng, và thêm định nghĩa tuổi thọ theo điện trở trong vì anh có đo đại lượng này. Sau đó kiểm tra thứ hạng các quy trình và kết luận trên có giữ nguyên không. Nếu giữ nguyên, kết luận của anh vững hơn hẳn; nếu thứ hạng lật, đó là thông tin quan trọng cho cả hai bên.
-2. **Bổ sung một chế độ vận hành.** Quy trình sạc nhanh có ràng buộc chống plating là chế độ mà các bộ dữ liệu công khai còn thiếu, dùng làm ví dụ minh họa trong phần thảo luận.
-3. **Chuyên môn về pin.** Anh Thành có thể góp ý cho bộ định nghĩa, các điểm cắt và cách xác định điểm gãy. Tuy nhiên, nếu anh là đồng tác giả thì việc ký xác nhận bộ định nghĩa nên có thêm một người độc lập.
+1. **Khóa trước cách đánh giá lão hóa cho phần thí nghiệm dài hạn** (chi phí thấp, làm được sớm). Phần dài hạn của anh đang chạy và chưa có kết quả, nên vẫn kịp ghi trước: dùng chỉ số giữ dung lượng nào, mẫu số là gì, đo định kỳ ở dòng nào, so các quy trình tại số chu kỳ nào, và nếu cell chưa xuống 80% thì xử lý ra sao (báo "chưa chạm ngưỡng" hay ngoại suy). Em đóng góp mẫu kế hoạch phân tích và bảng định nghĩa đã có nguồn. Việc này làm kết luận của anh khó bị phản biện về chỗ "chọn chỉ số sau khi xem kết quả".
+2. **Kiểm độ vững của thứ hạng các quy trình sạc** (giá trị cao nhất, làm khi có dữ liệu dài hạn). Em áp toàn bộ tập định nghĩa đã đăng ký lên dữ liệu đo định kỳ của anh, thêm định nghĩa theo điện trở trong vì anh có đo đại lượng này, rồi báo thứ hạng các quy trình (hệ số Kendall) và kết luận "ngưỡng suy từ mô hình tốt hơn 0 mV" có giữ nguyên không. Giữ nguyên thì kết luận của anh vững hơn hẳn; lật thì đó là thông tin quan trọng cho cả hai bên.
+3. **Độ nhạy của chính ngưỡng suy từ mô hình** (cần anh chạy lại mô hình). Ngưỡng của anh được suy ra từ mô hình hiệu chỉnh bằng dữ liệu suy giảm dung lượng. Nếu đổi cách định nghĩa đại lượng dùng để hiệu chỉnh (đo ở C/5 hay dòng cao hơn, mẫu số danh định hay đo ban đầu) thì ngưỡng suy ra có dịch không, và dịch có đủ làm đổi quy trình sạc không. Đây là câu hỏi mới nhất của phần hợp tác, nhưng phụ thuộc vào thời gian chạy mô hình của anh.
+4. **So khác biệt giữa các quy trình với độ chênh giữa các cell lặp.** Cell 122 Ah đắt nên mỗi quy trình nhiều khả năng chỉ có một hoặc vài cell. Khi đó chưa tách được khác biệt do quy trình khỏi khác biệt do từng cell. Em có thể đưa ra mức độ chênh giữa các cell lặp đo được trên dữ liệu công khai sạc nhanh làm mốc tham khảo (chỉ tham khảo, vì khác kích thước và có thể khác hóa học), hoặc gợi ý chạy lặp ít nhất hai cell cho hai quy trình quan trọng nhất nếu điều kiện cho phép.
 
 ### 12.4 Giới hạn và cách làm em đề xuất
 
-- Cell 122 Ah đắt nên mỗi quy trình chắc chỉ có một hoặc vài cell. Vì vậy không tính được tỷ số so với độ chênh giữa các cell lặp trên dữ liệu này; phần kết hợp chỉ ở dạng mô tả.
-- Dữ liệu chạy dài hạn của cell lớn thường mất nhiều tháng, có thể chưa có trước khi em khóa kế hoạch vào tháng 2/2027.
-- Dữ liệu không công khai, cần thỏa thuận quyền sử dụng, và không gộp với các bộ dữ liệu công khai.
+- Dữ liệu của anh không công khai, cần thỏa thuận quyền sử dụng với anh và các thầy hướng dẫn, và không gộp với các bộ dữ liệu công khai.
+- Dữ liệu dài hạn của cell lớn mất nhiều tháng, có thể chưa có trước khi em khóa kế hoạch vào tháng 2/2027. Vì vậy bài thứ nhất không phụ thuộc vào dữ liệu này, và không đổi giả thuyết H1 đến H6.
+- Với một hoặc vài cell mỗi quy trình, phần kết hợp chỉ ở dạng mô tả, không tính được tỷ số so với độ chênh giữa các cell lặp trên chính dữ liệu đó.
+- Nếu anh Thanh là đồng tác giả và góp ý bộ định nghĩa, việc ký xác nhận bộ định nghĩa vẫn cần thêm một chuyên gia độc lập.
+- Trước 31/12/2026 em chỉ làm phương án 1 ở mức một buổi trao đổi và một bản mẫu, trong giới hạn một phần ba thời gian.
 
-Em đề xuất giữ nguyên kế hoạch hiện tại cho bài thứ nhất. Phần kết hợp làm thành bài thứ hai (bài chung) khi anh Thành có dữ liệu dài hạn, dùng công cụ và bảng định nghĩa từ bài thứ nhất cùng dữ liệu và hiểu biết vật lý của anh. Như vậy bài thứ nhất vẫn đúng hạn tháng 4/2027.
+Em đề xuất: bài thứ nhất giữ nguyên kế hoạch; phương án 1 làm sớm như một đóng góp nhỏ cho nghiên cứu của anh; phương án 2 và 3 thành bài thứ hai (bài chung) khi có dữ liệu dài hạn.
 
-Những điều em cần hỏi anh Thành nếu thầy/cô đồng ý: mỗi quy trình có bao nhiêu cell; lịch đo định kỳ và nội dung đo (dòng đo dung lượng, điện trở đo ở trạng thái sạc nào, có đường điện áp theo dung lượng không); khi nào có dữ liệu dài hạn; quyền sử dụng và chia sẻ dữ liệu; anh định nghĩa lão hóa và tuổi thọ thế nào; anh có sẵn lòng góp ý bộ định nghĩa không.
+Những điều em cần hỏi anh Thanh nếu thầy/cô đồng ý: hóa học của cell (giới hạn 3,65 V trong hình của anh gợi ý LFP, em cần xác nhận); mỗi quy trình có bao nhiêu cell; lịch và nội dung đo định kỳ (dòng đo dung lượng, điện trở đo ở trạng thái sạc nào, có đường điện áp theo dung lượng không); dự kiến chạy bao nhiêu chu kỳ và khi nào có dữ liệu; anh định nghĩa giữ dung lượng và tuổi thọ thế nào; quyền sử dụng dữ liệu; anh và các thầy hướng dẫn có quan tâm không.
 
 ## 13. Đóng góp khoa học dự kiến
 

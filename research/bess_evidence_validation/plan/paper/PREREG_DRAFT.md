@@ -39,7 +39,7 @@ Cổng G4 của PAPER_PLAN = H1 và H2 cùng đạt, kèm điều kiện một t
 | dev | Severson, batch 2018-02-20 | 47 | (batch, policy) | báo riêng, không gộp vào bộ 124 |
 | dev | Severson, batch 3 (2018-04-12) | 40 | (batch, policy) | **file trên máy tải thiếu, chưa dùng được**; cần owner tải lại |
 | dev | ISU-ILCC | 251 | 63 nhóm (`data/isu_group_conditions.csv`) | RPT hằng tuần; C/5 và C/2 |
-| dev | Oxford Dataset 1 | 8 | không có (một điều kiện) | chỉ mô tả, không khoảng tin cậy suy diễn |
+| dev | Oxford Dataset 1 | 8 | từng cell (8 cell lặp cùng một điều kiện) | sửa 20/11: bootstrap theo cell, vì 8 cell cùng điều kiện chính là cell lặp; n = 8 nên khoảng tin cậy rộng. Trước đó ghi "chỉ mô tả", khiến H2 không thể đạt ở 2 dataset nếu Severson trượt |
 | xác nhận | Mendeley doi:10.17632/npjy7vdgky.1, Dataset 3 (Samsung INR18650-25R) | 28 | **[MỞ]** | CC BY 4.0; **chưa tải, cần owner cho phép**; không mở trước freeze |
 
 Quy tắc loại cell (đã cài trong script thăm dò, giữ nguyên): Severson theo đúng danh sách loại và ghép của tác giả dataset; bỏ điểm có dung lượng xả ngoài (0,5; 1,3) Ah. **[MỞ]** quy tắc loại cho ISU và Oxford (thiếu RPT, cell hỏng) phải viết trước khi chạy E2.
@@ -50,6 +50,7 @@ Không gộp dataset. Không so "chu kỳ" giữa dataset: Severson tính theo c
 
 Nguồn: `admissible_sources.csv` (đếm bằng `python plan/paper/data/count_admissible.py`). Ngày 15/11: 18/28 mức có ≥ 2 nguồn độc lập (64%); nếu chỉ tính nguồn đã đọc toàn văn hoặc có file trên máy: 14/28 (50%). **Chưa đạt 70% của cổng G2.**
 
+- **Cách đếm cổng G2** (ghi rõ 20/11, theo đúng cách STATUS đã báo từ 14/11): tỷ lệ 70% tính trên **toàn bộ 28 mức** của ba nhóm `definition`, `condition`, `estimation`, theo cách đếm thường (`[any]`) của `count_admissible.py`; luôn báo kèm số đếm chặt. Nhóm `stratification` không tính. Nếu loại mức thiếu nguồn thì mẫu số giảm theo, và phải ghi rõ đã loại mức nào.
 - **Core** = mức có ≥ 2 nguồn độc lập theo cách đếm chặt tại thời điểm freeze, và được chuyên gia chấp nhận. **Extended** = mọi mức còn lại có ít nhất 1 nguồn; báo cả hai.
 - Mức chưa có nguồn nào (`mean_first_k`, `max_early_cycles`, `sustained_k_below`) bị loại khi freeze nếu không tìm được nguồn.
 - Trục **ngưỡng EOL** chỉ áp dụng cho claim không tự nêu ngưỡng; không nằm trong w của H1.
@@ -65,7 +66,8 @@ Nguồn: `admissible_sources.csv` (đếm bằng `python plan/paper/data/count_a
 - **Chính:** trung vị và p90 của w theo dataset × trục và theo toàn bộ tập core; đổi một trục mỗi lần và đầy đủ tổ hợp.
 - **Phụ:** tỷ số r của H2; số cell đổi trạng thái censor; Kendall τ của EOL giữa các bộ định nghĩa; kiểm công thức bậc nhất ΔN ≈ ΔSoH / độ dốc; đường flip–tolerance trên lưới claim tổng hợp (claim/EOL từ 0,5 đến 1,5; dung sai quét 0–20%), tách "chắc chắn lật" (hai khoảng EOL rời nhau) với "có thể lật". Không có một con số flip-rate ở phần tóm tắt.
 - **H5, H6:** báo trung vị và p90 của w và r theo từng tầng, kèm khoảng tin cậy; ghi rõ là mô tả hoặc thăm dò. ISU chỉ có 3–4 cell mỗi nhóm, nên khoảng tin cậy theo tầng sẽ rộng; không diễn giải khác biệt khi khoảng tin cậy chồng nhau.
-- **Khoảng tin cậy:** bootstrap bách phân vị theo cụm, B = 2000, seed cố định; cụm như bảng mục 3. Báo cỡ hiệu ứng, không báo p-value.
+- **Khoảng tin cậy:** bootstrap bách phân vị theo cụm, B = 2000, seed cố định; cụm như bảng mục 3 (Oxford: lấy lại từng cell trong 8 cell). Báo cỡ hiệu ứng, không báo p-value.
+- **"Dataset" khi đếm H1, H2:** Severson (batch 1, 2 và batch 3 khi có; batch 2018-02-20 báo riêng nhưng không tính là dataset thứ hai), ISU, Oxford. Tức là H1 cần 2/3 và H2 cần 2 trong 3 dataset này.
 - **Không làm:** accuracy/F1; coverage–risk trên claim thật; kết luận về cơ chế lão hoá; suy từ cell lên pack.
 
 ## 6. Freeze và lệch kế hoạch

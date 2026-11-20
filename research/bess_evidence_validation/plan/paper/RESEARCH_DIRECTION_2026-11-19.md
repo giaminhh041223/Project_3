@@ -52,7 +52,7 @@ Cổng G4 = H1 và H2 cùng đạt, kèm một trục ngoài ngưỡng chiếm �
 | dev | Severson batch 2018-02-20 | 47 | (batch, policy) | Báo riêng |
 | dev | Severson batch 3 (2018-04-12) | 40 | (batch, policy) | **File tải thiếu, cần owner tải lại** |
 | dev | ISU-ILCC | 251 | 63 nhóm | Bảng điều kiện đã trích; RPT tuần, C/5 và C/2 |
-| dev | Oxford Dataset 1 | 8 | không có | Chỉ mô tả |
+| dev | Oxford Dataset 1 | 8 | từng cell (8 cell lặp) | Sửa 20/11: có khoảng tin cậy, rộng vì n = 8 |
 | xác nhận | Samsung INR18650-25R, Mendeley doi:10.17632/npjy7vdgky.1 | 28 | [MỞ] | **Chưa tải, cần owner cho phép**; không mở trước freeze; một điều kiện nên không xác nhận được H5, H6 |
 
 Giấy phép: Severson CC BY 4.0 (xác minh 19/11), ISU-ILCC CC BY 4.0, Oxford ODbL (share-alike áp lên bảng dẫn xuất), dataset xác nhận CC BY 4.0. Không gộp dataset; không so "chu kỳ" giữa dataset (Severson: chu kỳ; ISU: tuần RPT; Oxford: mốc 100 chu kỳ lái).
@@ -77,7 +77,7 @@ Giấy phép: Severson CC BY 4.0 (xác minh 19/11), ISU-ILCC CC BY 4.0, Oxford O
 | Bộ đọc đúng | Tái tạo `cycle_life` của dataset: 43/43 (batch 1+2) và 39/39 (batch 2018-02-20), sai ≤ 1 chu kỳ | **Đạt 14/11** |
 | Engine đúng | Quỹ đạo tổng hợp có EOL biết trước; kiểm ΔN ≈ ΔSoH/độ dốc | Viết cùng engine 01/2027 |
 | Phân biệt được | Đối chứng âm phải cho w lớn | Đã đăng ký trong bản nháp |
-| Phân tầng vững | Knee bằng ≥ 2 phương pháp; báo bất đồng | Nguồn đã có trong bảng |
+| Phân tầng vững | Knee bằng ≥ 2 phương pháp; báo bất đồng | Bài gốc [META] + Attia 2022 [FT]; đếm chặt 0/4 |
 | Tái lập | Chạy lại sạch, seed cố định, manifest hash | Quy trình có sẵn từ nhánh A |
 
 ## 8. Validation (kết luận có đúng và tổng quát không)
@@ -85,9 +85,9 @@ Giấy phép: Severson CC BY 4.0 (xác minh 19/11), ISU-ILCC CC BY 4.0, Oxford O
 | Kiểm tra | Cách làm | Trạng thái |
 |---|---|---|
 | Không chỉnh sau khi xem | Đăng ký trước giả thuyết, ngưỡng, điểm cắt, tham số làm trơn; deviation ghi rõ | Bản nháp; còn mục [MỞ] |
-| Định nghĩa hợp lệ | ≥ 2 nguồn độc lập mỗi mức; chuyên gia pin ký | 18/28 = 64% (chặt 14/28 = 50%); chưa có chuyên gia |
+| Định nghĩa hợp lệ | ≥ 2 nguồn độc lập mỗi mức; chuyên gia pin ký. G2 tính trên cả 28 mức, đếm thường, báo kèm đếm chặt (PREREG §4) | 18/28 = 64% (chặt 14/28 = 50%); chưa có chuyên gia |
 | Lặp ngoài dữ liệu dev | Dataset Samsung 25R mở sau freeze | Chưa tải |
-| Nhất quán văn liệu | Capacity/energy cùng chiều Preger, Dubarry; hai mẫu số trên Severson khớp Lecu | Đã đọc (Preger, Lecu toàn văn; Dubarry tóm tắt) |
+| Nhất quán văn liệu | Capacity/energy cùng chiều Preger, Dubarry; hai mẫu số trên Severson khớp Lecu | Đã đọc (Preger, Lecu toàn văn, nhưng số trong bảng của Lecu chưa trích được nên chưa so khớp được; Dubarry tóm tắt) |
 | Đánh giá độc lập | Chuyên gia, giảng viên, phản biện tạp chí | Chưa có |
 
 ## 9. Điều kiện cần, điều kiện đủ và kịch bản
@@ -104,7 +104,7 @@ Giấy phép: Severson CC BY 4.0 (xác minh 19/11), ISU-ILCC CC BY 4.0, Oxford O
 | G6 | 01/03/2027 | Có người chấm thứ hai cho case study claim thật | Giữ | Bỏ (đang nghiêng về bỏ, Lecu đã làm A123) |
 | G7 | 15/04/2027 | Bản thảo + chạy lại sạch | Nộp tạp chí | arXiv + Data in Brief |
 
-**Kịch bản:** (tốt) H2 đạt trên ISU/Oxford, trượt trên Severson, H4 lặp lại → "độ nhạy phụ thuộc hình dạng đường suy giảm", H5 giải thích; (trung bình) H1 đạt, H2 trượt → kết quả âm có ích, short communication; (xấu) không có chuyên gia → báo cáo kỹ thuật + bảng nhãn EOL (Data in Brief). Mọi kịch bản đều có sản phẩm công bố.
+**Kịch bản:** (tốt, khó vì CI Oxford rộng) H2 đạt trên ISU/Oxford, trượt trên Severson, H4 lặp lại → "độ nhạy phụ thuộc hình dạng đường suy giảm", H5 giải thích; (trung bình) H1 đạt, H2 trượt → kết quả âm có ích, short communication; (xấu) không có chuyên gia → báo cáo kỹ thuật + bảng nhãn EOL (Data in Brief). Mọi kịch bản đều có sản phẩm công bố.
 
 ## 10. Kế hoạch công việc
 
@@ -113,7 +113,7 @@ Giờ là **ước lượng sơ bộ, chưa đo** (PAPER_PLAN §5: lõi 106–19
 | Gói | Thời gian | Việc | Sản phẩm | Giờ ước lượng | Cổng |
 |---|---|---|---|---|---|
 | WP1 Nền dữ liệu | 11/2026 | Sửa parser ISU, lock môi trường (xong); bộ đọc Severson có SHA (xong); bảng 63 nhóm ISU (xong); đọc Lecu, Preger (xong); khảo sát giai đoạn/chế độ R5 (xong); tải lại Severson batch 3 | Bộ đọc, bảng điều kiện | phần lớn đã dùng | G1 (đạt 11/11) |
-| WP2 Bộ định nghĩa | 26/11–31/12 | Bảng nguồn lên ≥ 70%; tập core/extended; đối chứng âm; nguồn knee; điểm cắt tầng và tham số làm trơn; quy tắc loại ISU/Oxford; bản đăng ký hoàn chỉnh; chuyên gia ký | Bảng nguồn, bản đăng ký | 25–35 (trần 1/3 giờ) | G2, G3 |
+| WP2 Bộ định nghĩa | 26/11–31/12 | Bảng nguồn lên ≥ 70%; tập core/extended; đối chứng âm; nguồn knee; điểm cắt tầng và tham số làm trơn; quy tắc loại ISU/Oxford; bản đăng ký hoàn chỉnh; chuyên gia ký | Bảng nguồn, bản đăng ký | phần còn lại của trần 25–35 h, trần tính cho cả 11 và 12/2026 | G2, G3 |
 | WP3 Engine và phân tích dev | 01/2027 | Engine tham số hoá; test quỹ đạo tổng hợp; E2/E3 trên 3 dataset; H1, H2, H3; phân tầng H5, H6; flip–tolerance | Bảng w, r; hình theo tầng | 40–70 | G4, G4b |
 | WP4 Freeze và xác nhận | 02/2027 | Freeze commit; tải và mở Samsung 25R; H4; ghi deviation | Kết quả xác nhận | 20–40 | G5 |
 | WP5 Đóng gói và viết | 03/2027 | Gói tái lập, checklist báo cáo, bảng nhãn EOL; quyết case study; viết bản thảo | Bản thảo, gói | 25–45 | G6 |
@@ -147,15 +147,20 @@ Tạp chí (chưa xác minh trên trang tạp chí): Journal of Energy Storage h
 
 ## 13. Đề xuất hợp tác (chờ giảng viên duyệt; không thuộc bản đăng ký)
 
-Nghiên cứu của anh Võ Duy Thanh (VinUniversity): ngưỡng điện thế điện cực âm chống lithium plating cho thiết kế protocol sạc nhanh; mô hình điện hoá–nhiệt–lão hoá trên PyBaMM, cell prismatic 122 Ah, tối ưu iL-SHADE, so ngưỡng 0 mV, 15 mV và ngưỡng suy từ mô hình; kiểm chứng dài hạn bằng RPT (dung lượng, DCIR), SEM/XPS.
+Nguồn: đề cương "Research on Lithium Plating Threshold for Fast-Charging Protocol Design of Lithium-Ion Batteries" của Vo Duy Thanh (VinUniversity; hướng dẫn Ahmad Hajjar, Hai Hung Pham), owner nhận 20/11; file ở máy owner, không đưa vào repo. Hai câu hỏi của họ: RQ1 ngưỡng điện thế điện cực âm suy từ mô hình điện hoá–nhiệt–lão hoá (PyBaMM) đã hiệu chỉnh bằng dữ liệu giữ dung lượng, so với 0 và 15 mV; RQ2 các protocol tối ưu (iL-SHADE) chạy dài hạn thế nào về thời gian sạc, nguy cơ plating, suy giảm. Cell lăng trụ 122 Ah, Arbin; RPT định kỳ (dung lượng, DCIR); SEM/XPS sau chu kỳ. Mô phỏng sơ bộ 26–30 phút sạc; dài hạn đang chạy.
 
-Cùng một kiểu câu hỏi ở hai đầu chuỗi: ngưỡng quy ước ở đầu vào thiết kế (plating) và ở đầu ra đánh giá (EOL). Phương án đề xuất:
+Phương án, xếp theo giá trị trên chi phí:
 
-1. **Kiểm độ vững thứ hạng protocol** (mạnh nhất): áp tập định nghĩa đã đăng ký (mẫu số, ngưỡng, capacity/energy nếu có V–Q, EOL theo DCIR) lên dữ liệu RPT dài hạn; báo Kendall τ của thứ hạng protocol và kết luận "ngưỡng suy từ mô hình tốt hơn 0 mV" có giữ không. Mô tả, không tính r (ít cell lặp).
-2. Protocol sạc nhanh ràng buộc plating làm minh hoạ chế độ vận hành trong phần thảo luận, không vào H6.
-3. Góp ý chuyên môn pin cho bộ định nghĩa; nếu là đồng tác giả thì cần thêm một người ký độc lập.
+1. **Khoá trước cách đánh giá lão hoá của RQ2** (sớm, rẻ): chỉ số giữ dung lượng, mẫu số, rate RPT, số chu kỳ so sánh, xử lý cell chưa chạm 80% (censor hay ngoại suy). Đóng góp: mẫu pre-registration và bảng định nghĩa có nguồn.
+2. **Độ vững thứ hạng protocol** (khi có dữ liệu dài hạn): áp tập định nghĩa đã đăng ký (mẫu số, ngưỡng, Ah/Wh nếu có V–Q, EOL theo DCIR); báo Kendall τ và kết luận "ngưỡng suy từ mô hình tốt hơn 0 mV" có giữ không. Chỉ mô tả.
+3. **Độ nhạy của ngưỡng suy từ mô hình** (cần họ chạy lại mô hình): đổi định nghĩa đại lượng dùng để hiệu chỉnh (rate RPT, mẫu số) thì ngưỡng RQ1 có dịch không.
+4. **Khác biệt protocol so với nhiễu cell lặp:** nhiều khả năng 1 cell mỗi protocol; dùng nhiễu cell lặp từ dữ liệu sạc nhanh công khai (Severson; Attia 2020 *Nature* trên cùng nền dữ liệu) làm mốc tham khảo, hoặc gợi ý lặp 2 cell cho 2 protocol chính.
 
-Không sửa H1–H6; không gộp dữ liệu; không phụ thuộc vào dữ liệu dài hạn trước freeze 02/2027. Hình thức hợp lý: bài 1 giữ nguyên kế hoạch; bài 2 (chung) khi có dữ liệu dài hạn. Cần hỏi anh Thành: số cell mỗi protocol; lịch và nội dung RPT (C-rate, DCIR ở SoC nào, có V–Q); thời điểm có dữ liệu; quyền dùng và chia sẻ dữ liệu; định nghĩa lão hoá/EOL anh dùng; có sẵn lòng góp ý bộ định nghĩa không.
+Không sửa H1–H6; không gộp dữ liệu; bài 1 không phụ thuộc dữ liệu của họ. Trước 31/12 chỉ phương án 1 ở mức một buổi trao đổi và một bản mẫu, trong trần 1/3 giờ. Phương án 2–3 thành bài chung sau. Nếu anh Thanh là đồng tác giả, chuyên gia ký bộ định nghĩa vẫn phải là người độc lập.
+
+Cần hỏi: hoá học cell (cắt 3,65 V trong hình gợi ý LFP, chưa xác nhận); số cell mỗi protocol; lịch và nội dung RPT (rate, SoC đo DCIR, có V–Q); số chu kỳ dự kiến và thời điểm có dữ liệu; định nghĩa giữ dung lượng/EOL họ dùng; quyền dùng dữ liệu; sự đồng ý của các thầy hướng dẫn.
+
+Nhận xét về đề cương (để owner chuyển nếu thấy phù hợp; AI-assisted): tập ngưỡng không thống nhất (RQ1 nói 0 và 15 mV, mục 5 nói 0, 10, 15 mV, chú giải Hình 2 ghi 0, 15, 30 mV); "capacity retention" chưa định nghĩa; chưa nêu số cell mỗi protocol và hoá học; RQ1 hiệu chỉnh mô hình bằng dữ liệu giữ dung lượng, RQ2 lại so protocol bằng chính đại lượng đó, cần tách dữ liệu hiệu chỉnh và dữ liệu đánh giá để tránh vòng tròn; chưa trích Attia et al. 2020 (*Nature*, tối ưu protocol sạc nhanh).
 
 ## 14. Việc cần làm ngay và quyết định cần giảng viên
 
