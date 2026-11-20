@@ -19,8 +19,9 @@ for r in rows:
 
 for tally in ("any", "strict"):
     print(f"\n[{tally}] levels with >= 2 independent sources")
-    for g in ("definition", "condition", "estimation", None):
-        keys = [k for k in levels if g is None or k[0] == g]
+    for g in ("definition", "condition", "estimation", None, "stratification"):
+        # ALL = the G2 gate set; the knee 'stratification' axis (H5 only) is reported apart, not in G2
+        keys = [k for k in levels if (k[0] != "stratification" if g is None else k[0] == g)]
         ok = [k for k in keys if len(levels[k][tally]) >= 2]
         print(f"  {g or 'ALL':<11} {len(ok)}/{len(keys)} = {100 * len(ok) / len(keys):.0f}%")
     print("  below 2:", ", ".join(f"{a}={l}({len(levels[(g, a, l)][tally])})" for g, a, l in levels if len(levels[(g, a, l)][tally]) < 2))

@@ -81,9 +81,9 @@ Nguồn: `admissible_sources.csv` (đếm bằng `python plan/paper/data/count_a
 3. Owner tải lại batch 3 của Severson và cho phép (hoặc từ chối) tải dataset xác nhận.
 4. Chốt các mục **[MỞ]** ở trên.
 5. Owner quyết số phận case study claim thật (E6): sau khi đọc toàn văn Lecu, kết luận dự kiến của E6 trên A123 đã được Lecu công bố (`reports/R1` §8).
-6. Owner kiểm trên Google Scholar danh sách bài trích Preger 2026 và Lecu 2026 (công cụ tự động không lấy được; tiêu chí dừng của PAPER_PLAN §6).
-7. Thêm nguồn cho các phương pháp knee vào `admissible_sources.csv`; chốt điểm cắt tầng của H5, H6 và tham số làm trơn knee.
-8. Xác minh giấy phép dữ liệu Severson (data.matr.io); R5 chưa xác minh được.
+6. ~~Kiểm danh sách bài trích Preger 2026 và Lecu 2026~~ **Xong 19/11:** Google Scholar chặn bằng CAPTCHA; dùng OpenAlex và Semantic Scholar, hai nguồn cho cùng kết quả. Preger 2026 có 5 bài trích, Lecu 2026 có 1. Bài liên quan duy nhất: Dubarry, Harris, Wittman, Preger 2026, *Joule*, doi:10.1016/j.joule.2026.102540 [ABS], cho thấy tỷ số năng lượng/dung lượng phụ thuộc hoá học, chế độ vận hành, nhiệt độ và độ sâu xả trên nhiều dataset. Đây là tiền lệ cho H6 **chỉ trên trục capacity so với energy**, phải trích; không phân rã nhiều trục, không so với nhiễu cell lặp, nên tiêu chí dừng không kích hoạt. Bốn bài còn lại không nghiên cứu lựa chọn định nghĩa. Kiểm lại ngay trước freeze.
+7. Nguồn cho bốn phương pháp knee đã thêm vào `admissible_sources.csv` (nhóm `stratification`, đếm riêng, không vào G2): mỗi phương pháp có bài gốc [META] và Attia 2022 [FT]. **Đề xuất, chờ chuyên gia** (vẫn **[MỞ]**): điểm cắt H6 như mục 2; knee tính trên dung lượng theo chu kỳ (Severson) hoặc theo tuần RPT C/5 (ISU), Severson làm trơn bằng trung vị trượt cửa sổ 5 chu kỳ, ISU không làm trơn vì RPT thưa; tercile độ dốc của H5 tính trên độ dốc tuyến tính của 5 điểm đo quanh điểm cắt.
+8. ~~Xác minh giấy phép dữ liệu Severson~~ **Xong 19/11:** trang data.matr.io ghi "All data is released under CC BY 4" (áp dụng cho cả Severson 2019 và Attia 2020 trên nền tảng này).
 
 ## 8. Ngoài phạm vi (quyết định 19/11/2026)
 
