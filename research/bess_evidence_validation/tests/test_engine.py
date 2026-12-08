@@ -66,6 +66,26 @@ class UnitTests(unittest.TestCase):
         row = next(item for item in result if item["focus"]["claimId"] == claim.claim_id)
         self.assertEqual(row["status"], INC)
 
+    def test_si_prefix_case_is_not_folded(self):
+        # v1.1.1 (ER21): "mWh" was read as MWh (1e9 off) and "MΩ" as mΩ.
+        base = Bundle.load(ROOT / "cases/dev/B-001/input").claims["byd-stack-usable-energy"]
+        for quantity, text, expected in (
+            ("Energy", "mWh", 5e-6), ("Energy", "MWh", 5000.0), ("Energy", "KWH", 5.0),
+            ("Resistance", "MΩ", 5e6), ("Resistance", "mΩ", 0.005),
+            ("ElectricCharge", "mAh", 5.0), ("ElectricCharge", "MAh", None),
+        ):
+            claim = replace(base, quantity_kind=f"quantitykind:{quantity}", raw_value=5,
+                            raw_unit_text=text, unit_iri=None)
+            with self.subTest(text=text):
+                got = canonical_value(claim)
+                self.assertIsNone(got) if expected is None else self.assertAlmostEqual(got, expected, places=12)
+
+    def test_kelvin_is_never_converted_silently(self):
+        base = Bundle.load(ROOT / "cases/dev/B-001/input").claims["byd-stack-usable-energy"]
+        claim = replace(base, quantity_kind="quantitykind:Temperature", raw_value=298.15,
+                        raw_unit_text="K", unit_iri=None)
+        self.assertIsNone(canonical_value(claim))
+
     def test_parent_level_invalid_is_inconsistent(self):
         bundle = Bundle.load(ROOT / "cases/dev/B-001/input")
         parent = bundle.assets["asset:byd-hvs-5.1"]

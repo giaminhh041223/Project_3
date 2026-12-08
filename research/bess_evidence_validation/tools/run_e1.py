@@ -1,11 +1,11 @@
 """E1 on the frozen A3 benchmark (master plan A4).
 
-Checks every file against bench/freeze_2026-11-12_a3.json first and refuses to run
+Checks every file against the freeze manifest (FREEZE below) first and refuses to run
 on drift. Scores strict (ruleId, focus, status) matches like bev.benchmark, but per
 case set and per stratum, with bundle-bootstrap CIs. A bundle the loader rejects
 counts all its expected findings as missed.
 
-    python tools/run_e1.py          # writes results/E1/a3_e1.json and A3_E1_RESULTS.md
+    python tools/run_e1.py          # writes results/E1/a3_e1_rules-<version>.json and A3_E1_RESULTS_rules-<version>.md
 """
 from __future__ import annotations
 
@@ -28,7 +28,7 @@ from bev.model import Bundle  # noqa: E402
 from bev.rules import INC, INS, NC, PASS, RULE_VERSION  # noqa: E402
 from bev.structural_baseline import run_structural_six  # noqa: E402
 
-FREEZE = ROOT / "bench" / "freeze_2026-11-12_a3_r3.json"
+FREEZE = ROOT / "bench" / "freeze_2026-12-08_a3_r4.json"
 OUT = ROOT / "results" / "E1"
 PROFILES = ["B0", "B0P", "B1", "B2", "B3", "B3_NO_R04", "B3_NO_R05", "B3_NO_R06"]
 SETS = {"a3_test": ("test", ("R-", "MT-")), "a3_dev": ("dev", ("R-", "MD-")), "mvp_test": ("test", ("T-",))}

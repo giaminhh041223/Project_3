@@ -15,7 +15,7 @@ INC = "inconsistent"
 INS = "insufficient_evidence"
 NC = "not_comparable"
 
-RULE_VERSION = "1.1.0"
+RULE_VERSION = "1.1.1"
 CLAIM_LEVELS = {"cell", "module", "pack", "stack", "system", "sample"}
 LEVEL_RANK = {"cell": 0, "module": 1, "pack": 2, "stack": 3, "system": 4}
 DEFINITIONS = {"nominal", "rated", "usable", "limit", "test-reference"}

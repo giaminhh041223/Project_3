@@ -5,7 +5,7 @@ from .model import Claim
 
 # canonical unit -> factor to canonical value
 QUANTITY_UNITS: dict[str, dict[str, float]] = {
-    "Energy": {"kWh": 1.0, "Wh": 0.001, "MWh": 1000.0},
+    "Energy": {"kWh": 1.0, "Wh": 0.001, "MWh": 1000.0, "mWh": 1e-6},
     "ElectricCharge": {"Ah": 1000.0, "mAh": 1.0},
     "Voltage": {"V": 1.0, "mV": 0.001},
     "ElectricPotential": {"V": 1.0, "mV": 0.001},
@@ -15,13 +15,14 @@ QUANTITY_UNITS: dict[str, dict[str, float]] = {
     "Length": {"mm": 1.0, "um": 0.001, "m": 1000.0},
     "RelativeHumidity": {"%": 1.0},
     "Power": {"W": 1.0, "kW": 1000.0},
-    "Resistance": {"Ω": 1.0, "mΩ": 0.001},
+    "Resistance": {"Ω": 1.0, "mΩ": 0.001, "MΩ": 1e6},
 }
 
 UNIT_IRI_ALIASES = {
     "KiloW-HR": "kWh",
     "W-HR": "Wh",
     "MegaW-HR": "MWh",
+    "MilliW-HR": "mWh",
     "A-HR": "Ah",
     "MilliA-HR": "mAh",
     "V": "V",
@@ -40,12 +41,13 @@ UNIT_IRI_ALIASES = {
     "KiloW": "kW",
     "OHM": "Ω",
     "MilliOHM": "mΩ",
+    "MegaOHM": "MΩ",
 }
 
 RAW_UNIT_ALIASES = {
     "kwh": "kWh",
     "wh": "Wh",
-    "mwh": "MWh",
+    "mwh": "mWh",
     "ah": "Ah",
     "mah": "mAh",
     "v": "V",
@@ -69,6 +71,10 @@ RAW_UNIT_ALIASES = {
     "mω": "mΩ",
     "mohm": "mΩ",
 }
+
+
+# A leading "M" is mega, never milli. Mega forms not listed here stay unrecognized.
+MEGA_UNIT_ALIASES = {"mwh": "MWh", "mω": "MΩ", "mohm": "MΩ"}
 
 
 def short_name(value: str | None) -> str | None:
@@ -99,7 +105,9 @@ def resolve_unit(claim: Claim) -> tuple[str | None, bool]:
 def raw_unit_key(text: str | None) -> str | None:
     if not text:
         return None
-    return RAW_UNIT_ALIASES.get(text.strip().lower())
+    text = text.strip()
+    aliases = MEGA_UNIT_ALIASES if text.startswith("M") else RAW_UNIT_ALIASES
+    return aliases.get(text.lower())
 
 
 def unit_compatible(claim: Claim) -> tuple[bool, str | None, str | None]:
