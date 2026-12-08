@@ -1,5 +1,7 @@
 # Pre-gate implementation status
 
+> Ảnh chụp ngày 28/10/2026, giữ làm lịch sử. Hiện trạng: [STATUS.md gốc](../../STATUS.md).
+
 **Ngày:** 28/10/2026  
 **Trạng thái:** pre-gate implementation snapshot; code + fixture suite + report đã chạy; **G0/G1 chưa đóng**, external validation chưa làm.
 

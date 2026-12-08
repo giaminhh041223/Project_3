@@ -7,7 +7,7 @@ Writes MANIFEST.sha256 and PACKAGE_INFO.txt inside the zip; prints the zip SHA-2
 
     python tools/build_submission.py <out.zip>
 Run it in a fresh clone after run_all.py, tools/run_e1.py and report/build_docx.py
-(procedure: report/FINAL_REPORT_DRAFT.md section 9).
+(procedure: report/FINAL_REPORT_DRAFT.md, Phu luc A).
 """
 from __future__ import annotations
 
@@ -52,7 +52,7 @@ def main(dest: Path) -> None:
             f"files: {len(paths)}",
             "Raw datasets are not included. Sources, URLs and SHA-256: research/bess_evidence_validation/"
             "v2/data/data_register.csv, v3/data/register_v3.csv, and the evidence of each case bundle.",
-            "Reproduce: research/bess_evidence_validation/report/FINAL_REPORT_DRAFT.md, section 9.",
+            "Reproduce: research/bess_evidence_validation/report/FINAL_REPORT_DRAFT.md, Phu luc A.",
         ]) + "\n")
     print(f"{dest}  files={len(paths)}  sha256={hashlib.sha256(dest.read_bytes()).hexdigest()}")
 

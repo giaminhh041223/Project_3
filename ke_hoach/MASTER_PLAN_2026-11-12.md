@@ -9,7 +9,7 @@ Tài liệu này để một phiên Claude mới (Opus 5.5) tiếp quản mà kh
 ## 0. Bắt đầu một phiên làm việc
 
 1. Đọc file này (mục 1–5 bắt buộc), rồi `STATUS.md` ở gốc.
-2. Chạy kiểm tra trạng thái (mục 3.3). Nếu test không còn 124 pass hoặc `git status` không sạch, tìm hiểu trước khi làm tiếp.
+2. Chạy kiểm tra trạng thái (mục 3.3). Nếu test không còn 126 pass hoặc `git status` không sạch, tìm hiểu trước khi làm tiếp.
 3. Lấy việc đầu tiên chưa đánh dấu trong checklist mục 9, theo đúng thứ tự.
 4. Cuối phiên: đánh dấu checklist trong file này, thêm một mục ngày tháng vào `STATUS.md`, báo owner những gì đã kiểm chứng và chưa kiểm chứng, rồi **hỏi** owner trước khi commit.
 
@@ -43,11 +43,11 @@ Tài liệu này để một phiên Claude mới (Opus 5.5) tiếp quản mà kh
 | Thành phần | Trạng thái kiểm chứng |
 |---|---|
 | Tái lập BTO (E0) | Hình 9/10/11 khớp 3/3, 7/8, 6/6 expected ở chế độ RDFS strict; gap ghi ở `research/bto_reproduction/GAPS.md`. Đủ dùng, **không đào thêm**. |
-| Engine v1 | 6 rule R01–R06, 5 CQ (ECQ1–5) + ECQ6 tuỳ chọn, 8 bundle (4 dev, 4 test) + 1 holdout, baseline B0/B0P/B1/B2/B3 và ablation; 29 test pass. F1 = 1,0 chỉ trên fixture tự dựng. |
+| Engine v1 | 6 rule R01–R06, 5 CQ (ECQ1–5) + ECQ6 tuỳ chọn, 8 bundle (4 dev, 4 test) + 1 holdout, baseline B0/B0P/B1/B2/B3 và ablation; 31 test pass (từ 08/12). F1 = 1,0 chỉ trên fixture tự dựng. |
 | v2 | Schema claim/measurement, entity cell, derived, PROV, evidence adequacy; 52 test pass. Phân cấp Module/Pack/BESS (W2.2) **chưa làm**. |
 | v3 | Model trajectory/stage, 4 rule lão hóa, SHACL, 6 CQ; 43 test pass. Benchmark đã **ngừng dùng** (`v3/bench/README.md`). |
 | Dữ liệu | Oxford 8 cell, ISU-ILCC 251 cell (parser đã sửa 11/11), Severson (raw `.mat` đọc được bằng h5py), NASA 4 cell (giấy phép chưa rõ, không dùng). |
-| Môi trường | `.venv-bev` + `requirements.v3.lock.txt`: 124 test pass. |
+| Môi trường | `.venv-bev` + `requirements.v3.lock.txt`: 126 test pass (từ 08/12). |
 
 **Đang dở hoặc sai:**
 
@@ -85,7 +85,7 @@ Tạo lại venv: `python -m venv .venv-bev`, rồi cài theo `research/bess_evi
 Đặt `TMP=TEMP=TMPDIR=D:\Project_3\.tmp` trước; thiếu thì 5 test RDF/SHACL của v1 lỗi "No usable temporary directory".
 
 ```bash
-python -m unittest discover -s tests -p "test_*.py"       # 29
+python -m unittest discover -s tests -p "test_*.py"       # 31
 python -m unittest discover -s v2/tests -p "test_*.py"    # 52
 python -m unittest discover -s v3/tests -p "test_*.py"    # 43
 python v2/tbox/verify_imports.py      # Failures: 0
@@ -97,6 +97,8 @@ python v3/shapes/verify_shapes_v3.py  # Failures: 0
 python v3/cq/verify_cq_v3.py          # Failures: 0
 python v2/tools/hash_baseline.py --verify   # changed=0 (A0 xong 12/11)
 python run_all.py                     # tái lập MVP v1: validation, benchmark, ablation, RDF
+python tools/run_e1.py                # E1 trên bộ A3, kiểm hash freeze r4
+python tools/run_cq.py                # câu hỏi năng lực 21/22 và thời gian chạy
 ```
 
 ---
@@ -254,7 +256,7 @@ Phần dùng chung được với nhánh A: bảng claim thật có locator, b�
 - [x] A4 E1 chạy xong, có bảng kết quả (12/11; `report/ERROR_ANALYSIS.md` mục A)
 - [x] A5 demo một lệnh (12/11; `python demo.py`)
 - [ ] A6 quyết định LLM (làm / bỏ) đã ghi
-- [x] A7 bản thảo báo cáo cuối (13/11; `report/FINAL_REPORT_DRAFT.md` → docx bằng `report/build_docx.py`; AI viết, chưa người đọc)
+- [x] A7 bản thảo báo cáo cuối (13/11; `report/FINAL_REPORT_DRAFT.md` → docx bằng `report/build_docx.py`; AI viết, chưa người đọc); 08/12 viết lại: thêm công trình liên quan, tài liệu tham khảo, hình, kết quả câu hỏi năng lực và thời gian chạy
 - [ ] A8 chạy lại sạch + gói nộp — bản chạy thử xong 15/11 (clone mới + 2 venv mới từ lock: 29/52/43 test, 7 verifier 0 lỗi, hash v2 0 lệch, `run_all.py`/`run_e1.py`/demo chạy được, kết quả trùng; gói `tools/build_submission.py` giải nén ra chạy lại trùng). Còn lần chạy cuối 29/12 sau khi báo cáo được người đọc
 - [ ] Báo cáo tuần: 24/11 · 01/12 · 08/12 · 15/12 · 22/12 · 29/12 · 31/12
 

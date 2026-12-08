@@ -4,7 +4,8 @@
 
 Handles the Markdown subset the report uses: #/##/### headings, paragraphs, '- ' bullets,
 '1. ' numbered items (numbers kept as text so separate lists do not continue each other),
-'> ' quotes, '![caption](image)' figures, pipe tables, ``` code blocks, '---' rules, **bold**, *italic* and `code` inline.
+'> ' quotes, '![caption](image)' figures, pipe tables, ``` code blocks, '---' rules,
+'<!-- pagebreak -->', '<!-- toc -->' (Word field listing ## and ### headings), **bold**, *italic* and `code` inline.
 Style follows the project's earlier report_build.py: A4, Times New Roman.
 """
 from __future__ import annotations
@@ -14,7 +15,7 @@ import sys
 from pathlib import Path
 
 from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
@@ -83,6 +84,35 @@ def page_number_footer(section):
     set_font(run, size=10)
 
 
+def field_char(par, kind):
+    el = OxmlElement("w:fldChar")
+    el.set(qn("w:fldCharType"), kind)
+    par.add_run()._r.append(el)
+
+
+def add_toc(doc, lines):
+    """TOC field; Word fills page numbers on opening, other viewers show the heading list cached here."""
+    set_font(doc.add_paragraph().add_run("Mục lục"), size=16, bold=True)
+    heads = [(len(m.group(1)) - 1, m.group(2)) for ln in lines if (m := re.match(r"(#{2,3}) (.*)", ln))]
+    par = None
+    for k, (level, text) in enumerate(heads):
+        par = doc.add_paragraph()
+        par.paragraph_format.space_after = Pt(1)
+        par.paragraph_format.left_indent = Cm(0.7 * (level - 1))
+        if k == 0:
+            field_char(par, "begin")
+            code = OxmlElement("w:instrText")
+            code.set(qn("xml:space"), "preserve")
+            code.text = r'TOC \o "1-2" \h \z \u'
+            par.add_run()._r.append(code)
+            field_char(par, "separate")
+        set_font(par.add_run(text), size=11)
+    field_char(par, "end")
+    update = OxmlElement("w:updateFields")
+    update.set(qn("w:val"), "true")
+    doc.settings.element.append(update)
+
+
 def add_table(doc, rows):
     cells = [[c.strip() for c in r.strip().strip("|").split("|")] for r in rows]
     header, body = cells[0], [r for r in cells[2:]]
@@ -103,6 +133,7 @@ def add_table(doc, rows):
             cell.width = widths[j]
             par = cell.paragraphs[0]
             par.paragraph_format.space_after = Pt(0)
+            par.paragraph_format.keep_with_next = i < len(body) <= 12  # short tables stay on one page
             numeric = bool(re.fullmatch(r"[\d.,\s]+", text)) and i > 0
             if numeric:
                 par.alignment = WD_ALIGN_PARAGRAPH.RIGHT
@@ -159,7 +190,11 @@ def build(md_path: Path) -> Path:
                 i += 1
             add_table(doc, block)
             continue
-        if line.strip() == "---":
+        if line.strip() == "<!-- pagebreak -->":
+            doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+        elif line.strip() == "<!-- toc -->":
+            add_toc(doc, lines)
+        elif line.strip() == "---":
             bottom_rule(doc.add_paragraph())
         elif m := re.fullmatch(r"!\[(.*)\]\((.+)\)", line.strip()):
             # figure: image (path relative to the .md file), then its caption centred below
@@ -186,7 +221,9 @@ def build(md_path: Path) -> Path:
             par.paragraph_format.first_line_indent = Cm(-0.6)
             add_inline(par, f"{m.group(1)}. {m.group(2)}")
         else:
-            add_inline(doc.add_paragraph(), line)
+            par = doc.add_paragraph()
+            par.paragraph_format.keep_with_next = line.rstrip().endswith(":")  # lead-in stays with its list or table
+            add_inline(par, line)
         i += 1
 
     out = md_path.with_suffix(".docx")

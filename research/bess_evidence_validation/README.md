@@ -1,5 +1,7 @@
 # Nhánh nghiên cứu: Evidence-Aware Validation cho structured battery claim bundle
 
+> **Trang này mô tả bản MVP ngày 28/10/2026, giữ làm lịch sử.** Hiện trạng ở [STATUS.md gốc](../../STATUS.md), lệnh chạy ở [README gốc](../../README.md), kết quả ở [báo cáo](report/FINAL_REPORT_DRAFT.md). Dự án đã dùng Git từ 11/11.
+
 **Mã nhánh:** `BEV-BESS`  
 **Trạng thái:** Plan v1.0 đã qua 2 critic + 2 Q1-style reviewer; **pre-gate implementation snapshot** 28/10/2026; G0/G1 chưa đóng, external validation còn mở  
 **Ngày mở nhánh:** 28/10/2026  

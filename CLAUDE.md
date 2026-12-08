@@ -13,7 +13,7 @@
 - BTO và v1: `.venv-bto` (Python 3.12).
 - `pip` cần `TMP=TEMP=TMPDIR=D:\Project_3\.tmp` và `--no-cache-dir --only-binary :all:`.
 - Python của venv không ghi được ra ngoài `.tmp`; file kết quả ghi bằng `python` hệ thống hoặc chép bằng bash.
-- Chạy test từ `research/bess_evidence_validation`: `python -m unittest discover -s {tests|v2/tests|v3/tests} -p "test_*.py"` (29 / 52 / 43).
+- Chạy test từ `research/bess_evidence_validation`: `python -m unittest discover -s {tests|v2/tests|v3/tests} -p "test_*.py"` (31 / 52 / 43).
 
 ## Quy tắc
 

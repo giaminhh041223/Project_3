@@ -1,4 +1,6 @@
-# Hiện trạng Project 3 ngày 28 tháng 10 năm 2026
+# Hiện trạng Project 3
+
+Nhật ký theo thời gian; mục mới nhất là 08/12/2026, việc còn lại ở cuối file. Phần ngay dưới đây ghi đến 28/10/2026.
 
 ## Đã thực hiện và có đầu ra
 
@@ -93,7 +95,15 @@ Nhánh `research/bess_evidence_validation/` chạy song song, không sửa basel
 - 20/11/2026 — Nhánh B: kế hoạch hoàn chỉnh của hướng giai đoạn/chế độ ở [RESEARCH_DIRECTION_2026-11-19.md](research/bess_evidence_validation/plan/paper/RESEARCH_DIRECTION_2026-11-19.md) (không thay PREREG/PAPER_PLAN); bản đề xuất cho giảng viên `bao_cao/BTO/2026-11-20_de_xuat_huong_nghien_cuu.md` (+ .docx, 13 trang, render LibreOffice), hình ở `bao_cao/BTO/hinh_de_xuat_2026-11-20/`. Hợp tác với anh Võ Duy Thanh chỉ là đề xuất chờ giảng viên, không vào bản đăng ký. Chưa có người duyệt.
 - 20/11/2026 — Nhánh B, sửa theo review AI (owner đồng ý): (1) PREREG §3/§5: Oxford tính khoảng tin cậy bằng bootstrap theo từng cell (8 cell lặp), vì ghi "chỉ mô tả" khiến H2 không thể đạt ở 2 dataset khi Severson trượt; "dataset" của H1/H2 = Severson, ISU, Oxford. (2) PREREG §4: G2 tính trên cả 28 mức, đếm thường, báo kèm đếm chặt (đúng cách STATUS đã báo từ 14/11). (3) Bản đề xuất giảng viên: bỏ IEC/EU khỏi danh sách nguồn đã dùng (chỉ SN/UNVERIFIED), hạ câu động lực về mức "có thể", ghi Lecu chưa trích được số bảng và Dubarry mới đọc tóm tắt, thêm điều kiện 25% vào bảng mốc, sửa trần giờ (25–35 h tính cả tháng 11), sửa tên "anh Thành" thành "anh Thanh"; viết lại mục hợp tác (đề xuất §12, RESEARCH_DIRECTION §13) từ đề cương của Vo Duy Thanh (file ở máy owner, không đưa vào repo). (4) Đính chính mục 13/11: `*.docx` **không** bị `.gitignore` chặn; commit `3339b99` có track file .docx của bản đề xuất.
 
-## Đang cần xử lý
+## Cập nhật 08/12/2026 (AI-assisted; no human review)
+
+- 08/12/2026 — Engine rules 1.1.1 (`dd0bbc4`): đọc đơn vị giữ phân biệt m/M (`mWh` từng bị hiểu thành `MWh`, `MΩ` thành `mΩ`). Freeze r4; E1 chạy lại trùng 1.1.0 vì không ca nào dùng hai đơn vị này. ER17 (K và °C) ghi sai từ 12/11, đã đính chính: chương trình không đổi K ngầm. Test v1 29 → 31.
+- 08/12/2026 — Thêm hai thước đo còn thiếu so với scope 07/10: câu hỏi năng lực (22 câu, đáp án commit ở `a3bb57a` trước lần chạy đầu) đúng 21/22; thời gian chạy trung vị 3–5 ms mỗi hồ sơ, 92–144 ms khi kèm xuất RDF (hai lần đo). Câu sai giữ nguyên, ghi thành ER22. Lệnh `python tools/run_cq.py`.
+- 08/12/2026 — **Đính chính báo cáo tiến độ 19/11 (mục 3.2):** câu "viết 8 câu hỏi năng lực thành truy vấn SPARQL và kiểm câu trả lời, 8/8" là sai. `v2/cq/verify_cq.py` chỉ kiểm định dạng của bảng câu hỏi, không chạy truy vấn. Số đúng là 21/22 ở dòng trên. File báo cáo 19/11 giữ nguyên làm lịch sử.
+- 08/12/2026 — Báo cáo cuối viết lại (`report/FINAL_REPORT_DRAFT.md` → docx 15 trang): thêm công trình liên quan, 17 tài liệu tham khảo, 4 hình, khai báo dùng AI, hướng dẫn chạy lại. Mục [1]–[11] và [17] đối chiếu qua Crossref/DataCite/arXiv; [12]–[16] chưa đối chiếu qua API. Chưa có người đọc.
+- 08/12/2026 — Baseline BTO chạy lại (RDFS strict): 3/3, 7/8, 6/6 như cũ.
+
+## Đang cần xử lý (phần baseline BTO, ghi từ tháng 10)
 
 - Hình 10: fA và HardwareType1 không tái lập được từ artefact công khai. Giả thuyết về DB tác giả, ảnh cắt hoặc Stardog chưa kiểm chứng được. Không sửa đơn vị hay xóa dòng để ép 8 dòng.
 - Import closure chưa hoàn chỉnh:
@@ -102,22 +112,15 @@ Nhánh `research/bess_evidence_validation/` chạy song song, không sửa basel
   - closure chứa đồng thời EMMO beta5 và beta7 khác namespace.
   
   Xem [G1](research/bto_reproduction/GAPS.md).
-- Chưa chạy Stardog SL, OOPS/FOOPS lại hoặc kiểm coherence toàn bộ lớp; pySHACL đã cài nhưng chưa có shapes mở rộng. HermiT đã có kết quả giới hạn theo hai cấu hình, không đồng nghĩa kiểm đầy đủ mọi tiên đề của B.
+- Chưa chạy Stardog SL, OOPS/FOOPS lại hoặc kiểm coherence toàn bộ lớp; shapes SHACL của bộ kiểm tra nằm ở nhánh BEV, không áp cho B. HermiT đã có kết quả giới hạn theo hai cấu hình, không đồng nghĩa kiểm đầy đủ mọi tiên đề của B.
 - B nguyên trạng/typed overlay được OWL API đọc khác nhau; kết quả nhất quán và bất nhất phải giữ theo cấu hình. Chưa có raw log nguyên trạng riêng trong results; raw log typed có 9 axiom, không sửa B. Xem [G5](research/bto_reproduction/GAPS.md) và kết luận T13.
 - Dữ liệu Oxford: chemistry, CV trong sạc lão hóa (tệp mẫu chỉ có CC), `T` là nhiệt độ cell hay buồng, và định dạng ngày bắt đầu vẫn chưa rõ. Tệp chính 253,8 MB chưa tải; cần hỏi trước nếu T15 dùng.
   - Datasheet BYD là thông số công bố; không có phép đo pack/BESS.
 - T14: README chỉ nêu 740 mAh, chưa đủ điều kiện nhận là manufacturer-rated; `q` là điện lượng tích lũy của nhánh, không tự làm capacity/SoH. Chú giải Celsius của beta7 có điểm cần review. File prefix units khai báo version IRI khác đường dẫn tệp; dùng đúng IRI header, không sửa theo suy đoán.
 
-## Chưa triển khai
+## Chưa làm, tính đến 08/12/2026
 
-- Ontology BESS tích hợp, validator hồ sơ (SHACL/context/evidence), benchmark/oracle và LLM. T15 mới kiểm một record metadata bằng query/negative checks; chưa triển khai instance model EMMO đầy đủ hoặc chứng nhận coherence mapping.
-- Dữ liệu thử nghiệm pack/BESS hoặc log vận hành thực tế: chưa có nguồn.
-- Xác nhận giảng viên duyệt CQ, quy tắc, mức tái lập hoặc đóng góp học thuật.
-
-## Tiến độ và ưu tiên tới 03 tháng 11
-
-Checklist giai đoạn đầu: **14/16 task hoàn thành theo phạm vi**, T07/T12 còn khâu nộp/xác nhận dù nội dung báo cáo đã có. 87,5% là tỷ lệ checkbox giai đoạn đầu, không phải tiến độ toàn Project 3. Kế hoạch cả kỳ còn 10 mốc sau 27/10 tới 31/12; mốc 27/10 còn thiếu module BESS tích hợp, sơ đồ hiện tại mới là thiết kế tham chiếu.
-
-1. Chốt 4–6 CQ mở rộng, output/status mong đợi và dữ liệu/rule cần cho từng CQ; nhờ giảng viên review trước khi tăng code/LLM.
-2. Thiết kế assertion/context/evidence và một hồ sơ BYD riêng, giữ cell Oxford không có serial và không nối thành phần vật lý không có nguồn.
-3. Chuẩn bị rubric/oracle và baseline JSON dùng cùng dữ liệu/rule, sau đó mới triển khai SHACL/validator. Bảo toàn gaps RatedCapacity/T, imports và sai khác BTO.
+- Chưa có xác nhận của giảng viên về phạm vi, mức tái lập BTO và việc có làm LLM hay không (hạn quyết định LLM 24/11 đã qua; mặc định là bỏ).
+- Báo cáo cuối chưa có người đọc; thông tin trang bìa còn trống.
+- Lần chạy lại sạch cuối cùng và gói nộp (A8): 29/12, sau khi báo cáo đã được đọc.
+- Không có dữ liệu đo cấp pack/BESS. Bộ kiểm tra chưa nạp trực tiếp ontology của v2; lớp Module/Pack/BESS của v2 chưa làm.

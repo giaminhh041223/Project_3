@@ -2,7 +2,7 @@
 
 ## A. E1 trên bộ A3 đã freeze (12/11/2026)
 
-**AI-assisted; no human review.** Freeze `bench/freeze_2026-11-12_a3.json` (commit `4324cfc`); nhãn commit `50b55fe` trước mọi lần chạy engine trên ca A3. Sau đó có bản `freeze_2026-11-12_a3_r2.json`: chỉ sửa harness (`src/bev/benchmark.py`, `run_all.py` lọc ca MVP), code rule và ca không đổi; E1 chạy lại trên r2 cho kết quả trùng khớp hoàn toàn với r1. Bản `freeze_2026-11-12_a3_r3.json` là engine rules **1.1.0** (sửa ER13/ER14, mục A.4); ca, nhãn, policy không đổi. Lệnh: `python tools/run_e1.py` (tự kiểm hash freeze r3, từ chối chạy nếu lệch). Kết quả đầy đủ: `results/E1/A3_E1_RESULTS_rules-<phiên bản>.md` và `.json` (thư mục `results/` không được git theo dõi; kết quả 1.0.0 được chạy trên freeze r2). Bảng A.1 là rules 1.0.0.
+**AI-assisted; no human review.** Freeze `bench/freeze_2026-11-12_a3.json` (commit `4324cfc`); nhãn commit `50b55fe` trước mọi lần chạy engine trên ca A3. Sau đó có bản `freeze_2026-11-12_a3_r2.json`: chỉ sửa harness (`src/bev/benchmark.py`, `run_all.py` lọc ca MVP), code rule và ca không đổi; E1 chạy lại trên r2 cho kết quả trùng khớp hoàn toàn với r1. Bản `freeze_2026-11-12_a3_r3.json` là engine rules **1.1.0** (sửa ER13/ER14, mục A.4); ca, nhãn, policy không đổi. Lệnh: `python tools/run_e1.py` (tự kiểm hash freeze hiện hành, từ chối chạy nếu lệch). Kết quả đầy đủ: `results/E1/A3_E1_RESULTS_rules-<phiên bản>.md` và `.json` (thư mục `results/` không được git theo dõi; kết quả 1.0.0 được chạy trên freeze r2). Bảng A.1 là rules 1.0.0. Từ 08/12/2026 `tools/run_e1.py` dùng freeze r4 (`bench/freeze_2026-12-08_a3_r4.json`, rules **1.1.1**, mục A.5); số trên test không đổi qua ba phiên bản.
 
 ### A.1 Kết quả chính — A3 test (22 bundle, 80 claim, 42 finding kỳ vọng)
 
@@ -42,9 +42,11 @@ Phần có thông tin thật hơn là thứ hạng giữa các profile (B0 < B1 
 | ER14 | Trùng `claimId` bị **loader từ chối cả bundle** thay vì thành finding R01 `inconsistent` như register ghi | A3 dev MD-02: `ValueError: duplicate claimId`, mọi finding của bundle bị bỏ sót | **Đã sửa ở rules 1.1.0** theo register (mục A.4). Trùng ID của asset/evidence/context vẫn là lỗi nạp |
 | ER15 | Mọi so sánh claim công bố ↔ đo thật đều ra `not_comparable` vì khác `quantityDefinition` (nominal/rated vs test-reference) | R-001, R-003, R-006 | Đúng đặc tả, nhưng nghĩa là engine chưa bao giờ kết luận được "datasheet đúng/sai" trên dữ liệu thật. Cần một chính sách so sánh nominal ↔ đo có nguồn, nếu muốn |
 | ER16 | Claim tuổi thọ (chu kỳ) và retention (%) không mã hoá được: bảng đơn vị không có đơn vị chu kỳ và không có quantityKind tỷ lệ | A123 "over 1000 cycles", retention ~93%; Kokam 500 cycles | Loại khỏi bộ ca; ghi là giới hạn phạm vi. Đây là loại claim quan trọng nhất của datasheet |
-| ER17 | Bảng đơn vị đặt `K` và `°C` cùng hệ số 1,0 (không có offset 273,15) | `src/bev/units.py` dòng 13, thấy khi đọc code; **không có ca nào kiểm** | Cần một ca biên và sửa ở phiên bản sau |
+| ER17 | Bảng đơn vị đặt `K` và `°C` cùng hệ số 1,0 (không có offset 273,15) | `src/bev/units.py`, thấy khi đọc code | **Ghi sai, đính chính 08/12:** hàm đổi đơn vị trả về `None` cho K, nên chương trình không đổi K sang °C ngầm. Đã thêm test `test_kelvin_is_never_converted_silently`. Giới hạn còn lại: claim nhiệt độ ghi bằng K không so được với claim ghi bằng °C |
 | ER18 | Dữ liệu BYD trùng giữa MVP dev (B-001/B-004) và test (MVP T-00x, A3 `byd-real`): 4 chữ ký claim | `results/leakage_audit.json` `allCrossSplitDetail`; trong riêng bộ A3 là 0 | Không ảnh hưởng vì engine không chỉnh sau MVP; ghi là giới hạn |
 | ER20 | Lời giải thích R05 chung chung ("khác context/policy") cả khi lý do là khác `quantityDefinition`; check R06 in |Δ| theo đơn vị nội bộ, không ghi đơn vị | `python demo.py` trên R-001 và MT-12 | Lỗi truy vết (ER6 cũ); sửa text ở phiên bản engine sau |
+| ER21 | Đọc đơn vị không phân biệt hoa thường làm `mWh` thành `MWh` và `MΩ` thành `mΩ` (lệch 10^9 lần) | Đọc lại code 08/12; không ca nào trong 42 bundle dùng hai đơn vị này | **Đã sửa ở rules 1.1.1** (mục A.5) |
+| ER22 | Khi bằng chứng thuộc sai loại so với mức yêu cầu, R04 kết luận đúng `insufficient_evidence` nhưng danh sách phần còn thiếu rỗng | CQ22 (ECQ6 trên `dev/R-010`): đáp án là thiết bị, hiệu chuẩn, mẫu; `python tools/run_cq.py` | Giữ nguyên, không sửa sau khi xem kết quả; ghi là giới hạn |
 | ER19 | Ca nguồn thật ít đa dạng: 10 bundle, 3 ca chỉ có đối chứng hợp lệ, 1 claim thứ cấp (Herle) không có hash | R-002/R-004/R-007; `ev-herle-table1` | Ghi giới hạn; không gọi là external validation |
 
 ### A.4 Engine rules 1.1.0 — sửa ER13/ER14 sau freeze (12/11/2026)
@@ -63,6 +65,18 @@ Phần có thông tin thật hơn là thứ hạng giữa các profile (B0 < B1 
 | A3 dev | B3 | 29/0/3, 0,951 | 32/0/0, 1,000 |
 
 **Không đọc dev 32/32 là cải thiện được kiểm chứng:** bản sửa nhắm đúng hai ca dev đã thấy lỗi (MD-01, MD-02). Tập test không có ca nào chạm hai lỗi này, nên E1 trên test không đo được bản sửa; bằng chứng duy nhất là test hồi quy.
+
+### A.5 Engine rules 1.1.1 — sửa ER21 (08/12/2026)
+
+- **Nguyên nhân gốc:** `raw_unit_key` hạ toàn bộ chữ về chữ thường trước khi tra bảng, nên mất phân biệt m (milli) và M (mega). Sửa: chữ "M" đứng đầu được tra ở bảng mega riêng; thêm `mWh`, `MΩ` vào danh sách đơn vị.
+- Test hồi quy: `test_si_prefix_case_is_not_folded`. Test v1: 29 → 31 (thêm cả test K ở ER17).
+- Freeze r4; ca, nhãn, policy không đổi. E1 chạy lại: mọi số trùng 1.1.0. Vì không ca nào chạm lỗi này, E1 không đo được bản sửa; bằng chứng duy nhất là test hồi quy.
+
+### A.6 Câu hỏi năng lực và thời gian chạy (08/12/2026)
+
+- 22 câu trên 12 bundle, 6 mẫu SPARQL (`protocol/cq/`). Đáp án viết tay và commit (`a3bb57a`) trước lần chạy đầu; người viết là AI đã đọc code engine, nên không độc lập. Lệnh: `python tools/run_cq.py`.
+- Đúng 21/22: ECQ1 3/3, ECQ2 4/4, ECQ3 5/5, ECQ4 3/3, ECQ5 3/3, ECQ6 3/4. Câu sai: ER22. ECQ3–ECQ5 truy vấn chính finding của engine nên không độc lập với E1.
+- Thời gian trên 42 bundle (một máy cá nhân, hai lần đo): nạp và kiểm trung vị 3–5 ms, lớn nhất 6–11 ms; thêm xuất và đọc lại RDF: trung vị 92–144 ms, lớn nhất 134–354 ms.
 
 ---
 
