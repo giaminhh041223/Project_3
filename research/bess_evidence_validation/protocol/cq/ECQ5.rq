@@ -1,0 +1,11 @@
+# ECQ5: hai claim có đủ bằng chứng không; nếu đủ và so được thì có mâu thuẫn không? Tham số: ?leftId, ?rightId
+# ?conflict trống nghĩa là không xét mâu thuẫn (không so được hoặc chưa đủ điều kiện).
+PREFIX bev: <urn:bev:>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?leftEvidence ?rightEvidence ?comparability ?conflict WHERE {
+  ?l dcterms:identifier ?leftId . ?r dcterms:identifier ?rightId .
+  ?e1 bev:ruleId "R04" ; bev:focusClaim ?l ; bev:status ?leftEvidence .
+  ?e2 bev:ruleId "R04" ; bev:focusClaim ?r ; bev:status ?rightEvidence .
+  ?a bev:ruleId "R05" ; bev:leftClaim ?l ; bev:rightClaim ?r ; bev:comparability ?comparability .
+  OPTIONAL { ?k bev:ruleId "R06" ; bev:leftClaim ?l ; bev:rightClaim ?r ; bev:status ?conflict }
+}

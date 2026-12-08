@@ -1,0 +1,13 @@
+# ECQ2: giá trị là published/measured/derived; từ nguồn, phương pháp, điều kiện nào? Tham số: ?claimId
+PREFIX bev: <urn:bev:>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?assertionType ?evidence ?evidenceType ?locator ?how ?temperatureC ?cRate ?socWindow WHERE {
+  ?c a bev:TechnicalClaim ; dcterms:identifier ?claimId ; bev:assertionType ?assertionType ; bev:sourceEvidence ?evidence .
+  OPTIONAL { ?evidence bev:evidenceType ?evidenceType }
+  OPTIONAL { ?evidence bev:sourceLocator ?locator }
+  OPTIONAL { ?evidence bev:method ?method }
+  OPTIONAL { ?evidence bev:formula ?formula }
+  BIND(COALESCE(?method, ?formula) AS ?how)
+  OPTIONAL { ?c bev:context ?x .
+    OPTIONAL { ?x bev:temperatureC ?temperatureC } OPTIONAL { ?x bev:cRate ?cRate } OPTIONAL { ?x bev:socWindow ?socWindow } }
+}

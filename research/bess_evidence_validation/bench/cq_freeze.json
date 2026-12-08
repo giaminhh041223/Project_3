@@ -1,0 +1,12 @@
+{
+  "frozenBeforeFirstRun": true,
+  "files": {
+    "cases/cq_questions.json": "81d3e74c58aafc319e1b20db6d539c08ecb1af9469b02813589f940c7f41927e",
+    "protocol/cq/ECQ1.rq": "e1b2e77e710e363fc34cfa2bdd409dc0ec513a6e0fb5459495e68676859aa100",
+    "protocol/cq/ECQ2.rq": "11d87c040c1a9e241e09c088f8ff6d3c21b480bcc1fd7cad137f6c3dffffdfac",
+    "protocol/cq/ECQ3.rq": "194034faa13ca8790cb675894f1b1eac962720203de553e6071b9419548dec30",
+    "protocol/cq/ECQ4.rq": "1301af168f3c52fd5af113eadb8bac35bf314805b50343b75d1840da0076b4e7",
+    "protocol/cq/ECQ5.rq": "6c4bf818bea3627ca310cf706413360fcafbca4401274f29da57a9ba562fd180",
+    "protocol/cq/ECQ6.rq": "52f0bc5afffe8c8fafa11b50833665a252ba4c567d87cb351b6a8ac69804eb4b"
+  }
+}

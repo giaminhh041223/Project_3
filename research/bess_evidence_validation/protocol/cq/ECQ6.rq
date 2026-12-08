@@ -1,0 +1,14 @@
+# ECQ6: cần bổ sung gì để kiểm tra tiếp? Không tham số.
+# Gồm (a) trường/bằng chứng mà R01-R04 báo thiếu, (b) trục bắt buộc của policy vắng trong ngữ cảnh của claim thuộc nhóm so sánh.
+PREFIX bev: <urn:bev:>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT DISTINCT ?claim ?missing WHERE {
+  { ?a a bev:Assessment ; bev:status "insufficient_evidence" ; bev:missing ?missing ; bev:focusClaim/dcterms:identifier ?claim }
+  UNION
+  { ?g a bev:ComparisonGroup ; bev:policyId ?policy ; bev:claim ?c .
+    ?pol a bev:ComparisonPolicy ; bev:requiredAxis ?missing .
+    FILTER(?pol = IRI(CONCAT("urn:bev:policy:", ?policy)))
+    ?c dcterms:identifier ?claim ; bev:context ?x .
+    BIND(IRI(CONCAT("urn:bev:", ?missing)) AS ?p)
+    FILTER NOT EXISTS { ?x ?p ?v } }
+}

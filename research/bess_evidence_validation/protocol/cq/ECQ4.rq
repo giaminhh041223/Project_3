@@ -1,0 +1,7 @@
+# ECQ4: trong hồ sơ, claim nào thiếu field, sai kiểu, sai đơn vị/định nghĩa hoặc sai đối tượng? Không tham số.
+PREFIX bev: <urn:bev:>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?claim ?rule ?status WHERE {
+  ?a a bev:Assessment ; bev:ruleId ?rule ; bev:status ?status ; bev:focusClaim/dcterms:identifier ?claim .
+  FILTER(?rule IN ("R01", "R02", "R03") && ?status != "consistent_with_checked_rules")
+}

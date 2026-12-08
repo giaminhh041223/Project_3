@@ -1,0 +1,10 @@
+# ECQ1: claim thuộc đối tượng/cấp nào, quan hệ part-of ra sao, nguồn nào? Tham số: ?claimId
+PREFIX bev: <urn:bev:>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?asset ?level ?parent ?parentLevel ?evidence WHERE {
+  ?c a bev:TechnicalClaim ; dcterms:identifier ?claimId ; bev:subject ?s .
+  ?s dcterms:identifier ?asset .
+  OPTIONAL { ?s bev:entityLevel ?level }
+  OPTIONAL { ?s bev:partOf ?p . ?p dcterms:identifier ?parent . OPTIONAL { ?p bev:entityLevel ?parentLevel } }
+  OPTIONAL { ?s bev:sourceEvidence ?evidence }
+}

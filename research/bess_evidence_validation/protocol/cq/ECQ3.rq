@@ -1,0 +1,19 @@
+# ECQ3: hai claim có đủ điều kiện so sánh trực tiếp không, theo policy nào, khác nhau ở đâu? Tham số: ?leftId, ?rightId
+# ?differs: thuộc tính định danh hoặc trục bắt buộc có ở cả hai vế nhưng khác giá trị (chưa áp dung sai).
+PREFIX bev: <urn:bev:>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT ?comparability ?policy ?differs WHERE {
+  ?l dcterms:identifier ?leftId . ?r dcterms:identifier ?rightId .
+  ?a a bev:Assessment ; bev:ruleId "R05" ; bev:leftClaim ?l ; bev:rightClaim ?r ; bev:comparability ?comparability ; bev:policyId ?policy .
+  OPTIONAL {
+    { VALUES ?differs { "subject" "quantityKind" "quantityDefinition" }
+      BIND(IRI(CONCAT("urn:bev:", ?differs)) AS ?p)
+      ?l ?p ?v1 . ?r ?p ?v2 . FILTER(?v1 != ?v2) }
+    UNION
+    { ?a bev:leftClaim ?l ; bev:rightClaim ?r ; bev:policyId ?policy .
+      ?pol a bev:ComparisonPolicy ; bev:requiredAxis ?differs .
+      FILTER(?pol = IRI(CONCAT("urn:bev:policy:", ?policy)))
+      BIND(IRI(CONCAT("urn:bev:", ?differs)) AS ?q)
+      ?l bev:context ?lx . ?r bev:context ?rx . ?lx ?q ?w1 . ?rx ?q ?w2 . FILTER(?w1 != ?w2) }
+  }
+}

@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-08",
+ "labeler": "claude-ai-author",
+ "independentReview": false,
+ "basis": "Đáp án viết tay từ cases/*/input, protocol/evidence_matrix.md, comparability_policy.md và benchmark_protocol.md, trước khi chạy truy vấn trên các hồ sơ này. Người viết đã đọc code engine và bộ xuất RDF, đã biết kết quả E1 trên cùng hồ sơ; không mù, không độc lập.",
+ "scoring": "Một câu đúng khi tập dòng trả về trùng hoàn toàn tập dòng kỳ vọng. Thứ tự cột theo SELECT của protocol/cq/<cq>.rq; ô trống là không có giá trị; số so theo giá trị.",
+ "questions": [
+  {
+   "id": "CQ01",
+   "cq": "ECQ1",
+   "case": "test/R-008",
+   "question": "Năng lượng khả dụng 2,56 kWh thuộc đối tượng nào, cấp nào, nằm trong gì?",
+   "params": {
+    "claimId": "byd-module-usable-energy"
+   },
+   "expected": [
+    [
+     "asset:byd-hvs-module",
+     "module",
+     "asset:byd-hvs-5.1",
+     "stack",
+     "ev-byd-datasheet"
+    ]
+   ]
+  },
+  {
+   "id": "CQ02",
+   "cq": "ECQ1",
+   "case": "test/R-001",
+   "question": "Dung lượng đo 1,1000807 Ah thuộc đối tượng nào, cấp nào?",
+   "params": {
+    "claimId": "r1-meas-cap"
+   },
+   "expected": [
+    [
+     "asset:a123-sev-cell0",
+     "cell",
+     "",
+     "",
+     "ev-sev-c0"
+    ]
+   ]
+  },
+  {
+   "id": "CQ03",
+   "cq": "ECQ1",
+   "case": "test/R-002",
+   "question": "Đối tượng của claim sev-c20 là gì và có những nguồn nào?",
+   "params": {
+    "claimId": "sev-c20"
+   },
+   "expected": [
+    [
+     "asset:a123-sev-policy-5.2C58-4C",
+     "cell",
+     "",
+     "",
+     "ev-sev-c0"
+    ],
+    [
+     "asset:a123-sev-policy-5.2C58-4C",
+     "cell",
+     "",
+     "",
+     "ev-sev-c20"
+    ],
+    [
+     "asset:a123-sev-policy-5.2C58-4C",
+     "cell",
+     "",
+     "",
+     "ev-sev-c25"
+    ]
+   ]
+  },
+  {
+   "id": "CQ04",
+   "cq": "ECQ2",
+   "case": "test/R-001",
+   "question": "Dung lượng danh định 1,1 Ah là công bố hay đo, từ nguồn nào?",
+   "params": {
+    "claimId": "r1-nom-cap"
+   },
+   "expected": [
+    [
+     "published",
+     "ev-a123-datasheet",
+     "SourceDocument",
+     "datasheet p.1; yaml claims[0..1], claims[7..8]",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "CQ05",
+   "cq": "ECQ2",
+   "case": "dev/R-006",
+   "question": "Dung lượng 0,2827 Ah của cell G10C1 được đo thế nào, ở điều kiện nào?",
+   "params": {
+    "claimId": "isu-g10c1-cap"
+   },
+   "expected": [
+    [
+     "measured",
+     "ev-isu-g10c1",
+     "MeasurementRecord",
+     "G10C1.json capacity_discharge_C_5[Week 0]; extracted row G10C1 cap_first_ah in v3/data/isu_rpt_summary.csv",
+     "RPT C/5 CC discharge after CC/CV charge, week 0",
+     30,
+     0.2,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "CQ06",
+   "cq": "ECQ2",
+   "case": "test/R-008",
+   "question": "Năng lượng stack dẫn xuất 5,12 kWh tính từ công thức nào?",
+   "params": {
+    "claimId": "byd-stack-usable-energy-derived"
+   },
+   "expected": [
+    [
+     "derived",
+     "ev-byd-derivation",
+     "DerivationRecord",
+     "derived from datasheet p.2 module parameters",
+     "E_stack_usable = 2 * E_module_usable (HVS 5.1 = 2 x HVS module)",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "CQ07",
+   "cq": "ECQ2",
+   "case": "test/R-008",
+   "question": "Năng lượng khả dụng công bố 5,12 kWh của stack ở điều kiện nào?",
+   "params": {
+    "claimId": "byd-stack-usable-energy"
+   },
+   "expected": [
+    [
+     "published",
+     "ev-byd-datasheet",
+     "SourceDocument",
+     "p.2, table: technical parameters",
+     "",
+     25,
+     0.2,
+     "100%DOD"
+    ]
+   ]
+  },
+  {
+   "id": "CQ08",
+   "cq": "ECQ3",
+   "case": "test/R-001",
+   "question": "Dung lượng danh định và dung lượng đo của cell A123 có so trực tiếp được không?",
+   "params": {
+    "leftId": "r1-nom-cap",
+    "rightId": "r1-meas-cap"
+   },
+   "expected": [
+    [
+     "not_comparable",
+     "policy-severson",
+     "quantityDefinition"
+    ],
+    [
+     "not_comparable",
+     "policy-severson",
+     "method"
+    ]
+   ]
+  },
+  {
+   "id": "CQ09",
+   "cq": "ECQ3",
+   "case": "test/R-009",
+   "question": "Hai cell Severson khác chế độ sạc có so trực tiếp được không?",
+   "params": {
+    "leftId": "sev-c0",
+    "rightId": "sev-c34"
+   },
+   "expected": [
+    [
+     "not_comparable",
+     "policy-severson",
+     "method"
+    ]
+   ]
+  },
+  {
+   "id": "CQ10",
+   "cq": "ECQ3",
+   "case": "dev/R-005",
+   "question": "Dung lượng xả 1C và điện lượng sạc 2C của Oxford có so trực tiếp được không?",
+   "params": {
+    "leftId": "ox-c1-cap",
+    "rightId": "ox-example-charge"
+   },
+   "expected": [
+    [
+     "not_comparable",
+     "policy-meas",
+     "method"
+    ],
+    [
+     "not_comparable",
+     "policy-meas",
+     "cRate"
+    ]
+   ]
+  },
+  {
+   "id": "CQ11",
+   "cq": "ECQ3",
+   "case": "test/R-008",
+   "question": "Năng lượng stack công bố và dẫn xuất có đủ điều kiện so không?",
+   "params": {
+    "leftId": "byd-stack-usable-energy",
+    "rightId": "byd-stack-usable-energy-derived"
+   },
+   "expected": [
+    [
+     "unknown",
+     "policy-byd-energy",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "CQ12",
+   "cq": "ECQ3",
+   "case": "test/R-002",
+   "question": "Hai cell Severson cùng chế độ sạc có so trực tiếp được không?",
+   "params": {
+    "leftId": "sev-c0",
+    "rightId": "sev-c20"
+   },
+   "expected": [
+    [
+     "comparable",
+     "policy-severson",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "CQ13",
+   "cq": "ECQ4",
+   "case": "test/MT-02",
+   "question": "Claim nào trong hồ sơ sai cấu trúc, đơn vị hoặc đối tượng?",
+   "params": {},
+   "expected": [
+    [
+     "sev-c20",
+     "R02",
+     "inconsistent"
+    ]
+   ]
+  },
+  {
+   "id": "CQ14",
+   "cq": "ECQ4",
+   "case": "test/MT-05",
+   "question": "Claim nào trong hồ sơ sai cấu trúc, đơn vị hoặc đối tượng?",
+   "params": {},
+   "expected": [
+    [
+     "byd-stack-usable-energy",
+     "R03",
+     "inconsistent"
+    ],
+    [
+     "byd-stack-usable-energy-derived",
+     "R03",
+     "inconsistent"
+    ],
+    [
+     "byd-module-usable-energy",
+     "R03",
+     "inconsistent"
+    ],
+    [
+     "byd-stack-nominal-voltage",
+     "R03",
+     "inconsistent"
+    ]
+   ]
+  },
+  {
+   "id": "CQ15",
+   "cq": "ECQ4",
+   "case": "test/MT-01",
+   "question": "Claim nào trong hồ sơ sai cấu trúc, đơn vị hoặc đối tượng?",
+   "params": {},
+   "expected": [
+    [
+     "sev-c25",
+     "R01",
+     "insufficient_evidence"
+    ]
+   ]
+  },
+  {
+   "id": "CQ16",
+   "cq": "ECQ5",
+   "case": "test/R-002",
+   "question": "Hai số đo sev-c0 và sev-c20 có đủ bằng chứng và có mâu thuẫn không?",
+   "params": {
+    "leftId": "sev-c0",
+    "rightId": "sev-c20"
+   },
+   "expected": [
+    [
+     "consistent_with_checked_rules",
+     "consistent_with_checked_rules",
+     "comparable",
+     "consistent_with_checked_rules"
+    ]
+   ]
+  },
+  {
+   "id": "CQ17",
+   "cq": "ECQ5",
+   "case": "test/MT-13",
+   "question": "Hai số đo sev-c0 (1,1000807 Ah) và sev-c0-dup (1,15 Ah) có mâu thuẫn không?",
+   "params": {
+    "leftId": "sev-c0",
+    "rightId": "sev-c0-dup"
+   },
+   "expected": [
+    [
+     "consistent_with_checked_rules",
+     "consistent_with_checked_rules",
+     "comparable",
+     "inconsistent"
+    ]
+   ]
+  },
+  {
+   "id": "CQ18",
+   "cq": "ECQ5",
+   "case": "test/R-009",
+   "question": "Hai số đo sev-c0 và sev-c34 có mâu thuẫn không?",
+   "params": {
+    "leftId": "sev-c0",
+    "rightId": "sev-c34"
+   },
+   "expected": [
+    [
+     "consistent_with_checked_rules",
+     "consistent_with_checked_rules",
+     "not_comparable",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "CQ19",
+   "cq": "ECQ6",
+   "case": "test/R-008",
+   "question": "Cần bổ sung gì để kiểm tra tiếp hồ sơ BYD?",
+   "params": {},
+   "expected": [
+    [
+     "byd-stack-usable-energy-derived",
+     "temperatureC"
+    ],
+    [
+     "byd-stack-usable-energy-derived",
+     "cRate"
+    ],
+    [
+     "byd-stack-usable-energy-derived",
+     "socWindow"
+    ]
+   ]
+  },
+  {
+   "id": "CQ20",
+   "cq": "ECQ6",
+   "case": "dev/MD-09",
+   "question": "Cần bổ sung gì để kiểm tra tiếp hồ sơ ISU nhóm 10?",
+   "params": {},
+   "expected": [
+    [
+     "isu-g10c3-cap",
+     "cRate"
+    ]
+   ]
+  },
+  {
+   "id": "CQ21",
+   "cq": "ECQ6",
+   "case": "test/MT-01",
+   "question": "Cần bổ sung gì để kiểm tra tiếp hồ sơ Severson này?",
+   "params": {},
+   "expected": [
+    [
+     "sev-c25",
+     "contextId"
+    ]
+   ]
+  },
+  {
+   "id": "CQ22",
+   "cq": "ECQ6",
+   "case": "dev/R-010",
+   "question": "Cần bổ sung gì để claim Oxford đạt mức quality-qualified?",
+   "params": {},
+   "expected": [
+    [
+     "ox-c1-cap-qualified",
+     "equipment"
+    ],
+    [
+     "ox-c1-cap-qualified",
+     "calibration"
+    ],
+    [
+     "ox-c1-cap-qualified",
+     "sample"
+    ]
+   ]
+  }
+ ]
+}
