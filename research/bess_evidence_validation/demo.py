@@ -32,7 +32,7 @@ def evidence_line(bundle: Bundle, eid: str) -> str:
 
 def show(path: Path, profile: str) -> None:
     input_dir = path / "input" if (path / "input").is_dir() else path
-    print(f"\n=== Hồ sơ {input_dir.parent.name if input_dir.name == 'input' else input_dir.name} ({input_dir.as_posix()})")
+    print(f"\n=== Hồ sơ {input_dir.parent.name if input_dir.name == 'input' else input_dir.name} ({(input_dir.relative_to(ROOT) if input_dir.is_relative_to(ROOT) else input_dir).as_posix()})")
     try:
         bundle = Bundle.load(input_dir)
     except Exception as exc:  # the loader rejects some malformed dossiers outright

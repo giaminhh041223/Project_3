@@ -98,10 +98,11 @@ Nhánh `research/bess_evidence_validation/` chạy song song, không sửa basel
 ## Cập nhật 08/12/2026 (AI-assisted; no human review)
 
 - 08/12/2026 — Engine rules 1.1.1 (`dd0bbc4`): đọc đơn vị giữ phân biệt m/M (`mWh` từng bị hiểu thành `MWh`, `MΩ` thành `mΩ`). Freeze r4; E1 chạy lại trùng 1.1.0 vì không ca nào dùng hai đơn vị này. ER17 (K và °C) ghi sai từ 12/11, đã đính chính: chương trình không đổi K ngầm. Test v1 29 → 31.
-- 08/12/2026 — Thêm hai thước đo còn thiếu so với scope 07/10: câu hỏi năng lực (22 câu, đáp án commit ở `a3bb57a` trước lần chạy đầu) đúng 21/22; thời gian chạy trung vị 3–5 ms mỗi hồ sơ, 92–144 ms khi kèm xuất RDF (hai lần đo). Câu sai giữ nguyên, ghi thành ER22. Lệnh `python tools/run_cq.py`.
+- 08/12/2026 — Thêm hai thước đo còn thiếu so với scope 07/10: câu hỏi năng lực (22 câu, đáp án commit ở `a3bb57a` trước lần chạy đầu) đúng 21/22; thời gian chạy trung vị 2–5 ms mỗi hồ sơ, 63–144 ms khi kèm xuất RDF (ba lần đo). Câu sai giữ nguyên, ghi thành ER22. Lệnh `python tools/run_cq.py`.
 - 08/12/2026 — **Đính chính báo cáo tiến độ 19/11 (mục 3.2):** câu "viết 8 câu hỏi năng lực thành truy vấn SPARQL và kiểm câu trả lời, 8/8" là sai. `v2/cq/verify_cq.py` chỉ kiểm định dạng của bảng câu hỏi, không chạy truy vấn. Số đúng là 21/22 ở dòng trên. File báo cáo 19/11 giữ nguyên làm lịch sử.
 - 08/12/2026 — Báo cáo cuối viết lại (`report/FINAL_REPORT_DRAFT.md` → docx 15 trang): thêm công trình liên quan, 17 tài liệu tham khảo, 4 hình, khai báo dùng AI, hướng dẫn chạy lại. Mục [1]–[11] và [17] đối chiếu qua Crossref/DataCite/arXiv; [12]–[16] chưa đối chiếu qua API. Chưa có người đọc.
 - 08/12/2026 — Baseline BTO chạy lại (RDFS strict): 3/3, 7/8, 6/6 như cũ.
+- 09/12/2026 — Báo cáo cuối viết lại theo giọng sinh viên, 9 chương, docx 25 trang, 16 hình (AI soạn, chưa có người đọc duyệt; vẫn giữ mục khai báo dùng AI và các hạn chế). Thêm: 8 ảnh chụp cửa sổ dòng lệnh chạy lại ngày 08/12 (`report/figures/log_*.jpg`), 2 ảnh Protégé chép từ bộ 28/10, 2 hình đồ thị tri thức sinh từ RDF (`kg_luoc_do.png`, `kg_ho_so_r001.png`) và `kg_stats.json` (42 đồ thị riêng, 12.031 bộ ba; chưa gộp, quy tắc vẫn chạy trên JSON). `demo.py` in đường dẫn tương đối. Các ảnh nằm trong `.gitignore`, khi commit cần `git add -f`.
 
 ## Đang cần xử lý (phần baseline BTO, ghi từ tháng 10)
 

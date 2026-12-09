@@ -191,6 +191,10 @@ def build(md_path: Path) -> Path:
             add_table(doc, block)
             continue
         if line.strip() == "<!-- pagebreak -->":
+            if "<!-- pagebreak -->" not in (ln.strip() for ln in lines[:i]):  # first break ends the cover page
+                for par in doc.paragraphs:
+                    par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                    par.paragraph_format.space_after = Pt(30)
             doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
         elif line.strip() == "<!-- toc -->":
             add_toc(doc, lines)

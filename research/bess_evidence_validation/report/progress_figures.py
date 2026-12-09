@@ -182,8 +182,198 @@ def model_diagram(out: Path) -> None:
     plt.close(fig)
 
 
+# --- Knowledge graph figures: drawn from the RDF that bev.rdf_export writes, not from a hand-made list ---
+
+KG_TYPES = [  # (class in urn:bev:, label, colour = categorical slots 1-6, validated for light mode)
+    ("Asset", "Đối tượng", "#257de0"), ("TechnicalClaim", "Phát biểu", "#f47230"),
+    ("ComparisonContext", "Ngữ cảnh", "#00b894"), ("EvidenceItem", "Bằng chứng", "#f2a600"),
+    ("ComparisonGroup", "Nhóm so sánh", "#ee7fac"), ("Assessment", "Kết luận", "#008a17"),
+]
+
+
+def _kg_graphs():
+    """One RDF graph per evaluation bundle (42), each with the B3 conclusions, as run_cq.py builds them."""
+    sys.path[:0] = [str(ROOT / "src"), str(ROOT / "tools")]
+    from run_cq import graph_for
+    cases = sorted(p.parent.relative_to(ROOT / "cases").as_posix() for p in (ROOT / "cases").glob("*/*/input")
+                   if p.parent.name.split("-")[0] in ("R", "MD", "MT"))
+    return {c: graph_for(c) for c in cases}
+
+
+def _local(term) -> str:
+    return str(term).replace("#", "/").rsplit("/", 1)[-1].rsplit(":", 1)[-1]
+
+
+def kg_stats(graphs) -> dict:
+    from collections import Counter
+    from rdflib import RDF, URIRef
+    classes, links, status = Counter(), Counter(), Counter()
+    for g in graphs.values():
+        kind = {s: _local(o) for s, o in g.subject_objects(RDF.type)}
+        classes.update(kind.values())
+        status.update(str(o) for o in g.objects(None, URIRef("urn:bev:status")))
+        for s, p, o in g:
+            if p != RDF.type and isinstance(o, URIRef) and s in kind:
+                links[(kind[s], _local(p), kind.get(o, "QUDT" if "qudt.org" in str(o) else "?"))] += 1
+    sizes = [len(g) for g in graphs.values()]
+    return {"graphs": len(graphs), "triples": sum(sizes), "minTriples": min(sizes), "maxTriples": max(sizes),
+            "classes": dict(classes), "status": dict(status),
+            "links": {" ".join(k): v for k, v in sorted(links.items())}}
+
+
+def kg_schema(out: Path, stats: dict) -> None:
+    """Classes and links of the exported graphs, with instance and link counts over the 42 bundles."""
+    n, link = stats["classes"], stats["links"]
+    fig, ax = plt.subplots(figsize=(6.3, 4.1), dpi=220, facecolor=SURFACE)
+    ax.set_xlim(-1.4, 10.15)
+    ax.set_ylim(-0.25, 6.3)
+    ax.axis("off")
+    w, h = 2.4, 0.95
+    X, Y = (0.0, 3.8, 7.6), (0.3, 2.75, 5.2)
+    pos = {"ComparisonGroup": (X[0], Y[2]), "Assessment": (X[1], Y[2]), "QUDT": (X[0], Y[1]), "TechnicalClaim": (X[1], Y[1]),
+           "ComparisonPolicy": (X[2], Y[1]), "Asset": (X[0], Y[0]), "EvidenceItem": (X[1], Y[0]), "ComparisonContext": (X[2], Y[0])}
+    names = {"ComparisonGroup": "Nhóm so sánh", "Assessment": "Kết luận", "TechnicalClaim": "Phát biểu",
+             "ComparisonPolicy": "Chính sách so sánh", "Asset": "Đối tượng", "EvidenceItem": "Bằng chứng",
+             "ComparisonContext": "Ngữ cảnh"}
+    for key, (x, y) in pos.items():
+        if key == "QUDT":
+            _box(ax, x, y, w, h, "QUDT", "từ vựng đại lượng,\nđơn vị (bên ngoài)", fill="#ffffff", edge=INK_2)
+        else:
+            _box(ax, x, y, w, h, names[key], f"bev:{key}\n{n[key]} nút", fill="#ffffff" if key != "TechnicalClaim" else "#eaf1fb")
+    C, A, E = "TechnicalClaim", "Assessment", "EvidenceItem"
+    mid, lo, hi = X[1] + w / 2, Y[1] - 0.04, Y[1] + h + 0.04
+    note = {"fontsize": 7.5, "color": INK_2, "style": "italic"}
+    focus = link[f"{A} focusClaim {C}"] + link[f"{A} leftClaim {C}"] + link[f"{A} rightClaim {C}"]
+    _arrow(ax, (mid, Y[2] - 0.04), (mid, hi))
+    ax.text(mid + 0.1, (Y[2] + hi) / 2, f"focusClaim,\nleftClaim,\nrightClaim ({focus})", ha="left", va="center", **note)
+    _arrow(ax, (mid, lo), (mid, Y[0] + h + 0.04))
+    ax.text(mid - 0.1, Y[0] + h + 0.2, f"sourceEvidence\n({link[f'{C} sourceEvidence {E}']})", ha="right", va="bottom", **note)
+    _arrow(ax, (X[1] - 0.04, Y[1] + h / 2), (X[0] + w + 0.04, Y[1] + h / 2))
+    ax.text((X[0] + w + X[1]) / 2, Y[1] + h / 2 + 0.08, f"quantityKind,\nunitIri ({link[f'{C} quantityKind QUDT'] + link[f'{C} unitIri QUDT']})",
+            ha="center", va="bottom", fontsize=6.6, color=INK_2, style="italic")
+    _arrow(ax, (X[1] + 0.1, lo), (X[0] + w - 0.1, Y[0] + h + 0.04))
+    ax.text((X[0] + w + X[1]) / 2 - 0.25, (lo + Y[0] + h) / 2 + 0.05, f"subject\n({link[f'{C} subject Asset']})", ha="right", va="bottom", **note)
+    _arrow(ax, (X[1] + w - 0.1, lo), (X[2] + 0.1, Y[0] + h + 0.04))
+    ax.text((X[1] + w + X[2]) / 2 + 0.25, (lo + Y[0] + h) / 2 + 0.05, f"context\n({link[f'{C} context ComparisonContext']})", ha="left", va="bottom", **note)
+    _arrow(ax, (X[0] + w - 0.1, Y[2] - 0.04), (X[1] + 0.7, hi))
+    ax.text((X[0] + w + X[1]) / 2 + 0.55, (Y[2] + hi) / 2 + 0.05, f"claim ({link[f'ComparisonGroup claim {C}']})", ha="left", va="bottom", **note)
+    _arrow(ax, (X[0] + w + 0.04, Y[0] + h / 2), (X[1] - 0.04, Y[0] + h / 2))
+    ax.text((X[0] + w + X[1]) / 2, Y[0] + h / 2 - 0.16, f"sourceEvidence\n({link[f'Asset sourceEvidence {E}']})", ha="center", va="top",
+            fontsize=6.6, color=INK_2, style="italic")
+    ax.add_patch(FancyArrowPatch((X[1] + w + 0.04, Y[2] + 0.55), (X[1] + w + 0.04, Y[0] + 0.6), connectionstyle="arc3,rad=-0.3",
+                                 arrowstyle="-|>", mutation_scale=9, color=INK_2, linewidth=0.9))
+    ax.text(X[2] + 0.05, Y[2] + 0.35, f"sourceEvidence ({link[f'{A} sourceEvidence {E}']}):\nbằng chứng mà kết luận dựa vào", ha="left", va="center", **note)
+    ax.add_patch(FancyArrowPatch((X[0] - 0.04, Y[2] + 0.45), (X[0] - 0.04, Y[0] + 0.5), connectionstyle="arc3,rad=0.2",
+                                 arrowstyle="-|>", mutation_scale=9, color=INK_2, linewidth=0.9))
+    ax.text(-1.35, Y[1] + h / 2, f"subject\n({link['ComparisonGroup subject Asset']})", ha="left", va="center", **note)
+    ax.text(X[0] + w / 2, Y[0] - 0.08, f"partOf: Đối tượng → Đối tượng ({link.get('Asset partOf Asset', 0)})", ha="center", va="top", **note)
+    ax.plot([X[2] + w / 2] * 2, [Y[0] + h + 0.04, lo], color=INK_2, linewidth=0.9, linestyle=(0, (3, 2)))
+    ax.text(X[2] + w / 2 + 0.1, (Y[0] + h + lo) / 2 + 0.25, "policyId\n(ghi bằng mã,\nchưa là cạnh)", ha="left", va="center", **note)
+    fig.savefig(out, facecolor=SURFACE, bbox_inches="tight", pad_inches=0.05)
+    plt.close(fig)
+
+
+def kg_instance(out: Path, g) -> None:
+    """Node-link drawing of one exported graph (case test/R-001). Layout is fixed; nodes and edges come from the RDF."""
+    import math
+    from rdflib import RDF, URIRef
+    kind = {s: _local(o) for s, o in g.subject_objects(RDF.type)}
+    val = lambda s, p: next((str(o) for o in g.objects(s, URIRef("urn:bev:" + p))), "")  # noqa: E731
+    colour = {k: c for k, _, c in KG_TYPES}
+    order = ["r1-charge-volt", "r1-cutoff-volt", "r1-nom-volt", "r1-nom-cap", "r1-meas-cap"]  # layout only
+    claims = {s: 90 + 72 * order.index(_local(s)) for s in kind if kind[s] == "TechnicalClaim"}
+    polar = lambda r, deg: (r * math.cos(math.radians(deg)), r * math.sin(math.radians(deg)))  # noqa: E731
+
+    def mean_angle(nodes):
+        return math.degrees(math.atan2(sum(math.sin(math.radians(claims[c])) for c in nodes),
+                                       sum(math.cos(math.radians(claims[c])) for c in nodes)))
+
+    pos, label, fan = {}, {}, {}
+    for s, k in kind.items():
+        linked = [o for o in g.objects(s) if o in claims] + [c for c in claims if (c, None, s) in g]
+        if k == "Asset":
+            pos[s], label[s] = (0, 0), f"{_local(s).replace('-cell', chr(10) + 'cell')}\n({val(s, 'entityLevel')})"
+        elif k == "TechnicalClaim":
+            pos[s] = polar(2.9, claims[s])
+            label[s] = f"{_local(s)}\n{val(s, 'rawValue').replace('.', ',')} {val(s, 'rawUnitText')}\n{val(s, 'quantityDefinition')}"
+        elif k == "Assessment" and len(linked) == 1:
+            fan.setdefault(linked[0], []).append(s)
+            label[s] = val(s, "ruleId")
+        elif k == "Assessment":
+            pos[s], label[s] = polar(4.0, mean_angle(linked)), f"{val(s, 'ruleId')}: không\nso sánh được"
+        elif k == "ComparisonGroup":
+            pos[s], label[s] = polar(1.6, mean_angle(linked)), _local(s)
+        elif k in ("ComparisonContext", "EvidenceItem") and linked:
+            inner = k == "EvidenceItem"  # evidence sits between the asset and the claims, contexts outside
+            pos[s] = polar(1.6 if inner else 3.8, mean_angle(linked) + (36 if len(linked) == 1 else 0))
+            label[s] = _local(s) + (f"\n{val(s, 'evidenceType')}" if inner else "")
+    for claim, nodes in fan.items():
+        for j, s in enumerate(sorted(nodes, key=lambda x: val(x, "ruleId"))):
+            pos[s] = polar(4.7, claims[claim] + (j - (len(nodes) - 1) / 2) * 12)
+    edges = [(s, _local(p), o) for s, p, o in g if s in pos and o in pos and p != RDF.type
+             and not (kind[s] == "Assessment" and _local(p) == "sourceEvidence")]
+
+    fig, ax = plt.subplots(figsize=(6.3, 6.6), dpi=220, facecolor=SURFACE)
+    ax.set_xlim(-5.6, 5.6)
+    ax.set_ylim(-6.5, 5.3)
+    ax.set_aspect("equal")
+    ax.axis("off")
+    size = {"Asset": 0.62, "TechnicalClaim": 0.3, "Assessment": 0.16}
+    pt = 6.3 * 72 / 11.2  # points per data unit, for arrow shrink
+    length = lambda e: math.dist(pos[e[0]], pos[e[2]])  # noqa: E731
+    labelled = {}
+    for e in edges:  # one label per (source class, property): on its longest edge
+        key = (kind[e[0]], e[1])
+        if key not in labelled or length(e) > length(labelled[key]):
+            labelled[key] = e
+    for e in edges:
+        s, p, o = e
+        (x0, y0), (x1, y1) = pos[s], pos[o]
+        ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=7, color="#8a8984", linewidth=0.7,
+                                     shrinkA=size.get(kind[s], 0.22) * pt, shrinkB=size.get(kind[o], 0.22) * pt, zorder=1))
+        if labelled[(kind[s], p)] == e:
+            d, ra, rb = length(e), size.get(kind[s], 0.22), size.get(kind[o], 0.22)
+            t = (ra + (d - ra - rb) / 2) / d  # middle of the visible part of the edge
+            ax.text(x0 + (x1 - x0) * t, y0 + (y1 - y0) * t, p, fontsize=6, color=INK_2, style="italic", ha="center", va="center",
+                    bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 0.5}, zorder=2)
+    for s, (x, y) in pos.items():
+        k, r = kind[s], size.get(kind[s], 0.22)
+        flagged = k == "Assessment" and val(s, "status") != "consistent_with_checked_rules"
+        ax.add_patch(plt.Circle((x, y), r + (0.1 if flagged else 0), facecolor=colour[k], edgecolor=INK if flagged else SURFACE,
+                                linewidth=1.6 if flagged else 1.2, zorder=3))
+        if k == "Asset":
+            ax.text(x, y, label[s], fontsize=5.8, color="#ffffff", fontweight="bold", ha="center", va="center", linespacing=1.1, zorder=4)
+            continue
+        ang = math.atan2(y, x)
+        if k == "TechnicalClaim":  # above or below the node
+            ux, uy = 0, (1 if y > 0 else -1)
+        elif k == "EvidenceItem":
+            ux, uy = 0, (1 if y > 0 else -1)
+        else:  # pushed away from the centre
+            ux, uy = math.cos(ang), math.sin(ang)
+        gap = r + (0.22 if flagged else 0.1)
+        ax.text(x + ux * gap, y + uy * gap, label[s], fontsize=6.4 if k != "Assessment" or flagged else 5.8, color=INK,
+                ha="left" if ux > 0.35 else "right" if ux < -0.35 else "center",
+                va="bottom" if uy > 0.35 else "top" if uy < -0.35 else "center", linespacing=1.15, zorder=4,
+                fontweight="bold" if k == "TechnicalClaim" else "normal",
+                bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 0.3, "alpha": 0.85})
+    for i, (k, name, c) in enumerate(KG_TYPES):
+        x, y = -5.3 + (i % 2) * 5.4, -5.55 - (i // 2) * 0.38
+        ax.add_patch(plt.Circle((x, y), 0.13, facecolor=c, edgecolor=SURFACE))
+        ax.text(x + 0.25, y, f"{name} (bev:{k})", fontsize=7, color=INK, va="center")
+    fig.savefig(out, facecolor=SURFACE, bbox_inches="tight", pad_inches=0.05)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     out_dir = Path(sys.argv[1])
+    out_dir.mkdir(parents=True, exist_ok=True)
+    graphs = _kg_graphs()
+    stats = kg_stats(graphs)
+    (out_dir / "kg_stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    kg_schema(out_dir / "kg_luoc_do.png", stats)
+    kg_instance(out_dir / "kg_ho_so_r001.png", graphs["test/R-001"])
+    print(out_dir / "kg_stats.json")
     for draw, name in ((f1_chart, "bieu_do_f1.png"), (process_diagram, "so_do_quy_trinh.png"),
                        (pipeline_diagram, "so_do_kiem_tra.png"), (model_diagram, "so_do_mo_hinh.png")):
         draw(out_dir / name)

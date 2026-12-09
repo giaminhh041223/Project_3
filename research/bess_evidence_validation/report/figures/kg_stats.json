@@ -1,0 +1,39 @@
+{
+ "graphs": 42,
+ "triples": 12031,
+ "minTriples": 148,
+ "maxTriples": 421,
+ "classes": {
+  "Assessment": 729,
+  "EvidenceItem": 128,
+  "ComparisonGroup": 44,
+  "Ontology": 42,
+  "ComparisonPolicy": 52,
+  "ComparisonContext": 86,
+  "Asset": 48,
+  "TechnicalClaim": 142
+ },
+ "status": {
+  "consistent_with_checked_rules": 655,
+  "insufficient_evidence": 29,
+  "not_comparable": 21,
+  "inconsistent": 24
+ },
+ "links": {
+  "Assessment focusClaim TechnicalClaim": 568,
+  "Assessment leftClaim TechnicalClaim": 161,
+  "Assessment rightClaim TechnicalClaim": 161,
+  "Assessment sourceEvidence EvidenceItem": 878,
+  "Asset partOf Asset": 7,
+  "Asset sourceEvidence EvidenceItem": 73,
+  "ComparisonGroup claim TechnicalClaim": 114,
+  "ComparisonGroup quantityKind QUDT": 44,
+  "ComparisonGroup subject Asset": 44,
+  "TechnicalClaim context ComparisonContext": 141,
+  "TechnicalClaim quantityKind QUDT": 142,
+  "TechnicalClaim sourceEvidence EvidenceItem": 141,
+  "TechnicalClaim subject ?": 1,
+  "TechnicalClaim subject Asset": 141,
+  "TechnicalClaim unitIri QUDT": 142
+ }
+}

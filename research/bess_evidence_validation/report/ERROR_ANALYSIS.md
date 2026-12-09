@@ -76,7 +76,7 @@ Phần có thông tin thật hơn là thứ hạng giữa các profile (B0 < B1 
 
 - 22 câu trên 12 bundle, 6 mẫu SPARQL (`protocol/cq/`). Đáp án viết tay và commit (`a3bb57a`) trước lần chạy đầu; người viết là AI đã đọc code engine, nên không độc lập. Lệnh: `python tools/run_cq.py`.
 - Đúng 21/22: ECQ1 3/3, ECQ2 4/4, ECQ3 5/5, ECQ4 3/3, ECQ5 3/3, ECQ6 3/4. Câu sai: ER22. ECQ3–ECQ5 truy vấn chính finding của engine nên không độc lập với E1.
-- Thời gian trên 42 bundle (một máy cá nhân, hai lần đo): nạp và kiểm trung vị 3–5 ms, lớn nhất 6–11 ms; thêm xuất và đọc lại RDF: trung vị 92–144 ms, lớn nhất 134–354 ms.
+- Thời gian trên 42 bundle (một máy cá nhân, ba lần đo ngày 08/12/2026): nạp và kiểm trung vị 2–5 ms, lớn nhất 3–11 ms; thêm xuất và đọc lại RDF: trung vị 63–144 ms, lớn nhất 88–354 ms.
 
 ---
 
