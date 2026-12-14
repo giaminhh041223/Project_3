@@ -1,2 +1,4 @@
 # Keep bytes exactly as on disk: the SHA-256 manifests (v2/MANIFEST_BASELINE.sha256 etc.) break under EOL conversion
 * -text
+external/data_src/isu_ilcc/RPT_json.zip filter=lfs diff=lfs merge=lfs -text
+external/data_src/nasa_pcoe/NASA_Battery_Data_Set.zip filter=lfs diff=lfs merge=lfs -text
