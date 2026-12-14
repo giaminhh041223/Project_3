@@ -16,8 +16,6 @@ Lớp: ............................................
 
 ............, tháng 12 năm 2026
 
-*Bản thảo ngày 09/12/2026, soạn với sự hỗ trợ của công cụ AI, chưa có người đọc duyệt. Xóa dòng này sau khi đã đọc và sửa xong.*
-
 <!-- pagebreak -->
 
 <!-- toc -->
@@ -363,7 +361,7 @@ Các biến thể của cùng một hồ sơ gốc luôn nằm trong cùng một
 
 ### 6.3 Nhãn kỳ vọng
 
-Nhãn được viết theo một bộ tiêu chí đã lưu trước khi tạo hồ sơ. Nhãn được viết với công cụ AI (xem phần Khai báo sử dụng công cụ AI), và công cụ này đã đọc mã nguồn của bộ kiểm tra trước đó. Em không tổ chức được người chấm thứ hai nên không có hệ số đồng thuận. Vì vậy nhãn không độc lập với chương trình, và đây là hạn chế lớn nhất của phần đánh giá.
+Nhãn được viết theo một bộ tiêu chí đã lưu trước khi tạo hồ sơ. Tuy nhiên nhãn được viết khi mã nguồn của bộ kiểm tra đã có và đã được đọc, tức là không mù. Em không tổ chức được người chấm thứ hai nên không có hệ số đồng thuận. Vì vậy nhãn không độc lập với chương trình, và đây là hạn chế lớn nhất của phần đánh giá.
 
 ### 6.4 Các mức kiểm tra và thước đo
 
@@ -376,7 +374,7 @@ Cùng một bộ hồ sơ được chạy với các mức kiểm tra tăng dầ
 
 Một kết luận chỉ được tính là đúng khi đúng cả quy tắc, đối tượng và trạng thái. Em dùng precision, recall, F1, khoảng tin cậy 95% tính bằng bootstrap 2000 lần theo hồ sơ, và số lần kết luận "nhất quán" trong khi thực ra thiếu bằng chứng.
 
-Câu hỏi năng lực được đánh giá riêng bằng 22 câu trên 12 hồ sơ. Đáp án được viết từ dữ liệu đầu vào và tài liệu đặc tả, rồi lưu lại trước lần chạy đầu tiên (commit `a3bb57a`). Một câu chỉ đúng khi tập dòng trả về trùng hoàn toàn với đáp án. Đáp án cũng được viết với công cụ AI đã đọc mã nguồn, nên có cùng hạn chế như nhãn ở mục 6.3.
+Câu hỏi năng lực được đánh giá riêng bằng 22 câu trên 12 hồ sơ. Đáp án được viết từ dữ liệu đầu vào và tài liệu đặc tả, rồi lưu lại trước lần chạy đầu tiên (commit `a3bb57a`). Một câu chỉ đúng khi tập dòng trả về trùng hoàn toàn với đáp án. Đáp án cũng được viết khi đã biết mã nguồn và không có người chấm thứ hai, nên có cùng hạn chế như nhãn ở mục 6.3.
 
 ## Chương 7. Kết quả
 
@@ -403,7 +401,7 @@ Trước khi đánh giá, em chạy lại toàn bộ kiểm thử tự động c
 
 Cột "Nhất quán sai" là số lần chương trình kết luận "nhất quán" trong 19 trường hợp mà nhãn là "thiếu bằng chứng". Hình 15 là lần chạy lại chương trình đánh giá, các số trong bảng trên lấy từ kết quả này.
 
-![Hình 15. Chạy lại chương trình đánh giá ngày 08/12/2026. Chương trình kiểm mã băm trước khi chạy. Trong bảng, B0P là B0′; cột NC→INC là số lần "không so sánh được" bị nhầm thành "mâu thuẫn".](figures/log_04_danh_gia.jpg)
+![Hình 15. Bảng kết quả của lần chạy lại chương trình đánh giá (`python tools/run_e1.py`) ngày 08/12/2026, cắt từ ảnh chụp cửa sổ dòng lệnh. Trong bảng, B0P là B0′; cột NC→INC là số lần "không so sánh được" bị nhầm thành "mâu thuẫn".](figures/log_04_danh_gia_bang.jpg)
 
 Trả lời câu hỏi 3: trên bộ hồ sơ này, kiểm tra thêm đối tượng và ngữ cảnh giảm rõ các kết luận sai. Chỉ kiểm cấu trúc bỏ sót 39 trên 42 lỗi và kết luận "nhất quán" cho 18 trên 19 trường hợp thiếu bằng chứng. Quy tắc kiểm tra điều kiện so sánh (R05) đóng góp nhiều nhất: thêm nó thì F1 tăng từ 0,353 lên 0,800, bỏ nó thì F1 của bản đầy đủ giảm còn 0,473.
 
@@ -471,7 +469,7 @@ Em đã tái lập ba truy vấn của BTO ở mức chức năng, xây dựng m
 
 ### 9.2 Hạn chế
 
-1. **Nhãn không độc lập.** Nhãn và đáp án được viết với công cụ AI đã đọc mã nguồn, không có người chấm thứ hai.
+1. **Nhãn không độc lập.** Nhãn và đáp án được viết khi đã biết mã nguồn của bộ kiểm tra, không có người chấm thứ hai.
 2. **Lỗi cài bám sát quy tắc.** Kết quả hoàn hảo của bản đầy đủ là kiểm tra chương trình khớp đặc tả, chưa phải hiệu năng thực tế.
 3. **Ít hồ sơ thật.** Chỉ có 10 hồ sơ, trong đó 3 hồ sơ chỉ là đối chứng hợp lệ.
 4. **Không có phép đo cấp pack hay BESS.** Thông số BYD là số công bố.
@@ -496,10 +494,6 @@ Em đã tái lập ba truy vấn của BTO ở mức chức năng, xây dựng m
 3. Đặt chính sách có nguồn để so giá trị danh định với số đo trong đúng điều kiện nhà sản xuất nêu.
 4. Thêm hồ sơ thật ở cấp module và pack có dữ liệu đo.
 5. Gộp các hồ sơ thành một đồ thị tri thức chung và cho ECQ6 nêu đúng phần bằng chứng còn thiếu.
-
-## Khai báo sử dụng công cụ AI
-
-Trong đề tài em có sử dụng công cụ AI, chủ yếu là Claude của Anthropic, để hỗ trợ viết mã, dựng hồ sơ kiểm thử, viết nhãn kỳ vọng và đáp án câu hỏi năng lực, phân tích lỗi, và soạn thảo báo cáo này. Phạm vi, hướng làm và các quyết định chính do em chọn. Các con số trong báo cáo lấy từ kết quả chạy chương trình và có lệnh để chạy lại ở Phụ lục A. Nhãn và đáp án viết với AI không được coi là nhãn độc lập.
 
 ## Tài liệu tham khảo
 

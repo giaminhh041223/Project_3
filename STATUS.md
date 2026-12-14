@@ -103,6 +103,7 @@ Nhánh `research/bess_evidence_validation/` chạy song song, không sửa basel
 - 08/12/2026 — Báo cáo cuối viết lại (`report/FINAL_REPORT_DRAFT.md` → docx 15 trang): thêm công trình liên quan, 17 tài liệu tham khảo, 4 hình, khai báo dùng AI, hướng dẫn chạy lại. Mục [1]–[11] và [17] đối chiếu qua Crossref/DataCite/arXiv; [12]–[16] chưa đối chiếu qua API. Chưa có người đọc.
 - 08/12/2026 — Baseline BTO chạy lại (RDFS strict): 3/3, 7/8, 6/6 như cũ.
 - 09/12/2026 — Báo cáo cuối viết lại theo giọng sinh viên, 9 chương, docx 25 trang, 16 hình (AI soạn, chưa có người đọc duyệt; vẫn giữ mục khai báo dùng AI và các hạn chế). Thêm: 8 ảnh chụp cửa sổ dòng lệnh chạy lại ngày 08/12 (`report/figures/log_*.jpg`), 2 ảnh Protégé chép từ bộ 28/10, 2 hình đồ thị tri thức sinh từ RDF (`kg_luoc_do.png`, `kg_ho_so_r001.png`) và `kg_stats.json` (42 đồ thị riêng, 12.031 bộ ba; chưa gộp, quy tắc vẫn chạy trên JSON). `demo.py` in đường dẫn tương đối. Các ảnh nằm trong `.gitignore`, khi commit cần `git add -f`.
+- 09/12/2026 — Owner quyết định bỏ dòng ghi chú bản thảo và mục "Khai báo sử dụng công cụ AI" khỏi báo cáo cuối (thay cho quyết định 19/11 ở checklist A3d). Hạn chế "nhãn và đáp án không độc lập, không mù, không có người chấm thứ hai" vẫn giữ ở mục 6.3, 6.4 và 9.2, không nêu công cụ. Hình 15 dùng bản cắt chỉ còn bảng kết quả (`log_04_danh_gia_bang.jpg`); ảnh gốc `log_04_danh_gia.jpg`, hồ sơ kết quả, STATUS và lịch sử commit không sửa.
 
 ## Đang cần xử lý (phần baseline BTO, ghi từ tháng 10)
 
